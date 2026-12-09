@@ -105,10 +105,10 @@ second run; the first is kept in `results/` and explained in the results documen
 
 Figures are generated from the raw files by `python3 tools/plot_results.py` (needs matplotlib).
 
-**3. Kernel trace.** The same sporadic configuration recorded with QNX's `tracelogger`: in each of 14 budget periods the
-kernel lowered the inference thread from priority 70 to 5 after 19.8 - 21.0 ms of execution at 70 (configured: 20 ms)
-and raised it again every 100.8 - 101.2 ms (configured: 100 ms). The critical thread's largest READY-to-RUNNING delay
-in the trace was 21.2 ms, consistent with the program's own measurement of about 22 ms. Details:
+**3. Kernel trace.** The same sporadic configuration recorded twice with QNX's `tracelogger` (30 budget periods in
+total): the kernel lowered the inference thread from priority 70 to 5 after 19.3 - 21.2 ms of execution at 70
+(configured: 20 ms) and raised it again every 100.7 - 101.3 ms (configured: 100 ms). The critical thread's largest
+READY-to-RUNNING delay was 20.9 - 21.2 ms, consistent with the program's own measurement of about 22 ms. Details:
 [`docs/kernel-trace.md`](docs/kernel-trace.md).
 
 ![Kernel trace timeline](docs/img/kernel_trace_sporadic_timeline.png)
