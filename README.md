@@ -1,0 +1,175 @@
+# HAKKIYLA: ONNX Runtime on QNX OS 8.0, and what protects a real-time thread from it
+
+QNX Global Hackathon project. Category: **Open Source Contribution & Ports**.
+
+This repository has two parts that belong together:
+
+1. **A working port of ONNX Runtime 1.23.2 to QNX OS 8.0 (aarch64le)**: build notes, the places where the
+   upstream instructions were not enough, and a check that inference on QNX gives the same result as on a host.
+2. **A measured study of real-time determinism next to that inference workload**: a periodic critical thread
+   on QNX 8.0 while ONNX Runtime runs SqueezeNet on the same machine, with five protection strategies
+   compared using only mechanisms that QNX 8.0 documents.
+
+| | |
+|---|---|
+| QNX version | QNX SDP 8.0 (GA 8.0.x updates), target `aarch64le` |
+| Target used for all measurements | QNX 8.0 image built with `mkqnximage --type=qemu --arch=aarch64le`, run in **QEMU (virt, cortex-a57, 2 cores, software emulation, no KVM)** |
+| Toolchain | `qcc -Vgcc_ntoaarch64le_cxx` from the QNX SDP, `-std=gnu++17` |
+| Upstream | ONNX Runtime: https://github.com/microsoft/onnxruntime; QNX port files: https://github.com/qnx-ports/build-files (`ports/onnxruntime`), source branch https://github.com/qnx-ports/onnxruntime (`qnx-v1.23.2`) |
+| Licence | MIT (see `LICENSE`) |
+| Author | Mustafa Tıraş (solo entry) |
+
+> **Read this before the numbers.** Every timing in this repository was measured in QEMU software emulation on an
+> x86 laptop (WSL2), not on real hardware. Absolute microsecond values are therefore *not* hardware values; the
+> results are for comparing configurations with each other. This is stated again next to each result.
+
+## Architecture
+
+```mermaid
+flowchart LR
+  subgraph HOST["Host: Ubuntu 22.04 on WSL2"]
+    SDP["QNX SDP 8.0 + qcc"] --> BUILD["qnx-ports/build-files<br/>ports/onnxruntime"]
+    BUILD --> LIB["libonnxruntime.so 1.23.2<br/>(aarch64le)"]
+    LIB --> CROSS["qcc cross-compile<br/>src/*.cpp"]
+    SCRIPTS["scripts/*.sh<br/>(deploy, run, collect)"]
+  end
+  subgraph QEMU["QEMU virt, cortex-a57 x2 (software emulation)"]
+    subgraph QNX["QNX OS 8.0 (aarch64le)"]
+      DEMO["rt_interference_demo"]
+      subgraph THREADS["threads in one process"]
+        CRIT["critical thread<br/>SCHED_FIFO prio 60<br/>wakes every 10 ms"]
+        INF["inference thread<br/>ONNX Runtime, SqueezeNet<br/>FIFO / SCHED_SPORADIC"]
+        BG["optional burner thread<br/>FIFO prio 20"]
+        WD["watchdog<br/>highest priority"]
+      end
+      DEMO --- THREADS
+    end
+  end
+  CROSS --> DEMO
+  SCRIPTS -- ssh/scp --> QNX
+  QNX -- "latency statistics" --> RES["results/*.txt<br/>docs/results-*.md"]
+```
+
+The measured quantity is **wake-up lateness of the critical thread**: it sleeps until an absolute time
+(`clock_nanosleep`, `TIMER_ABSTIME`, anchored to a common start time) every 10 ms and records how late it actually
+resumes. Periods it cannot serve are counted as overruns. The inference thread runs `Ort::Session::Run` in a loop.
+
+## What QNX provides here, and where it is used
+
+QNX OS 8.0 does **not** support the Adaptive Partitioning Scheduler (checked in the official 8.0 IDE guide; see
+[`docs/scheduling-on-qnx-8.md`](docs/scheduling-on-qnx-8.md)). The study therefore uses these mechanisms:
+
+| QNX mechanism | Where in this repo | What it is used for |
+|---|---|---|
+| Fixed-priority preemptive scheduling (`SCHED_FIFO`) | `set_policy()` in `src/rt_interference_demo.cpp` | critical thread preempts inference |
+| Sporadic scheduling (`SCHED_SPORADIC`, `sched_ss_*` parameters) | `set_policy()` | cap how long a high-priority inference thread can delay the critical thread |
+| Processor affinity (`ThreadCtl(_NTO_TCTL_RUNMASK, ...)`) | `pin_to_cpu()` | put the two threads on different cores |
+| Per-thread scheduling parameters (`pthread_setschedparam`) | `set_policy()` | priorities per thread |
+
+## Results (QEMU, 3 repetitions of 15 s each)
+
+Full tables with ranges and limits: [`docs/results-qemu-interference.md`](docs/results-qemu-interference.md),
+[`docs/results-sporadic-sweep.md`](docs/results-sporadic-sweep.md),
+[`docs/results-sporadic-load-sweep.md`](docs/results-sporadic-load-sweep.md). Raw output is in `results/`.
+
+**1. Strategies compared** (critical thread wake-up lateness):
+
+| Scenario | max lateness | outcome |
+|---|---|---|
+| Baseline, no inference | 1.2 - 1.9 ms | reference |
+| Inference above critical priority, same core, no protection | n/a | critical thread never ran in 15 s |
+| Inference below critical priority, same core | 1.1 - 1.4 ms | same as baseline within noise |
+| Inference above critical priority, `SCHED_SPORADIC` 20 ms per 100 ms | about 22 ms | bounded by the budget |
+| Inference above critical priority on another core | 1.1 - 1.2 ms | same as baseline within noise |
+
+**2. Sporadic budget sweep.** The worst-case delay follows the budget (5 / 10 / 20 / 40 ms budget gives about
+7 / 12 / 22 / 42 ms maximum lateness). Without competing load the inference throughput does not change with the
+budget (8 inferences per 15 s). With a CPU-burning thread of priority 20 on the same core, throughput follows the
+budget (1 / 1 / 2 / 4 inferences per 15 s for 5 / 10 / 20 / 40 ms), so the budget is a real latency-versus-throughput
+setting. One unexplained outlier (a single 207 ms wake-up in one 40 ms-budget run) is reported in the results
+document and was not removed.
+
+## Port validation
+
+SqueezeNet 1.1 run on QNX 8.0 with the port gives the same top-5 classes and the same scores to about 1e-5 as
+ONNX Runtime 1.23.2 on the host for the same input (`results/squeezenet_qemu_run1.txt` and
+`results/squeezenet_host_reference.txt`). Build steps and the problems we hit (CMake 3.28 requirement that the
+upstream README does not state, a make jobserver failure in the flatbuffers step, disk use) are in
+[`docs/build-notes.md`](docs/build-notes.md).
+
+## Reproduce
+
+Prerequisites: Ubuntu 22.04 (or WSL2), QNX SDP 8.0 installed with the QEMU virt target packages (`qemuvirt`, `virtio`), and plenty of free disk
+(the dependency build alone used about 13 GB on our machine). Details and the exact commands we used are in [`docs/build-notes.md`](docs/build-notes.md).
+
+```bash
+# 1. Build ONNX Runtime for QNX (see docs/build-notes.md for CMake >= 3.28 and the dependency step)
+make -C build-files/ports/onnxruntime/nto-aarch64-le install
+
+# 2. Build and start the QNX 8.0 QEMU image, then get its address
+scripts/qnx-qemu.sh build
+scripts/qnx-qemu.sh dhcp
+scripts/qnx-qemu.sh run          # in a second terminal
+scripts/qnx-qemu.sh ip
+
+# 3. Cross-compile and deploy the demo
+source ~/qnx800/qnxsdp-env.sh
+qcc -Vgcc_ntoaarch64le_cxx -std=gnu++17 -o build/rt_interference_demo src/rt_interference_demo.cpp \
+  -I$QNX_TARGET/usr/local/include/onnxruntime -L$QNX_TARGET/aarch64le/usr/local/lib -lonnxruntime
+scripts/qnx-qemu.sh deploy build/rt_interference_demo
+
+# 4. Run the experiments (writes into results/)
+scripts/run-scenarios.sh 3
+scripts/run-sporadic-sweep.sh 3
+scripts/run-sporadic-load-sweep.sh 3
+```
+
+## Judging criteria
+
+**Technological implementation.** A new ONNX Runtime port for QNX 8.0 that builds with the QNX toolchain and
+reproduces host inference results, plus a purpose-built C++ measurement program that uses QNX scheduling policies,
+sporadic scheduling parameters and the processor runmask directly. Measurements use absolute-time wake-ups, a
+watchdog so starved runs still terminate, and repeated runs with ranges reported, not single numbers.
+
+**Design.** One repository with a clear path: build the port, boot QNX 8.0 in QEMU, run scripted experiments,
+read results next to raw data. The demo is one program configured by `key=value` arguments, so every
+scenario in the tables is one command line. Limits are written next to each result.
+
+**Potential impact.** Machine-learning inference is often added to systems that already contain time-critical
+work. The study shows, on QNX 8.0, which protections bound the damage an inference workload can do to a periodic
+thread and what they cost in throughput, using only documented 8.0 mechanisms. The port documentation fills a gap
+in the upstream instructions (CMake version, jobserver issue). We do not claim hardware-validated figures or
+certification-level guarantees.
+
+**Innovation.** Rather than assuming Adaptive Partitioning (not available on 8.0), the study compares
+`SCHED_SPORADIC` budgets, priority separation and core separation on the same workload, and measures the
+throughput side of the budget trade-off with a competing load. Reporting the latency bound and its cost together
+is the contribution.
+
+## Limits we state openly
+
+- All measurements are QEMU software emulation on an x86 host; no real hardware yet.
+- 3 repetitions of 15 s per configuration; one model (SqueezeNet 1.1); one inference thread; one critical period.
+- No Linux comparison.
+- Adaptive Partitioning is not covered because QNX 8.0 does not support it.
+- One unexplained latency outlier is documented, not removed.
+
+## Repository layout
+
+```
+src/rt_interference_demo.cpp    determinism experiment (QNX scheduling + ONNX Runtime)
+src/infer_squeezenet.cpp        minimal ORT inference check with latency statistics
+tools/prep_input.py             makes the input tensor, runs the host reference
+scripts/qnx-qemu.sh             build/run/ssh/deploy helper for the QNX QEMU image
+scripts/run-*.sh                experiment drivers
+docs/                           build notes, scheduling notes, results with limits
+results/                        raw experiment output
+```
+
+## Status
+
+- [x] ONNX Runtime 1.23.2 built and verified on QNX 8.0 (aarch64le)
+- [x] Determinism experiments (4 result sets, raw data committed)
+- [ ] Upstream pull request to `qnx-ports/build-files` (documentation of the CMake requirement)
+- [ ] Codelab / tutorial
+- [ ] Demo video (under 3 minutes)
