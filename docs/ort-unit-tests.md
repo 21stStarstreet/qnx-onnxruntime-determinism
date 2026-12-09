@@ -62,5 +62,13 @@ missing CPU extension.
 ## Not yet investigated
 
 - `onnxruntime_ep_graph_test`: the protobuf message means that the descriptors of `onnx-ml.proto` were registered twice
-  in one process, which typically happens when the same protobuf-generated code is linked into both the test program
-  and a shared library it loads. We have not checked whether this is specific to this build configuration or to QNX.
+  in one process. What we checked so far (host-side, with `ntoaarch64-readelf -d`): the port builds protobuf as a
+  shared library (`BUILD_SHARED_LIBS ?= ON` in `build-files/ports/protobuf/common.mk`), and both
+  `onnxruntime_ep_graph_test` and `libonnxruntime.so` load the same `libprotobuf.so.32`. With one shared protobuf
+  runtime there is one global descriptor database in the process, so generated code for `onnx-ml.proto` that is
+  present in both the test program and `libonnxruntime.so` would be registered twice, which is exactly the reported
+  error. Upstream ONNX Runtime builds normally link protobuf statically into the library, where this cannot happen.
+  Still to check: that both binaries really contain the generated `onnx-ml.proto` code. If confirmed, the limitation
+  is not specific to this test: any program that loads `libonnxruntime.so` of this port and also contains its own
+  generated ONNX protobuf code would stop the same way. Programs that only use the ONNX Runtime API, such as our demo,
+  are not affected.
