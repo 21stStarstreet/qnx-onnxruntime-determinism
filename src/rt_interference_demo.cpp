@@ -24,6 +24,9 @@
 //   crit_cpu=N / infer_cpu=N (-1) pin to a CPU with the runmask (-1: any)
 //   bg_prio=N / bg_cpu=N  (0 / -1) optional background thread that only burns CPU (FIFO,
 //                         bg_prio=0 disables it); lets a sporadic budget show its throughput cost
+//   memlock=off|on        (off)   on: mlockall(MCL_CURRENT|MCL_FUTURE) at start, and touch the sample
+//                         buffer and part of the critical thread's stack before measuring, so the
+//                         critical thread takes no page faults while it measures
 //   cycle_us=N            (10000) period of the critical thread
 //   seconds=N             (20)    measurement duration
 //   csv=FILE              write one lateness sample (ns) per line
@@ -38,6 +41,7 @@
 #include <onnxruntime_cxx_api.h>
 
 #include <pthread.h>
+#include <sys/mman.h>
 #include <sched.h>
 #include <time.h>
 
@@ -161,6 +165,11 @@ int main(int argc, char** argv) {
   const int cycle_us = geti(args, "cycle_us", 10000);
   const int seconds = geti(args, "seconds", 20);
   const std::string csv = gets(args, "csv", "");
+  const bool memlock = gets(args, "memlock", "off") == "on";
+  if (memlock && mlockall(MCL_CURRENT | MCL_FUTURE) != 0) {
+    std::perror("mlockall");
+    std::exit(2);
+  }
 
   std::atomic<bool> stop{false};
   std::atomic<bool> infer_ready{false};
@@ -224,6 +233,10 @@ int main(int argc, char** argv) {
   interval_start_ns = ts_ns(start_ts);
   interval_end_ns = end_ns;
   late_ns.reserve(static_cast<size_t>(seconds) * 1000000 / std::max(cycle_us, 1) + 16);
+  if (memlock) {  // write every element once so all pages of the buffer exist before measuring
+    late_ns.resize(late_ns.capacity(), 0);
+    late_ns.clear();  // keeps the capacity, and therefore the touched pages
+  }
 
   // Watchdog: if the inference thread outranks the critical thread on the same CPU, the
   // critical thread can be starved and would never finish. The watchdog runs at a higher
@@ -259,6 +272,10 @@ int main(int argc, char** argv) {
     // be starved at its inherited priority before it ever reaches its real priority.
     set_policy("fifo", crit_prio, 0, 0, 0);
     pin_to_cpu(crit_cpu);
+    if (memlock) {  // touch 64 KB of this thread's stack so its pages exist before measuring
+      volatile char stack_touch[64 * 1024];
+      for (size_t i = 0; i < sizeof(stack_touch); i += 512) stack_touch[i] = 0;
+    }
     timespec now;
     // Anchor the schedule to the common start time, not to the moment this thread first gets
     // the CPU: if it is starved from the start, that starvation must show up as lateness.
@@ -295,9 +312,9 @@ int main(int argc, char** argv) {
   auto pct = [&](double p) { return s[std::min(s.size() - 1, static_cast<size_t>(p * s.size()))]; };
   const double mean = std::accumulate(s.begin(), s.end(), 0.0) / s.size();
   std::printf("config: infer=%s policy=%s infer_prio=%d crit_prio=%d crit_cpu=%d infer_cpu=%d "
-              "cycle_us=%d seconds=%d",
+              "cycle_us=%d seconds=%d memlock=%s",
               infer ? "on" : "off", policy.c_str(), infer_prio, crit_prio, crit_cpu, infer_cpu,
-              cycle_us, seconds);
+              cycle_us, seconds, memlock ? "on" : "off");
   if (bg_prio > 0) std::printf(" bg_prio=%d bg_cpu=%d", bg_prio, bg_cpu);
   if (policy == "sporadic") std::printf(" budget_ms=%d period_ms=%d low_prio=%d", budget_ms, period_ms, low_prio);
   std::printf("\nsamples=%zu overruns=%ld inferences_completed=%ld", s.size(), overruns,
