@@ -10,16 +10,19 @@ PERIOD_MS="${PERIOD_MS:-100}"
 BUDGETS="${BUDGETS:-5 10 20 40}"
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 q="$here/qnx-qemu.sh"
+# shellcheck source=common.sh
+source "$here/common.sh"
 out="$here/../results/rt_sporadic_sweep_$(date +%Y%m%d_%H%M%S).txt"
 mkdir -p "$here/../results"
 M="model=squeezenet1.1-7.onnx input=input.bin seconds=$SECS"
 
 {
   echo "# QNX 8.0 aarch64le in QEMU (TCG), $(date -u +%FT%TZ), repetitions=$REPS, seconds=$SECS, period_ms=$PERIOD_MS"
+  guest_evidence
   for rep in $(seq 1 "$REPS"); do
     for b in $BUDGETS; do
       echo "== sporadic budget ${b}ms per ${PERIOD_MS}ms, inference prio 70, same CPU (rep $rep)"
-      "$q" ssh "cd /tmp/ort; LD_LIBRARY_PATH=/tmp/ort/lib ./rt_interference_demo infer=on policy=sporadic infer_prio=70 budget_ms=$b period_ms=$PERIOD_MS low_prio=5 crit_prio=60 crit_cpu=0 infer_cpu=0 $M" 2>&1 | grep -v 'cpuid_info warning' || true
+      run_case infer=on policy=sporadic infer_prio=70 budget_ms=$b period_ms=$PERIOD_MS low_prio=5 crit_prio=60 crit_cpu=0 infer_cpu=0 $M
     done
   done
 } | tee "$out"

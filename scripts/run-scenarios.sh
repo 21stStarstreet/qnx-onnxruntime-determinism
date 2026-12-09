@@ -7,6 +7,8 @@ REPS="${1:-3}"
 SECS="${SECS:-15}"
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 q="$here/qnx-qemu.sh"
+# shellcheck source=common.sh
+source "$here/common.sh"
 out="$here/../results/rt_scenarios_$(date +%Y%m%d_%H%M%S).txt"
 mkdir -p "$here/../results"
 M="model=squeezenet1.1-7.onnx input=input.bin seconds=$SECS"
@@ -21,11 +23,12 @@ scenarios=(
 
 {
   echo "# QNX 8.0 aarch64le in QEMU (TCG), $(date -u +%FT%TZ), repetitions=$REPS, seconds=$SECS"
+  guest_evidence
   for rep in $(seq 1 "$REPS"); do
     for sc in "${scenarios[@]}"; do
       label="${sc%%|*}"; args="${sc#*|}"
       echo "== $label (rep $rep)"
-      "$q" ssh "cd /tmp/ort; LD_LIBRARY_PATH=/tmp/ort/lib ./rt_interference_demo $args" 2>&1 | grep -v 'cpuid_info warning' || true
+      run_case $args
     done
   done
 } | tee "$out"
