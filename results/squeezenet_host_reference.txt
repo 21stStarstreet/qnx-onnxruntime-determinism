@@ -1,0 +1,8 @@
+# Host reference: same model and same input.bin, onnxruntime 1.23.2 (pip, x86_64 CPU provider), tools/prep_input.py
+wrote input.bin: shape (1, 3, 224, 224), 602112 bytes
+host reference top-5 (class index: score):
+  258: 28.74552
+  259: 26.98507
+  157: 25.92257
+  279: 25.60320
+  231: 25.06871
