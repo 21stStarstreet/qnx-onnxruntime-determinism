@@ -8,6 +8,7 @@
 #                start on our WSL2 host, so the guest otherwise gets no IP address)
 #   3. run     - boot the image (serial console; Ctrl+A then x to quit)
 #   4. ip      - print the guest IP (run from a second terminal)
+#      (QNX_QEMU_CPU=<model> runs the same machine with another QEMU CPU model, e.g. max)
 #   5. ssh     - open a root shell on the guest, or run the given command there
 #
 # Host packages: qemu-system-arm bridge-utils net-tools dnsmasq
@@ -53,6 +54,15 @@ case "${1:-}" in
     fi
     ;;
   run)
+    if [ -n "${QNX_QEMU_CPU:-}" ]; then
+      # Same command line as `mkqnximage --run` uses on our machine (read from ps), with another CPU model.
+      # Used to check CPU-feature-dependent behaviour, e.g. QNX_QEMU_CPU=max offers FP16 arithmetic.
+      exec qemu-system-aarch64 -machine virt-4.2 -cpu "$QNX_QEMU_CPU" -smp 2 -m 1G \
+        -drive file=output/disk-qemu.vmdk,if=none,id=drv0 -device virtio-blk-device,drive=drv0 \
+        -netdev bridge,br="$BRIDGE",id=net0 -device virtio-net-device,netdev=net0,mac=52:54:00:ec:5d:03 \
+        -pidfile output/qemu.pid -nographic -kernel output/ifs.bin -serial mon:stdio \
+        -object rng-random,filename=/dev/urandom,id=rng0 -device virtio-rng-device,rng=rng0
+    fi
     mkqnximage --run
     ;;
   ip)
