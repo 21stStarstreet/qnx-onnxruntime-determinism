@@ -14,9 +14,12 @@
 #   (dnsmasq's own systemd service may fail to start because port 53 is taken;
 #    that is harmless because we start a DHCP-only instance with --port=0.)
 #
-# Usage: scripts/qnx-qemu.sh {build|dhcp|run|ip|ssh|stop}
+#   deploy FILE... - copy the ONNX Runtime libraries (once) and the given files to /tmp/ort on the guest
+#
+# Usage: scripts/qnx-qemu.sh {build|dhcp|run|ip|ssh|deploy|stop}
 set -euo pipefail
 
+CALLER_PWD="$PWD"
 QNX_SDP="${QNX_SDP:-$HOME/qnx800}"
 IMG_DIR="${QNX_IMG_DIR:-$HOME/qnximg-a64b}"
 SSH_KEY="${QNX_SSH_KEY:-$HOME/.ssh/id_ed25519}"
@@ -61,11 +64,26 @@ case "${1:-}" in
     [ -n "$ip" ] || { echo "no guest IP found (is the VM up and is DHCP running?)" >&2; exit 1; }
     exec ssh -i "$SSH_KEY" "root@$ip" "$@"
     ;;
+  deploy)
+    shift
+    ip="$(guest_ip)"
+    [ -n "$ip" ] || { echo "no guest IP found" >&2; exit 1; }
+    dest=/tmp/ort
+    ssh -i "$SSH_KEY" "root@$ip" "mkdir -p $dest/lib"
+    if ! ssh -i "$SSH_KEY" "root@$ip" "test -e $dest/lib/libonnxruntime.so"; then
+      echo "copying ONNX Runtime libraries to the guest..."
+      tar -C "$QNX_TARGET/aarch64le/usr/local/lib" -cf - . | ssh -i "$SSH_KEY" "root@$ip" "tar -C $dest/lib -xf -"
+    fi
+    files=()
+    for f in "$@"; do files+=("$(cd "$CALLER_PWD" && realpath "$f")"); done
+    [ ${#files[@]} -eq 0 ] || scp -i "$SSH_KEY" "${files[@]}" "root@$ip:$dest/"
+    echo "deployed to $dest on $ip"
+    ;;
   stop)
     mkqnximage --stop
     ;;
   *)
-    echo "usage: $0 {build|dhcp|run|ip|ssh|stop}" >&2
+    echo "usage: $0 {build|dhcp|run|ip|ssh|deploy|stop}" >&2
     exit 2
     ;;
 esac
