@@ -74,6 +74,8 @@ Full tables with ranges and limits: [`docs/results-qemu-interference.md`](docs/r
 
 **1. Strategies compared** (critical thread wake-up lateness):
 
+![Worst-case delay per strategy](docs/img/scenarios_max_lateness.png)
+
 | Scenario | max lateness | outcome |
 |---|---|---|
 | Baseline, no inference | 1.2 - 1.9 ms | reference |
@@ -88,6 +90,11 @@ budget (8 inferences per 15 s). With a CPU-burning thread of priority 20 on the 
 budget (1 / 1 / 2 / 4 inferences per 15 s for 5 / 10 / 20 / 40 ms), so the budget is a real latency-versus-throughput
 setting. One unexplained outlier (a single 207 ms wake-up in one 40 ms-budget run) is reported in the results
 document and was not removed.
+
+![Budget versus worst-case delay](docs/img/sporadic_budget_vs_latency.png)
+![Budget versus inference throughput](docs/img/sporadic_budget_vs_throughput.png)
+
+Figures are generated from the raw files by `python3 tools/plot_results.py` (needs matplotlib).
 
 ## Port validation
 
