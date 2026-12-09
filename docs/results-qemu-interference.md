@@ -1,5 +1,9 @@
 # Interference results: critical thread next to ONNX Runtime inference (QEMU)
 
+> **Known issue in this run (found in review):** the program version used here counted an inference that was
+> still running when the 15 s interval ended and finished afterwards. Inference counts in this file can therefore be
+> one too high. Latency values are not affected. The program is fixed; a rerun replaces these counts.
+
 Raw data: `results/rt_scenarios_qemu_run1.txt` (5 scenarios x 3 repetitions, 15 s each).
 Program: `src/rt_interference_demo.cpp`. A critical thread wakes every 10 ms; we record how late
 each wake-up is. SqueezeNet 1.1 inference runs in a loop on another thread (one inference takes about

@@ -1,5 +1,9 @@
 # Sporadic budget sweep (QEMU)
 
+> **Known issue in this run (found in review):** the program version used here counted an inference that was
+> still running when the 15 s interval ended and finished afterwards. Inference counts in this file can therefore be
+> one too high. Latency values are not affected. The program is fixed; a rerun replaces these counts.
+
 Raw data: `results/rt_sporadic_sweep_qemu_run1.txt`. Setup as in scenario 4 of
 `docs/results-qemu-interference.md`: inference thread at priority 70 (above the critical thread's 60)
 on the same CPU, SCHED_SPORADIC with replenishment period 100 ms, low priority 5, only the budget changes.
