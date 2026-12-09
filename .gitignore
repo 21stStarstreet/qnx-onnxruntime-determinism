@@ -1,0 +1,20 @@
+# Build outputs and logs
+build/
+*.log
+*.o
+*.so
+*.so.*
+
+# QNX / QEMU images (large, reproducible with scripts/qnx-qemu.sh build)
+qnximg*/
+*.vmdk
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
