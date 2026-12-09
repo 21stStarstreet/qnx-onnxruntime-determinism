@@ -1,0 +1,170 @@
+# QNX 8.0 aarch64le in QEMU (TCG), 2026-12-09T20:39:22Z, repetitions=10, seconds=15
+# guest: uname -a
+#   QNX noname 8.0.0 2026/10/30-09:09:47EDT QEMU_virt aarch64le
+# guest: pidin info
+#   CPU:AARCH64 Release:8.0.0  FreeMem:851MB/1024MB BootTime:Dec 09 18:01:46 UTC 2026
+#   Processes: 20, Threads: 107
+#   Processor1: 1092604016 Cortex-A57 0MHz FPU 
+#   Processor2: 1092604016 Cortex-A57 0MHz FPU 
+# guest: md5 of the demo binary
+#   1288519763 332152 /tmp/ort/rt_interference_demo
+== baseline memlock=off (rep 1)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 870.0  mean 1192.7  p50 1159.5  p99 1956.5  p99.9 2139.6  max 2258.2
+== inference prio 50 below critical 60, same CPU, memlock=off (rep 1)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 546.3  mean 664.4  p50 628.1  p99 1128.9  p99.9 1728.4  max 3746.6
+== baseline memlock=on (rep 1)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 905.5  mean 1269.1  p50 1235.3  p99 2034.3  p99.9 2146.9  max 2167.8
+== inference prio 50 below critical 60, same CPU, memlock=on (rep 1)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 592.4  mean 712.2  p50 676.9  p99 1099.7  p99.9 1215.8  max 1275.7
+== baseline memlock=off (rep 2)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 204.2  mean 526.3  p50 475.4  p99 1194.7  p99.9 1573.6  max 1632.2
+== inference prio 50 below critical 60, same CPU, memlock=off (rep 2)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 582.5  mean 695.0  p50 664.0  p99 1071.9  p99.9 1502.5  max 1628.0
+== baseline memlock=on (rep 2)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 462.9  mean 691.1  p50 653.6  p99 1154.6  p99.9 1738.3  max 1805.7
+== inference prio 50 below critical 60, same CPU, memlock=on (rep 2)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 363.8  mean 481.5  p50 444.5  p99 868.7  p99.9 1090.6  max 2220.1
+== baseline memlock=off (rep 3)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 876.5  mean 1198.6  p50 1156.4  p99 1987.2  p99.9 2152.0  max 2226.8
+== inference prio 50 below critical 60, same CPU, memlock=off (rep 3)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 582.1  mean 701.7  p50 666.7  p99 1043.3  p99.9 1444.0  max 1525.9
+== baseline memlock=on (rep 3)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 918.2  mean 1296.8  p50 1299.1  p99 1976.4  p99.9 2145.4  max 2181.9
+== inference prio 50 below critical 60, same CPU, memlock=on (rep 3)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 495.3  mean 618.6  p50 573.9  p99 1001.7  p99.9 1084.5  max 1100.0
+== baseline memlock=off (rep 4)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 1106.1  mean 1277.2  p50 1237.8  p99 1670.8  p99.9 2065.6  max 2169.3
+== inference prio 50 below critical 60, same CPU, memlock=off (rep 4)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 595.0  mean 769.9  p50 724.7  p99 1130.8  p99.9 1177.4  max 1220.6
+== baseline memlock=on (rep 4)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 544.7  mean 726.4  p50 695.7  p99 1145.4  p99.9 1314.5  max 1364.8
+== inference prio 50 below critical 60, same CPU, memlock=on (rep 4)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 682.8  mean 798.3  p50 755.7  p99 1253.8  p99.9 1560.8  max 4815.7
+== baseline memlock=off (rep 5)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 1089.2  mean 1277.1  p50 1231.3  p99 1650.8  p99.9 1789.4  max 1989.6
+== inference prio 50 below critical 60, same CPU, memlock=off (rep 5)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 672.8  mean 816.6  p50 768.3  p99 1258.5  p99.9 1384.3  max 1387.8
+== baseline memlock=on (rep 5)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 821.8  mean 1188.1  p50 1158.9  p99 1813.2  p99.9 2076.0  max 2148.4
+== inference prio 50 below critical 60, same CPU, memlock=on (rep 5)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 629.5  mean 734.4  p50 711.7  p99 1048.2  p99.9 1236.7  max 1342.4
+== baseline memlock=off (rep 6)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 259.5  mean 646.2  p50 632.9  p99 1238.9  p99.9 1471.3  max 1500.1
+== inference prio 50 below critical 60, same CPU, memlock=off (rep 6)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 625.4  mean 715.1  p50 684.6  p99 1178.2  p99.9 1333.7  max 1425.4
+== baseline memlock=on (rep 6)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 1075.2  mean 1279.3  p50 1256.3  p99 1687.8  p99.9 2054.0  max 2101.7
+== inference prio 50 below critical 60, same CPU, memlock=on (rep 6)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 621.4  mean 788.6  p50 766.3  p99 1158.7  p99.9 1333.0  max 1358.7
+== baseline memlock=off (rep 7)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 430.9  mean 607.8  p50 591.9  p99 901.0  p99.9 1159.5  max 1263.4
+== inference prio 50 below critical 60, same CPU, memlock=off (rep 7)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 692.0  mean 783.6  p50 768.1  p99 956.6  p99.9 1230.4  max 1362.1
+== baseline memlock=on (rep 7)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 833.2  mean 966.4  p50 949.2  p99 1213.4  p99.9 1512.0  max 1859.2
+== inference prio 50 below critical 60, same CPU, memlock=on (rep 7)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=6
+critical-thread wake-up lateness (us): min 406.1  mean 487.0  p50 477.3  p99 647.7  p99.9 751.7  max 783.3
+== baseline memlock=off (rep 8)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 860.8  mean 1005.3  p50 986.2  p99 1281.0  p99.9 1508.3  max 1710.8
+== inference prio 50 below critical 60, same CPU, memlock=off (rep 8)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=6
+critical-thread wake-up lateness (us): min 278.7  mean 352.2  p50 344.7  p99 528.2  p99.9 720.9  max 1635.5
+== baseline memlock=on (rep 8)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 1048.5  mean 1187.3  p50 1170.3  p99 1456.2  p99.9 1899.6  max 1928.6
+== inference prio 50 below critical 60, same CPU, memlock=on (rep 8)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=6
+critical-thread wake-up lateness (us): min 506.3  mean 614.6  p50 598.9  p99 828.2  p99.9 894.9  max 959.9
+== baseline memlock=off (rep 9)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 262.7  mean 383.5  p50 372.7  p99 594.4  p99.9 714.8  max 827.1
+== inference prio 50 below critical 60, same CPU, memlock=off (rep 9)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=6
+critical-thread wake-up lateness (us): min 659.8  mean 739.8  p50 730.0  p99 946.7  p99.9 1027.4  max 1285.8
+== baseline memlock=on (rep 9)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 932.4  mean 1164.6  p50 1107.7  p99 1751.5  p99.9 2061.9  max 2136.6
+== inference prio 50 below critical 60, same CPU, memlock=on (rep 9)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 412.4  mean 513.9  p50 484.0  p99 899.0  p99.9 1048.0  max 1363.5
+== baseline memlock=off (rep 10)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 294.7  mean 551.3  p50 488.8  p99 1177.6  p99.9 1515.8  max 1548.2
+== inference prio 50 below critical 60, same CPU, memlock=off (rep 10)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 543.4  mean 683.2  p50 627.0  p99 1171.5  p99.9 1374.4  max 1609.4
+== baseline memlock=on (rep 10)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 121.3  mean 479.6  p50 456.7  p99 1050.3  p99.9 1340.3  max 1341.6
+== inference prio 50 below critical 60, same CPU, memlock=on (rep 10)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=on
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 669.6  mean 760.6  p50 738.0  p99 1139.8  p99.9 1293.6  max 1350.7
