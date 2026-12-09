@@ -22,6 +22,8 @@ IMG_DIR="${QNX_IMG_DIR:-$HOME/qnximg-a64b}"
 SSH_KEY="${QNX_SSH_KEY:-$HOME/.ssh/id_ed25519}"
 BRIDGE="${QNX_BRIDGE:-br0}"
 DHCP_RANGE="${QNX_DHCP_RANGE:-172.31.1.100,172.31.1.150,12h}"
+# mkqnximage default is 60 MB, too small for ONNX Runtime (~70 MB of libraries) + model.
+DATA_SIZE_MB="${QNX_DATA_SIZE_MB:-512}"
 
 # shellcheck disable=SC1091
 source "$QNX_SDP/qnxsdp-env.sh" >/dev/null
@@ -35,7 +37,8 @@ guest_ip() {
 case "${1:-}" in
   build)
     # Use $HOME, not ~, in --ssh-ident: bash does not expand ~ after '='.
-    mkqnximage --type=qemu --arch=aarch64le --ssh-ident="$SSH_KEY.pub" --build
+    mkqnximage --type=qemu --arch=aarch64le --ssh-ident="$SSH_KEY.pub" \
+      --data-size="$DATA_SIZE_MB" --build
     ;;
   dhcp)
     if pgrep -f "dnsmasq.*--interface=$BRIDGE" >/dev/null; then
