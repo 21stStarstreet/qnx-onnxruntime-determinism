@@ -144,6 +144,17 @@ scripts/run-sporadic-load-sweep.sh 3     # same, with a CPU-burning thread: thro
 python3 tools/plot_results.py --latest   # figures of your own runs in build/img
 ```
 
+See the budget inside the scheduler with QNX's kernel tracing (`tracelogger` on the target, `traceprinter` from the
+SDP on the host):
+
+```bash
+scripts/run-kernel-trace.sh              # sporadic 20 ms per 100 ms; prints the priority changes and budget per period
+```
+
+The analysis shows when the kernel lowered the inference thread's priority from 70 to 5 (budget used up) and raised
+it again (replenishment), and how long the critical thread waited between READY and RUNNING. See
+[`kernel-trace.md`](kernel-trace.md) for what we saw.
+
 Try your own values: `BUDGETS="2 3 5" scripts/run-sporadic-sweep.sh 3`, a different `SECS`, or run
 `rt_interference_demo` by hand with `key=value` arguments (the list is at the top of the source file).
 
