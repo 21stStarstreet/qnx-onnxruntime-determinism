@@ -6,7 +6,7 @@ threads (priority/policy pairs seen in the trace):
   tid 3: prio 10 policy 2, prio 80 policy 1
   tid 4: prio 10 policy 2, prio 60 policy 1
 
-roles: sporadic inference thread tid 2, critical thread tid 4, watchdog tid 3
+roles: sporadic inference thread tid 2, critical thread tid 4 (prio 60), watchdog tid 3
 
 sporadic thread: high priority 70, low priority 5
   budget exhausted (prio 70 -> 5) at ms: 629.8, 729.7, 830.8, 931.9, 1032.8, 1133.8, 1234.8, 1335.8, 1436.8, 1537.8, 1638.8, 1739.8, 1840.7, 1941.9
