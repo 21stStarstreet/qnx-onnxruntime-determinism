@@ -182,5 +182,5 @@ results/                        raw experiment output
 - [x] ONNX Runtime 1.23.2 built and verified on QNX 8.0 (aarch64le)
 - [x] Determinism experiments (4 result sets, raw data committed)
 - [ ] Upstream pull request to `qnx-ports/build-files` (documentation of the CMake requirement)
-- [ ] Codelab / tutorial
+- [x] Codelab / tutorial: [`docs/codelab.md`](docs/codelab.md)
 - [ ] Demo video (under 3 minutes)
