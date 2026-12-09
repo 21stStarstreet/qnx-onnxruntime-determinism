@@ -29,8 +29,10 @@ Ranges over the 3 repetitions of run 2:
 ## Run history
 
 Run 1 (same configuration) used a program version that also counted an inference still running when the 15 s
-interval ended. Its inference counts are exactly one higher than run 2 in every configuration (8 instead of 7). The
-latency values of run 1 agree with run 2 within a few hundred microseconds. The program was fixed before run 2.
+interval ended. Run 1 counted 8 in every run; run 2 counts 7 at 5 and 10 ms and 7 - 8 at 20 and 40 ms, so run 1 is
+0 - 1 higher. The latency values differ by up to about 0.8 ms between the runs (for example 10 ms budget p99:
+10954 - 11770 us in run 1, 10833 - 10959 us in run 2), which is within the emulation noise and does not change the
+conclusions. The program was fixed before run 2.
 
 ## Limits
 
