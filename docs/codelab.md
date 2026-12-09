@@ -66,13 +66,13 @@ ssh-keygen -t ed25519                         # if you have no key yet
 git clone https://github.com/21stStarstreet/qnx-onnxruntime-determinism
 cd qnx-onnxruntime-determinism
 scripts/qnx-qemu.sh build        # mkqnximage --type=qemu --arch=aarch64le, 512 MB /data
-scripts/qnx-qemu.sh dhcp         # DHCP-only dnsmasq on the bridge br0
 scripts/qnx-qemu.sh run          # leave this terminal open: it is the QNX console (exit: Ctrl+A x)
 ```
 
-In a second terminal:
+In a second terminal, once the guest has booted:
 
 ```bash
+scripts/qnx-qemu.sh dhcp         # DHCP-only dnsmasq on the bridge br0, so the guest gets an address
 scripts/qnx-qemu.sh ip
 scripts/qnx-qemu.sh ssh "uname -a"     # should report QNX
 ```
@@ -85,7 +85,7 @@ asks for 512 MB.
 
 ```bash
 mkdir -p build
-pip3 install --user numpy pillow onnxruntime
+pip3 install --user numpy pillow onnxruntime==1.23.2 matplotlib
 python3 tools/prep_input.py squeezenet1.1-7.onnx image.jpg input.bin   # writes input.bin, prints the host top-5
 qcc -Vgcc_ntoaarch64le_cxx -std=gnu++17 -o build/infer_squeezenet src/infer_squeezenet.cpp \
   -I$QNX_TARGET/usr/local/include/onnxruntime -L$QNX_TARGET/aarch64le/usr/local/lib -lonnxruntime
@@ -93,7 +93,15 @@ scripts/qnx-qemu.sh deploy build/infer_squeezenet squeezenet1.1-7.onnx input.bin
 scripts/qnx-qemu.sh ssh "cd /tmp/ort; LD_LIBRARY_PATH=/tmp/ort/lib ./infer_squeezenet squeezenet1.1-7.onnx input.bin 5 1"
 ```
 
-(`squeezenet1.1-7.onnx` is SqueezeNet 1.1 from the ONNX Model Zoo (`onnx/models`, `validated/vision/classification/squeezenet/model/`, about 4.8 MB). Download it into the repository directory before running `prep_input.py`; `image.jpg` is any photo, we used `dog.jpg` from `pytorch/hub`.)
+Before running `prep_input.py`, download the model and a test image into the repository directory:
+
+```bash
+curl -L -o squeezenet1.1-7.onnx https://github.com/onnx/models/raw/main/validated/vision/classification/squeezenet/model/squeezenet1.1-7.onnx
+curl -L -o image.jpg https://github.com/pytorch/hub/raw/master/images/dog.jpg
+ls -l squeezenet1.1-7.onnx      # about 4.8 MB
+```
+
+The reference results in `results/` were made with exactly this model and this image.
 
 The top-5 classes and scores should match the host reference. In our run they agreed to about 1e-5
 (`results/squeezenet_qemu_run1.txt` against `results/squeezenet_host_reference.txt`). One inference took about
@@ -113,7 +121,7 @@ to an inference loop. Build and deploy it, then run the scripted scenarios:
 ```bash
 qcc -Vgcc_ntoaarch64le_cxx -std=gnu++17 -o build/rt_interference_demo src/rt_interference_demo.cpp \
   -I$QNX_TARGET/usr/local/include/onnxruntime -L$QNX_TARGET/aarch64le/usr/local/lib -lonnxruntime
-scripts/qnx-qemu.sh deploy build/rt_interference_demo     # model and input.bin are already on /data from step 4
+scripts/qnx-qemu.sh deploy build/rt_interference_demo     # model and input.bin are already in /tmp/ort from step 4
 scripts/run-scenarios.sh 3
 ```
 
@@ -133,7 +141,7 @@ Scenario 2 is expected to look like a hang; a watchdog thread ends the run so it
 ```bash
 scripts/run-sporadic-sweep.sh 3          # budgets 5, 10, 20, 40 ms: latency follows the budget
 scripts/run-sporadic-load-sweep.sh 3     # same, with a CPU-burning thread: throughput follows the budget
-python3 tools/plot_results.py            # figures in docs/img
+python3 tools/plot_results.py --latest   # figures of your own runs in build/img
 ```
 
 Try your own values: `BUDGETS="2 3 5" scripts/run-sporadic-sweep.sh 3`, a different `SECS`, or run
@@ -154,7 +162,8 @@ Try your own values: `BUDGETS="2 3 5" scripts/run-sporadic-sweep.sh 3`, a differ
 |---|---|
 | `Host file 'startup-qemu-virt' not available` | install the `qemuvirt` and `virtio` packages (section 0) |
 | `Cannot find brctl` / `arp` / `dnsmasq` | install `bridge-utils net-tools dnsmasq` |
-| `mkqnximage --getip` finds no address | run `scripts/qnx-qemu.sh dhcp` |
+| `mkqnximage --getip` finds no address | run `scripts/qnx-qemu.sh dhcp` after the guest has started |
+| `ERROR: no result from the guest` | the guest is down or unreachable; check `scripts/qnx-qemu.sh ip` |
 | `CMake 3.28 or higher is required` | install CMake 3.30.5 with pip (section 2) |
 | `invalid --jobserver-auth string` | rerun the dependency step without `JLEVEL` |
 | `mkdir /dev/shmem/ort: Function not implemented` | use `/tmp` (it maps to `/data`); `/dev/shmem` has no directories |
