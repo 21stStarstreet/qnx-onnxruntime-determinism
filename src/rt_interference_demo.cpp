@@ -178,8 +178,11 @@ int main(int argc, char** argv) {
   std::thread infer_thread;
   if (infer) {
     infer_thread = std::thread([&] {
-      pin_to_cpu(infer_cpu);
+      // Set the scheduling policy first, then pin: pinning at the inherited (low) priority
+      // onto a CPU that is busy with a higher-priority thread would starve this thread
+      // before it could raise its own priority.
       set_policy(policy, infer_prio, budget_ms, period_ms, low_prio);
+      pin_to_cpu(infer_cpu);
       Ort::MemoryInfo mem = Ort::MemoryInfo::CreateCpu(OrtArenaAllocator, OrtMemTypeDefault);
       Ort::Value tensor = Ort::Value::CreateTensor<float>(mem, input.data(), input.size(), shape, 4);
       const char* in_names[] = {in_name.c_str()};
@@ -217,8 +220,10 @@ int main(int argc, char** argv) {
   });
 
   std::thread crit_thread([&] {
-    pin_to_cpu(crit_cpu);
+    // Policy first, then pin (see the inference thread): otherwise the critical thread can
+    // be starved at its inherited priority before it ever reaches its real priority.
     set_policy("fifo", crit_prio, 0, 0, 0);
+    pin_to_cpu(crit_cpu);
     timespec now;
     // Anchor the schedule to the common start time, not to the moment this thread first gets
     // the CPU: if it is starved from the start, that starvation must show up as lateness.
