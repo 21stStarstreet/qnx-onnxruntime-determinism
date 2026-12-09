@@ -10,7 +10,7 @@
 // optionally with the two threads pinned to different CPUs (runmask).
 //
 // Usage (key=value, all optional except model/input when infer=on):
-//   rt_interference_demo infer=on policy=fifo infer_prio=70 crit_prio=60 \
+//   rt_interference_demo infer=on policy=fifo infer_prio=70 crit_prio=60
 //       model=squeezenet1.1-7.onnx input=input.bin seconds=20 csv=out.csv
 //
 // Keys and defaults:
@@ -27,6 +27,8 @@
 //   cycle_us=N            (10000) period of the critical thread
 //   seconds=N             (20)    measurement duration
 //   csv=FILE              write one lateness sample (ns) per line
+//
+// inferences_completed counts inferences that finished inside the measurement interval.
 //
 // Run as root (priorities above the default need privileges).
 
@@ -161,6 +163,10 @@ int main(int argc, char** argv) {
   std::atomic<bool> infer_ready{false};
   std::atomic<long> infer_count{0};
   std::atomic<long> bg_iters{0};
+  // End of the measurement interval; the inference thread starts before it is known, so it
+  // is published here once the interval is fixed. Only inferences that finish inside the
+  // interval are counted (one still running at the end would otherwise be counted too).
+  std::atomic<int64_t> interval_end_ns{INT64_MAX};
 
   // ONNX Runtime objects live in main's scope so session creation (slow) is outside the
   // measured interval.
@@ -196,7 +202,9 @@ int main(int argc, char** argv) {
       while (!stop) {
         auto out = session->Run(Ort::RunOptions{nullptr}, in_names, &tensor, 1, out_names, 1);
         (void)out;
-        ++infer_count;
+        timespec done;
+        clock_gettime(CLOCK_MONOTONIC, &done);
+        if (ts_ns(done) <= interval_end_ns.load()) ++infer_count;
       }
     });
     while (!infer_ready) std::this_thread::sleep_for(std::chrono::milliseconds(10));
@@ -208,6 +216,7 @@ int main(int argc, char** argv) {
   clock_gettime(CLOCK_MONOTONIC, &start_ts);
   const int64_t end_ns = ts_ns(start_ts) + static_cast<int64_t>(seconds) * 1000000000LL;
   const int64_t cycle_ns = static_cast<int64_t>(cycle_us) * 1000;
+  interval_end_ns = end_ns;
   late_ns.reserve(static_cast<size_t>(seconds) * 1000000 / std::max(cycle_us, 1) + 16);
 
   // Watchdog: if the inference thread outranks the critical thread on the same CPU, the
