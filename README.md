@@ -1,4 +1,8 @@
-# ONNX Runtime on QNX OS 8.0, and what protects a real-time thread from it
+# QOD: QNX ONNX Determinism
+
+**ONNX Runtime on QNX OS 8.0, and what protects a real-time thread from it.**
+
+QOD stands for **Q**NX **O**NX **D**eterminism.
 
 QNX Global Hackathon project. Category: **Open Source Contribution & Ports**.
 
