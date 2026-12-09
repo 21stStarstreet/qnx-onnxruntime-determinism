@@ -70,6 +70,7 @@ QNX OS 8.0 does **not** support the Adaptive Partitioning Scheduler (checked in 
 | Sporadic scheduling (`SCHED_SPORADIC`, `sched_ss_*` parameters) | `set_policy()` | cap how long a high-priority inference thread can delay the critical thread |
 | Processor affinity (`ThreadCtl(_NTO_TCTL_RUNMASK, ...)`) | `pin_to_cpu()` | put the two threads on different cores |
 | Per-thread scheduling parameters (`pthread_setschedparam`) | `set_policy()` | priorities per thread |
+| Instrumented kernel + `tracelogger` / `traceprinter` (System Analysis Toolkit) | `scripts/run-kernel-trace.sh`, `tools/analyze_trace.py` | check in the kernel's own event log that the sporadic budget is applied as configured |
 
 ## Results (QEMU, 3 repetitions of 15 s each)
 
@@ -103,6 +104,14 @@ second run; the first is kept in `results/` and explained in the results documen
 ![Budget versus inference throughput](docs/img/sporadic_budget_vs_throughput.png)
 
 Figures are generated from the raw files by `python3 tools/plot_results.py` (needs matplotlib).
+
+**3. Kernel trace.** The same sporadic configuration recorded with QNX's `tracelogger`: in each of 14 budget periods the
+kernel lowered the inference thread from priority 70 to 5 after 19.8 - 21.0 ms of execution at 70 (configured: 20 ms)
+and raised it again every 100.8 - 101.2 ms (configured: 100 ms). The critical thread's largest READY-to-RUNNING delay
+in the trace was 21.2 ms, consistent with the program's own measurement of about 22 ms. Details:
+[`docs/kernel-trace.md`](docs/kernel-trace.md).
+
+![Kernel trace timeline](docs/img/kernel_trace_sporadic_timeline.png)
 
 ## Port validation
 
@@ -199,6 +208,7 @@ results/                        raw experiment output
 
 - [x] ONNX Runtime 1.23.2 built and verified on QNX 8.0 (aarch64le)
 - [x] Determinism experiments (4 result sets, raw data committed)
+- [x] Kernel trace of the sporadic scenario with an analysis tool
 - [ ] Upstream pull request to `qnx-ports/build-files` (documentation of the CMake requirement and the jobserver issue)
 - [x] Codelab / tutorial: [`docs/codelab.md`](docs/codelab.md)
 - [ ] Demo video (under 3 minutes)
