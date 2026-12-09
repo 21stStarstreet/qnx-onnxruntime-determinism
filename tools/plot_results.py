@@ -2,7 +2,7 @@
 """Make the result figures from raw result files (needs matplotlib).
 
 Usage:
-  python3 tools/plot_results.py                 # committed data (results/*_qemu_run2.txt) -> docs/img
+  python3 tools/plot_results.py                 # committed data (run 3 files in results/) -> docs/img
   python3 tools/plot_results.py --latest        # newest results/rt_*_<timestamp>.txt of your own runs
   python3 tools/plot_results.py --scenarios F --sweep F --load F --out DIR
 
@@ -43,9 +43,9 @@ if a.latest:
     SW = newest("rt_sporadic_sweep")
     LD = newest("rt_sporadic_load_sweep")
 else:
-    SC = RES / "rt_scenarios_qemu_run2.txt"
-    SW = RES / "rt_sporadic_sweep_qemu_run2.txt"
-    LD = RES / "rt_sporadic_load_sweep_qemu_run2.txt"
+    SC = RES / "rt_scenarios_20261209_230419.txt"
+    SW = RES / "rt_sporadic_sweep_20261209_231222.txt"
+    LD = RES / "rt_sporadic_load_sweep_20261209_231627.txt"
 SC = Path(a.scenarios or SC)
 SW = Path(a.sweep or SW)
 LD = Path(a.load or LD)
