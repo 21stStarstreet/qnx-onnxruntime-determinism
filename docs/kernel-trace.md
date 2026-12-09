@@ -71,5 +71,5 @@ program's clock and the kernel's event log, agree on the mechanism and on the si
 ## Limits
 
 - One trace of 2 s (14 budget periods) of one configuration, in emulation.
-- The policy numbers in the trace are the kernel's numeric values; their mapping to names (1 FIFO, 2 RR, 4 SPORADIC)
-  follows `<sched.h>` of the QNX SDP.
+- The policy numbers in the trace are the kernel's numeric values. Their names were checked in `<sched.h>` of the
+  QNX SDP 8.0 used here: `SCHED_FIFO 1`, `SCHED_RR 2`, `SCHED_SPORADIC 4`.
