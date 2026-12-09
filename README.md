@@ -8,11 +8,12 @@ QNX Global Hackathon project. Category: **Open Source Contribution & Ports**.
 
 This repository has two parts that belong together:
 
-1. **A working port of ONNX Runtime 1.23.2 to QNX OS 8.0 (aarch64le)**: build notes, the places where the
-   upstream instructions were not enough, and a check that inference on QNX gives the same result as on a host.
+1. **ONNX Runtime 1.23.2 built, run and validated on QNX OS 8.0 (aarch64le)** with the existing community port
+   in `qnx-ports`: build notes, the places where the upstream instructions were not enough, and a check that
+   inference on QNX gives the same result as on a host.
 2. **A measured study of real-time determinism next to that inference workload**: a periodic critical thread
-   on QNX 8.0 while ONNX Runtime runs SqueezeNet on the same machine, with five protection strategies
-   compared using only mechanisms that QNX 8.0 documents.
+   on QNX 8.0 while ONNX Runtime runs SqueezeNet on the same machine, in five configurations
+   (baseline, unprotected, and three protections) using only mechanisms that QNX 8.0 documents.
 
 | | |
 |---|---|
@@ -84,9 +85,9 @@ Full tables with ranges and limits: [`docs/results-qemu-interference.md`](docs/r
 |---|---|---|
 | Baseline, no inference | 1.2 - 2.0 ms | reference |
 | Inference above critical priority, same core, no protection | n/a | critical thread never ran in 15 s |
-| Inference below critical priority, same core | 1.0 - 1.2 ms | within the baseline range |
+| Inference below critical priority, same core | 1.0 - 1.2 ms | not worse than baseline |
 | Inference above critical priority, `SCHED_SPORADIC` 20 ms per 100 ms | about 22 ms | bounded by the budget |
-| Inference above critical priority on another core | 1.1 - 1.5 ms | within the baseline range |
+| Inference above critical priority on another core | 1.1 - 1.5 ms | not worse than baseline |
 
 **2. Sporadic budget sweep.** The worst-case delay follows the budget (5 / 10 / 20 / 40 ms budget gives about
 7 / 12 / 22 / 42 ms maximum lateness). Without competing load the inference throughput barely changes with the
@@ -95,7 +96,7 @@ budget: 0 / 0 / 1 / 3 inferences per 15 s for 5 / 10 / 20 / 40 ms, so the budget
 setting.
 
 Every result set was run twice. The first run used a program version that also counted an inference still running
-when the interval ended; we found this in a review, fixed it, and reran everything. The tables and figures use the
+when the interval ended; we found this, fixed it, and reran everything. The tables and figures use the
 second run; the first is kept in `results/` and explained in the results documents.
 
 ![Budget versus worst-case delay](docs/img/sporadic_budget_vs_latency.png)
@@ -113,37 +114,49 @@ upstream README does not state, a make jobserver failure in the flatbuffers step
 
 ## Reproduce
 
-Prerequisites: Ubuntu 22.04 (or WSL2), QNX SDP 8.0 installed with the QEMU virt target packages (`qemuvirt`, `virtio`), and plenty of free disk
-(the dependency build alone used about 13 GB on our machine). Details and the exact commands we used are in [`docs/build-notes.md`](docs/build-notes.md).
+The step-by-step guide with explanations and troubleshooting is the codelab:
+[`docs/codelab.md`](docs/codelab.md). In short (Ubuntu 22.04 or WSL2, QNX SDP 8.0 with the `qemuvirt` and `virtio`
+target packages):
 
 ```bash
-# 1. Build ONNX Runtime for QNX (see docs/build-notes.md for CMake >= 3.28 and the dependency step)
-make -C build-files/ports/onnxruntime/nto-aarch64-le install
+source ~/qnx800/qnxsdp-env.sh
 
-# 2. Build and start the QNX 8.0 QEMU image, then get its address
+# 1. ONNX Runtime for QNX (in ~/qnx_workspace)
+mkdir -p ~/qnx_workspace && cd ~/qnx_workspace
+git clone https://github.com/qnx-ports/build-files.git
+./build-files/ports/onnxruntime/install_all.sh            # dependencies; do not set JLEVEL here
+git clone -b qnx-v1.23.2 https://github.com/qnx-ports/onnxruntime
+(cd onnxruntime && git submodule update --init)
+pip3 install --user "cmake==3.30.5" && export PATH="$HOME/.local/bin:$PATH"   # the port needs CMake >= 3.28
+make -C build-files/ports/onnxruntime/nto-aarch64-le install JLEVEL=4
+
+# 2. This repository and the QNX 8.0 QEMU guest
+git clone https://github.com/21stStarstreet/qnx-onnxruntime-determinism && cd qnx-onnxruntime-determinism
 scripts/qnx-qemu.sh build
-scripts/qnx-qemu.sh dhcp
-scripts/qnx-qemu.sh run          # in a second terminal
+scripts/qnx-qemu.sh run          # terminal 1: stays open as the QNX console
+scripts/qnx-qemu.sh dhcp         # terminal 2, after the guest has started
 scripts/qnx-qemu.sh ip
 
-# 3. Cross-compile and deploy the demo, the model and the input tensor
-#    (squeezenet1.1-7.onnx from the ONNX Model Zoo; input.bin from tools/prep_input.py, see the codelab)
-source ~/qnx800/qnxsdp-env.sh
+# 3. Model, input, demo (all commands below in terminal 2, in this repository)
+#    get squeezenet1.1-7.onnx and an image as described in docs/codelab.md, step 4
+pip3 install --user numpy pillow onnxruntime==1.23.2 matplotlib
+python3 tools/prep_input.py squeezenet1.1-7.onnx image.jpg input.bin
 mkdir -p build
 qcc -Vgcc_ntoaarch64le_cxx -std=gnu++17 -o build/rt_interference_demo src/rt_interference_demo.cpp \
   -I$QNX_TARGET/usr/local/include/onnxruntime -L$QNX_TARGET/aarch64le/usr/local/lib -lonnxruntime
 scripts/qnx-qemu.sh deploy build/rt_interference_demo squeezenet1.1-7.onnx input.bin
 
-# 4. Run the experiments (writes into results/)
+# 4. Experiments and figures of your own runs
 scripts/run-scenarios.sh 3
 scripts/run-sporadic-sweep.sh 3
 scripts/run-sporadic-load-sweep.sh 3
+python3 tools/plot_results.py --latest     # figures in build/img
 ```
 
 ## Judging criteria
 
-**Technological implementation.** A new ONNX Runtime port for QNX 8.0 that builds with the QNX toolchain and
-reproduces host inference results, plus a purpose-built C++ measurement program that uses QNX scheduling policies,
+**Technological implementation.** ONNX Runtime 1.23.2 built from the `qnx-ports` port with the QNX 8.0 toolchain,
+run on QNX 8.0 and checked against host inference results, with the gaps in the port instructions documented, plus a purpose-built C++ measurement program that uses QNX scheduling policies,
 sporadic scheduling parameters and the processor runmask directly. Measurements use absolute-time wake-ups, a
 watchdog so starved runs still terminate, and repeated runs with ranges reported, not single numbers.
 
@@ -186,6 +199,6 @@ results/                        raw experiment output
 
 - [x] ONNX Runtime 1.23.2 built and verified on QNX 8.0 (aarch64le)
 - [x] Determinism experiments (4 result sets, raw data committed)
-- [ ] Upstream pull request to `qnx-ports/build-files` (documentation of the CMake requirement)
+- [ ] Upstream pull request to `qnx-ports/build-files` (documentation of the CMake requirement and the jobserver issue)
 - [x] Codelab / tutorial: [`docs/codelab.md`](docs/codelab.md)
 - [ ] Demo video (under 3 minutes)
