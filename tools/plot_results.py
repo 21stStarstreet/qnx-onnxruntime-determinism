@@ -2,8 +2,8 @@
 """Make the result figures from the raw files in results/ (needs matplotlib).
 
 Usage: python3 tools/plot_results.py [outdir=docs/img]
-Reads results/rt_scenarios_qemu_run1.txt, rt_sporadic_sweep_qemu_run1.txt and
-rt_sporadic_load_sweep_qemu_run1.txt. Nothing is typed in by hand: every plotted value is parsed
+Reads results/rt_scenarios_qemu_run2.txt, rt_sporadic_sweep_qemu_run2.txt and
+rt_sporadic_load_sweep_qemu_run2.txt. Nothing is typed in by hand: every plotted value is parsed
 from those files. All data is QEMU software emulation (see the README).
 """
 import re
@@ -62,7 +62,7 @@ def finish(fig, name, title):
 
 
 # --- 1. scenarios -----------------------------------------------------------------------
-sc = parse(ROOT / "results" / "rt_scenarios_qemu_run1.txt")
+sc = parse(ROOT / "results" / "rt_scenarios_qemu_run2.txt")
 by = defaultdict(list)
 for r in sc:
     by[r["label"]].append(r)
@@ -79,7 +79,7 @@ fig.subplots_adjust(top=0.86, bottom=0.27, left=0.09, right=0.98)
 for i, lb in enumerate(labels):
     runs = by[lb]
     if runs[0].get("samples", 0) <= 1:
-        ax.text(i, 1.0, "critical thread\nnever ran in 15 s\n(first wake-up\n%.0f-%.0f s late)"
+        ax.text(i, 1.0, "critical thread\nnever ran in 15 s\n(first wake-up\n%.1f-%.1f s late)"
                 % (min(r["max"] for r in runs) / 1e6, max(r["max"] for r in runs) / 1e6),
                 ha="center", va="bottom", fontsize=9, color=INK)
         continue
@@ -97,8 +97,8 @@ finish(fig, "scenarios_max_lateness.png",
 fig.clf()
 
 # --- 2. sporadic sweeps -----------------------------------------------------------------
-free = parse(ROOT / "results" / "rt_sporadic_sweep_qemu_run1.txt")
-load = parse(ROOT / "results" / "rt_sporadic_load_sweep_qemu_run1.txt")
+free = parse(ROOT / "results" / "rt_sporadic_sweep_qemu_run2.txt")
+load = parse(ROOT / "results" / "rt_sporadic_load_sweep_qemu_run2.txt")
 bud = lambda r: r["budget_ms"]
 budgets = sorted({bud(r) for r in free})
 
@@ -130,7 +130,7 @@ for runs, color, name in ((free, BLUE, "no competing load"),
         ax.plot([b] * len(v), v, "o", color=color, markersize=5)
     ax.plot(budgets, [sum(v) / len(v) for v in vals], "-", color=color, linewidth=2, label=name)
 ax.set_xticks(budgets)
-ax.set_ylim(0, 9.5)
+ax.set_ylim(-0.3, 9.5)
 ax.set_xlabel("sporadic budget per 100 ms period (ms)", color=MUTED, fontsize=9)
 ax.set_ylabel("inferences completed in 15 s", color=MUTED, fontsize=9)
 ax.legend(frameon=False, fontsize=9, labelcolor=INK, loc="center right")
