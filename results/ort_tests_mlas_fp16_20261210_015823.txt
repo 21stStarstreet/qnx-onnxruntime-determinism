@@ -1,0 +1,152 @@
+# onnxruntime_mlas_test FP16 suites one by one, QNX 8.0 aarch64le in QEMU (TCG), 2026-12-09T22:58:23Z
+# guest: uname -a
+#   QNX noname 8.0.0 2026/10/30-09:09:47EDT QEMU_virt aarch64le
+# guest: pidin info
+#   CPU:AARCH64 Release:8.0.0  FreeMem:850MB/1024MB BootTime:Dec 09 18:01:46 UTC 2026
+#   Processes: 20, Threads: 107
+#   Processor1: 1092604016 Cortex-A57 0MHz FPU 
+#   Processor2: 1092604016 Cortex-A57 0MHz FPU 
+# guest: md5 of the demo binary
+#   1288519763 332152 /tmp/ort/rt_interference_demo
+== Fp16Activation
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = Fp16Activation.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fp16Activation
+[ RUN      ] Fp16Activation.ShortExecute
+Illegal instruction (core dumped) 
+exit code: 132
+== NeonHGemmPackB
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = NeonHGemmPackB.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NeonHGemmPackB
+[ RUN      ] NeonHGemmPackB.ShortExecute
+[       OK ] NeonHGemmPackB.ShortExecute (29 ms)
+[----------] 1 test from NeonHGemmPackB (30 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (39 ms total)
+[  PASSED  ] 1 test.
+exit code: 0
+== NeonHGemmTransposedB
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = NeonHGemmTransposedB.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NeonHGemmTransposedB
+[ RUN      ] NeonHGemmTransposedB.ShortExecute
+Illegal instruction (core dumped) 
+exit code: 132
+== NeonHGemmB
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = NeonHGemmB.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NeonHGemmB
+[ RUN      ] NeonHGemmB.ShortExecute
+Illegal instruction (core dumped) 
+exit code: 132
+== NeonHGemmPackedB
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = NeonHGemmPackedB.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NeonHGemmPackedB
+[ RUN      ] NeonHGemmPackedB.ShortExecute
+Illegal instruction (core dumped) 
+exit code: 132
+== NeonHGemm
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = NeonHGemm.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NeonHGemm
+[ RUN      ] NeonHGemm.ShortExecute
+Illegal instruction (core dumped) 
+exit code: 132
+== NeonFp16Cast
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = NeonFp16Cast.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from NeonFp16Cast
+[ RUN      ] NeonFp16Cast.ShortExecute
+[       OK ] NeonFp16Cast.ShortExecute (11 ms)
+[ RUN      ] NeonFp16Cast.ShortExecute
+[       OK ] NeonFp16Cast.ShortExecute (6 ms)
+[----------] 2 tests from NeonFp16Cast (19 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (26 ms total)
+[  PASSED  ] 2 tests.
+exit code: 0
+== NeonFp16Prepack
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = NeonFp16Prepack.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NeonFp16Prepack
+[ RUN      ] NeonFp16Prepack.ShortExecute
+[       OK ] NeonFp16Prepack.ShortExecute (10 ms)
+[----------] 1 test from NeonFp16Prepack (12 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (19 ms total)
+[  PASSED  ] 1 test.
+exit code: 0
+== NeonFp16DequantB
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = NeonFp16DequantB.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NeonFp16DequantB
+[ RUN      ] NeonFp16DequantB.ShortExecute
+Illegal instruction (core dumped) 
+exit code: 132
+== NeonFp16HQ4BitGemmKernel
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = NeonFp16HQ4BitGemmKernel.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NeonFp16HQ4BitGemmKernel
+[ RUN      ] NeonFp16HQ4BitGemmKernel.ShortExecute
+Illegal instruction (core dumped) 
+exit code: 132
