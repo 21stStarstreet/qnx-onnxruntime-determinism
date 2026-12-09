@@ -29,6 +29,9 @@
 //   csv=FILE              write one lateness sample (ns) per line
 //
 // inferences_completed counts inferences that finished inside the measurement interval.
+// overruns counts 10 ms periods of the interval that the critical thread did not serve.
+// Percentiles are nearest-rank: sorted[floor(p * n)], clamped to the last sample.
+// SCHED_SPORADIC uses sched_ss_max_repl = 4 (maximum number of pending replenishments).
 //
 // Run as root (priorities above the default need privileges).
 
@@ -167,6 +170,7 @@ int main(int argc, char** argv) {
   // is published here once the interval is fixed. Only inferences that finish inside the
   // interval are counted (one still running at the end would otherwise be counted too).
   std::atomic<int64_t> interval_end_ns{INT64_MAX};
+  std::atomic<int64_t> interval_start_ns{INT64_MAX};
 
   // ONNX Runtime objects live in main's scope so session creation (slow) is outside the
   // measured interval.
@@ -204,7 +208,8 @@ int main(int argc, char** argv) {
         (void)out;
         timespec done;
         clock_gettime(CLOCK_MONOTONIC, &done);
-        if (ts_ns(done) <= interval_end_ns.load()) ++infer_count;
+        const int64_t d = ts_ns(done);
+        if (d >= interval_start_ns.load() && d <= interval_end_ns.load()) ++infer_count;
       }
     });
     while (!infer_ready) std::this_thread::sleep_for(std::chrono::milliseconds(10));
@@ -216,6 +221,7 @@ int main(int argc, char** argv) {
   clock_gettime(CLOCK_MONOTONIC, &start_ts);
   const int64_t end_ns = ts_ns(start_ts) + static_cast<int64_t>(seconds) * 1000000000LL;
   const int64_t cycle_ns = static_cast<int64_t>(cycle_us) * 1000;
+  interval_start_ns = ts_ns(start_ts);
   interval_end_ns = end_ns;
   late_ns.reserve(static_cast<size_t>(seconds) * 1000000 / std::max(cycle_us, 1) + 16);
 
@@ -268,8 +274,8 @@ int main(int argc, char** argv) {
       late_ns.push_back(n - target);
       target += cycle_ns;
       while (target <= n) {  // missed one or more periods: skip, do not burst
+        if (target < end) ++overruns;  // count only periods that belong to the interval
         target += cycle_ns;
-        ++overruns;
       }
     }
   });
