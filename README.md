@@ -75,6 +75,7 @@ QNX OS 8.0 does **not** support the Adaptive Partitioning Scheduler (checked in 
 ## Results (QEMU, 3 repetitions of 15 s each)
 
 Full tables with ranges and limits: [`docs/results-qemu-interference.md`](docs/results-qemu-interference.md),
+[`docs/results-memlock.md`](docs/results-memlock.md),
 [`docs/results-sporadic-sweep.md`](docs/results-sporadic-sweep.md),
 [`docs/results-sporadic-load-sweep.md`](docs/results-sporadic-load-sweep.md). Raw output is in `results/`.
 
@@ -84,21 +85,27 @@ Full tables with ranges and limits: [`docs/results-qemu-interference.md`](docs/r
 
 | Scenario | max lateness | outcome |
 |---|---|---|
-| Baseline, no inference | 1.2 - 2.0 ms | reference |
+| Baseline, no inference | 1.8 - 2.5 ms | reference |
 | Inference above critical priority, same core, no protection | n/a | critical thread never ran in 15 s |
-| Inference below critical priority, same core | 1.0 - 1.2 ms | not worse than baseline |
+| Inference below critical priority, same core | 1.6 - 3.8 ms | never starved; typically as baseline, but rare single wake-ups of 3.7 - 4.8 ms (see below) |
 | Inference above critical priority, `SCHED_SPORADIC` 20 ms per 100 ms | about 22 ms | bounded by the budget |
-| Inference above critical priority on another core | 1.1 - 1.5 ms | not worse than baseline |
+| Inference above critical priority on another core | 1.0 - 1.6 ms | not worse than baseline |
 
 **2. Sporadic budget sweep.** The worst-case delay follows the budget (5 / 10 / 20 / 40 ms budget gives about
 7 / 12 / 22 / 42 ms maximum lateness). Without competing load the inference throughput barely changes with the
-budget (7 - 8 inferences per 15 s). With a CPU-burning thread of priority 20 on the same core, throughput follows the
-budget: 0 / 0 / 1 / 3 inferences per 15 s for 5 / 10 / 20 / 40 ms, so the budget is a real latency-versus-throughput
+budget (6 - 7 inferences per 15 s). With a CPU-burning thread of priority 20 on the same core, throughput follows the
+budget: 0 / 0 / 1 / 2 - 3 inferences per 15 s for 5 / 10 / 20 / 40 ms, so the budget is a real latency-versus-throughput
 setting.
 
-Every result set was run twice. The first run used a program version that also counted an inference still running
-when the interval ended; we found this, fixed it, and reran everything. The tables and figures use the
-second run; the first is kept in `results/` and explained in the results documents.
+**Rare delays with inference below the critical thread.** Over 23 runs, 4 runs of that configuration had one single
+wake-up of 3.7 - 4.8 ms, which no baseline run showed; all other wake-ups and the 99.9th percentiles stayed in the
+baseline range. We tested whether page faults in the critical thread cause them: locking and pre-touching memory
+(`memlock=on`) did not remove them. The cause is open; details in [`docs/results-memlock.md`](docs/results-memlock.md).
+
+Every result set was run three times. The first run used a program version that also counted an inference still
+running when the interval ended; we found this, fixed it, and reran everything. Run 3 adds the guest's own `uname -a`,
+`pidin info` and the binary's checksum to every result file. The tables and figures use run 3; runs 1 and 2 are kept in
+`results/` and compared in the results documents.
 
 ![Budget versus worst-case delay](docs/img/sporadic_budget_vs_latency.png)
 ![Budget versus inference throughput](docs/img/sporadic_budget_vs_throughput.png)
@@ -187,10 +194,12 @@ is the contribution.
 ## Limits we state openly
 
 - All measurements are QEMU software emulation on an x86 host; no real hardware yet.
-- 3 repetitions of 15 s per configuration; one model (SqueezeNet 1.1); one inference thread; one critical period.
+- 3 repetitions of 15 s per configuration and run (10 more for baseline and scenario 3); one model (SqueezeNet 1.1);
+  one inference thread; one critical period.
 - No Linux comparison.
 - Adaptive Partitioning is not covered because QNX 8.0 does not support it.
-- One unexplained latency outlier is documented, not removed.
+- Unexplained observations are documented, not removed: one 207 ms wake-up in run 1, and the rare 3.7 - 4.8 ms
+  wake-ups with inference below the critical thread.
 
 ## Repository layout
 
