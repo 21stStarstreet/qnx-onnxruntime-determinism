@@ -69,15 +69,30 @@ for tid in sorted(seen):
     print("  tid %d: %s" % (tid, ", ".join("prio %d policy %d" % x for x in sorted(seen[tid]))))
 
 spor = [t for t in seen if any(po == SCHED_SPORADIC for _, po in seen[t])]
-crit = [t for t in seen if any(po == SCHED_FIFO and pr < 80 for pr, po in seen[t]) and t not in spor]
-# the watchdog is the FIFO thread with the highest priority; the critical thread the other FIFO one
-fifo = sorted(((max(pr for pr, po in seen[t] if po == SCHED_FIFO), t) for t in seen
-               if any(po == SCHED_FIFO for _, po in seen[t])), reverse=True)
-crit_tid = fifo[-1][1] if len(fifo) >= 1 else None
-wd_tid = fifo[0][1] if len(fifo) >= 2 else None
 spor_tid = spor[0] if spor else None
-print("\nroles: sporadic inference thread tid %s, critical thread tid %s, watchdog tid %s"
-      % (spor_tid, crit_tid, wd_tid))
+# Roles of the FIFO threads are taken from behaviour, not from priority values (the kernel can show a
+# thread briefly at another priority): the critical thread wakes every period, so it has by far the
+# most RUNNING events; the watchdog sleeps once for the whole run.
+nrun = defaultdict(int)
+for _, _, st, tid, pr, po in ev:
+    if st == "THRUNNING" and po == SCHED_FIFO:
+        nrun[tid] += 1
+fifo = sorted(((n, t) for t, n in nrun.items() if t != spor_tid), reverse=True)
+crit_tid = fifo[0][1] if fifo else None
+wd_tid = fifo[1][1] if len(fifo) >= 2 else None
+# the critical thread's configured priority: the FIFO priority it shows most often
+cnt = defaultdict(int)
+for _, _, _, tid, pr, po in ev:
+    if tid == crit_tid and po == SCHED_FIFO:
+        cnt[pr] += 1
+crit_prio = max(cnt, key=cnt.get) if cnt else None
+other = sorted(p for p in cnt if p != crit_prio)
+print("\nroles: sporadic inference thread tid %s, critical thread tid %s (prio %s), watchdog tid %s"
+      % (spor_tid, crit_tid, crit_prio, wd_tid))
+if other:
+    n_other = sum(cnt[p] for p in other)
+    print("  note: the critical thread also appears at priority %s in %d of %d events (not explained by this tool)"
+          % (", ".join(map(str, other)), n_other, sum(cnt.values())))
 
 # --- sporadic priority changes and consumed budget -------------------------------------
 if spor_tid is not None:
@@ -124,7 +139,7 @@ if spor_tid is not None:
 
 # --- critical thread READY -> RUNNING delays -------------------------------------------
 if crit_tid is not None:
-    cev = [e for e in ev if e[3] == crit_tid and e[5] == SCHED_FIFO]
+    cev = [e for e in ev if e[3] == crit_tid and e[5] == SCHED_FIFO]  # all FIFO events of the thread
     delays = []
     ready = None
     for e in cev:
@@ -142,7 +157,11 @@ if crit_tid is not None:
 
 # --- optional figure ------------------------------------------------------------------
 if a.plot:
-    import matplotlib
+    try:
+        import matplotlib
+    except ImportError:
+        print("\nmatplotlib is not installed, no figure written (pip3 install --user matplotlib)")
+        sys.exit(0)
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     w0, wl = a.window if a.window else (ms(ev[0][0]), ms(ev[-1][0]))
@@ -166,7 +185,7 @@ if a.plot:
 
     fig, ax = plt.subplots(figsize=(10, 3.2))
     fig.subplots_adjust(top=0.78, bottom=0.2, left=0.2, right=0.98)
-    rows = [("inference thread\n(SCHED_SPORADIC)", spor_tid), ("critical thread\n(SCHED_FIFO 60)", crit_tid)]
+    rows = [("inference thread\n(SCHED_SPORADIC)", spor_tid), ("critical thread\n(SCHED_FIFO %s)" % crit_prio, crit_tid)]
     for y, (name, tid) in enumerate(rows):
         if tid is None:
             continue
