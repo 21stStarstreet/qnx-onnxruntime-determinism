@@ -8,7 +8,7 @@
 #                start on our WSL2 host, so the guest otherwise gets no IP address)
 #   3. run     - boot the image (serial console; Ctrl+A then x to quit)
 #   4. ip      - print the guest IP (run from a second terminal)
-#   5. ssh     - open a root shell on the guest
+#   5. ssh     - open a root shell on the guest, or run the given command there
 #
 # Host packages: qemu-system-arm bridge-utils net-tools dnsmasq
 #   (dnsmasq's own systemd service may fail to start because port 53 is taken;
