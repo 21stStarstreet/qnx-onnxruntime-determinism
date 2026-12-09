@@ -84,6 +84,7 @@ asks for 512 MB.
 ## 4. Check inference against a host reference
 
 ```bash
+mkdir -p build
 pip3 install --user numpy pillow onnxruntime
 python3 tools/prep_input.py squeezenet1.1-7.onnx image.jpg input.bin   # writes input.bin, prints the host top-5
 qcc -Vgcc_ntoaarch64le_cxx -std=gnu++17 -o build/infer_squeezenet src/infer_squeezenet.cpp \
@@ -112,7 +113,7 @@ to an inference loop. Build and deploy it, then run the scripted scenarios:
 ```bash
 qcc -Vgcc_ntoaarch64le_cxx -std=gnu++17 -o build/rt_interference_demo src/rt_interference_demo.cpp \
   -I$QNX_TARGET/usr/local/include/onnxruntime -L$QNX_TARGET/aarch64le/usr/local/lib -lonnxruntime
-scripts/qnx-qemu.sh deploy build/rt_interference_demo
+scripts/qnx-qemu.sh deploy build/rt_interference_demo     # model and input.bin are already on /data from step 4
 scripts/run-scenarios.sh 3
 ```
 
