@@ -5,8 +5,14 @@ the same behaviour from the other side: with QNX's own instrumentation. QNX OS 8
 (`procnto-smp-instr`), so `tracelogger` can record every thread state change, with the thread's priority and policy,
 while the demo runs; `traceprinter` from the SDP decodes the file on the host.
 
-Raw data: `results/kernel_trace_sporadic_qemu_run1.txt` (traceprinter output) and
-`results/kernel_trace_sporadic_qemu_run1_analysis.txt` (output of `tools/analyze_trace.py`).
+Two traces of the same configuration, taken with different builds of the demo:
+
+| trace | files | demo build |
+|---|---|---|
+| A | `results/kernel_trace_sporadic_qemu_run1.txt`, `..._run1_analysis.txt` | run 2 version |
+| B | `results/kernel_trace_sporadic_20261209_232032.txt`, `.analysis.txt`, `.demo.txt` (written by `scripts/run-kernel-trace.sh`) | run 3 version |
+
+Neither demo change between the builds (how inferences and overruns are counted) affects scheduling.
 **QEMU software emulation, not real hardware.**
 
 ## How the trace was taken
@@ -25,9 +31,6 @@ policy), `-F1 -F2` leave out kernel-call and interrupt events to keep the file s
 trace header confirms the system: `TRACE_SYSNAME:: QNX`, `TRACE_SYS_RELEASE:: 8.0.0`, `TRACE_MACHINE:: QEMU_virt`,
 2 CPUs, 62.5 MHz cycle counter, kernel `procnto-smp-instr`.
 
-The demo binary used for this trace is the run 2 version (inference counting fixed, overrun counting not yet fixed);
-neither change affects scheduling.
-
 ## What the kernel recorded
 
 The analysis finds the demo process by name and its threads by the priorities and policies the kernel logged:
@@ -39,15 +42,27 @@ The analysis finds the demo process by name and its threads by the priorities an
 | tid 3 | 80, policy 1 | watchdog |
 | tid 4 | 60, policy 1 | critical thread under `SCHED_FIFO` |
 
-(Every thread starts at the inherited 10 / policy 2 until it sets its own parameters.)
+(Thread ids as in trace A; in trace B the watchdog is tid 3 and the critical thread tid 4 as well. Every thread
+starts at the inherited 10 / policy 2 until it sets its own parameters. The analyser identifies the roles by
+behaviour: the critical thread is the FIFO thread with the most RUNNING events.)
 
 ![Kernel trace timeline](img/kernel_trace_sporadic_timeline.png)
 
-Configured: budget 20 ms per 100 ms, high priority 70, low priority 5. Recorded by the kernel over 14 periods:
+The figure shows trace B. Configured: budget 20 ms per 100 ms, high priority 70, low priority 5. Recorded by the
+kernel:
 
-- **Budget exhausted:** the inference thread's priority dropped from 70 to 5 after it had run **19.8 - 21.0 ms** at
-  priority 70 in each period (the first period 19.8 ms, the other 13 periods 20.6 - 21.0 ms).
-- **Budget replenished:** the priority went back to 70 every **100.8 - 101.2 ms**.
+| | trace A (14 periods) | trace B (16 periods) |
+|---|---|---|
+| CPU time at priority 70 before the drop to 5 | 19.8 - 21.0 ms | 19.3 - 21.2 ms |
+| time between replenishments (back to 70) | 100.8 - 101.2 ms | 100.7 - 101.3 ms |
+| critical thread wake-ups in the trace | 122 | 140 |
+| largest READY -> RUNNING delay of the critical thread | 21.2 ms | 20.9 ms |
+| demo's own worst wake-up lateness in that run | (not recorded) | 21.9 ms |
+
+In both traces the first period is the shortest (19.8 and 19.3 ms), the others are 20.5 - 21.2 ms.
+
+Details for trace A:
+
 - **Critical thread:** 122 wake-ups in the trace. The delay from becoming READY to RUNNING had a median of 0.03 ms and
   a maximum of 21.2 ms. There are 14 delays above 1 ms, one per budget period. In 12 of them the critical thread
   became READY while the inference thread was at priority 70; in the other 2 it became READY about 0.1 ms before the
@@ -57,8 +72,18 @@ Configured: budget 20 ms per 100 ms, high priority 70, low priority 5. Recorded 
   phase.
 
 This matches the demo's own measurement for this configuration (worst wake-up lateness about 22 ms, see
-[`results-qemu-interference.md`](results-qemu-interference.md), scenario 4), so two independent observations, the
-program's clock and the kernel's event log, agree on the mechanism and on the size of the bound.
+[`results-qemu-interference.md`](results-qemu-interference.md), scenario 4; 21.9 ms in the run during trace B), so two
+independent observations, the program's clock and the kernel's event log, agree on the mechanism and on the size of
+the bound.
+
+## One unexpected event: priority 254
+
+In trace B the critical thread appears once (1 of 419 of its events) as READY at priority 254 instead of 60, for
+about 3 microseconds, near the end of the trace. Just before it, a `procnto` kernel thread at priority 254 (pid 1,
+tid 5) enters the MUTEX state, and right after it the critical thread is back at 60. This pattern looks like QNX
+priority inheritance: a higher-priority thread waits on a mutex that the critical thread holds, so the kernel lends
+it that priority until the mutex is released. We did not determine which mutex it was, so this is an interpretation,
+not a verified fact. It did not delay the critical thread.
 
 ## Reading the small differences
 
@@ -70,6 +95,6 @@ program's clock and the kernel's event log, agree on the mechanism and on the si
 
 ## Limits
 
-- One trace of 2 s (14 budget periods) of one configuration, in emulation.
+- Two traces of 2 s each (14 and 16 budget periods) of one configuration, in emulation.
 - The policy numbers in the trace are the kernel's numeric values. Their names were checked in `<sched.h>` of the
   QNX SDP 8.0 used here: `SCHED_FIFO 1`, `SCHED_RR 2`, `SCHED_SPORADIC 4`.
