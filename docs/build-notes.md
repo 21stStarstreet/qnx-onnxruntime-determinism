@@ -78,3 +78,19 @@ configure checks. These are normal feature probes. Searching the log for
   sources, i.e. roughly 13 GB, before the ONNX Runtime build itself started. The
   additional space used by that build was not measured. These are observations from
   one machine, not precise measurements.
+
+## Cross-compiling the SqueezeNet check against the installed library
+
+```bash
+source ~/qnx800/qnxsdp-env.sh
+qcc -Vgcc_ntoaarch64le_cxx -std=gnu++17 -o infer_squeezenet src/infer_squeezenet.cpp \
+  -I$QNX_TARGET/usr/local/include/onnxruntime \
+  -L$QNX_TARGET/aarch64le/usr/local/lib -lonnxruntime
+file infer_squeezenet   # ELF 64-bit LSB pie executable, ARM aarch64, interpreter /usr/lib/ldqnx-64.so.2
+```
+
+This compiles and links without errors against ONNX Runtime 1.23.2 from the port.
+It has not been run on a QNX target yet.
+
+The model used is `squeezenet1.1-7.onnx` from the ONNX Model Zoo
+(`onnx/models`, `validated/vision/classification/squeezenet/model/`), about 4.8 MB.
