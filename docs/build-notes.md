@@ -14,8 +14,7 @@ and record the places where we had to deviate from or add to them.
 - Built only the `nto-aarch64-le` variant (the port also has `nto-x86_64-o`).
 - Wall-clock time for the ONNX Runtime build itself was well under an hour with
   `JLEVEL=4`. The dependency build before it took longer.
-- "Built and installed" only. Running inference on a QNX target is documented
-  separately once verified.
+- Running inference on a QNX target is documented below in "First run on a QNX target (QEMU)".
 
 ## Steps that worked
 
@@ -90,7 +89,6 @@ file infer_squeezenet   # ELF 64-bit LSB pie executable, ARM aarch64, interprete
 ```
 
 This compiles and links without errors against ONNX Runtime 1.23.2 from the port.
-It has not been run on a QNX target yet.
 
 The model used is `squeezenet1.1-7.onnx` from the ONNX Model Zoo
 (`onnx/models`, `validated/vision/classification/squeezenet/model/`), about 4.8 MB.
