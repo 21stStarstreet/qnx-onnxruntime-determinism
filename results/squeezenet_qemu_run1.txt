@@ -1,0 +1,14 @@
+# SqueezeNet 1.1 (squeezenet1.1-7.onnx) on QNX 8.0 aarch64le, QEMU virt (cortex-a57, TCG emulation, no KVM)
+# ONNX Runtime 1.23.2 built from qnx-ports/onnxruntime branch qnx-v1.23.2, run via src/infer_squeezenet.cpp
+# Command: ./infer_squeezenet squeezenet1.1-7.onnx input.bin 5 1   (5 measured runs, 1 warm-up, 1 intra-op thread)
+# Input: dog.jpg from pytorch/hub, 224x224, ImageNet normalisation (tools/prep_input.py)
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+input : data
+output: squeezenet0_flatten0_reshape0
+top-5 (class index: score):
+  258: 28.74551
+  259: 26.98507
+  157: 25.92258
+  279: 25.60320
+  231: 25.06871
+latency over 5 runs (ms): min 1994.272  mean 2013.280  p50 2014.582  p95 2025.737  p99 2025.737  max 2025.737
