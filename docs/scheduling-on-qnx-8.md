@@ -13,10 +13,10 @@ So on SDP 8.0 the demo uses mechanisms that the 8.0 documentation does describe:
 
 | Mechanism | What it gives the demo | Documentation |
 |---|---|---|
-| Fixed-priority preemptive scheduling (SCHED_FIFO / SCHED_RR) | a high-priority critical thread always preempts the inference thread | System Architecture: Scheduling policies |
+| Fixed-priority preemptive scheduling (SCHED_FIFO; the demo also accepts `policy=rr`, not used in the published runs) | a high-priority critical thread always preempts the inference thread | System Architecture: Scheduling policies |
 | Sporadic scheduling (SCHED_SPORADIC) | capped execution budget per replenishment period for the inference thread | System Architecture / Programmer's Guide: Sporadic scheduling |
 | Processor affinity (runmask) | pin the critical thread and the inference thread to different cores | Getting Started: scheduling rules (runmask) |
-| `SchedSet()` / `pthread_setschedparam()` | set policy and priority per thread | C Library Reference |
+| `pthread_setschedparam()` (QNX also offers the native `SchedSet()`, not used here) | set policy and priority per thread | C Library Reference |
 
 The demo compares the latency of a periodic critical thread with and without ONNX Runtime
 inference running alongside, under different configurations of the mechanisms above.
