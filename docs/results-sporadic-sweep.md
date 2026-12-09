@@ -26,7 +26,8 @@ Inferences completed per 15 s run: 8 in every run, for every budget.
   budget is used up the thread drops to low priority 5, which is still above idle, and the critical thread sleeps
   most of the time, so the inference thread keeps using the remaining CPU time. We did not test this
   explanation separately (for example by adding a competing low-priority load), so treat it as a
-  hypothesis. It means the sweep shows a latency bound without a throughput cost in this setup,
+  hypothesis. **Update:** the follow-up experiment with a competing load
+  ([`results-sporadic-load-sweep.md`](results-sporadic-load-sweep.md)) supports it. It means the sweep shows a latency bound without a throughput cost in this setup,
   and does not yet show a latency/throughput trade-off.
 
 ## Limits
