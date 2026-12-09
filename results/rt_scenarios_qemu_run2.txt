@@ -1,0 +1,61 @@
+# QNX 8.0 aarch64le in QEMU (TCG), 2026-12-09T19:26:03Z, repetitions=3, seconds=15
+== 1 baseline (no inference) (rep 1)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 296.3  mean 458.5  p50 430.1  p99 852.9  p99.9 1086.2  max 1263.0
+== 2 inference prio 70 above critical 60, same CPU (rep 1)
+config: infer=on policy=fifo infer_prio=70 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15
+samples=1 overruns=1672 inferences_completed=8
+critical-thread wake-up lateness (us): min 16721587.5  mean 16721587.5  p50 16721587.5  p99 16721587.5  p99.9 16721587.5  max 16721587.5
+== 3 inference prio 50 below critical 60, same CPU (rep 1)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 365.0  mean 445.0  p50 430.6  p99 666.5  p99.9 899.8  max 955.1
+== 4 inference prio 70 sporadic budget 20ms per 100ms, same CPU (rep 1)
+config: infer=on policy=sporadic infer_prio=70 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 budget_ms=20 period_ms=100 low_prio=5
+samples=1322 overruns=177 inferences_completed=7
+critical-thread wake-up lateness (us): min 415.8  mean 2346.3  p50 490.2  p99 21489.4  p99.9 21641.6  max 21663.1
+== 5 inference prio 70 on CPU 1, critical on CPU 0 (rep 1)
+config: infer=on policy=fifo infer_prio=70 crit_prio=60 crit_cpu=0 infer_cpu=1 cycle_us=10000 seconds=15
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 743.6  mean 847.6  p50 833.1  p99 1040.8  p99.9 1245.7  max 1357.6
+== 1 baseline (no inference) (rep 2)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 801.9  mean 1013.2  p50 970.6  p99 1472.8  p99.9 1810.1  max 2005.3
+== 2 inference prio 70 above critical 60, same CPU (rep 2)
+config: infer=on policy=fifo infer_prio=70 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15
+samples=1 overruns=1537 inferences_completed=7
+critical-thread wake-up lateness (us): min 15372367.3  mean 15372367.3  p50 15372367.3  p99 15372367.3  p99.9 15372367.3  max 15372367.3
+== 3 inference prio 50 below critical 60, same CPU (rep 2)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 685.0  mean 754.6  p50 745.5  p99 983.7  p99.9 1178.2  max 1194.0
+== 4 inference prio 70 sporadic budget 20ms per 100ms, same CPU (rep 2)
+config: infer=on policy=sporadic infer_prio=70 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 budget_ms=20 period_ms=100 low_prio=5
+samples=1321 overruns=178 inferences_completed=7
+critical-thread wake-up lateness (us): min 633.2  mean 2580.6  p50 717.4  p99 21726.6  p99.9 21980.3  max 22047.6
+== 5 inference prio 70 on CPU 1, critical on CPU 0 (rep 2)
+config: infer=on policy=fifo infer_prio=70 crit_prio=60 crit_cpu=0 infer_cpu=1 cycle_us=10000 seconds=15
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 678.9  mean 786.8  p50 780.4  p99 1004.5  p99.9 1232.6  max 1482.5
+== 1 baseline (no inference) (rep 3)
+config: infer=off policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=-1 cycle_us=10000 seconds=15
+samples=1499 overruns=0 inferences_completed=0
+critical-thread wake-up lateness (us): min 390.3  mean 541.9  p50 498.8  p99 1006.4  p99.9 1148.2  max 1202.3
+== 2 inference prio 70 above critical 60, same CPU (rep 3)
+config: infer=on policy=fifo infer_prio=70 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15
+samples=1 overruns=1519 inferences_completed=7
+critical-thread wake-up lateness (us): min 15197247.8  mean 15197247.8  p50 15197247.8  p99 15197247.8  p99.9 15197247.8  max 15197247.8
+== 3 inference prio 50 below critical 60, same CPU (rep 3)
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 547.3  mean 613.3  p50 605.6  p99 767.2  p99.9 993.5  max 1153.7
+== 4 inference prio 70 sporadic budget 20ms per 100ms, same CPU (rep 3)
+config: infer=on policy=sporadic infer_prio=70 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 budget_ms=20 period_ms=100 low_prio=5
+samples=1321 overruns=178 inferences_completed=7
+critical-thread wake-up lateness (us): min 648.7  mean 2591.1  p50 728.7  p99 21794.2  p99.9 21911.3  max 21911.4
+== 5 inference prio 70 on CPU 1, critical on CPU 0 (rep 3)
+config: infer=on policy=fifo infer_prio=70 crit_prio=60 crit_cpu=0 infer_cpu=1 cycle_us=10000 seconds=15
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 593.3  mean 703.3  p50 699.6  p99 812.6  p99.9 905.9  max 1081.6
