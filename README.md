@@ -123,11 +123,13 @@ scripts/qnx-qemu.sh dhcp
 scripts/qnx-qemu.sh run          # in a second terminal
 scripts/qnx-qemu.sh ip
 
-# 3. Cross-compile and deploy the demo
+# 3. Cross-compile and deploy the demo, the model and the input tensor
+#    (squeezenet1.1-7.onnx from the ONNX Model Zoo; input.bin from tools/prep_input.py, see the codelab)
 source ~/qnx800/qnxsdp-env.sh
+mkdir -p build
 qcc -Vgcc_ntoaarch64le_cxx -std=gnu++17 -o build/rt_interference_demo src/rt_interference_demo.cpp \
   -I$QNX_TARGET/usr/local/include/onnxruntime -L$QNX_TARGET/aarch64le/usr/local/lib -lonnxruntime
-scripts/qnx-qemu.sh deploy build/rt_interference_demo
+scripts/qnx-qemu.sh deploy build/rt_interference_demo squeezenet1.1-7.onnx input.bin
 
 # 4. Run the experiments (writes into results/)
 scripts/run-scenarios.sh 3
@@ -152,7 +154,7 @@ thread and what they cost in throughput, using only documented 8.0 mechanisms. T
 in the upstream instructions (CMake version, jobserver issue). We do not claim hardware-validated figures or
 certification-level guarantees.
 
-**Innovation.** Rather than assuming Adaptive Partitioning (not available on 8.0), the study compares
+**Innovation & AI creativity.** Rather than assuming Adaptive Partitioning (not available on 8.0), the study compares
 `SCHED_SPORADIC` budgets, priority separation and core separation on the same workload, and measures the
 throughput side of the budget trade-off with a competing load. Reporting the latency bound and its cost together
 is the contribution.
