@@ -19,7 +19,7 @@ This repository has two parts that belong together:
 |---|---|
 | QNX version | QNX SDP 8.0 (GA 8.0.x updates), target `aarch64le` |
 | Target used for all measurements | QNX 8.0 image built with `mkqnximage --type=qemu --arch=aarch64le`, run in **QEMU (virt, cortex-a57, 2 cores, software emulation, no KVM)** |
-| Toolchain | `qcc -Vgcc_ntoaarch64le_cxx` from the QNX SDP, `-std=gnu++17` |
+| Toolchain | `qcc -Vgcc_ntoaarch64le_cxx` from the QNX SDP, `-std=gnu++17`; compiler `ntoaarch64-gcc (QNX8.0.0-ra7e8d3cd2255b7b0fd7ed75b5fd7082edd813c9d-1008) 12.2.0` |
 | Upstream | ONNX Runtime: https://github.com/microsoft/onnxruntime; QNX port files: https://github.com/qnx-ports/build-files (`ports/onnxruntime`), source branch https://github.com/qnx-ports/onnxruntime (`qnx-v1.23.2`) |
 | Licence | MIT (see `LICENSE`) |
 | Author | Mustafa Tıraş (solo entry) |
