@@ -22,6 +22,8 @@
 //   period_ms=N           (100)   sporadic: replenishment period
 //   low_prio=N            (5)     sporadic: priority when the budget is exhausted
 //   crit_cpu=N / infer_cpu=N (-1) pin to a CPU with the runmask (-1: any)
+//   bg_prio=N / bg_cpu=N  (0 / -1) optional background thread that only burns CPU (FIFO,
+//                         bg_prio=0 disables it); lets a sporadic budget show its throughput cost
 //   cycle_us=N            (10000) period of the critical thread
 //   seconds=N             (20)    measurement duration
 //   csv=FILE              write one lateness sample (ns) per line
@@ -149,6 +151,8 @@ int main(int argc, char** argv) {
   const int low_prio = geti(args, "low_prio", 5);
   const int crit_cpu = geti(args, "crit_cpu", -1);
   const int infer_cpu = geti(args, "infer_cpu", -1);
+  const int bg_prio = geti(args, "bg_prio", 0);
+  const int bg_cpu = geti(args, "bg_cpu", -1);
   const int cycle_us = geti(args, "cycle_us", 10000);
   const int seconds = geti(args, "seconds", 20);
   const std::string csv = gets(args, "csv", "");
@@ -156,6 +160,7 @@ int main(int argc, char** argv) {
   std::atomic<bool> stop{false};
   std::atomic<bool> infer_ready{false};
   std::atomic<long> infer_count{0};
+  std::atomic<long> bg_iters{0};
 
   // ONNX Runtime objects live in main's scope so session creation (slow) is outside the
   // measured interval.
@@ -219,6 +224,21 @@ int main(int argc, char** argv) {
     stop = true;
   });
 
+  std::thread bg_thread;
+  if (bg_prio > 0) {
+    bg_thread = std::thread([&] {
+      set_policy("fifo", bg_prio, 0, 0, 0);
+      pin_to_cpu(bg_cpu);
+      long n = 0;
+      volatile unsigned long sink = 0;
+      while (!stop) {
+        for (int i = 0; i < 10000; ++i) sink = sink + i;
+        ++n;
+      }
+      bg_iters = n;
+    });
+  }
+
   std::thread crit_thread([&] {
     // Policy first, then pin (see the inference thread): otherwise the critical thread can
     // be starved at its inherited priority before it ever reaches its real priority.
@@ -248,6 +268,7 @@ int main(int argc, char** argv) {
   stop = true;
   watchdog.join();
   if (infer_thread.joinable()) infer_thread.join();
+  if (bg_thread.joinable()) bg_thread.join();
 
   if (late_ns.empty()) {
     std::printf("no samples: the critical thread never ran during the %d s interval "
@@ -262,9 +283,12 @@ int main(int argc, char** argv) {
               "cycle_us=%d seconds=%d",
               infer ? "on" : "off", policy.c_str(), infer_prio, crit_prio, crit_cpu, infer_cpu,
               cycle_us, seconds);
+  if (bg_prio > 0) std::printf(" bg_prio=%d bg_cpu=%d", bg_prio, bg_cpu);
   if (policy == "sporadic") std::printf(" budget_ms=%d period_ms=%d low_prio=%d", budget_ms, period_ms, low_prio);
-  std::printf("\nsamples=%zu overruns=%ld inferences_completed=%ld\n", s.size(), overruns,
+  std::printf("\nsamples=%zu overruns=%ld inferences_completed=%ld", s.size(), overruns,
               infer_count.load());
+  if (bg_prio > 0) std::printf(" bg_iterations=%ld", bg_iters.load());
+  std::printf("\n");
   std::printf("critical-thread wake-up lateness (us): min %.1f  mean %.1f  p50 %.1f  p99 %.1f  "
               "p99.9 %.1f  max %.1f\n",
               s.front() / 1e3, mean / 1e3, pct(0.50) / 1e3, pct(0.99) / 1e3, pct(0.999) / 1e3,
