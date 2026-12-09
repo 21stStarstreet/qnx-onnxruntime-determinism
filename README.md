@@ -82,18 +82,21 @@ Full tables with ranges and limits: [`docs/results-qemu-interference.md`](docs/r
 
 | Scenario | max lateness | outcome |
 |---|---|---|
-| Baseline, no inference | 1.2 - 1.9 ms | reference |
+| Baseline, no inference | 1.2 - 2.0 ms | reference |
 | Inference above critical priority, same core, no protection | n/a | critical thread never ran in 15 s |
-| Inference below critical priority, same core | 1.1 - 1.4 ms | same as baseline within noise |
+| Inference below critical priority, same core | 1.0 - 1.2 ms | within the baseline range |
 | Inference above critical priority, `SCHED_SPORADIC` 20 ms per 100 ms | about 22 ms | bounded by the budget |
-| Inference above critical priority on another core | 1.1 - 1.2 ms | same as baseline within noise |
+| Inference above critical priority on another core | 1.1 - 1.5 ms | within the baseline range |
 
 **2. Sporadic budget sweep.** The worst-case delay follows the budget (5 / 10 / 20 / 40 ms budget gives about
-7 / 12 / 22 / 42 ms maximum lateness). Without competing load the inference throughput does not change with the
-budget (8 inferences per 15 s). With a CPU-burning thread of priority 20 on the same core, throughput follows the
-budget (1 / 1 / 2 / 4 inferences per 15 s for 5 / 10 / 20 / 40 ms), so the budget is a real latency-versus-throughput
-setting. One unexplained outlier (a single 207 ms wake-up in one 40 ms-budget run) is reported in the results
-document and was not removed.
+7 / 12 / 22 / 42 ms maximum lateness). Without competing load the inference throughput barely changes with the
+budget (7 - 8 inferences per 15 s). With a CPU-burning thread of priority 20 on the same core, throughput follows the
+budget: 0 / 0 / 1 / 3 inferences per 15 s for 5 / 10 / 20 / 40 ms, so the budget is a real latency-versus-throughput
+setting.
+
+Every result set was run twice. The first run used a program version that also counted an inference still running
+when the interval ended; we found this in a review, fixed it, and reran everything. The tables and figures use the
+second run; the first is kept in `results/` and explained in the results documents.
 
 ![Budget versus worst-case delay](docs/img/sporadic_budget_vs_latency.png)
 ![Budget versus inference throughput](docs/img/sporadic_budget_vs_throughput.png)
