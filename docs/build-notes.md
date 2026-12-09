@@ -94,3 +94,19 @@ It has not been run on a QNX target yet.
 
 The model used is `squeezenet1.1-7.onnx` from the ONNX Model Zoo
 (`onnx/models`, `validated/vision/classification/squeezenet/model/`), about 4.8 MB.
+
+## First run on a QNX target (QEMU)
+
+`infer_squeezenet` was run on QNX 8.0 aarch64le under QEMU (`virt`, cortex-a57, software
+emulation, no KVM) with the libraries from the port copied to `/tmp/ort/lib`.
+
+- The top-5 classes and their order are identical to the host reference
+  (class 258, 259, 157, 279, 231). Scores agree to about five digits
+  (e.g. 28.74551 on QNX vs 28.74552 on the host), see `results/`.
+- Latency was about 2.0 s per inference in this setup. **This number only reflects QEMU's
+  software emulation of an ARM core on an x86 laptop under WSL2. It says nothing about
+  real QNX hardware and must not be used for determinism claims.**
+- Practical notes: the default `/data` partition of an `mkqnximage` image is 60 MB, too
+  small for the ~70 MB of libraries, so `scripts/qnx-qemu.sh build` now builds with
+  `--data-size=512`. `/tmp` on the image is a symlink to `/data/var/tmp`.
+  `/dev/shmem` cannot hold directories (`mkdir` returns "Function not implemented").
