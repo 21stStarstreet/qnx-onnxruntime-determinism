@@ -220,8 +220,9 @@ int main(int argc, char** argv) {
     pin_to_cpu(crit_cpu);
     set_policy("fifo", crit_prio, 0, 0, 0);
     timespec now;
-    clock_gettime(CLOCK_MONOTONIC, &now);
-    int64_t target = ts_ns(now) + cycle_ns;
+    // Anchor the schedule to the common start time, not to the moment this thread first gets
+    // the CPU: if it is starved from the start, that starvation must show up as lateness.
+    int64_t target = ts_ns(start_ts) + cycle_ns;
     const int64_t end = end_ns;
     while (target < end) {
       timespec t;
@@ -244,8 +245,9 @@ int main(int argc, char** argv) {
   if (infer_thread.joinable()) infer_thread.join();
 
   if (late_ns.empty()) {
-    std::fprintf(stderr, "no samples\n");
-    return 1;
+    std::printf("no samples: the critical thread never ran during the %d s interval "
+                "(completely starved)\n", seconds);
+    return 0;
   }
   std::vector<int64_t> s = late_ns;
   std::sort(s.begin(), s.end());
