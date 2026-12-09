@@ -1,4 +1,4 @@
-# HAKKIYLA: ONNX Runtime on QNX OS 8.0, and what protects a real-time thread from it
+# ONNX Runtime on QNX OS 8.0, and what protects a real-time thread from it
 
 QNX Global Hackathon project. Category: **Open Source Contribution & Ports**.
 
