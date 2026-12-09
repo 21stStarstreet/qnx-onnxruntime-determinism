@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Make the result figures from the raw files in results/ (needs matplotlib).
+"""Make the result figures from raw result files (needs matplotlib).
 
-Usage: python3 tools/plot_results.py [outdir=docs/img]
-Reads results/rt_scenarios_qemu_run2.txt, rt_sporadic_sweep_qemu_run2.txt and
-rt_sporadic_load_sweep_qemu_run2.txt. Nothing is typed in by hand: every plotted value is parsed
-from those files. All data is QEMU software emulation (see the README).
+Usage:
+  python3 tools/plot_results.py                 # committed data (results/*_qemu_run2.txt) -> docs/img
+  python3 tools/plot_results.py --latest        # newest results/rt_*_<timestamp>.txt of your own runs
+  python3 tools/plot_results.py --scenarios F --sweep F --load F --out DIR
+
+Nothing is typed in by hand: every plotted value is parsed from the given files.
+The committed data is QEMU software emulation (see the README).
 """
+import argparse
 import re
 import sys
 from collections import defaultdict
@@ -17,8 +21,37 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "docs" / "img"
+RES = ROOT / "results"
+
+
+def newest(prefix):
+    files = sorted(RES.glob(prefix + "_2*.txt"))  # timestamped files written by scripts/run-*.sh
+    if not files:
+        sys.exit("no results/%s_<timestamp>.txt found; run the experiment scripts first" % prefix)
+    return files[-1]
+
+
+ap = argparse.ArgumentParser()
+ap.add_argument("--latest", action="store_true", help="use the newest timestamped result files")
+ap.add_argument("--scenarios")
+ap.add_argument("--sweep")
+ap.add_argument("--load")
+ap.add_argument("--out")
+a = ap.parse_args()
+if a.latest:
+    SC = newest("rt_scenarios")
+    SW = newest("rt_sporadic_sweep")
+    LD = newest("rt_sporadic_load_sweep")
+else:
+    SC = RES / "rt_scenarios_qemu_run2.txt"
+    SW = RES / "rt_sporadic_sweep_qemu_run2.txt"
+    LD = RES / "rt_sporadic_load_sweep_qemu_run2.txt"
+SC = Path(a.scenarios or SC)
+SW = Path(a.sweep or SW)
+LD = Path(a.load or LD)
+OUT = Path(a.out) if a.out else (ROOT / "build" / "img" if a.latest else ROOT / "docs" / "img")
 OUT.mkdir(parents=True, exist_ok=True)
+print("scenarios:", SC, "\nsweep:", SW, "\nload sweep:", LD)
 
 BLUE, ORANGE = "#257de0", "#f47230"
 INK, MUTED, GRID = "#191919", "#666666", "#e6e6e6"
@@ -62,7 +95,7 @@ def finish(fig, name, title):
 
 
 # --- 1. scenarios -----------------------------------------------------------------------
-sc = parse(ROOT / "results" / "rt_scenarios_qemu_run2.txt")
+sc = parse(SC)
 by = defaultdict(list)
 for r in sc:
     by[r["label"]].append(r)
@@ -97,8 +130,8 @@ finish(fig, "scenarios_max_lateness.png",
 fig.clf()
 
 # --- 2. sporadic sweeps -----------------------------------------------------------------
-free = parse(ROOT / "results" / "rt_sporadic_sweep_qemu_run2.txt")
-load = parse(ROOT / "results" / "rt_sporadic_load_sweep_qemu_run2.txt")
+free = parse(SW)
+load = parse(LD)
 bud = lambda r: r["budget_ms"]
 budgets = sorted({bud(r) for r in free})
 
