@@ -196,8 +196,25 @@ int main(int argc, char** argv) {
 
   std::vector<int64_t> late_ns;
   long overruns = 0;
+  timespec start_ts;
+  clock_gettime(CLOCK_MONOTONIC, &start_ts);
+  const int64_t end_ns = ts_ns(start_ts) + static_cast<int64_t>(seconds) * 1000000000LL;
   const int64_t cycle_ns = static_cast<int64_t>(cycle_us) * 1000;
   late_ns.reserve(static_cast<size_t>(seconds) * 1000000 / std::max(cycle_us, 1) + 16);
+
+  // Watchdog: if the inference thread outranks the critical thread on the same CPU, the
+  // critical thread can be starved and would never finish. The watchdog runs at a higher
+  // priority than both and tells the inference loop to stop at the end of the interval, so
+  // the run always terminates (the starvation then shows up as a huge lateness sample).
+  std::thread watchdog([&] {
+    set_policy("fifo", std::max(crit_prio, infer_prio) + 10, 0, 0, 0);
+    const int64_t wake = end_ns + 200000000LL;
+    timespec t;
+    t.tv_sec = wake / 1000000000LL;
+    t.tv_nsec = wake % 1000000000LL;
+    clock_nanosleep(CLOCK_MONOTONIC, TIMER_ABSTIME, &t, nullptr);
+    stop = true;
+  });
 
   std::thread crit_thread([&] {
     pin_to_cpu(crit_cpu);
@@ -205,7 +222,7 @@ int main(int argc, char** argv) {
     timespec now;
     clock_gettime(CLOCK_MONOTONIC, &now);
     int64_t target = ts_ns(now) + cycle_ns;
-    const int64_t end = ts_ns(now) + static_cast<int64_t>(seconds) * 1000000000LL;
+    const int64_t end = end_ns;
     while (target < end) {
       timespec t;
       t.tv_sec = target / 1000000000LL;
@@ -223,6 +240,7 @@ int main(int argc, char** argv) {
   });
   crit_thread.join();
   stop = true;
+  watchdog.join();
   if (infer_thread.joinable()) infer_thread.join();
 
   if (late_ns.empty()) {
