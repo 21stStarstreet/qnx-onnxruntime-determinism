@@ -38,6 +38,7 @@ flowchart LR
     BUILD --> LIB["libonnxruntime.so 1.23.2<br/>(aarch64le)"]
     LIB --> CROSS["qcc cross-compile<br/>src/*.cpp"]
     SCRIPTS["scripts/*.sh<br/>(deploy, run, collect)"]
+    TP["traceprinter<br/>+ tools/analyze_*.py"]
   end
   subgraph QEMU["QEMU virt, cortex-a57 x2 (software emulation)"]
     subgraph QNX["QNX OS 8.0 (aarch64le)"]
@@ -49,11 +50,16 @@ flowchart LR
         WD["watchdog<br/>highest priority"]
       end
       DEMO --- THREADS
+      TESTS["ONNX Runtime unit tests<br/>onnxruntime_test_all, mlas, API tests<br/>(one process per suite)"]
+      TL["tracelogger<br/>(instrumented kernel)"]
     end
   end
   CROSS --> DEMO
   SCRIPTS -- ssh/scp --> QNX
-  QNX -- "latency statistics" --> RES["results/*.txt<br/>docs/results-*.md"]
+  QNX -- "latency statistics, test logs" --> RES["results/<br/>docs/*.md"]
+  TL -- "kernel event trace (.kev)" --> TP
+  TP --> RES
+  BUILD -- "test programs + testdata" --> TESTS
 ```
 
 The measured quantity is **wake-up lateness of the critical thread**: it sleeps until an absolute time
