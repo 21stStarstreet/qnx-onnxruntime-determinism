@@ -45,6 +45,8 @@ What the source code of the port branch (`qnx-ports/onnxruntime`, `qnx-v1.23.2`)
   arithmetic, dot product, i8mm, bf16. The port also builds with `onnxruntime_ENABLE_CPUINFO=OFF`. The `Unknown CPU
   vendor` warning that every ONNX Runtime program prints on our guest comes from the same area.
 
+Reported upstream: [qnx-ports/build-files#370](https://github.com/qnx-ports/build-files/issues/370).
+
 Can QNX tell a program which of these features the CPU has? We checked the two usual ways on QNX 8.0:
 
 - **syspage CPU flags:** `<aarch64/syspage.h>` defines `AARCH64_CPU_FLAG_*` bits for SIMD, LSE, AES, SHA*, SVE and
@@ -112,6 +114,8 @@ The runner is fixed and the full run is being repeated. From the 87 suites that 
   ending in a call through a null function pointer. Read in the source; the `max` CPU check below should confirm it.
 
 ## `onnxruntime_ep_graph_test`: explained
+
+Reported upstream: [qnx-ports/build-files#369](https://github.com/qnx-ports/build-files/issues/369).
 
 - `onnxruntime_ep_graph_test`: the protobuf message means that the descriptors of `onnx-ml.proto` were registered twice
   in one process. What we checked (host-side, with `ntoaarch64-readelf -d` and `strings`): the port builds protobuf as a
