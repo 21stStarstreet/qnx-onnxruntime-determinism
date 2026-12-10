@@ -1,0 +1,115 @@
+# FP16-related suites, QNX 8.0 aarch64le in QEMU (TCG), 2026-12-10T10:54:33Z
+# guest: uname -a
+#   QNX noname 8.0.0 2026/10/30-09:09:47EDT QEMU_virt aarch64le
+# guest: pidin info
+#   CPU:AARCH64 Release:8.0.0  FreeMem:860MB/1024MB BootTime:Dec 10 10:53:53 UTC 2026
+#   Processes: 20, Threads: 106
+#   Processor1: 984336 Unknown 0MHz FPU 
+#   Processor2: 984336 Unknown 0MHz FPU 
+# guest: md5 of the demo binary
+#   1288519763 332152 /tmp/ort/rt_interference_demo
+# QEMU command line on the host: qemu-system-aarch64 -machine virt-4.2 -cpu max -smp 2 -m 1G -drive file=output/disk-qemu.vmdk,if=none,id=drv0 -device virtio-blk-device,drive=drv0 -netdev bridge,br=br0,id=net0 -device virtio-net-device,netdev=net0,mac=52:54:00:ec:5d:03 -pidfile output/qemu.pid -nographic -kernel output/ifs.bin -serial mon:stdio -object rng-random,filename=/dev/urandom,id=rng0 -device virtio-rng-device,rng=rng0
+== onnxruntime_mlas_test Fp16Activation
+[==========] Running 1 test from 1 test suite.
+[==========] 1 test from 1 test suite ran. (16 ms total)
+[  PASSED  ] 1 test.
+exit code: 0
+== onnxruntime_mlas_test NeonHGemmPackB
+[==========] Running 1 test from 1 test suite.
+[==========] 1 test from 1 test suite ran. (30 ms total)
+[  PASSED  ] 1 test.
+exit code: 0
+== onnxruntime_mlas_test NeonHGemmTransposedB
+[==========] Running 1 test from 1 test suite.
+[==========] 1 test from 1 test suite ran. (22 ms total)
+[  PASSED  ] 1 test.
+exit code: 0
+== onnxruntime_mlas_test NeonHGemmB
+[==========] Running 1 test from 1 test suite.
+[==========] 1 test from 1 test suite ran. (35 ms total)
+[  PASSED  ] 1 test.
+exit code: 0
+== onnxruntime_mlas_test NeonHGemmPackedB
+[==========] Running 1 test from 1 test suite.
+[==========] 1 test from 1 test suite ran. (23 ms total)
+[  PASSED  ] 1 test.
+exit code: 0
+== onnxruntime_mlas_test NeonHGemm
+[==========] Running 1 test from 1 test suite.
+[==========] 1 test from 1 test suite ran. (12539 ms total)
+[  PASSED  ] 1 test.
+exit code: 0
+== onnxruntime_mlas_test NeonFp16Cast
+[==========] Running 2 tests from 1 test suite.
+[==========] 2 tests from 1 test suite ran. (29 ms total)
+[  PASSED  ] 2 tests.
+exit code: 0
+== onnxruntime_mlas_test NeonFp16Prepack
+[==========] Running 1 test from 1 test suite.
+[==========] 1 test from 1 test suite ran. (20 ms total)
+[  PASSED  ] 1 test.
+exit code: 0
+== onnxruntime_mlas_test NeonFp16DequantB
+[==========] Running 1 test from 1 test suite.
+[==========] 1 test from 1 test suite ran. (44 ms total)
+[  PASSED  ] 1 test.
+exit code: 0
+== onnxruntime_mlas_test NeonFp16HQ4BitGemmKernel
+[==========] Running 1 test from 1 test suite.
+[==========] 1 test from 1 test suite ran. (89 ms total)
+[  PASSED  ] 1 test.
+exit code: 0
+== onnxruntime_mlas_test Eltwise_Add
+[==========] Running 1 test from 1 test suite.
+C++ exception with description "Add_Fp16 is not supported." thrown in the test body.
+[  FAILED  ] Eltwise_Add.ShortExecute (7 ms)
+[==========] 1 test from 1 test suite ran. (17 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Eltwise_Add.ShortExecute
+exit code: 1
+== onnxruntime_mlas_test Tanh
+[==========] Running 1 test from 1 test suite.
+C++ exception with description "Tanh_Fp16 is not supported." thrown in the test body.
+[  FAILED  ] Tanh.ShortExecute (5 ms)
+[==========] 1 test from 1 test suite ran. (13 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Tanh.ShortExecute
+exit code: 1
+== onnxruntime_mlas_test Exp
+[==========] Running 1 test from 1 test suite.
+C++ exception with description "Exp_Fp16 is not supported." thrown in the test body.
+[  FAILED  ] Exp.ShortExecute (9 ms)
+[==========] 1 test from 1 test suite ran. (18 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Exp.ShortExecute
+exit code: 1
+== onnxruntime_mlas_test Softcap
+[==========] Running 1 test from 1 test suite.
+C++ exception with description "Softcap_Fp16 is not supported." thrown in the test body.
+[  FAILED  ] Softcap.ShortExecute (4 ms)
+[==========] 1 test from 1 test suite ran. (12 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Softcap.ShortExecute
+exit code: 1
+== onnxruntime_mlas_test Softmax_SingleThread
+[==========] Running 1 test from 1 test suite.
+Memory fault (core dumped) 
+exit code: 139
+== onnxruntime_mlas_test Softmax_Threaded
+[==========] Running 1 test from 1 test suite.
+Memory fault (core dumped) 
+exit code: 139
+== onnxruntime_test_all MatMulNBits
+[==========] Running 9 tests from 1 test suite.
+[==========] 9 tests from 1 test suite ran. (107755 ms total)
+[  PASSED  ] 9 tests.
+exit code: 0
+== onnxruntime_test_all AttentionTest
+[==========] Running 24 tests from 1 test suite.
+[==========] 24 tests from 1 test suite ran. (503 ms total)
+[  PASSED  ] 24 tests.
+exit code: 0
