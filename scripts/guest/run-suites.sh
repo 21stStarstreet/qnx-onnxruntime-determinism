@@ -5,6 +5,9 @@
 # Usage: run-suites.sh PROGRAM...
 # Output per program in /tmp/ort/tests/suites_PROGRAM/: suites.txt, one .log and .xml per suite, and summary.txt
 # with one line per suite: "<suite> exit=<code> ok=<passed tests> failed=<failed tests>", then "finished".
+# Crashing suites make QNX's dumper write a core file of the test program to /var/dumper (/data/var/dumper on the
+# QEMU image). Each is about as large as the program (tens of MB) and they filled the 512 MB /data partition in an
+# earlier run, so the core file is deleted after every suite; the crash itself is recorded in the suite's log.
 cd /tmp/ort/tests || exit 1
 LD_LIBRARY_PATH=/tmp/ort/lib:/tmp/ort/tests
 export LD_LIBRARY_PATH
@@ -19,6 +22,7 @@ for prog in "$@"; do
     f=$(echo "$s" | tr '/' '_')
     "./$prog" "--gtest_filter=$s.*" "--gtest_output=xml:$d/$f.xml" > "$d/$f.log" 2>&1 < /dev/null
     c=$?
+    rm -f "/var/dumper/$prog.core"
     ok=$(grep -c '^\[       OK \]' "$d/$f.log")
     fail=$(grep -c '^\[  FAILED  \] .*(' "$d/$f.log")
     echo "$s exit=$c ok=$ok failed=$fail" >> "$d/summary.txt"
