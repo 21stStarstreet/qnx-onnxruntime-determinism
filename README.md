@@ -21,7 +21,7 @@ This repository has two parts that belong together:
 | Target used for all measurements | QNX 8.0 image built with `mkqnximage --type=qemu --arch=aarch64le`, run in **QEMU (virt, cortex-a57, 2 cores, software emulation, no KVM)** |
 | Toolchain | `qcc -Vgcc_ntoaarch64le_cxx` from the QNX SDP, `-std=gnu++17`; compiler `ntoaarch64-gcc (QNX8.0.0-ra7e8d3cd2255b7b0fd7ed75b5fd7082edd813c9d-1008) 12.2.0` |
 | Upstream | ONNX Runtime: https://github.com/microsoft/onnxruntime; QNX port files: https://github.com/qnx-ports/build-files (`ports/onnxruntime`), source branch https://github.com/qnx-ports/onnxruntime (`qnx-v1.23.2`) |
-| Upstream contribution | [qnx-ports/build-files#368](https://github.com/qnx-ports/build-files/pull/368): document the CMake >= 3.28 requirement for Ubuntu host builds |
+| Upstream contributions | pull request [qnx-ports/build-files#368](https://github.com/qnx-ports/build-files/pull/368) (CMake >= 3.28 requirement for Ubuntu host builds); issues [#369](https://github.com/qnx-ports/build-files/issues/369) (shared protobuf aborts `onnxruntime_ep_graph_test`) and [#370](https://github.com/qnx-ports/build-files/issues/370) (no ARM CPU feature detection on QNX) |
 | Licence | MIT (see `LICENSE`) |
 | Author | Mustafa Tıraş (solo entry) |
 
@@ -140,13 +140,13 @@ process ([`docs/ort-unit-tests.md`](docs/ort-unit-tests.md)):
 
 What the tests revealed about the port, each traced to the source:
 
-- **No ARM CPU feature detection on QNX.** ONNX Runtime's `cpuid_info.cc` detects ARM features only on Linux,
+- **No ARM CPU feature detection on QNX** (reported upstream as [#370](https://github.com/qnx-ports/build-files/issues/370)). ONNX Runtime's `cpuid_info.cc` detects ARM features only on Linux,
   Windows and Apple, so on QNX FP16, dot-product, i8mm and bf16 kernels are never selected (safe on ARMv8.0 cores,
   but newer cores lose these accelerations).
 - **FP16 on a CPU without FP16 arithmetic.** The FP16 MLAS tests are enabled at compile time only and crash on the
   emulated Cortex-A57; two FP16 operator tests crash too, so FP16 models can fail on such CPUs with this build. FP32
   models are not affected.
-- **Shared protobuf.** The port builds protobuf as a shared library; a program that loads `libonnxruntime.so` and
+- **Shared protobuf** (reported upstream as [#369](https://github.com/qnx-ports/build-files/issues/369)). The port builds protobuf as a shared library; a program that loads `libonnxruntime.so` and
   contains its own ONNX protobuf code stops with `File already exists in database`. Build steps and the problems we hit (CMake 3.28 requirement that the
 upstream README does not state, a make jobserver failure in the flatbuffers step, disk use) are in
 [`docs/build-notes.md`](docs/build-notes.md).
@@ -242,5 +242,6 @@ results/                        raw experiment output
 - [x] Determinism experiments (4 result sets, raw data committed)
 - [x] Kernel trace of the sporadic scenario with an analysis tool
 - [x] Upstream pull request to `qnx-ports/build-files`: [#368](https://github.com/qnx-ports/build-files/pull/368) (CMake requirement)
+- [x] Upstream issues with root-cause analysis: [#369](https://github.com/qnx-ports/build-files/issues/369) (shared protobuf), [#370](https://github.com/qnx-ports/build-files/issues/370) (ARM feature detection)
 - [x] Codelab / tutorial: [`docs/codelab.md`](docs/codelab.md)
 - [ ] Demo video (under 3 minutes)
