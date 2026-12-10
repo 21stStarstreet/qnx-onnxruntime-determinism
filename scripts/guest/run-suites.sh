@@ -17,7 +17,7 @@ for prog in "$@"; do
   "./$prog" --gtest_list_tests 2>/dev/null | grep -v '^ ' | grep '\.$' | sed 's/\.$//' > "$d/suites.txt"
   while read -r s; do
     f=$(echo "$s" | tr '/' '_')
-    "./$prog" "--gtest_filter=$s.*" "--gtest_output=xml:$d/$f.xml" > "$d/$f.log" 2>&1
+    "./$prog" "--gtest_filter=$s.*" "--gtest_output=xml:$d/$f.xml" > "$d/$f.log" 2>&1 < /dev/null
     c=$?
     ok=$(grep -c '^\[       OK \]' "$d/$f.log")
     fail=$(grep -c '^\[  FAILED  \] .*(' "$d/$f.log")
