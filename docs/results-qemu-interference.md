@@ -32,7 +32,7 @@ maximum was 0.96 - 1.19 ms.
 - **Giving the critical work the higher priority** (scenario 3) or **separating the threads onto different cores**
   (scenario 5) keeps the critical thread far from starvation and typically at baseline level. Scenario 3 is not
   entirely clean: over 23 runs, 4 had one single wake-up of 3.7 - 4.8 ms, which the baseline never showed
-  ([`results-memlock.md`](results-memlock.md): memory locking did not remove it; cause not found). Scenario 5 showed
+  ([`results-memlock.md`](results-memlock.md): memory locking did not remove it; a kernel trace of one shows the timer interrupt arriving late in the emulated setup, before QNX scheduling). Scenario 5 showed
   nothing of the kind. These are the better designs when you are free to
   choose; sporadic scheduling is the tool for when inference must keep a higher priority and you still need a bound on
   the damage.
