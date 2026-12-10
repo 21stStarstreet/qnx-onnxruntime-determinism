@@ -195,24 +195,30 @@ python3 tools/plot_results.py --latest     # figures in build/img
 ## Judging criteria
 
 **Technological implementation.** ONNX Runtime 1.23.2 built from the `qnx-ports` port with the QNX 8.0 toolchain,
-run on QNX 8.0 and checked against host inference results, with the gaps in the port instructions documented, plus a purpose-built C++ measurement program that uses QNX scheduling policies,
-sporadic scheduling parameters and the processor runmask directly. Measurements use absolute-time wake-ups, a
-watchdog so starved runs still terminate, and repeated runs with ranges reported, not single numbers.
+run on QNX 8.0, checked against host inference results and against ONNX Runtime's own unit tests (4570 tests of
+`onnxruntime_test_all` passing, every remaining failure traced to a cause). A purpose-built C++ measurement program
+uses QNX scheduling policies, sporadic scheduling parameters and the processor runmask directly; measurements use
+absolute-time wake-ups, a watchdog so starved runs still terminate, and repeated runs with ranges reported. QNX's
+instrumented kernel (`tracelogger`/`traceprinter`) is used to check the sporadic budget inside the scheduler, with an
+analyser written for this project.
 
-**Design.** One repository with a clear path: build the port, boot QNX 8.0 in QEMU, run scripted experiments,
-read results next to raw data. The demo is one program configured by `key=value` arguments, so every
-scenario in the tables is one command line. Limits are written next to each result.
+**Design.** One repository with a clear path: build the port, boot QNX 8.0 in QEMU, run scripted experiments, read
+results next to raw data. The demo is one program configured by `key=value` arguments, so every scenario in the
+tables is one command line. Every result file carries the guest's own `uname -a`, `pidin info` and the binary's
+checksum. Limits are written next to each result, and the codelab walks through all of it.
 
-**Potential impact.** Machine-learning inference is often added to systems that already contain time-critical
-work. The study shows, on QNX 8.0, which protections bound the damage an inference workload can do to a periodic
-thread and what they cost in throughput, using only documented 8.0 mechanisms. The port documentation fills a gap
-in the upstream instructions (CMake version, jobserver issue). We do not claim hardware-validated figures or
-certification-level guarantees.
+**Potential impact.** Machine-learning inference is often added to systems that already contain time-critical work.
+The study shows, on QNX 8.0, which protections bound the damage an inference workload can do to a periodic thread and
+what they cost in throughput, using only documented 8.0 mechanisms. For the port itself, the work produced an
+upstream pull request (CMake requirement) and two upstream issues with root-cause analysis: the shared protobuf
+library that breaks programs containing their own ONNX protobuf code, and the missing ARM CPU feature detection on
+QNX that keeps FP16 and dot-product kernels unused. We do not claim hardware-validated figures or certification-level
+guarantees.
 
 **Innovation & AI creativity.** Rather than assuming Adaptive Partitioning (not available on 8.0), the study compares
-`SCHED_SPORADIC` budgets, priority separation and core separation on the same workload, and measures the
-throughput side of the budget trade-off with a competing load. Reporting the latency bound and its cost together
-is the contribution.
+`SCHED_SPORADIC` budgets, priority separation and core separation on the same workload, measures the throughput side
+of the budget trade-off with a competing load, and confirms the mechanism in the kernel's event log. Running the AI
+runtime's own test suite on QNX turned an "it runs" port into a list of concrete, explained limitations.
 
 ## Limits we state openly
 
@@ -227,13 +233,19 @@ is the contribution.
 ## Repository layout
 
 ```
-src/rt_interference_demo.cpp    determinism experiment (QNX scheduling + ONNX Runtime)
-src/infer_squeezenet.cpp        minimal ORT inference check with latency statistics
-tools/prep_input.py             makes the input tensor, runs the host reference
-scripts/qnx-qemu.sh             build/run/ssh/deploy helper for the QNX QEMU image
-scripts/run-*.sh                experiment drivers
-docs/                           build notes, scheduling notes, results with limits
-results/                        raw experiment output
+src/rt_interference_demo.cpp        determinism experiment (QNX scheduling + ONNX Runtime)
+src/infer_squeezenet.cpp            minimal ORT inference check with latency statistics
+src/cpu_features_probe.c            can user space on QNX read the AArch64 ID registers?
+tools/prep_input.py                 makes the input tensor, runs the host reference
+tools/plot_results.py               figures from the raw result files
+tools/analyze_trace.py              sporadic budget and wake-up delays from a kernel trace
+tools/analyze_outlier_trace.py      late wake-ups in a kernel trace and what the CPU did meanwhile
+scripts/qnx-qemu.sh                 build/run/ssh/deploy helper for the QNX QEMU image
+scripts/run-*.sh                    experiment, kernel-trace and unit-test drivers
+scripts/common.sh                   shared helpers (guest identity in every result file)
+scripts/guest/run-suites.sh         runs on QNX: one process per unit-test suite
+docs/                               codelab, build notes, scheduling notes, results with limits
+results/                            raw output of every run
 ```
 
 ## Status
