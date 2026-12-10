@@ -40,11 +40,44 @@ Over run 3 and this test together (23 runs of each configuration, 15 s each):
 
 So with inference below the critical thread on the same core, the critical thread is never starved and typically
 behaves like the baseline, but in this emulated setup it occasionally sees a single delay of a few milliseconds that the
-baseline does not show. We have not found the cause. Candidates we have not tested: kernel work done on behalf of the
-inference thread that is not preempted immediately, and effects of the emulator. A kernel trace that catches one of
-these events would be the next step.
+baseline does not show.
+
+## One late wake-up caught in a kernel trace
+
+`scripts/run-outlier-trace.sh` repeats scenario 3 under kernel tracing (`tracelogger -c -k 32 -b 256 -w -F1`,
+interrupts included) until a run's worst wake-up exceeds 2.5 ms. The 8th attempt had one of 3955 us. Raw data:
+`results/outlier_trace_20261210_144050.demo.txt` (the demo's output and the guest's identity),
+`results/outlier_trace_20261210_144050.txt` (traceprinter output) and `results/outlier_trace_20261210_144050.analysis.txt`
+(`tools/analyze_outlier_trace.py`). The trace has no dropped events and the critical thread's wake-ups cover 15.0 s of
+the 17.0 s trace (the rest is model loading and the end of the run).
+
+The latest wake-up in the trace (at 2676.880 ms in trace time) came 13.037 ms after the previous one instead of 10 ms,
+3.04 ms late, which together with the usual baseline lateness of this emulated setup matches the 3955 us the demo
+measured. The trace splits it as follows:
+
+- **Timer side:** the critical thread became READY 13.000 ms after its previous wake-up. On CPU 0 there is no trace event
+  at all from 2672.84 ms (when the period started) to 2676.751 ms: the inference thread was computing. At 2676.751 ms the
+  timer interrupt (`INT_DELIVER intr_id:0x1b`, interrupt 27, the Arm generic timer) is delivered, the kernel's clock
+  handling runs, the timer expires and the critical thread becomes READY (2676.843 ms).
+- **Scheduler side:** 0.037 ms later the critical thread is RUNNING (2676.880 ms).
+
+So the delay happens **before** QNX sees the timer interrupt; once the interrupt arrives, the QNX scheduler preempts the
+lower-priority inference thread within tens of microseconds, as it should. The second-latest wake-up in the trace
+(11.43 ms interval at 3175.042 ms) shows the same pattern with a smaller delay: the timer interrupt arrives about 1.4 ms
+late and the critical thread runs 0.041 ms after becoming READY.
+
+This also fits everything else we measured: the baseline (idle CPU) and scenario 5 (inference on the other CPU) never
+showed such delays, and locking memory did not change them. What delays the interrupt we cannot tell from inside the
+guest: the CPU is emulated by QEMU (TCG) and QEMU itself runs as a set of host threads under WSL2, so the emulator and
+the host's scheduling are both candidates, and we cannot separate them here. We did not see this on real hardware
+because we did not run on real hardware.
+
+An earlier attempt (`results/outlier_trace_20261210_140521.*`) used tracelogger's default iterations mode, which stops
+after 32 buffers; that trace reports 22518 dropped events, covers only 3.8 s of the run and did not contain the late
+wake-up. Its analysis states this at the top. The capture script now uses continuous mode.
 
 ## Limits
 
 - Emulation; rare events (about 1 in 6 runs), so the counts are small.
+- One late wake-up was caught in a trace; the interpretation rests on that one event and the smaller one next to it.
 - Only one critical period (10 ms) and one inference workload.
