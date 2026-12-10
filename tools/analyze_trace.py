@@ -74,11 +74,11 @@ for tid in sorted(seen):
 spor = [t for t in seen if any(po == SCHED_SPORADIC for _, po in seen[t])]
 spor_tid = spor[0] if spor else None
 # Roles of the FIFO threads are taken from behaviour, not from priority values (the kernel can show a
-# thread briefly at another priority): the critical thread wakes every period, so it has by far the
-# most RUNNING events; the watchdog sleeps once for the whole run.
+# thread briefly at another priority): the critical thread goes to sleep (THNANOSLEEP) every period;
+# the watchdog sleeps once for the whole run.
 nrun = defaultdict(int)
 for _, _, st, tid, pr, po in ev:
-    if st == "THRUNNING" and po == SCHED_FIFO:
+    if st == "THNANOSLEEP" and po == SCHED_FIFO:
         nrun[tid] += 1
 fifo = sorted(((n, t) for t, n in nrun.items() if t != spor_tid), reverse=True)
 crit_tid = fifo[0][1] if fifo else None

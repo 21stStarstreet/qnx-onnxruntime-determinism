@@ -67,14 +67,16 @@ dropped = sum(int(m.group(1)) for l in lines for m in [re.search(r"DROPPED\s+dro
 t0 = stamped[0][0]
 ms = lambda c: (c - t0) / cps * 1e3
 
-# critical thread: the FIFO thread with the most RUNNING events (it wakes every period)
-nrun = defaultdict(int)
+# critical thread: the SCHED_FIFO thread that goes to sleep (THNANOSLEEP) most often, because it sleeps until its next
+# period every time. Counting RUNNING events is not enough: an inference thread that is preempted at every wake-up of
+# the critical thread starts running just as often.
+nsleep = defaultdict(int)
 for c, cpu, st, tid, pr, po in ev:
-    if st == "THRUNNING" and po == SCHED_FIFO:
-        nrun[tid] += 1
-if not nrun:
-    sys.exit("no SCHED_FIFO thread of the demo process found running")
-crit = max(nrun, key=nrun.get)
+    if st == "THNANOSLEEP" and po == SCHED_FIFO:
+        nsleep[tid] += 1
+if not nsleep:
+    sys.exit("no SCHED_FIFO thread of the demo process found sleeping (THNANOSLEEP)")
+crit = max(nsleep, key=nsleep.get)
 
 # wake-ups: READY followed by RUNNING of the critical thread
 wakes = []  # (ready_cycles, running_cycles, running_cpu)
