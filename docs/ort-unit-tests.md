@@ -45,6 +45,19 @@ What the source code of the port branch (`qnx-ports/onnxruntime`, `qnx-v1.23.2`)
   arithmetic, dot product, i8mm, bf16. The port also builds with `onnxruntime_ENABLE_CPUINFO=OFF`. The `Unknown CPU
   vendor` warning that every ONNX Runtime program prints on our guest comes from the same area.
 
+Can QNX tell a program which of these features the CPU has? We checked the two usual ways on QNX 8.0:
+
+- **syspage CPU flags:** `<aarch64/syspage.h>` defines `AARCH64_CPU_FLAG_*` bits for SIMD, LSE, AES, SHA*, SVE and
+  others, but none for FP16 arithmetic, dot product, i8mm or bf16.
+- **reading the ID registers from user space:** `src/cpu_features_probe.c` reads `ID_AA64PFR0_EL1` with `MRS`. On the
+  QNX 8.0 guest the program stops with `Illegal instruction` at that first read (exit code 132). Linux emulates these
+  reads for user programs; QNX 8.0 did not here.
+
+What QNX does provide is the CPU's identification: `pidin info` reports `1092604016` for each processor, which is
+`0x411FD070`, the MIDR value of an Arm Cortex-A57 (implementer 0x41 = Arm, part 0xD07). A port could map known core
+part numbers to their features, as some CPU detection libraries do, but that is a lookup table, not detection. The
+cleaner fix would be for QNX to expose these feature bits, for example as additional syspage flags.
+
 Consequence, as far as we can tell from the source: on QNX, ONNX Runtime uses only baseline NEON kernels. That is safe
 on ARMv8.0 cores such as the Cortex-A57 or the Raspberry Pi 4's Cortex-A72, but on newer cores that do have FP16 or dot
 product instructions the accelerated kernels would not be selected. We have read this in the code; we have not measured
