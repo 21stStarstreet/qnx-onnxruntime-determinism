@@ -60,10 +60,12 @@ What QNX does provide is the CPU's identification: `pidin info` reports `1092604
 part numbers to their features, as some CPU detection libraries do, but that is a lookup table, not detection. The
 cleaner fix would be for QNX to expose these feature bits, for example as additional syspage flags.
 
-Consequence, as far as we can tell from the source: on QNX, ONNX Runtime uses only baseline NEON kernels. That is safe
-on ARMv8.0 cores such as the Cortex-A57 or the Raspberry Pi 4's Cortex-A72, but on newer cores that do have FP16 or dot
-product instructions the accelerated kernels would not be selected. We read this in the code, and the check with QEMU's `max` CPU below shows it in practice; we have not
-measured the performance effect on real hardware.
+Consequence: on QNX, every accelerated path that asks for FP16, dot-product, i8mm or bf16 support is never selected,
+on any CPU. Newer cores that have these instructions therefore run the baseline kernels for those operations. Some
+FP16 code paths do not ask at all and run FP16 instructions directly (next section); on ARMv8.0 cores such as the
+Cortex-A57 or the Raspberry Pi 4's Cortex-A72 they crash, which matters for FP16 models. FP32 models, like the
+SqueezeNet model used in this repository, use neither. We read this in the code and observed it with QEMU's `max` CPU
+model below; we have not measured the performance effect on real hardware.
 
 ## The FP16 explanation, checked by changing only the CPU model
 
