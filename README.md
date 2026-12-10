@@ -124,7 +124,29 @@ READY-to-RUNNING delay was 20.9 - 21.2 ms, consistent with the program's own mea
 
 SqueezeNet 1.1 run on QNX 8.0 with the port gives the same top-5 classes and the same scores to about 1e-5 as
 ONNX Runtime 1.23.2 on the host for the same input (`results/squeezenet_qemu_run1.txt` and
-`results/squeezenet_host_reference.txt`). Build steps and the problems we hit (CMake 3.28 requirement that the
+`results/squeezenet_host_reference.txt`).
+
+We also ran ONNX Runtime's own unit tests from the port's build on the QNX 8.0 guest, every test suite in its own
+process ([`docs/ort-unit-tests.md`](docs/ort-unit-tests.md)):
+
+| test program | result on QNX 8.0 (QEMU, Cortex-A57) |
+|---|---|
+| `onnxruntime_test_all` | 293 of 293 suites run, 290 fully passing; **4570 tests passed**, 7 failed (missing `en_US.UTF-8` locale in the test image), 2 suites stopped at an FP16 test |
+| `onnxruntime_shared_lib_test` (public C/C++ API) | **131 / 131 passed** |
+| `onnxruntime_global_thread_pools_test`, `_logging_apis_test`, `_customopregistration_test` | **28 / 28 passed** |
+| `onnxruntime_mlas_test` (compute kernels) | full run in progress; FP16 suites crash or fail, see below |
+| `onnxruntime_ep_graph_test` | stops at start-up: explained by the port's shared protobuf library |
+
+What the tests revealed about the port, each traced to the source:
+
+- **No ARM CPU feature detection on QNX.** ONNX Runtime's `cpuid_info.cc` detects ARM features only on Linux,
+  Windows and Apple, so on QNX FP16, dot-product, i8mm and bf16 kernels are never selected (safe on ARMv8.0 cores,
+  but newer cores lose these accelerations).
+- **FP16 on a CPU without FP16 arithmetic.** The FP16 MLAS tests are enabled at compile time only and crash on the
+  emulated Cortex-A57; two FP16 operator tests crash too, so FP16 models can fail on such CPUs with this build. FP32
+  models are not affected.
+- **Shared protobuf.** The port builds protobuf as a shared library; a program that loads `libonnxruntime.so` and
+  contains its own ONNX protobuf code stops with `File already exists in database`. Build steps and the problems we hit (CMake 3.28 requirement that the
 upstream README does not state, a make jobserver failure in the flatbuffers step, disk use) are in
 [`docs/build-notes.md`](docs/build-notes.md).
 
