@@ -31,35 +31,37 @@ This repository has two parts that belong together:
 
 ## Architecture
 
+**How the pieces fit together**
+
+```mermaid
+flowchart TB
+  subgraph HOST["Host: Ubuntu 22.04 on WSL2, QNX SDP 8.0"]
+    PORT["qnx-ports/build-files<br/>ports/onnxruntime"] --> ORT["libonnxruntime.so 1.23.2<br/>+ ORT unit test programs"]
+    SRC["src/*.cpp, src/*.c"] --> QCC["qcc cross-compile"]
+    ANA["traceprinter +<br/>tools/analyze_*.py"]
+  end
+  subgraph GUEST["QNX OS 8.0 aarch64le in QEMU (2 x Cortex-A57, emulated)"]
+    DEMO["rt_interference_demo"]
+    TESTS["ORT unit tests<br/>(one process per suite)"]
+    TL["tracelogger"]
+  end
+  ORT -- "scripts/qnx-qemu.sh deploy" --> GUEST
+  QCC -- "scripts/qnx-qemu.sh deploy" --> DEMO
+  DEMO -- "latency statistics" --> RES["results/ and docs/"]
+  TESTS -- "test logs, XML reports" --> RES
+  TL -- "kernel event trace" --> ANA --> RES
+```
+
+**Inside `rt_interference_demo`**
+
 ```mermaid
 flowchart LR
-  subgraph HOST["Host: Ubuntu 22.04 on WSL2"]
-    SDP["QNX SDP 8.0 + qcc"] --> BUILD["qnx-ports/build-files<br/>ports/onnxruntime"]
-    BUILD --> LIB["libonnxruntime.so 1.23.2<br/>(aarch64le)"]
-    LIB --> CROSS["qcc cross-compile<br/>src/*.cpp"]
-    SCRIPTS["scripts/*.sh<br/>(deploy, run, collect)"]
-    TP["traceprinter<br/>+ tools/analyze_*.py"]
-  end
-  subgraph QEMU["QEMU virt, cortex-a57 x2 (software emulation)"]
-    subgraph QNX["QNX OS 8.0 (aarch64le)"]
-      DEMO["rt_interference_demo"]
-      subgraph THREADS["threads in one process"]
-        CRIT["critical thread<br/>SCHED_FIFO prio 60<br/>wakes every 10 ms"]
-        INF["inference thread<br/>ONNX Runtime, SqueezeNet<br/>FIFO / SCHED_SPORADIC"]
-        BG["optional burner thread<br/>FIFO prio 20"]
-        WD["watchdog<br/>highest priority"]
-      end
-      DEMO --- THREADS
-      TESTS["ONNX Runtime unit tests<br/>onnxruntime_test_all, mlas, API tests<br/>(one process per suite)"]
-      TL["tracelogger<br/>(instrumented kernel)"]
-    end
-  end
-  CROSS --> DEMO
-  SCRIPTS -- ssh/scp --> QNX
-  QNX -- "latency statistics, test logs" --> RES["results/<br/>docs/*.md"]
-  TL -- "kernel event trace (.kev)" --> TP
-  TP --> RES
-  BUILD -- "test programs + testdata" --> TESTS
+  CRIT["critical thread<br/>SCHED_FIFO, priority 60<br/>wakes every 10 ms, CPU 0"]
+  INF["inference thread: ONNX Runtime, SqueezeNet<br/>SCHED_FIFO or SCHED_SPORADIC<br/>priority 50 or 70, CPU 0 or 1"]
+  BG["optional burner thread<br/>SCHED_FIFO, priority 20, CPU 0"]
+  WD["watchdog<br/>highest priority, ends starved runs"]
+  CRIT -. "competes for CPU 0 with" .- INF
+  INF -. "competes with" .- BG
 ```
 
 The measured quantity is **wake-up lateness of the critical thread**: it sleeps until an absolute time
