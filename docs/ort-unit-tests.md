@@ -54,10 +54,41 @@ it on such hardware.
 (QEMU's `max` CPU model offers FP16 arithmetic). If the seven crashing suites pass there, the cause is confirmed as the
 missing CPU extension.
 
-## Full runs
+## `onnxruntime_test_all`, one process per test suite
 
-`onnxruntime_mlas_test` without the FP16 suites and `onnxruntime_test_all` are running in the background
-(`scripts/run-ort-tests.sh long`); their results will be added here.
+Raw data: `results/ort_tests_20261210_111858/suites_onnxruntime_test_all/` (`summary.txt`, one XML report per suite;
+the per-suite logs follow in a later commit). Runner: `scripts/run-ort-tests.sh suites` with
+`scripts/guest/run-suites.sh`, which runs every suite in its own process so that a crash only loses that suite.
+
+| | |
+|---|---|
+| test suites run | **293 of 293** |
+| suites with every test passing | **290** |
+| tests passed | **4570** |
+| tests failed | 7, all in `ContribOpTest`, all the same cause (below) |
+| suites stopped by a crash | 2: `MatMulNBits` (3 tests passed before), `AttentionTest` (1 passed before), both `Illegal instruction` |
+
+- **The 7 failures** are all `StringNormalizer` tests. Each reports `Failed to construct locale with name:en_US.UTF-8:
+  can not set locale`. The QNX image built by `mkqnximage` for QEMU has no `en_US.UTF-8` locale data installed. This is
+  a property of our minimal test image, not of the port; we have not tried to install locale data on the guest.
+- **The 2 crashes:** in the earlier whole-program run (`results/ort_tests_20261210_082231/`), the crash in
+  `MatMulNBits` happened in `MatMulNBits.Float16_4b_Accuracy2`, an FP16 test, consistent with the FP16 explanation
+  above. The test in which `AttentionTest` crashed is in its log, which we still have to check.
+
+An earlier attempt that ran the whole program in one process (`results/ort_tests_20261210_082231/`) stopped after 1757
+passed tests at that same `MatMulNBits` FP16 test, which is why we switched to one process per suite.
+
+## `onnxruntime_mlas_test`, one process per test suite
+
+Raw data: `results/ort_tests_20261210_111858/suites_onnxruntime_mlas_test/`. **This run is incomplete:** a mistake in
+our runner (the test program could read the list of suites from its standard input) made it skip 11 of the 98 suites.
+The runner is fixed and the full run is being repeated. From the 87 suites that ran:
+
+- the FP16 suites crash with `Illegal instruction` as described above;
+- `Tanh`, `Exp` and `Softcap` each have one failing test; all three report `<Name>_Fp16 is not supported`: the library
+  correctly declines FP16 on this CPU while the test expects support, the same pattern as `Eltwise_Add`;
+- `Softmax_SingleThread` and `Softmax_Threaded` stop with `Memory fault` (a memory access error, not an illegal
+  instruction). Not yet investigated.
 
 ## Not yet investigated
 
