@@ -58,6 +58,23 @@ case "${1:-}" in
   ort)
     pbdir="$STAGE/aarch64le/usr/local/lib/cmake/protobuf"
     [ -f "$pbdir/protobuf-config.cmake" ] || { echo "static protobuf not found in $pbdir; run 'protobuf' first" >&2; exit 1; }
+    # Reuse the dependency sources that the original port build already downloaded (and patched), so this
+    # build does not download anything from GitHub. ORIG_DEPS can point at that _deps directory explicitly.
+    if [ -z "${ORIG_DEPS:-}" ]; then
+      onnx_src=$(find "$BF/ports/onnxruntime" -maxdepth 6 -type d -name onnx-src -path '*/_deps/*' \
+                   -not -path "$ORT_BUILD/*" 2>/dev/null | head -1)
+      ORIG_DEPS=$(dirname "${onnx_src:-/nonexistent/x}")
+    fi
+    [ -d "$ORIG_DEPS" ] || { echo "original _deps directory not found; set ORIG_DEPS=/path/to/_deps" >&2; exit 1; }
+    echo "reusing dependency sources from $ORIG_DEPS:"
+    DEP_ARGS=()
+    for d in "$ORIG_DEPS"/*-src; do
+      [ -d "$d" ] || continue
+      name=$(basename "$d" -src)
+      [ "$name" = protoc_binary ] && continue   # host protoc already present in this build
+      DEP_ARGS+=("-DFETCHCONTENT_SOURCE_DIR_${name^^}=$d")
+      echo "  $name"
+    done
     I="-I. -I$BF/ports/onnxruntime/nto-aarch64-le -I$BF/ports/onnxruntime -I$T/usr/include   -I$T/aarch64le/usr/local/include -I$T/aarch64le/usr/local/include -I$T/usr/local/include -I$T/usr/local/include -isystem $T/usr/include/c++/v1/ -D_QNX_SOURCE"
     mkdir -p "$ORT_BUILD"
     cd "$ORT_BUILD"
@@ -76,6 +93,7 @@ case "${1:-}" in
       -DCMAKE_BUILD_TYPE=Release -DPatch_EXECUTABLE="/usr/bin/patch" -DCMAKE_UNAME="/usr/bin/uname" \
       -Donnxruntime_BUILD_SHARED_LIB=ON -Donnxruntime_ENABLE_PYTHON=OFF -Donnxruntime_USE_FULL_PROTOBUF=ON \
       -Donnxruntime_ENABLE_CPUINFO=OFF -Donnxruntime_DISABLE_RTTI=OFF \
+      "${DEP_ARGS[@]}" \
       "$ORT_SRC/cmake" 2>&1 | tee cmake-configure.log
     grep -i "protobuf" cmake-configure.log | head -5
     set +e
