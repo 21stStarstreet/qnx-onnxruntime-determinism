@@ -1,0 +1,12 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = OptimizerTest.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from OptimizerTest
+[ RUN      ] OptimizerTest.Basic
+[       OK ] OptimizerTest.Basic (164 ms)
+[----------] 1 test from OptimizerTest (165 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (170 ms total)
+[  PASSED  ] 1 test.

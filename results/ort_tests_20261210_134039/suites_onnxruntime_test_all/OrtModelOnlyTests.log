@@ -1,0 +1,54 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = OrtModelOnlyTests.*
+[==========] Running 17 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 17 tests from OrtModelOnlyTests
+[ RUN      ] OrtModelOnlyTests.ValidateOrtFormatModelDoesNotRunOptimizersInFullBuild
+[0;93m2026-12-10 06:07:07.911306 [W:onnxruntime:SerializeToOrtFormat, inference_session.cc:2473 Initialize] Serializing optimized model with Graph Optimization level greater than ORT_ENABLE_EXTENDED and the NchwcTransformer enabled. The generated model may contain hardware specific optimizations, and should only be used in the same environment the model was optimized in.[m
+[       OK ] OrtModelOnlyTests.ValidateOrtFormatModelDoesNotRunOptimizersInFullBuild (330 ms)
+[ RUN      ] OrtModelOnlyTests.SerializeToOrtFormat
+[0;93m2026-12-10 06:07:08.026958 [W:onnxruntime:SerializeToOrtFormat, inference_session.cc:2473 Initialize] Serializing optimized model with Graph Optimization level greater than ORT_ENABLE_EXTENDED and the NchwcTransformer enabled. The generated model may contain hardware specific optimizations, and should only be used in the same environment the model was optimized in.[m
+[       OK ] OrtModelOnlyTests.SerializeToOrtFormat (68 ms)
+[ RUN      ] OrtModelOnlyTests.SparseInitializerHandling
+[0;93m2026-12-10 06:07:08.066807 [W:onnxruntime:SerializeToOrtFormat, graph.cc:1363 Graph] Initializer x appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:07:08.072058 [W:onnxruntime:SerializeToOrtFormat, inference_session.cc:2473 Initialize] Serializing optimized model with Graph Optimization level greater than ORT_ENABLE_EXTENDED and the NchwcTransformer enabled. The generated model may contain hardware specific optimizations, and should only be used in the same environment the model was optimized in.[m
+[       OK ] OrtModelOnlyTests.SparseInitializerHandling (28 ms)
+[ RUN      ] OrtModelOnlyTests.TensorAttributeSerialization
+[0;93m2026-12-10 06:07:08.098195 [W:onnxruntime:SerializeToOrtFormat, inference_session.cc:2473 Initialize] Serializing optimized model with Graph Optimization level greater than ORT_ENABLE_EXTENDED and the NchwcTransformer enabled. The generated model may contain hardware specific optimizations, and should only be used in the same environment the model was optimized in.[m
+[       OK ] OrtModelOnlyTests.TensorAttributeSerialization (15 ms)
+[ RUN      ] OrtModelOnlyTests.MetadataSerialization
+[0;93m2026-12-10 06:07:08.115986 [W:onnxruntime:SerializeToOrtFormat, inference_session.cc:2473 Initialize] Serializing optimized model with Graph Optimization level greater than ORT_ENABLE_EXTENDED and the NchwcTransformer enabled. The generated model may contain hardware specific optimizations, and should only be used in the same environment the model was optimized in.[m
+[       OK ] OrtModelOnlyTests.MetadataSerialization (17 ms)
+[ RUN      ] OrtModelOnlyTests.UpdateOrtModelVersion
+[       OK ] OrtModelOnlyTests.UpdateOrtModelVersion (81 ms)
+[ RUN      ] OrtModelOnlyTests.UpdateOrtModelVersionWithSavedRuntimeOptimizations
+[0;93m2026-12-10 06:07:08.212885 [W:onnxruntime:SerializeToOrtFormat, inference_session.cc:1662 LoadOrtModelWithLoader] The old ORT format model (version 4) has saved runtime optimizations. They will be ignored.[m
+[0;93m2026-12-10 06:07:08.267301 [W:onnxruntime:, inference_session.cc:1662 LoadOrtModelWithLoader] The old ORT format model (version 4) has saved runtime optimizations. They will be ignored.[m
+[       OK ] OrtModelOnlyTests.UpdateOrtModelVersionWithSavedRuntimeOptimizations (80 ms)
+[ RUN      ] OrtModelOnlyTests.SerializeToOrtFormatMLOps
+[0;93m2026-12-10 06:07:08.298031 [W:onnxruntime:SerializeToOrtFormat, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'classes_ind'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:07:08.311334 [W:onnxruntime:SerializeToOrtFormat, inference_session.cc:2473 Initialize] Serializing optimized model with Graph Optimization level greater than ORT_ENABLE_EXTENDED and the NchwcTransformer enabled. The generated model may contain hardware specific optimizations, and should only be used in the same environment the model was optimized in.[m
+[       OK ] OrtModelOnlyTests.SerializeToOrtFormatMLOps (55 ms)
+[ RUN      ] OrtModelOnlyTests.LoadSparseInitializersOrtFormat
+[       OK ] OrtModelOnlyTests.LoadSparseInitializersOrtFormat (7 ms)
+[ RUN      ] OrtModelOnlyTests.LoadOrtFormatModel
+[       OK ] OrtModelOnlyTests.LoadOrtFormatModel (12 ms)
+[ RUN      ] OrtModelOnlyTests.LoadOrtFormatModelFromBuffer
+[       OK ] OrtModelOnlyTests.LoadOrtFormatModelFromBuffer (13 ms)
+[ RUN      ] OrtModelOnlyTests.LoadOrtFormatModelFromBufferNoCopy
+[       OK ] OrtModelOnlyTests.LoadOrtFormatModelFromBufferNoCopy (11 ms)
+[ RUN      ] OrtModelOnlyTests.LoadOrtFormatModelFromBufferNoCopyInitializersUseBuffer
+[       OK ] OrtModelOnlyTests.LoadOrtFormatModelFromBufferNoCopyInitializersUseBuffer (11 ms)
+[ RUN      ] OrtModelOnlyTests.GithubIssue17000
+[       OK ] OrtModelOnlyTests.GithubIssue17000 (15 ms)
+[ RUN      ] OrtModelOnlyTests.LoadOrtFormatModelMLOps
+[       OK ] OrtModelOnlyTests.LoadOrtFormatModelMLOps (13 ms)
+[ RUN      ] OrtModelOnlyTests.LoadOrtFormatModelMLOpsFromBuffer
+[       OK ] OrtModelOnlyTests.LoadOrtFormatModelMLOpsFromBuffer (11 ms)
+[ RUN      ] OrtModelOnlyTests.LoadOrtFormatModelMLOpsFromBufferNoCopy
+[       OK ] OrtModelOnlyTests.LoadOrtFormatModelMLOpsFromBufferNoCopy (11 ms)
+[----------] 17 tests from OrtModelOnlyTests (798 ms total)
+
+[----------] Global test environment tear-down
+[==========] 17 tests from 1 test suite ran. (802 ms total)
+[  PASSED  ] 17 tests.

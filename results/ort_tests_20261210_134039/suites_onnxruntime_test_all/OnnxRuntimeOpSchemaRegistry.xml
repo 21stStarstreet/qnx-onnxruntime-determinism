@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.007" timestamp="2026-12-10T06:03:01.755" name="AllTests">
+  <testsuite name="OnnxRuntimeOpSchemaRegistry" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.002" timestamp="2026-12-10T06:03:01.759">
+    <testcase name="OpsetRegTest_WrongDomain" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/op_test.cc" line="111" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:03:01.759" classname="OnnxRuntimeOpSchemaRegistry" />
+  </testsuite>
+</testsuites>

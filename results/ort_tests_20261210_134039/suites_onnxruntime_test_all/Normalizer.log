@@ -1,0 +1,30 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = Normalizer.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from Normalizer
+[ RUN      ] Normalizer.SingleDimensionFloat
+norm=MAX
+norm=L1
+norm=L2
+[       OK ] Normalizer.SingleDimensionFloat (196 ms)
+[ RUN      ] Normalizer.TwoDimensionFloat
+norm=MAX
+norm=L1
+norm=L2
+[       OK ] Normalizer.TwoDimensionFloat (9 ms)
+[ RUN      ] Normalizer.TwoDimensionDouble
+norm=MAX
+norm=L1
+norm=L2
+[       OK ] Normalizer.TwoDimensionDouble (11 ms)
+[ RUN      ] Normalizer.InvalidNorm
+[1;31m2026-12-10 06:35:05.765528 [E:onnxruntime:Normalizer, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/ml/ml_common.h:193 onnxruntime::ml::NORMALIZE onnxruntime::ml::MakeNormalize(const std::__2::string&) Invalid normalize value of InvalidNormValue
+[m
+norm=InvalidNormValue
+[       OK ] Normalizer.InvalidNorm (10 ms)
+[----------] 4 tests from Normalizer (230 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (235 ms total)
+[  PASSED  ] 4 tests.

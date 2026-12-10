@@ -1,0 +1,42 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ModOpTest.*
+[==========] Running 16 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 16 tests from ModOpTest
+[ RUN      ] ModOpTest.Fmod_float_mixed_sign
+[       OK ] ModOpTest.Fmod_float_mixed_sign (182 ms)
+[ RUN      ] ModOpTest.Fmod_double_mixed_sign
+[       OK ] ModOpTest.Fmod_double_mixed_sign (5 ms)
+[ RUN      ] ModOpTest.Fmod_float16_mixed_sign
+[       OK ] ModOpTest.Fmod_float16_mixed_sign (5 ms)
+[ RUN      ] ModOpTest.Int8_mixed_sign
+[       OK ] ModOpTest.Int8_mixed_sign (5 ms)
+[ RUN      ] ModOpTest.Int8_mixed_sign_fmod
+[       OK ] ModOpTest.Int8_mixed_sign_fmod (4 ms)
+[ RUN      ] ModOpTest.UInt8_mod
+[       OK ] ModOpTest.UInt8_mod (4 ms)
+[ RUN      ] ModOpTest.Int16_mixed_sign
+[       OK ] ModOpTest.Int16_mixed_sign (4 ms)
+[ RUN      ] ModOpTest.Int16_mixed_sign_fmod
+[       OK ] ModOpTest.Int16_mixed_sign_fmod (4 ms)
+[ RUN      ] ModOpTest.UInt16_mod
+[       OK ] ModOpTest.UInt16_mod (6 ms)
+[ RUN      ] ModOpTest.Int32_mixed_sign
+[       OK ] ModOpTest.Int32_mixed_sign (4 ms)
+[ RUN      ] ModOpTest.Int32_mixed_sign_fmod
+[       OK ] ModOpTest.Int32_mixed_sign_fmod (4 ms)
+[ RUN      ] ModOpTest.UInt32_mod
+[       OK ] ModOpTest.UInt32_mod (4 ms)
+[ RUN      ] ModOpTest.Int64_mixed_sign
+[       OK ] ModOpTest.Int64_mixed_sign (5 ms)
+[ RUN      ] ModOpTest.Int64_mixed_sign_fmod
+[       OK ] ModOpTest.Int64_mixed_sign_fmod (4 ms)
+[ RUN      ] ModOpTest.UInt64_mod
+[       OK ] ModOpTest.UInt64_mod (4 ms)
+[ RUN      ] ModOpTest.Int32_mod_bcast
+[       OK ] ModOpTest.Int32_mod_bcast (4 ms)
+[----------] 16 tests from ModOpTest (265 ms total)
+
+[----------] Global test environment tear-down
+[==========] 16 tests from 1 test suite ran. (270 ms total)
+[  PASSED  ] 16 tests.

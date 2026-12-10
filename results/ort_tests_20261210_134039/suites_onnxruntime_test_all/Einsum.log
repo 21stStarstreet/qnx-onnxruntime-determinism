@@ -1,0 +1,154 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = Einsum.*
+[==========] Running 72 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 72 tests from Einsum
+[ RUN      ] Einsum.ExplicitEinsumAsIdentity_1D_input
+[       OK ] Einsum.ExplicitEinsumAsIdentity_1D_input (185 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsIdentity_1D_input
+[       OK ] Einsum.ImplicitEinsumAsIdentity_1D_input (7 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsTransposeOp_2D_input
+[       OK ] Einsum.ExplicitEinsumAsTransposeOp_2D_input (5 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsTransposeOp_2D_input_With_Broadcasting
+[       OK ] Einsum.ExplicitEinsumAsTransposeOp_2D_input_With_Broadcasting (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsBatchedTransposeOp_3D_input
+[       OK ] Einsum.ExplicitEinsumAsBatchedTransposeOp_3D_input (4 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsTransposeOp_2D_input
+[       OK ] Einsum.ImplicitEinsumAsTransposeOp_2D_input (4 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsBatchedTransposeOp_3D_input
+[       OK ] Einsum.ImplicitEinsumAsBatchedTransposeOp_3D_input (3 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsReduceOp_2D_input_0
+[       OK ] Einsum.ExplicitEinsumAsReduceOp_2D_input_0 (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsReduceOp_2D_input_1
+[       OK ] Einsum.ExplicitEinsumAsReduceOp_2D_input_1 (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsBatchedReduceOp_3D_input_0
+[       OK ] Einsum.ExplicitEinsumAsBatchedReduceOp_3D_input_0 (3 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsBatchedReduceOp_3D_input_1
+[       OK ] Einsum.ExplicitEinsumAsBatchedReduceOp_3D_input_1 (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsOuterProductOp_2D_input
+[       OK ] Einsum.ExplicitEinsumAsOuterProductOp_2D_input (7 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsOuterProductWithTransposeOp_2D_input
+[       OK ] Einsum.ExplicitEinsumAsOuterProductWithTransposeOp_2D_input (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsOuterProductWithTransposeOp_Multi_Input
+[       OK ] Einsum.ExplicitEinsumAsOuterProductWithTransposeOp_Multi_Input (5 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsOuterProductOp_2D_input
+[       OK ] Einsum.ImplicitEinsumAsOuterProductOp_2D_input (4 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsOuterProductOp_Multi_Input
+[       OK ] Einsum.ImplicitEinsumAsOuterProductOp_Multi_Input (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsMatmul
+[       OK ] Einsum.ExplicitEinsumAsMatmul (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsMatmulNhcw
+[       OK ] Einsum.ExplicitEinsumAsMatmulNhcw (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsMatmulNhcwTransposeA
+[       OK ] Einsum.ExplicitEinsumAsMatmulNhcwTransposeA (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsMatmulNhcwTransposeB
+[       OK ] Einsum.ExplicitEinsumAsMatmulNhcwTransposeB (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsMatmulWithUpperCasedLabel
+[       OK ] Einsum.ExplicitEinsumAsMatmulWithUpperCasedLabel (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsMatmulWithUpperCasedOutputLabel
+[       OK ] Einsum.ExplicitEinsumAsMatmulWithUpperCasedOutputLabel (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsMatmul_Multi_Input
+[       OK ] Einsum.ExplicitEinsumAsMatmul_Multi_Input (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsBatchedMatmul
+[       OK ] Einsum.ExplicitEinsumAsBatchedMatmul (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsBatchedMatmulWithBroadcasting_0
+[       OK ] Einsum.ExplicitEinsumAsBatchedMatmulWithBroadcasting_0 (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsBatchedMatmulWithBroadcasting_1
+[       OK ] Einsum.ExplicitEinsumAsBatchedMatmulWithBroadcasting_1 (5 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsMatmul_OutputTransposed
+[       OK ] Einsum.ExplicitEinsumAsMatmul_OutputTransposed (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsMatmul_2
+[       OK ] Einsum.ExplicitEinsumAsMatmul_2 (4 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsMatmul
+[       OK ] Einsum.ImplicitEinsumAsMatmul (4 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsMatmul_Multi_Input
+[       OK ] Einsum.ImplicitEinsumAsMatmul_Multi_Input (4 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsBatchedMatmul
+[       OK ] Einsum.ImplicitEinsumAsBatchedMatmul (4 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsBatchedMatmulWithBroadcasting_0
+[       OK ] Einsum.ImplicitEinsumAsBatchedMatmulWithBroadcasting_0 (5 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsMatmul_2
+[       OK ] Einsum.ImplicitEinsumAsMatmul_2 (4 ms)
+[ RUN      ] Einsum.DiagonalWithMatmul
+[       OK ] Einsum.DiagonalWithMatmul (5 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsDiagonalOp
+[       OK ] Einsum.ExplicitEinsumAsDiagonalOp (3 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsDiagonalOp_1
+[       OK ] Einsum.ExplicitEinsumAsDiagonalOp_1 (3 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsDiagonalOpWithAxisReduced
+[       OK ] Einsum.ExplicitEinsumAsDiagonalOpWithAxisReduced (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsDiagonalOpWithAxisPreserved
+[       OK ] Einsum.ExplicitEinsumAsDiagonalOpWithAxisPreserved (3 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsDiagonalOpWithTranspose
+[       OK ] Einsum.ExplicitEinsumAsDiagonalOpWithTranspose (3 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsDiagonalOpWithTranspose_double
+[       OK ] Einsum.ExplicitEinsumAsDiagonalOpWithTranspose_double (7 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsDiagonalOpWithTranspose_int32
+[       OK ] Einsum.ExplicitEinsumAsDiagonalOpWithTranspose_int32 (5 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsDiagonalOpWithTranspose_int64
+[       OK ] Einsum.ExplicitEinsumAsDiagonalOpWithTranspose_int64 (5 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsBatchedDiagonalOp
+[       OK ] Einsum.ExplicitEinsumAsBatchedDiagonalOp (3 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsBatchedDiagonalOp_1
+[       OK ] Einsum.ExplicitEinsumAsBatchedDiagonalOp_1 (4 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsDiagonalOp
+[       OK ] Einsum.ImplicitEinsumAsDiagonalOp (3 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsDiagonalOp_1
+[       OK ] Einsum.ImplicitEinsumAsDiagonalOp_1 (4 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsDiagonalOpWithAxisReduced
+[       OK ] Einsum.ImplicitEinsumAsDiagonalOpWithAxisReduced (3 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsBatchedDiagonalOp
+[       OK ] Einsum.ImplicitEinsumAsBatchedDiagonalOp (4 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsBatchedDiagonalOp_1
+[       OK ] Einsum.ImplicitEinsumAsBatchedDiagonalOp_1 (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsElementwiseMulOpWithOneScalar
+[       OK ] Einsum.ExplicitEinsumAsElementwiseMulOpWithOneScalar (3 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsElementwiseMulOpWithTwoScalars_Multi_Input
+[       OK ] Einsum.ExplicitEinsumAsElementwiseMulOpWithTwoScalars_Multi_Input (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsElementwiseMulOpWithAllScalars
+[       OK ] Einsum.ExplicitEinsumAsElementwiseMulOpWithAllScalars (3 ms)
+[ RUN      ] Einsum.ExplicitEinsumReduceAxesInInputToScalarOutput
+[       OK ] Einsum.ExplicitEinsumReduceAxesInInputToScalarOutput (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumReduceAxesInInputToScalarOutput_Multi_Input
+[       OK ] Einsum.ExplicitEinsumReduceAxesInInputToScalarOutput_Multi_Input (4 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsElementwiseMulOpWithOneScalar
+[       OK ] Einsum.ImplicitEinsumAsElementwiseMulOpWithOneScalar (3 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsElementwiseMulOpWithThreeScalars_Multi_Input
+[       OK ] Einsum.ImplicitEinsumAsElementwiseMulOpWithThreeScalars_Multi_Input (4 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsElementwiseMulOpWithAllScalars
+[       OK ] Einsum.ImplicitEinsumAsElementwiseMulOpWithAllScalars (3 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsTensorContraction
+[       OK ] Einsum.ExplicitEinsumAsTensorContraction (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsTensorContractionReshapeFinal
+[       OK ] Einsum.ExplicitEinsumAsTensorContractionReshapeFinal (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsTensorContractionReshapeLeft
+[       OK ] Einsum.ExplicitEinsumAsTensorContractionReshapeLeft (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsTensorContractionSameInput
+[       OK ] Einsum.ExplicitEinsumAsTensorContractionSameInput (4 ms)
+[ RUN      ] Einsum.ImplicitEinsumAsTensorContraction
+[       OK ] Einsum.ImplicitEinsumAsTensorContraction (4 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsIdentity_1D_input_Half
+[       OK ] Einsum.ExplicitEinsumAsIdentity_1D_input_Half (0 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsTransposeOp_2D_input_Half
+[       OK ] Einsum.ExplicitEinsumAsTransposeOp_2D_input_Half (0 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsReduceOp_2D_input_0_Half
+[       OK ] Einsum.ExplicitEinsumAsReduceOp_2D_input_0_Half (0 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsOuterProductOp_2D_input_Half
+[       OK ] Einsum.ExplicitEinsumAsOuterProductOp_2D_input_Half (0 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsMatmul_Half
+[       OK ] Einsum.ExplicitEinsumAsMatmul_Half (0 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsBatchedMatmul_Half
+[       OK ] Einsum.ExplicitEinsumAsBatchedMatmul_Half (0 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsDiagonalOp_Half
+[       OK ] Einsum.ExplicitEinsumAsDiagonalOp_Half (0 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsElementwiseMulOpWithOneScalar_Half
+[       OK ] Einsum.ExplicitEinsumAsElementwiseMulOpWithOneScalar_Half (0 ms)
+[ RUN      ] Einsum.ExplicitEinsumAsTensorContraction_Half
+[       OK ] Einsum.ExplicitEinsumAsTensorContraction_Half (0 ms)
+[ RUN      ] Einsum.EinsumTransposeMatMulTwoInputsTestSuite
+[       OK ] Einsum.EinsumTransposeMatMulTwoInputsTestSuite (121 ms)
+[----------] 72 tests from Einsum (631 ms total)
+
+[----------] Global test environment tear-down
+[==========] 72 tests from 1 test suite ran. (637 ms total)
+[  PASSED  ] 72 tests.

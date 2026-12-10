@@ -1,0 +1,24 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GraphUtils.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from GraphUtils
+[ RUN      ] GraphUtils.UpdateSubgraphWhenRemovingNode
+[       OK ] GraphUtils.UpdateSubgraphWhenRemovingNode (30 ms)
+[ RUN      ] GraphUtils.UpdateNestedSubgraphWhenRemovingNode
+[       OK ] GraphUtils.UpdateNestedSubgraphWhenRemovingNode (16 ms)
+[ RUN      ] GraphUtils.DontRemoveNodeIfItWillBreakSubgraph
+[0;93m2026-12-10 06:03:10.154100 [W:onnxruntime:Default, graph_utils.cc:144 CanUpdateImplicitInputNameInSubgraphs]  Implicit input name outer_scope_0 cannot be safely updated to id_out_0 in one of the subgraphs.[m
+[       OK ] GraphUtils.DontRemoveNodeIfItWillBreakSubgraph (8 ms)
+[ RUN      ] GraphUtils.DontRemoveNodeIfItWillBreakNestedSubgraph
+[0;93m2026-12-10 06:03:10.170471 [W:onnxruntime:Default, graph_utils.cc:144 CanUpdateImplicitInputNameInSubgraphs]  Implicit input name outer_scope_0 cannot be safely updated to id_out_0 in one of the subgraphs.[m
+[       OK ] GraphUtils.DontRemoveNodeIfItWillBreakNestedSubgraph (14 ms)
+[ RUN      ] GraphUtils.TestMultiEdgeRemovalNodes
+[       OK ] GraphUtils.TestMultiEdgeRemovalNodes (2 ms)
+[ RUN      ] GraphUtils.TestMultiOutputRemoveNode
+[       OK ] GraphUtils.TestMultiOutputRemoveNode (2 ms)
+[----------] 6 tests from GraphUtils (80 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (85 ms total)
+[  PASSED  ] 6 tests.

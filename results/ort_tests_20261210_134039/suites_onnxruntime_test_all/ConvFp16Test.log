@@ -1,0 +1,115 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ConvFp16Test.*
+[==========] Running 28 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 28 tests from ConvFp16Test
+[ RUN      ] ConvFp16Test.Conv1D_Invalid_Input_Shape
+[       OK ] ConvFp16Test.Conv1D_Invalid_Input_Shape (22 ms)
+[ RUN      ] ConvFp16Test.Conv2D_Invalid_Input_Shape
+[       OK ] ConvFp16Test.Conv2D_Invalid_Input_Shape (1 ms)
+[ RUN      ] ConvFp16Test.Conv1D_1
+[0;93m2026-12-10 06:35:14.649453 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.654233 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv1D_1 (142 ms)
+[ RUN      ] ConvFp16Test.Conv1D_1_DefaultStridesAndDilations
+[0;93m2026-12-10 06:35:14.656760 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.658196 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv1D_1_DefaultStridesAndDilations (3 ms)
+[ RUN      ] ConvFp16Test.Conv1D_2
+[0;93m2026-12-10 06:35:14.660291 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.661658 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv1D_2 (3 ms)
+[ RUN      ] ConvFp16Test.Conv1D_Bias
+[0;93m2026-12-10 06:35:14.664596 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.666127 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv1D_Bias (3 ms)
+[ RUN      ] ConvFp16Test.Conv2D_1
+[0;93m2026-12-10 06:35:14.668291 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.669734 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv2D_1 (3 ms)
+[ RUN      ] ConvFp16Test.Conv2D_2
+[0;93m2026-12-10 06:35:14.671851 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.673478 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv2D_2 (3 ms)
+[ RUN      ] ConvFp16Test.Conv2D_Bias_1
+[0;93m2026-12-10 06:35:14.675780 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.677264 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv2D_Bias_1 (3 ms)
+[ RUN      ] ConvFp16Test.Conv2D_Bias_2
+[0;93m2026-12-10 06:35:14.679378 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.680728 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv2D_Bias_2 (3 ms)
+[ RUN      ] ConvFp16Test.Conv2D_AutoPad1
+[0;93m2026-12-10 06:35:14.683479 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.684777 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv2D_AutoPad1 (3 ms)
+[ RUN      ] ConvFp16Test.Conv2D_AutoPad2
+[0;93m2026-12-10 06:35:14.687111 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.688479 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv2D_AutoPad2 (3 ms)
+[ RUN      ] ConvFp16Test.Conv3D_1
+[0;93m2026-12-10 06:35:14.690818 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.692263 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv3D_1 (3 ms)
+[ RUN      ] ConvFp16Test.Conv3D_2
+[0;93m2026-12-10 06:35:14.694526 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.696598 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv3D_2 (4 ms)
+[ RUN      ] ConvFp16Test.Conv3D_Bias
+[0;93m2026-12-10 06:35:14.701332 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.703053 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv3D_Bias (5 ms)
+[ RUN      ] ConvFp16Test.Conv2D_group
+[0;93m2026-12-10 06:35:14.705360 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.706823 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv2D_group (3 ms)
+[ RUN      ] ConvFp16Test.Depthwise2D_Bias_Group1_Issue18992
+[0;93m2026-12-10 06:35:14.708902 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.710300 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Depthwise2D_Bias_Group1_Issue18992 (3 ms)
+[ RUN      ] ConvFp16Test.Depthwise2D_Bias_Group2
+[0;93m2026-12-10 06:35:14.712576 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.714102 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Depthwise2D_Bias_Group2 (3 ms)
+[ RUN      ] ConvFp16Test.Depthwise2D_Bias_Group15
+[0;93m2026-12-10 06:35:14.716707 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.718273 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Depthwise2D_Bias_Group15 (3 ms)
+[ RUN      ] ConvFp16Test.ConvDimWithZero
+[0;93m2026-12-10 06:35:14.720795 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.ConvDimWithZero (1 ms)
+[ RUN      ] ConvFp16Test.Conv1D_asymmetric_padding
+[0;93m2026-12-10 06:35:14.722985 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.724521 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv1D_asymmetric_padding (3 ms)
+[ RUN      ] ConvFp16Test.Conv_AutoPad_with_non_default_strides
+[0;93m2026-12-10 06:35:14.726855 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.728227 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv_AutoPad_with_non_default_strides (3 ms)
+[ RUN      ] ConvFp16Test.Pointwise_2D
+[0;93m2026-12-10 06:35:14.730393 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.731765 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Pointwise_2D (3 ms)
+[ RUN      ] ConvFp16Test.Pointwise_3D
+[0;93m2026-12-10 06:35:14.733986 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.735631 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Pointwise_3D (3 ms)
+[ RUN      ] ConvFp16Test.Pointwise_Relu
+[0;93m2026-12-10 06:35:14.738661 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.740198 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Pointwise_Relu (4 ms)
+[ RUN      ] ConvFp16Test.Conv2D_HardSigmoid
+[0;93m2026-12-10 06:35:14.742933 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.744212 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv2D_HardSigmoid (3 ms)
+[ RUN      ] ConvFp16Test.Conv2D_Bias_Z_Relu
+[0;93m2026-12-10 06:35:14.746996 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:35:14.748537 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ConvFp16Test.Conv2D_Bias_Z_Relu (3 ms)
+[ RUN      ] ConvFp16Test.SharedPrepackedWeights
+[       OK ] ConvFp16Test.SharedPrepackedWeights (89 ms)
+[----------] 28 tests from ConvFp16Test (353 ms total)
+
+[----------] Global test environment tear-down
+[==========] 28 tests from 1 test suite ran. (358 ms total)
+[  PASSED  ] 28 tests.

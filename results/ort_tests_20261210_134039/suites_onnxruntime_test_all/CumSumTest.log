@@ -1,0 +1,70 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = CumSumTest.*
+[==========] Running 29 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 29 tests from CumSumTest
+[ RUN      ] CumSumTest._1DTest
+[       OK ] CumSumTest._1DTest (190 ms)
+[ RUN      ] CumSumTest._1DTestFloat16
+[       OK ] CumSumTest._1DTestFloat16 (0 ms)
+[ RUN      ] CumSumTest._1DTestInvalidAxis
+[1;31m2026-12-10 06:34:25.851297 [E:onnxruntime:CumSum, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running CumSum node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/common.h:31 int64_t onnxruntime::HandleNegativeAxis(int64_t, int64_t) IsAxisInRange(axis, tensor_rank) was false. axis -3 is not in valid range [-1,0]
+[m
+[       OK ] CumSumTest._1DTestInvalidAxis (12 ms)
+[ RUN      ] CumSumTest._1DTestNegAxis
+[       OK ] CumSumTest._1DTestNegAxis (5 ms)
+[ RUN      ] CumSumTest._1DTestExclusive
+[       OK ] CumSumTest._1DTestExclusive (5 ms)
+[ RUN      ] CumSumTest._1DTestExclusiveAxisHasSingleValue
+[       OK ] CumSumTest._1DTestExclusiveAxisHasSingleValue (8 ms)
+[ RUN      ] CumSumTest._2DTestAxis0
+[       OK ] CumSumTest._2DTestAxis0 (4 ms)
+[ RUN      ] CumSumTest._2DTestAxis1
+[       OK ] CumSumTest._2DTestAxis1 (4 ms)
+[ RUN      ] CumSumTest._2DTestExclusiveAxis0
+[       OK ] CumSumTest._2DTestExclusiveAxis0 (4 ms)
+[ RUN      ] CumSumTest._2DTestExclusiveAxis1
+[       OK ] CumSumTest._2DTestExclusiveAxis1 (5 ms)
+[ RUN      ] CumSumTest._3DTestAxis0
+[       OK ] CumSumTest._3DTestAxis0 (4 ms)
+[ RUN      ] CumSumTest._3DTestAxis1
+[       OK ] CumSumTest._3DTestAxis1 (5 ms)
+[ RUN      ] CumSumTest._3DTestAxis2
+[       OK ] CumSumTest._3DTestAxis2 (4 ms)
+[ RUN      ] CumSumTest._3DTestAxis0Exclusive
+[       OK ] CumSumTest._3DTestAxis0Exclusive (5 ms)
+[ RUN      ] CumSumTest._3DTestAxis1Exclusive
+[       OK ] CumSumTest._3DTestAxis1Exclusive (4 ms)
+[ RUN      ] CumSumTest._3DTestAxis2Exclusive
+[       OK ] CumSumTest._3DTestAxis2Exclusive (4 ms)
+[ RUN      ] CumSumTest._1DTestReverse
+[       OK ] CumSumTest._1DTestReverse (4 ms)
+[ RUN      ] CumSumTest._1DTestReverseExclusive
+[       OK ] CumSumTest._1DTestReverseExclusive (4 ms)
+[ RUN      ] CumSumTest._3DTestAxis0Reverse
+[       OK ] CumSumTest._3DTestAxis0Reverse (4 ms)
+[ RUN      ] CumSumTest._3DTestAxis1Reverse
+[       OK ] CumSumTest._3DTestAxis1Reverse (4 ms)
+[ RUN      ] CumSumTest._3DTestAxis2Reverse
+[       OK ] CumSumTest._3DTestAxis2Reverse (4 ms)
+[ RUN      ] CumSumTest._3DTestAxis0ReverseExclusive
+[       OK ] CumSumTest._3DTestAxis0ReverseExclusive (4 ms)
+[ RUN      ] CumSumTest._3DTestAxis1ReverseExclusive
+[       OK ] CumSumTest._3DTestAxis1ReverseExclusive (4 ms)
+[ RUN      ] CumSumTest._3DTestAxis2ReverseExclusive
+[       OK ] CumSumTest._3DTestAxis2ReverseExclusive (4 ms)
+[ RUN      ] CumSumTest._1DTestInt32
+[       OK ] CumSumTest._1DTestInt32 (5 ms)
+[ RUN      ] CumSumTest._1DTestInt64
+[       OK ] CumSumTest._1DTestInt64 (5 ms)
+[ RUN      ] CumSumTest._1DTestdouble
+[       OK ] CumSumTest._1DTestdouble (5 ms)
+[ RUN      ] CumSumTest._1DTestdouble_WithInt64Axis
+[       OK ] CumSumTest._1DTestdouble_WithInt64Axis (4 ms)
+[ RUN      ] CumSumTest._1DTestLong
+[       OK ] CumSumTest._1DTestLong (10 ms)
+[----------] 29 tests from CumSumTest (366 ms total)
+
+[----------] Global test environment tear-down
+[==========] 29 tests from 1 test suite ran. (372 ms total)
+[  PASSED  ] 29 tests.

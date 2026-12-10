@@ -1,0 +1,100 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ContribOpAttentionTest.*
+[==========] Running 43 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 43 tests from ContribOpAttentionTest
+[ RUN      ] ContribOpAttentionTest.AttentionBatch1
+[       OK ] ContribOpAttentionTest.AttentionBatch1 (225 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionBatch1WithQKVAttr1
+[       OK ] ContribOpAttentionTest.AttentionBatch1WithQKVAttr1 (11 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionBatch1WithQKVAttr2
+[       OK ] ContribOpAttentionTest.AttentionBatch1WithQKVAttr2 (9 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionBatch1AttentionBias
+[       OK ] ContribOpAttentionTest.AttentionBatch1AttentionBias (10 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionBatch2AttentionBias
+[       OK ] ContribOpAttentionTest.AttentionBatch2AttentionBias (10 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionBatch1_Float16
+[       OK ] ContribOpAttentionTest.AttentionBatch1_Float16 (0 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionBatch2
+[       OK ] ContribOpAttentionTest.AttentionBatch2 (9 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionMaskPartialSequence
+[       OK ] ContribOpAttentionTest.AttentionMaskPartialSequence (11 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionMaskExceedSequence
+[       OK ] ContribOpAttentionTest.AttentionMaskExceedSequence (10 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionNoMaskIndex
+[       OK ] ContribOpAttentionTest.AttentionNoMaskIndex (10 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionUnidirectional
+[       OK ] ContribOpAttentionTest.AttentionUnidirectional (10 ms)
+[ RUN      ] ContribOpAttentionTest.Causal_EmptyPastState
+[       OK ] ContribOpAttentionTest.Causal_EmptyPastState (363 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionEmptyPastState
+[       OK ] ContribOpAttentionTest.AttentionEmptyPastState (13 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionEmptyPastState_SharedPastPresent
+[       OK ] ContribOpAttentionTest.AttentionEmptyPastState_SharedPastPresent (0 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionPastStateBatch1
+[       OK ] ContribOpAttentionTest.AttentionPastStateBatch1 (13 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionPastStateBatch1_SharedPastPresent
+[       OK ] ContribOpAttentionTest.AttentionPastStateBatch1_SharedPastPresent (0 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionPastStateBatch2
+[       OK ] ContribOpAttentionTest.AttentionPastStateBatch2 (10 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionPastStateBatch2_SharedPastPresent
+[       OK ] ContribOpAttentionTest.AttentionPastStateBatch2_SharedPastPresent (0 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionPastStateBatch2WithPadding
+[       OK ] ContribOpAttentionTest.AttentionPastStateBatch2WithPadding (11 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionPastStateBatch2WithPadding_SharedPastPresent
+[       OK ] ContribOpAttentionTest.AttentionPastStateBatch2WithPadding_SharedPastPresent (0 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionBatch2MaskIndex2
+[       OK ] ContribOpAttentionTest.AttentionBatch2MaskIndex2 (10 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionRightPaddingMaskIndex2
+[       OK ] ContribOpAttentionTest.AttentionRightPaddingMaskIndex2 (9 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionLeftPaddingMaskIndex2
+[       OK ] ContribOpAttentionTest.AttentionLeftPaddingMaskIndex2 (10 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionBatch2LeftPaddingMaskIndex2
+[       OK ] ContribOpAttentionTest.AttentionBatch2LeftPaddingMaskIndex2 (9 ms)
+[ RUN      ] ContribOpAttentionTest.Attention3DMask
+[       OK ] ContribOpAttentionTest.Attention3DMask (10 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionBatch2AttentionMask
+[       OK ] ContribOpAttentionTest.AttentionBatch2AttentionMask (10 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionUnidirectional3DMask
+[       OK ] ContribOpAttentionTest.AttentionUnidirectional3DMask (11 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionUnidirectionalAttentionMask
+[       OK ] ContribOpAttentionTest.AttentionUnidirectionalAttentionMask (9 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionWithNormFactor
+[       OK ] ContribOpAttentionTest.AttentionWithNormFactor (11 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionWithNeoXRotaryEmbedding
+[       OK ] ContribOpAttentionTest.AttentionWithNeoXRotaryEmbedding (0 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionMask1DEndNoWord
+[       OK ] ContribOpAttentionTest.AttentionMask1DEndNoWord (10 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionMask1DNoWord
+[       OK ] ContribOpAttentionTest.AttentionMask1DNoWord (11 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionMask2DNoWord
+[       OK ] ContribOpAttentionTest.AttentionMask2DNoWord (10 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionMask3DNoWord
+[       OK ] ContribOpAttentionTest.AttentionMask3DNoWord (10 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionDummyMask2D
+[       OK ] ContribOpAttentionTest.AttentionDummyMask2D (10 ms)
+[ RUN      ] ContribOpAttentionTest.Attention4DMask
+[       OK ] ContribOpAttentionTest.Attention4DMask (0 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionMaskIndexOutOfRange
+[       OK ] ContribOpAttentionTest.AttentionMaskIndexOutOfRange (11 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionPastState_dynamic
+[       OK ] ContribOpAttentionTest.AttentionPastState_dynamic (496 ms)
+[ RUN      ] ContribOpAttentionTest.AttentionPrunedModel
+[       OK ] ContribOpAttentionTest.AttentionPrunedModel (11 ms)
+[ RUN      ] ContribOpAttentionTest.Attention_Mask2D_Fp32_B2_S32
+[       OK ] ContribOpAttentionTest.Attention_Mask2D_Fp32_B2_S32 (1388 ms)
+[ RUN      ] ContribOpAttentionTest.Attention_Mask1D_Fp32_B2_S64
+[       OK ] ContribOpAttentionTest.Attention_Mask1D_Fp32_B2_S64 (2733 ms)
+[ RUN      ] ContribOpAttentionTest.Attention_NoMask_Fp16
+[       OK ] ContribOpAttentionTest.Attention_NoMask_Fp16 (88 ms)
+[ DISABLED ] ContribOpAttentionTest.DISABLED_Attention_Mask1D_Fp16_B2_FusedNoPadding
+[ RUN      ] ContribOpAttentionTest.SharedPrepackedWeights
+[       OK ] ContribOpAttentionTest.SharedPrepackedWeights (53 ms)
+[----------] 43 tests from ContribOpAttentionTest (5698 ms total)
+
+[----------] Global test environment tear-down
+[==========] 43 tests from 1 test suite ran. (5704 ms total)
+[  PASSED  ] 43 tests.
+
+  YOU HAVE 1 DISABLED TEST
+

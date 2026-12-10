@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.018" timestamp="2026-12-10T06:02:58.874" name="AllTests">
+  <testsuite name="FeatureVectorizerTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.014" timestamp="2026-12-10T06:02:58.878">
+    <testcase name="TraditionalMlOpTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/op_test.cc" line="37" status="run" result="completed" time="0.012" timestamp="2026-12-10T06:02:58.879" classname="FeatureVectorizerTest" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="6" failures="0" disabled="0" errors="0" time="0.219" timestamp="2026-12-10T06:35:23.639" name="AllTests">
+  <testsuite name="FlattenOpTest" tests="6" failures="0" disabled="0" skipped="0" errors="0" time="0.214" timestamp="2026-12-10T06:35:23.643">
+    <testcase name="Flatten_axis0" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/flatten_op_test.cc" line="27" status="run" result="completed" time="0.192" timestamp="2026-12-10T06:35:23.643" classname="FlattenOpTest" />
+    <testcase name="Flatten_default_axis" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/flatten_op_test.cc" line="34" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:35:23.836" classname="FlattenOpTest" />
+    <testcase name="Flatten_invalid_axis" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/flatten_op_test.cc" line="41" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:35:23.841" classname="FlattenOpTest" />
+    <testcase name="Flatten_axis3" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/flatten_op_test.cc" line="48" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:35:23.846" classname="FlattenOpTest" />
+    <testcase name="Flatten_axis4" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/flatten_op_test.cc" line="55" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:35:23.850" classname="FlattenOpTest" />
+    <testcase name="Flatten_neg_axis3" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/flatten_op_test.cc" line="62" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:35:23.854" classname="FlattenOpTest" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,22 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ConvertRawDataInTensorProtoTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from ConvertRawDataInTensorProtoTest
+[ RUN      ] ConvertRawDataInTensorProtoTest.FloatData
+[       OK ] ConvertRawDataInTensorProtoTest.FloatData (1 ms)
+[ RUN      ] ConvertRawDataInTensorProtoTest.Int32Data
+[       OK ] ConvertRawDataInTensorProtoTest.Int32Data (0 ms)
+[ RUN      ] ConvertRawDataInTensorProtoTest.Int16Data
+[       OK ] ConvertRawDataInTensorProtoTest.Int16Data (0 ms)
+[ RUN      ] ConvertRawDataInTensorProtoTest.RawFloatData
+[       OK ] ConvertRawDataInTensorProtoTest.RawFloatData (0 ms)
+[ RUN      ] ConvertRawDataInTensorProtoTest.UInt8NoConversion
+[       OK ] ConvertRawDataInTensorProtoTest.UInt8NoConversion (0 ms)
+[ RUN      ] ConvertRawDataInTensorProtoTest.DoubleConversionAndRestore
+[       OK ] ConvertRawDataInTensorProtoTest.DoubleConversionAndRestore (0 ms)
+[----------] 6 tests from ConvertRawDataInTensorProtoTest (7 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (12 ms total)
+[  PASSED  ] 6 tests.

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="6" failures="0" disabled="0" errors="0" time="0.019" timestamp="2026-12-10T06:02:42.915" name="AllTests">
+  <testsuite name="StringUtilsTest" tests="6" failures="0" disabled="0" skipped="0" errors="0" time="0.014" timestamp="2026-12-10T06:02:42.919">
+    <testcase name="TryParseStringWithClassicLocale" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/string_utils_test.cc" line="34" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:02:42.919" classname="StringUtilsTest" />
+    <testcase name="TryParseStringAsString" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/string_utils_test.cc" line="52" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:42.925" classname="StringUtilsTest" />
+    <testcase name="TryParseStringAsBool" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/string_utils_test.cc" line="58" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:42.926" classname="StringUtilsTest" />
+    <testcase name="MakeStringAndTryParseStringWithCustomType" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/string_utils_test.cc" line="91" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:42.927" classname="StringUtilsTest" />
+    <testcase name="SplitString" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/string_utils_test.cc" line="100" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:02:42.929" classname="StringUtilsTest" />
+    <testcase name="SplitStringWithEmptyDelimiter" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/string_utils_test.cc" line="139" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:02:42.931" classname="StringUtilsTest" />
+  </testsuite>
+</testsuites>

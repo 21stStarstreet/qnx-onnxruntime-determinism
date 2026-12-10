@@ -1,0 +1,12 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = MVNContribOpTest.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MVNContribOpTest
+[ RUN      ] MVNContribOpTest.MeanVarianceNormalizationCPUTest_Version1_TO_8
+[       OK ] MVNContribOpTest.MeanVarianceNormalizationCPUTest_Version1_TO_8 (201 ms)
+[----------] 1 test from MVNContribOpTest (202 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (207 ms total)
+[  PASSED  ] 1 test.

@@ -1,0 +1,20 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = OpRegistrationTest.*
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from OpRegistrationTest
+[ RUN      ] OpRegistrationTest.AffineOp
+[       OK ] OpRegistrationTest.AffineOp (1 ms)
+[ RUN      ] OpRegistrationTest.OpRegTest
+[       OK ] OpRegistrationTest.OpRegTest (1 ms)
+[ RUN      ] OpRegistrationTest.TypeConstraintTest
+[       OK ] OpRegistrationTest.TypeConstraintTest (1 ms)
+[ RUN      ] OpRegistrationTest.AttributeDefaultValueTest
+[       OK ] OpRegistrationTest.AttributeDefaultValueTest (0 ms)
+[ RUN      ] OpRegistrationTest.AttributeDefaultValueListTest
+[       OK ] OpRegistrationTest.AttributeDefaultValueListTest (1 ms)
+[----------] 5 tests from OpRegistrationTest (9 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (13 ms total)
+[  PASSED  ] 5 tests.

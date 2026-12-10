@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = MathGemmTests/MathGemmTest.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from MathGemmTests/MathGemmTest
+[ RUN      ] MathGemmTests/MathGemmTest.GemmNoTransNoTrans/0
+[       OK ] MathGemmTests/MathGemmTest.GemmNoTransNoTrans/0 (2 ms)
+[ RUN      ] MathGemmTests/MathGemmTest.GemmNoTransNoTrans/1
+[       OK ] MathGemmTests/MathGemmTest.GemmNoTransNoTrans/1 (0 ms)
+[ RUN      ] MathGemmTests/MathGemmTest.GemmNoTransTrans/0
+[       OK ] MathGemmTests/MathGemmTest.GemmNoTransTrans/0 (0 ms)
+[ RUN      ] MathGemmTests/MathGemmTest.GemmNoTransTrans/1
+[       OK ] MathGemmTests/MathGemmTest.GemmNoTransTrans/1 (0 ms)
+[----------] 4 tests from MathGemmTests/MathGemmTest (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (9 ms total)
+[  PASSED  ] 4 tests.

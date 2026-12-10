@@ -1,0 +1,41 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TransformerTest.*
+[==========] Running 15 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 15 tests from TransformerTest
+[ RUN      ] TransformerTest.InsertCastGPUTest
+[       OK ] TransformerTest.InsertCastGPUTest (145 ms)
+[ RUN      ] TransformerTest.InsertCastAllCPUTest
+[       OK ] TransformerTest.InsertCastAllCPUTest (5 ms)
+[ RUN      ] TransformerTest.CastRemovalDoesNotLowerPrecisionTest
+[       OK ] TransformerTest.CastRemovalDoesNotLowerPrecisionTest (2 ms)
+[ RUN      ] TransformerTest.CastRemovalDoesNotRemoveSignednessTest
+[       OK ] TransformerTest.CastRemovalDoesNotRemoveSignednessTest (1 ms)
+[ RUN      ] TransformerTest.ThreeInARowRemoval
+[       OK ] TransformerTest.ThreeInARowRemoval (13 ms)
+[ RUN      ] TransformerTest.RandomNormalLikeWithFloat16Inputs
+[       OK ] TransformerTest.RandomNormalLikeWithFloat16Inputs (4 ms)
+[ RUN      ] TransformerTest.MultinomialWithFloat16Input
+[0;93m2026-12-10 06:03:23.397559 [W:onnxruntime:Default, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 0 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] TransformerTest.MultinomialWithFloat16Input (10 ms)
+[ RUN      ] TransformerTest.InsertCastNodeTwice
+[       OK ] TransformerTest.InsertCastNodeTwice (10 ms)
+[ RUN      ] TransformerTest.Fp16NodeWithSubgraph
+[       OK ] TransformerTest.Fp16NodeWithSubgraph (102 ms)
+[ RUN      ] TransformerTest.IsIsolatedFp16NodeOnCpuTest
+[       OK ] TransformerTest.IsIsolatedFp16NodeOnCpuTest (4 ms)
+[ RUN      ] TransformerTest.FuseFp16InitializersWithFp32Node
+[       OK ] TransformerTest.FuseFp16InitializersWithFp32Node (10 ms)
+[ RUN      ] TransformerTest.FuseFp16InitializersWithFp32Node_with_graph_optimizations_loop_level_set_to_0
+[       OK ] TransformerTest.FuseFp16InitializersWithFp32Node_with_graph_optimizations_loop_level_set_to_0 (22 ms)
+[ RUN      ] TransformerTest.FuseFp16InitializersWithFp32Node_with_graph_optimizations_loop_level_set_to_1
+[       OK ] TransformerTest.FuseFp16InitializersWithFp32Node_with_graph_optimizations_loop_level_set_to_1 (14 ms)
+[ RUN      ] TransformerTest.FuseFp16InitializersWithFp32Node_with_graph_optimizations_loop_level_set_to_2
+[       OK ] TransformerTest.FuseFp16InitializersWithFp32Node_with_graph_optimizations_loop_level_set_to_2 (12 ms)
+[ RUN      ] TransformerTest.FuseFp16InitializersWithGraphOutputs
+[       OK ] TransformerTest.FuseFp16InitializersWithGraphOutputs (13 ms)
+[----------] 15 tests from TransformerTest (383 ms total)
+
+[----------] Global test environment tear-down
+[==========] 15 tests from 1 test suite ran. (388 ms total)
+[  PASSED  ] 15 tests.

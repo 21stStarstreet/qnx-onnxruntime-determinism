@@ -1,0 +1,22 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = Col2ImOpTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from Col2ImOpTest
+[ RUN      ] Col2ImOpTest.Simple4dNCHW
+[       OK ] Col2ImOpTest.Simple4dNCHW (185 ms)
+[ RUN      ] Col2ImOpTest.With2Images3channelsNonSquare4dNCHW
+[       OK ] Col2ImOpTest.With2Images3channelsNonSquare4dNCHW (4 ms)
+[ RUN      ] Col2ImOpTest.With2Images2channelsNonSquareDilationPadStride4dNCHW
+[       OK ] Col2ImOpTest.With2Images2channelsNonSquareDilationPadStride4dNCHW (4 ms)
+[ RUN      ] Col2ImOpTest.With3channels4dNCHW
+[       OK ] Col2ImOpTest.With3channels4dNCHW (4 ms)
+[ RUN      ] Col2ImOpTest.With2Images3channels4dNCHW
+[       OK ] Col2ImOpTest.With2Images3channels4dNCHW (4 ms)
+[ RUN      ] Col2ImOpTest.Simple5dNCHWD
+[       OK ] Col2ImOpTest.Simple5dNCHWD (4 ms)
+[----------] 6 tests from Col2ImOpTest (211 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (215 ms total)
+[  PASSED  ] 6 tests.

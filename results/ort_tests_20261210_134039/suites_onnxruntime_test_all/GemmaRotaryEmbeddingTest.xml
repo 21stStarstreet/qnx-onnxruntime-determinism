@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.005" timestamp="2026-12-10T06:30:36.565" name="AllTests">
+  <testsuite name="GemmaRotaryEmbeddingTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.001" timestamp="2026-12-10T06:30:36.570">
+    <testcase name="GemmaRotaryEmbedding_Small" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/gemma_rotary_emb_test.cc" line="99" status="run" result="completed" time="0." timestamp="2026-12-10T06:30:36.570" classname="GemmaRotaryEmbeddingTest" />
+  </testsuite>
+</testsuites>

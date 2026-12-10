@@ -1,0 +1,30 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = EnsureUniqueDQForNodeUnitTests.*
+[==========] Running 10 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 10 tests from EnsureUniqueDQForNodeUnitTests
+[ RUN      ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodes
+[       OK ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodes (290 ms)
+[ RUN      ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodesWithGraphOutput
+[       OK ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodesWithGraphOutput (75 ms)
+[ RUN      ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodesWithSubgraphConsumer
+[       OK ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodesWithSubgraphConsumer (138 ms)
+[ RUN      ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodesWithSubgraphConsumerAndGraphOutput
+[       OK ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodesWithSubgraphConsumerAndGraphOutput (124 ms)
+[ RUN      ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodeInputs
+[       OK ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodeInputs (96 ms)
+[ RUN      ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodeInputsWithGraphOutput
+[       OK ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodeInputsWithGraphOutput (96 ms)
+[ RUN      ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodeInputsWithSubgraphConsumer
+[       OK ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodeInputsWithSubgraphConsumer (144 ms)
+[ RUN      ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodeInputsWithSubgraphConsumerAndGraphOutput
+[       OK ] EnsureUniqueDQForNodeUnitTests.DQSharedAmongNodeInputsWithSubgraphConsumerAndGraphOutput (142 ms)
+[ RUN      ] EnsureUniqueDQForNodeUnitTests.QDQWithMultiConsumerDQNodes
+[       OK ] EnsureUniqueDQForNodeUnitTests.QDQWithMultiConsumerDQNodes (59 ms)
+[ RUN      ] EnsureUniqueDQForNodeUnitTests.QDQWithMultiConsumerDQNodesPreservingAttributes
+[       OK ] EnsureUniqueDQForNodeUnitTests.QDQWithMultiConsumerDQNodesPreservingAttributes (26 ms)
+[----------] 10 tests from EnsureUniqueDQForNodeUnitTests (1203 ms total)
+
+[----------] Global test environment tear-down
+[==========] 10 tests from 1 test suite ran. (1208 ms total)
+[  PASSED  ] 10 tests.

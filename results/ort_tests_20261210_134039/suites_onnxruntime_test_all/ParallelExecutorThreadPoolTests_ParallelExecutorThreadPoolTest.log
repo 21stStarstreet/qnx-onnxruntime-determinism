@@ -1,0 +1,14 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ParallelExecutorThreadPoolTests/ParallelExecutorThreadPoolTest.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from ParallelExecutorThreadPoolTests/ParallelExecutorThreadPoolTest
+[ RUN      ] ParallelExecutorThreadPoolTests/ParallelExecutorThreadPoolTest.TestNullInterOpThreadPool/0
+[       OK ] ParallelExecutorThreadPoolTests/ParallelExecutorThreadPoolTest.TestNullInterOpThreadPool/0 (217 ms)
+[ RUN      ] ParallelExecutorThreadPoolTests/ParallelExecutorThreadPoolTest.TestNullInterOpThreadPool/1
+[       OK ] ParallelExecutorThreadPoolTests/ParallelExecutorThreadPoolTest.TestNullInterOpThreadPool/1 (6 ms)
+[----------] 2 tests from ParallelExecutorThreadPoolTests/ParallelExecutorThreadPoolTest (225 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (230 ms total)
+[  PASSED  ] 2 tests.

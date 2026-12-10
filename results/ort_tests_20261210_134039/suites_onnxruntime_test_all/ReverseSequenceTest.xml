@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="6" failures="0" disabled="0" errors="0" time="0.278" timestamp="2026-12-10T06:37:43.377" name="AllTests">
+  <testsuite name="ReverseSequenceTest" tests="6" failures="0" disabled="0" skipped="0" errors="0" time="0.273" timestamp="2026-12-10T06:37:43.382">
+    <testcase name="BatchMajor" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/reverse_sequence_test.cc" line="12" status="run" result="completed" time="0.189" timestamp="2026-12-10T06:37:43.382" classname="ReverseSequenceTest" />
+    <testcase name="TimeMajor" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/reverse_sequence_test.cc" line="29" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:37:43.573" classname="ReverseSequenceTest" />
+    <testcase name="LargerDim2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/reverse_sequence_test.cc" line="51" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:37:43.579" classname="ReverseSequenceTest" />
+    <testcase name="Strings" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/reverse_sequence_test.cc" line="83" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:37:43.585" classname="ReverseSequenceTest" />
+    <testcase name="InvalidInput" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/reverse_sequence_test.cc" line="105" status="run" result="completed" time="0.021" timestamp="2026-12-10T06:37:43.591" classname="ReverseSequenceTest" />
+    <testcase name="BadLength" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/reverse_sequence_test.cc" line="159" status="run" result="completed" time="0.042" timestamp="2026-12-10T06:37:43.613" classname="ReverseSequenceTest" />
+  </testsuite>
+</testsuites>

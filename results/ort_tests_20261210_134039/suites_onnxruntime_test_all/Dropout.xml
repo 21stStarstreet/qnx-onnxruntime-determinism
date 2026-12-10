@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" disabled="0" errors="0" time="0.205" timestamp="2026-12-10T06:35:22.036" name="AllTests">
+  <testsuite name="Dropout" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.2" timestamp="2026-12-10T06:35:22.041">
+    <testcase name="Opset7" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/dropout_op_test.cc" line="11" status="run" result="completed" time="0.182" timestamp="2026-12-10T06:35:22.041" classname="Dropout" />
+    <testcase name="Opset10" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/dropout_op_test.cc" line="19" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:35:22.225" classname="Dropout" />
+    <testcase name="WithOptionalOutputOpset10" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/dropout_op_test.cc" line="27" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:35:22.230" classname="Dropout" />
+    <testcase name="WithOptionalOutputOpset7" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/dropout_op_test.cc" line="38" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:35:22.237" classname="Dropout" />
+  </testsuite>
+</testsuites>

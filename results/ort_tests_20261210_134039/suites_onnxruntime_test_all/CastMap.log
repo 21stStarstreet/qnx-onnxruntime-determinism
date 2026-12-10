@@ -1,0 +1,35 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = CastMap.*
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from CastMap
+[ RUN      ] CastMap.DenseStringToFloat
+[       OK ] CastMap.DenseStringToFloat (179 ms)
+[ RUN      ] CastMap.SparseFloatToFloat
+[       OK ] CastMap.SparseFloatToFloat (4 ms)
+[ RUN      ] CastMap.SparseStringToInt64
+[       OK ] CastMap.SparseStringToInt64 (4 ms)
+[ RUN      ] CastMap.DenseFloatToInt64
+[       OK ] CastMap.DenseFloatToInt64 (4 ms)
+[ RUN      ] CastMap.StringToString
+[       OK ] CastMap.StringToString (4 ms)
+[ RUN      ] CastMap.FloatToString
+[       OK ] CastMap.FloatToString (5 ms)
+[ RUN      ] CastMap.InvalidAttributes
+[1;31m2026-12-10 06:34:57.997334 [E:onnxruntime:CastMap, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/ml/ml_common.h:136 onnxruntime::ml::CAST_TO onnxruntime::ml::MakeCast(const std::__2::string&) Invalid CAST_TO value of UNKNOWN Expected TO_FLOAT, TO_STRING or TO_INT64
+[m
+[1;31m2026-12-10 06:34:58.002380 [E:onnxruntime:CastMap, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/ml/ml_common.h:151 onnxruntime::ml::PACK_MAP onnxruntime::ml::MakePack(const std::__2::string&) Invalid PACK_MAP value of UNKNOWN Expected DENSE or SPARSE
+[m
+[1;31m2026-12-10 06:34:58.005086 [E:onnxruntime:CastMap, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/ml/cast_map.h:27 onnxruntime::ml::CastMap::CastMap(const onnxruntime::OpKernelInfo&) map_form_ != PACK_MAP::SPARSE || max_map_ > 0 was false. max_map must be > 0 if map_form is SPARSE
+[m
+[       OK ] CastMap.InvalidAttributes (17 ms)
+[ RUN      ] CastMap.InvalidIndexInMap
+[0;93m2026-12-10 06:34:58.008539 [W:onnxruntime:CastMap, execution_frame.cc:874 VerifyOutputSizes] Expected shape from model of {1,2} does not match actual shape of {1,5} for output Y[m
+[1;31m2026-12-10 06:34:58.010734 [E:onnxruntime:CastMap, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running CastMap node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/ml/cast_map.cc:127 onnxruntime::common::Status onnxruntime::ml::CastMap::ComputeImpl(onnxruntime::OpKernelContext&, TTo) const [with TFrom = std::__2::basic_string<char>; TTo = long int] cur_input == end_input || cur_input->first >= 0 was false. Negative index values are not permitted. First entry in map has index value of -3
+[m
+[       OK ] CastMap.InvalidIndexInMap (5 ms)
+[----------] 8 tests from CastMap (230 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (235 ms total)
+[  PASSED  ] 8 tests.

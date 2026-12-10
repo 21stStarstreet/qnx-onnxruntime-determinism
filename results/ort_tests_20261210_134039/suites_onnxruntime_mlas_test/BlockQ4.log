@@ -1,0 +1,17 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = BlockQ4.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BlockQ4
+[ RUN      ] BlockQ4.ShortExecute
+[       OK ] BlockQ4.ShortExecute (96 ms)
+[----------] 1 test from BlockQ4 (97 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (105 ms total)
+[  PASSED  ] 1 test.

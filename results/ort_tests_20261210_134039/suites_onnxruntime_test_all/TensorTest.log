@@ -1,0 +1,60 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TensorTest.*
+[==========] Running 23 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 23 tests from TensorTest
+[ RUN      ] TensorTest.CPUFloatTensorTest
+[       OK ] TensorTest.CPUFloatTensorTest (4 ms)
+[ RUN      ] TensorTest.CPUInt32TensorTest
+[       OK ] TensorTest.CPUInt32TensorTest (1 ms)
+[ RUN      ] TensorTest.CPUUInt8TensorTest
+[       OK ] TensorTest.CPUUInt8TensorTest (1 ms)
+[ RUN      ] TensorTest.CPUUInt16TensorTest
+[       OK ] TensorTest.CPUUInt16TensorTest (1 ms)
+[ RUN      ] TensorTest.CPUInt16TensorTest
+[       OK ] TensorTest.CPUInt16TensorTest (1 ms)
+[ RUN      ] TensorTest.CPUInt64TensorTest
+[       OK ] TensorTest.CPUInt64TensorTest (1 ms)
+[ RUN      ] TensorTest.CPUDoubleTensorTest
+[       OK ] TensorTest.CPUDoubleTensorTest (2 ms)
+[ RUN      ] TensorTest.CPUUInt32TensorTest
+[       OK ] TensorTest.CPUUInt32TensorTest (1 ms)
+[ RUN      ] TensorTest.CPUUInt64TensorTest
+[       OK ] TensorTest.CPUUInt64TensorTest (1 ms)
+[ RUN      ] TensorTest.CPUFloatTensorOffsetTest
+[       OK ] TensorTest.CPUFloatTensorOffsetTest (0 ms)
+[ RUN      ] TensorTest.CPUInt32TensorOffsetTest
+[       OK ] TensorTest.CPUInt32TensorOffsetTest (1 ms)
+[ RUN      ] TensorTest.CPUUInt8TensorOffsetTest
+[       OK ] TensorTest.CPUUInt8TensorOffsetTest (1 ms)
+[ RUN      ] TensorTest.CPUUInt16TensorOffsetTest
+[       OK ] TensorTest.CPUUInt16TensorOffsetTest (1 ms)
+[ RUN      ] TensorTest.CPUInt16TensorOffsetTest
+[       OK ] TensorTest.CPUInt16TensorOffsetTest (1 ms)
+[ RUN      ] TensorTest.CPUInt64TensorOffsetTest
+[       OK ] TensorTest.CPUInt64TensorOffsetTest (0 ms)
+[ RUN      ] TensorTest.CPUDoubleTensorOffsetTest
+[       OK ] TensorTest.CPUDoubleTensorOffsetTest (0 ms)
+[ RUN      ] TensorTest.CPUUInt32TensorOffsetTest
+[       OK ] TensorTest.CPUUInt32TensorOffsetTest (0 ms)
+[ RUN      ] TensorTest.CPUUInt64TensorOffsetTest
+[       OK ] TensorTest.CPUUInt64TensorOffsetTest (0 ms)
+[ RUN      ] TensorTest.EmptyTensorTest
+[       OK ] TensorTest.EmptyTensorTest (0 ms)
+[ RUN      ] TensorTest.StringTensorTest
+[       OK ] TensorTest.StringTensorTest (1 ms)
+[ RUN      ] TensorTest.ConvertToString
+[       OK ] TensorTest.ConvertToString (0 ms)
+[ RUN      ] TensorTest.Int64PtrConstructor
+[       OK ] TensorTest.Int64PtrConstructor (0 ms)
+[ RUN      ] TensorTest.SizeOverflow
+[1;31m2026-12-10 06:07:35.087698 [E:onnxruntime:Default, allocator.cc:87 operator()] /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/common/safeint.h:17 static void SafeIntExceptionHandler<onnxruntime::OnnxRuntimeException>::SafeIntOnOverflow() Integer overflow
+ nmemb=6148914691236517205 size=4 alignment=0[m
+[1;31m2026-12-10 06:07:35.090479 [E:onnxruntime:Default, allocator.cc:87 operator()] /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/common/safeint.h:17 static void SafeIntExceptionHandler<onnxruntime::OnnxRuntimeException>::SafeIntOnOverflow() Integer overflow
+ nmemb=6148914691236517205 size=4 alignment=0[m
+[       OK ] TensorTest.SizeOverflow (9 ms)
+[----------] 23 tests from TensorTest (51 ms total)
+
+[----------] Global test environment tear-down
+[==========] 23 tests from 1 test suite ran. (57 ms total)
+[  PASSED  ] 23 tests.

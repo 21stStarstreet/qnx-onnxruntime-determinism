@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" disabled="0" errors="0" time="0.205" timestamp="2026-12-10T06:33:47.115" name="AllTests">
+  <testsuite name="UniqueOpTest" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.201" timestamp="2026-12-10T06:33:47.120">
+    <testcase name="Unique_Spec_Example" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/unique_op_test.cc" line="10" status="run" result="completed" time="0.184" timestamp="2026-12-10T06:33:47.120" classname="UniqueOpTest" />
+    <testcase name="Unique_Complicated_Example" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/unique_op_test.cc" line="19" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:33:47.306" classname="UniqueOpTest" />
+    <testcase name="Unique_Example_SingleElement" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/unique_op_test.cc" line="28" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:33:47.311" classname="UniqueOpTest" />
+    <testcase name="Unique_AllUniqueElements" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/unique_op_test.cc" line="37" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:33:47.316" classname="UniqueOpTest" />
+  </testsuite>
+</testsuites>

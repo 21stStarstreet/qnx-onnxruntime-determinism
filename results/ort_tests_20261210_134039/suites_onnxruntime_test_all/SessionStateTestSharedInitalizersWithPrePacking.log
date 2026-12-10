@@ -1,0 +1,20 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SessionStateTestSharedInitalizersWithPrePacking.*
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from SessionStateTestSharedInitalizersWithPrePacking
+[ RUN      ] SessionStateTestSharedInitalizersWithPrePacking.test1
+[       OK ] SessionStateTestSharedInitalizersWithPrePacking.test1 (164 ms)
+[ RUN      ] SessionStateTestSharedInitalizersWithPrePacking.test2
+[       OK ] SessionStateTestSharedInitalizersWithPrePacking.test2 (3 ms)
+[ RUN      ] SessionStateTestSharedInitalizersWithPrePacking.test3
+[       OK ] SessionStateTestSharedInitalizersWithPrePacking.test3 (3 ms)
+[ RUN      ] SessionStateTestSharedInitalizersWithPrePacking.test4
+[       OK ] SessionStateTestSharedInitalizersWithPrePacking.test4 (26 ms)
+[ RUN      ] SessionStateTestSharedInitalizersWithPrePacking.TestPrepackedSerialization
+[       OK ] SessionStateTestSharedInitalizersWithPrePacking.TestPrepackedSerialization (50 ms)
+[----------] 5 tests from SessionStateTestSharedInitalizersWithPrePacking (251 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (255 ms total)
+[  PASSED  ] 5 tests.

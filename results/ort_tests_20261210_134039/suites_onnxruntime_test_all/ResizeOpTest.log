@@ -1,0 +1,188 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ResizeOpTest.*
+[==========] Running 89 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 89 tests from ResizeOpTest
+[ RUN      ] ResizeOpTest.ResizeOpLinearDownSampleTest_tf_crop_and_resize
+[       OK ] ResizeOpTest.ResizeOpLinearDownSampleTest_tf_crop_and_resize (208 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearDownSampleTest_tf_crop_and_resize_with_extrapolation
+[       OK ] ResizeOpTest.ResizeOpLinearDownSampleTest_tf_crop_and_resize_with_extrapolation (8 ms)
+[ RUN      ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_tf_crop_and_resize_with_extrapolation
+[       OK ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_tf_crop_and_resize_with_extrapolation (7 ms)
+[ RUN      ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_tf_crop_and_resize_with_extrapolation_uint8
+[       OK ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_tf_crop_and_resize_with_extrapolation_uint8 (9 ms)
+[ RUN      ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_tf_crop_and_resize_with_extrapolation_int8
+[       OK ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_tf_crop_and_resize_with_extrapolation_int8 (8 ms)
+[ RUN      ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_tf_crop_and_resize_without_extrapolation_uint8
+[       OK ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_tf_crop_and_resize_without_extrapolation_uint8 (6 ms)
+[ RUN      ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_tf_crop_and_resize_without_extrapolation_int8
+[       OK ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_tf_crop_and_resize_without_extrapolation_int8 (7 ms)
+[ RUN      ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_4DBilinear
+[       OK ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_4DBilinear (8 ms)
+[ RUN      ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_4DBilinear_uint8
+[       OK ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_4DBilinear_uint8 (7 ms)
+[ RUN      ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_4DBilinear_int8
+[       OK ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_4DBilinear_int8 (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearDownSampleTest_4DBilinear1
+[       OK ] ResizeOpTest.ResizeOpLinearDownSampleTest_4DBilinear1 (16 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearDownSampleTest_4DBilinear1_OddNumber
+[       OK ] ResizeOpTest.ResizeOpLinearDownSampleTest_4DBilinear1_OddNumber (12 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearDownSampleTest_4DBilinear1_WithSizes
+[       OK ] ResizeOpTest.ResizeOpLinearDownSampleTest_4DBilinear1_WithSizes (12 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearDownSampleTest_4DBilinear1_WithSizesOpset11
+[       OK ] ResizeOpTest.ResizeOpLinearDownSampleTest_4DBilinear1_WithSizesOpset11 (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearDownSampleTest_4DBilinear_align_corners
+[       OK ] ResizeOpTest.ResizeOpLinearDownSampleTest_4DBilinear_align_corners (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearDownSampleTest_4DBilinear_align_corners_sizes
+[       OK ] ResizeOpTest.ResizeOpLinearDownSampleTest_4DBilinear_align_corners_sizes (6 ms)
+[ RUN      ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_4DBilinear_align_corners_uint8
+[       OK ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_4DBilinear_align_corners_uint8 (13 ms)
+[ RUN      ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_4DBilinear_align_corners_int8
+[       OK ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_4DBilinear_align_corners_int8 (13 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearDownSampleTest_2DBilinear_pytorch_half_pixel
+[       OK ] ResizeOpTest.ResizeOpLinearDownSampleTest_2DBilinear_pytorch_half_pixel (6 ms)
+[ RUN      ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_4DBilinear_pytorch_half_pixel_uint8
+[       OK ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_4DBilinear_pytorch_half_pixel_uint8 (7 ms)
+[ RUN      ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_4DBilinear_pytorch_half_pixel_int8
+[       OK ] ResizeOpTest.NhwcResizeOpLinearDownSampleTest_4DBilinear_pytorch_half_pixel_int8 (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearUpSampleTest_4DBilinear_asymmetric_scales
+[       OK ] ResizeOpTest.ResizeOpLinearUpSampleTest_4DBilinear_asymmetric_scales (13 ms)
+[ RUN      ] ResizeOpTest.NhwcResizeOpLinearUpSampleTest_4DBilinear_asymmetric_uint8
+[       OK ] ResizeOpTest.NhwcResizeOpLinearUpSampleTest_4DBilinear_asymmetric_uint8 (13 ms)
+[ RUN      ] ResizeOpTest.NhwcResizeOpLinearUpSampleTest_4DBilinear_asymmetric_int8
+[       OK ] ResizeOpTest.NhwcResizeOpLinearUpSampleTest_4DBilinear_asymmetric_int8 (13 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearUpSampleTest_2DBilinear_align_corners
+[       OK ] ResizeOpTest.ResizeOpLinearUpSampleTest_2DBilinear_align_corners (5 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearDownSampleTest_3DTrilinear_pytorch_half_pixel
+[       OK ] ResizeOpTest.ResizeOpLinearDownSampleTest_3DTrilinear_pytorch_half_pixel (7 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearUpSampleTest_5DTrilinear_pytorch_half_pixel
+[       OK ] ResizeOpTest.ResizeOpLinearUpSampleTest_5DTrilinear_pytorch_half_pixel (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearScalesNoOpTest
+[       OK ] ResizeOpTest.ResizeOpLinearScalesNoOpTest (12 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestDownSampleTest
+[       OK ] ResizeOpTest.ResizeOpNearestDownSampleTest (7 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestDownSampleTest_Opset12
+[       OK ] ResizeOpTest.ResizeOpNearestDownSampleTest_Opset12 (7 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestDownSampleTest_WithSizes
+[       OK ] ResizeOpTest.ResizeOpNearestDownSampleTest_WithSizes (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestDownSampleTest_tf_half_pixel
+[       OK ] ResizeOpTest.ResizeOpNearestDownSampleTest_tf_half_pixel (7 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestDownSampleTest_tf_crop_and_resize_with_extrapolation
+[       OK ] ResizeOpTest.ResizeOpNearestDownSampleTest_tf_crop_and_resize_with_extrapolation (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestDownSample5dTest_tf_crop_and_resize_with_extrapolation
+[       OK ] ResizeOpTest.ResizeOpNearestDownSample5dTest_tf_crop_and_resize_with_extrapolation (7 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestUpSampleTest
+[       OK ] ResizeOpTest.ResizeOpNearestUpSampleTest (5 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestUpSampleTest_WithSizes_CeilMode
+[       OK ] ResizeOpTest.ResizeOpNearestUpSampleTest_WithSizes_CeilMode (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestUpSample5dTest_WithSizes_CeilMode
+[       OK ] ResizeOpTest.ResizeOpNearestUpSample5dTest_WithSizes_CeilMode (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestUpSample_Floor_Align_Corners
+[       OK ] ResizeOpTest.ResizeOpNearestUpSample_Floor_Align_Corners (5 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearest_OneToOneMappingBetweenInputAndOutputDataDims
+[       OK ] ResizeOpTest.ResizeOpNearest_OneToOneMappingBetweenInputAndOutputDataDims (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestUpSample_Nearest2xOptimization_Scales
+[       OK ] ResizeOpTest.ResizeOpNearestUpSample_Nearest2xOptimization_Scales (12 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestUpSample_Nearest2xOptimization_Sizes
+[       OK ] ResizeOpTest.ResizeOpNearestUpSample_Nearest2xOptimization_Sizes (13 ms)
+[ RUN      ] ResizeOpTest.ResizeOpCubicDownSampleTest
+[       OK ] ResizeOpTest.ResizeOpCubicDownSampleTest (9 ms)
+[ RUN      ] ResizeOpTest.ResizeOpCubicDownSampleTest_exclude_outside
+[       OK ] ResizeOpTest.ResizeOpCubicDownSampleTest_exclude_outside (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpCubicDownSampleTest_coeff
+[       OK ] ResizeOpTest.ResizeOpCubicDownSampleTest_coeff (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpCubicDownSampleTest_with_roi
+[       OK ] ResizeOpTest.ResizeOpCubicDownSampleTest_with_roi (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpCubicDownSampleTest_asymmetric
+[       OK ] ResizeOpTest.ResizeOpCubicDownSampleTest_asymmetric (7 ms)
+[ RUN      ] ResizeOpTest.ResizeOpCubicUpSampleTest
+[       OK ] ResizeOpTest.ResizeOpCubicUpSampleTest (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpCubicUpSampleTest_MultiChannel
+[       OK ] ResizeOpTest.ResizeOpCubicUpSampleTest_MultiChannel (7 ms)
+[ RUN      ] ResizeOpTest.ResizeOpCubicUpSampleTest_tf_half_pixel_for_nn
+[       OK ] ResizeOpTest.ResizeOpCubicUpSampleTest_tf_half_pixel_for_nn (5 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearDownSampleTest_4DBilinear_Ver10
+[       OK ] ResizeOpTest.ResizeOpLinearDownSampleTest_4DBilinear_Ver10 (5 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearDownSampleTest_2DBilinear_Ver10
+[       OK ] ResizeOpTest.ResizeOpLinearDownSampleTest_2DBilinear_Ver10 (4 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearUpSampleTest_4DBilinear_Ver10
+[       OK ] ResizeOpTest.ResizeOpLinearUpSampleTest_4DBilinear_Ver10 (5 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearUpSampleTest_2DBilinear_Ver10
+[       OK ] ResizeOpTest.ResizeOpLinearUpSampleTest_2DBilinear_Ver10 (5 ms)
+[ RUN      ] ResizeOpTest.ResizeOpLinearScalesNoOpTest_Ver10
+[       OK ] ResizeOpTest.ResizeOpLinearScalesNoOpTest_Ver10 (5 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestDownSampleTest_Ver10
+[       OK ] ResizeOpTest.ResizeOpNearestDownSampleTest_Ver10 (5 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestUpSampleTest_Ver10
+[       OK ] ResizeOpTest.ResizeOpNearestUpSampleTest_Ver10 (5 ms)
+[ RUN      ] ResizeOpTest.ResizeOpNearestNoScaleTest_Ver10
+[       OK ] ResizeOpTest.ResizeOpNearestNoScaleTest_Ver10 (5 ms)
+[ RUN      ] ResizeOpTest.ResizeOp_MissingRoiAndMissingScalesOptionalInputs
+[       OK ] ResizeOpTest.ResizeOp_MissingRoiAndMissingScalesOptionalInputs (6 ms)
+[ RUN      ] ResizeOpTest.ResizeOpTypeCheck_Ver_10
+[       OK ] ResizeOpTest.ResizeOpTypeCheck_Ver_10 (22 ms)
+[ RUN      ] ResizeOpTest.ResizeOpTypeCheck_Ver11
+[       OK ] ResizeOpTest.ResizeOpTypeCheck_Ver11 (23 ms)
+[ RUN      ] ResizeOpTest.ResizeOpTypeCheck_Ver13
+[       OK ] ResizeOpTest.ResizeOpTypeCheck_Ver13 (21 ms)
+[ RUN      ] ResizeOpTest.ResizeOpTypeCheck_Ver18
+[       OK ] ResizeOpTest.ResizeOpTypeCheck_Ver18 (23 ms)
+[ RUN      ] ResizeOpTest.ResizeOpHalfPixelSymmetricDownSample_ver19
+[       OK ] ResizeOpTest.ResizeOpHalfPixelSymmetricDownSample_ver19 (5 ms)
+[ RUN      ] ResizeOpTest.ResizeOpHalfPixelSymmetricUpSample_ver19
+[       OK ] ResizeOpTest.ResizeOpHalfPixelSymmetricUpSample_ver19 (6 ms)
+[ RUN      ] ResizeOpTest.Antialias_Bilinear_No_ExcludeOutside
+[       OK ] ResizeOpTest.Antialias_Bilinear_No_ExcludeOutside (8 ms)
+[ RUN      ] ResizeOpTest.Antialias_Bilinear_ExcludeOutside
+[       OK ] ResizeOpTest.Antialias_Bilinear_ExcludeOutside (6 ms)
+[ RUN      ] ResizeOpTest.Antialias_Bilinear_Scale_Is_All_1
+[       OK ] ResizeOpTest.Antialias_Bilinear_Scale_Is_All_1 (6 ms)
+[ RUN      ] ResizeOpTest.Antialias_Bilinear_dtype
+[       OK ] ResizeOpTest.Antialias_Bilinear_dtype (26 ms)
+[ RUN      ] ResizeOpTest.Antialias_NhwcBilinear
+[       OK ] ResizeOpTest.Antialias_NhwcBilinear (6 ms)
+[ RUN      ] ResizeOpTest.Antialias_NhwcBilinear_dtype
+[       OK ] ResizeOpTest.Antialias_NhwcBilinear_dtype (22 ms)
+[ RUN      ] ResizeOpTest.Antialias_Trilinear_No_ExcludeOutside
+[       OK ] ResizeOpTest.Antialias_Trilinear_No_ExcludeOutside (7 ms)
+[ RUN      ] ResizeOpTest.Antialias_Trilinear_ExcludeOutside
+[       OK ] ResizeOpTest.Antialias_Trilinear_ExcludeOutside (6 ms)
+[ RUN      ] ResizeOpTest.Antialias_Trilinear_Scale_Is_11s_and_1s1
+[       OK ] ResizeOpTest.Antialias_Trilinear_Scale_Is_11s_and_1s1 (17 ms)
+[ RUN      ] ResizeOpTest.Antialias_Bicubic_No_ExcludeOutside
+[       OK ] ResizeOpTest.Antialias_Bicubic_No_ExcludeOutside (6 ms)
+[ RUN      ] ResizeOpTest.Antialias_NHWCBicubic_ExcludeOutside
+[       OK ] ResizeOpTest.Antialias_NHWCBicubic_ExcludeOutside (8 ms)
+[ RUN      ] ResizeOpTest.NoAntialias_AlignCorners_Cubic_Floor_NCHW
+[       OK ] ResizeOpTest.NoAntialias_AlignCorners_Cubic_Floor_NCHW (6 ms)
+[ RUN      ] ResizeOpTest.NoAntialias_AlignCorners_Cubic_Floor_NHWC
+[       OK ] ResizeOpTest.NoAntialias_AlignCorners_Cubic_Floor_NHWC (6 ms)
+[ RUN      ] ResizeOpTest.Antialias_Linear_AlignCorners
+[       OK ] ResizeOpTest.Antialias_Linear_AlignCorners (6 ms)
+[ RUN      ] ResizeOpTest.Antialias_Linear_AlignCorners_3D
+[       OK ] ResizeOpTest.Antialias_Linear_AlignCorners_3D (6 ms)
+[ RUN      ] ResizeOpTest.Antialias_Bicubic_ExcludeOutside
+[       OK ] ResizeOpTest.Antialias_Bicubic_ExcludeOutside (6 ms)
+[ RUN      ] ResizeOpTest.Antialias_Bicubic_Dtype
+[       OK ] ResizeOpTest.Antialias_Bicubic_Dtype (20 ms)
+[ RUN      ] ResizeOpTest.Antialias_Axes_and_Scale
+[       OK ] ResizeOpTest.Antialias_Axes_and_Scale (9 ms)
+[ RUN      ] ResizeOpTest.Antialias_Axes_and_Size
+[       OK ] ResizeOpTest.Antialias_Axes_and_Size (8 ms)
+[ RUN      ] ResizeOpTest.Antialias_Axes_and_PolicyNoLarger
+[       OK ] ResizeOpTest.Antialias_Axes_and_PolicyNoLarger (9 ms)
+[ RUN      ] ResizeOpTest.Antialias_Axes_and_PolicyNoSmaller
+[       OK ] ResizeOpTest.Antialias_Axes_and_PolicyNoSmaller (6 ms)
+[ RUN      ] ResizeOpTest.Antialias_Use_Extrapolation
+[       OK ] ResizeOpTest.Antialias_Use_Extrapolation (8 ms)
+[ RUN      ] ResizeOpTest.Antialias_Large_half_pixel
+[       OK ] ResizeOpTest.Antialias_Large_half_pixel (6 ms)
+[ RUN      ] ResizeOpTest.Axes_and_Scale_18
+[       OK ] ResizeOpTest.Axes_and_Scale_18 (6 ms)
+[ RUN      ] ResizeOpTest.Axes_and_Size_18
+[       OK ] ResizeOpTest.Axes_and_Size_18 (7 ms)
+[----------] 89 tests from ResizeOpTest (1079 ms total)
+
+[----------] Global test environment tear-down
+[==========] 89 tests from 1 test suite ran. (1085 ms total)
+[  PASSED  ] 89 tests.

@@ -1,0 +1,22 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ContribFunExpansionTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from ContribFunExpansionTest
+[ RUN      ] ContribFunExpansionTest.LayerNorm
+[       OK ] ContribFunExpansionTest.LayerNorm (321 ms)
+[ RUN      ] ContribFunExpansionTest.LayerNorm_OptionalOutputs
+[       OK ] ContribFunExpansionTest.LayerNorm_OptionalOutputs (106 ms)
+[ RUN      ] ContribFunExpansionTest.LayerNorm_OtherShapes
+[       OK ] ContribFunExpansionTest.LayerNorm_OtherShapes (36 ms)
+[ RUN      ] ContribFunExpansionTest.Gelu
+[       OK ] ContribFunExpansionTest.Gelu (13 ms)
+[ RUN      ] ContribFunExpansionTest.FastGeluWithBias
+[       OK ] ContribFunExpansionTest.FastGeluWithBias (26 ms)
+[ RUN      ] ContribFunExpansionTest.FastGeluWithoutBias
+[       OK ] ContribFunExpansionTest.FastGeluWithoutBias (24 ms)
+[----------] 6 tests from ContribFunExpansionTest (532 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (537 ms total)
+[  PASSED  ] 6 tests.

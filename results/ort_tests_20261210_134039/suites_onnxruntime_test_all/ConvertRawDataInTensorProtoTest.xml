@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="6" failures="0" disabled="0" errors="0" time="0.012" timestamp="2026-12-10T06:06:27.283" name="AllTests">
+  <testsuite name="ConvertRawDataInTensorProtoTest" tests="6" failures="0" disabled="0" skipped="0" errors="0" time="0.007" timestamp="2026-12-10T06:06:27.287">
+    <testcase name="FloatData" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/endian_test.cc" line="239" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:06:27.288" classname="ConvertRawDataInTensorProtoTest" />
+    <testcase name="Int32Data" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/endian_test.cc" line="258" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:27.290" classname="ConvertRawDataInTensorProtoTest" />
+    <testcase name="Int16Data" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/endian_test.cc" line="277" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:27.291" classname="ConvertRawDataInTensorProtoTest" />
+    <testcase name="RawFloatData" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/endian_test.cc" line="302" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:27.292" classname="ConvertRawDataInTensorProtoTest" />
+    <testcase name="UInt8NoConversion" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/endian_test.cc" line="319" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:27.293" classname="ConvertRawDataInTensorProtoTest" />
+    <testcase name="DoubleConversionAndRestore" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/endian_test.cc" line="343" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:27.294" classname="ConvertRawDataInTensorProtoTest" />
+  </testsuite>
+</testsuites>

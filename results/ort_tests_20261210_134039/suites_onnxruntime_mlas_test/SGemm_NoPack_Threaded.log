@@ -1,0 +1,359 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = SGemm_NoPack_Threaded.*
+[==========] Running 172 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 172 tests from SGemm_NoPack_Threaded
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M0xN0xK0/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M0xN0xK0/Alpha1/Beta0 (1 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M0xN0xK0/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M0xN0xK0/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M0xN0xK0/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M0xN0xK0/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M0xN0xK0/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M0xN0xK0/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M0xN0xK0/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M0xN0xK0/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M0xN0xK0/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M0xN0xK0/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M0xN0xK0/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M0xN0xK0/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M0xN0xK0/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M0xN0xK0/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M1xN1xK1/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M1xN1xK1/Alpha1/Beta0 (1 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M1xN1xK1/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M1xN1xK1/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M1xN1xK1/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M1xN1xK1/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M1xN1xK1/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M1xN1xK1/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M1xN1xK1/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M1xN1xK1/Alpha1/Beta0 (1 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M1xN1xK1/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M1xN1xK1/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M1xN1xK1/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M1xN1xK1/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M1xN1xK1/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M1xN1xK1/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M2xN2xK2/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M2xN2xK2/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M2xN2xK2/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M2xN2xK2/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M2xN2xK2/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M2xN2xK2/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M2xN2xK2/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M2xN2xK2/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M2xN2xK2/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M2xN2xK2/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M2xN2xK2/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M2xN2xK2/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M2xN2xK2/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M2xN2xK2/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M2xN2xK2/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M2xN2xK2/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M3xN3xK3/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M3xN3xK3/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M3xN3xK3/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M3xN3xK3/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M3xN3xK3/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M3xN3xK3/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M3xN3xK3/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M3xN3xK3/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M3xN3xK3/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M3xN3xK3/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M3xN3xK3/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M3xN3xK3/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M3xN3xK3/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M3xN3xK3/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M3xN3xK3/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M3xN3xK3/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M4xN4xK4/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M4xN4xK4/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M4xN4xK4/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M4xN4xK4/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M4xN4xK4/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M4xN4xK4/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M4xN4xK4/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M4xN4xK4/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M4xN4xK4/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M4xN4xK4/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M4xN4xK4/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M4xN4xK4/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M4xN4xK4/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M4xN4xK4/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M4xN4xK4/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M4xN4xK4/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M5xN5xK5/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M5xN5xK5/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M5xN5xK5/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M5xN5xK5/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M5xN5xK5/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M5xN5xK5/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M5xN5xK5/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M5xN5xK5/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M5xN5xK5/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M5xN5xK5/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M5xN5xK5/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M5xN5xK5/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M5xN5xK5/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M5xN5xK5/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M5xN5xK5/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M5xN5xK5/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M6xN6xK6/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M6xN6xK6/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M6xN6xK6/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M6xN6xK6/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M6xN6xK6/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M6xN6xK6/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M6xN6xK6/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M6xN6xK6/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M6xN6xK6/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M6xN6xK6/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M6xN6xK6/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M6xN6xK6/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M6xN6xK6/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M6xN6xK6/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M6xN6xK6/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M6xN6xK6/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M7xN7xK7/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M7xN7xK7/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M7xN7xK7/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M7xN7xK7/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M7xN7xK7/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M7xN7xK7/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M7xN7xK7/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M7xN7xK7/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M7xN7xK7/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M7xN7xK7/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M7xN7xK7/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M7xN7xK7/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M7xN7xK7/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M7xN7xK7/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M7xN7xK7/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M7xN7xK7/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M8xN8xK8/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M8xN8xK8/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M8xN8xK8/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M8xN8xK8/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M8xN8xK8/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M8xN8xK8/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M8xN8xK8/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M8xN8xK8/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M8xN8xK8/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M8xN8xK8/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M8xN8xK8/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M8xN8xK8/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M8xN8xK8/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M8xN8xK8/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M8xN8xK8/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M8xN8xK8/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M9xN9xK9/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M9xN9xK9/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M9xN9xK9/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M9xN9xK9/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M9xN9xK9/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M9xN9xK9/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M9xN9xK9/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M9xN9xK9/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M9xN9xK9/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M9xN9xK9/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M9xN9xK9/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M9xN9xK9/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M9xN9xK9/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M9xN9xK9/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M9xN9xK9/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M9xN9xK9/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M10xN10xK10/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M10xN10xK10/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M10xN10xK10/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M10xN10xK10/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M10xN10xK10/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M10xN10xK10/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M10xN10xK10/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M10xN10xK10/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M10xN10xK10/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M10xN10xK10/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M10xN10xK10/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M10xN10xK10/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M10xN10xK10/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M10xN10xK10/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M10xN10xK10/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M10xN10xK10/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M11xN11xK11/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M11xN11xK11/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M11xN11xK11/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M11xN11xK11/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M11xN11xK11/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M11xN11xK11/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M11xN11xK11/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M11xN11xK11/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M11xN11xK11/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M11xN11xK11/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M11xN11xK11/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M11xN11xK11/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M11xN11xK11/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M11xN11xK11/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M11xN11xK11/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M11xN11xK11/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M12xN12xK12/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M12xN12xK12/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M12xN12xK12/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M12xN12xK12/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M12xN12xK12/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M12xN12xK12/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M12xN12xK12/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M12xN12xK12/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M12xN12xK12/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M12xN12xK12/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M12xN12xK12/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M12xN12xK12/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M12xN12xK12/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M12xN12xK12/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M12xN12xK12/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M12xN12xK12/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M13xN13xK13/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M13xN13xK13/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M13xN13xK13/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M13xN13xK13/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M13xN13xK13/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M13xN13xK13/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M13xN13xK13/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M13xN13xK13/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M13xN13xK13/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M13xN13xK13/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M13xN13xK13/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M13xN13xK13/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M13xN13xK13/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M13xN13xK13/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M13xN13xK13/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M13xN13xK13/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M14xN14xK14/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M14xN14xK14/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M14xN14xK14/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M14xN14xK14/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M14xN14xK14/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M14xN14xK14/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M14xN14xK14/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M14xN14xK14/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M14xN14xK14/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M14xN14xK14/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M14xN14xK14/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M14xN14xK14/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M14xN14xK14/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M14xN14xK14/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M14xN14xK14/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M14xN14xK14/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M15xN15xK15/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M15xN15xK15/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M15xN15xK15/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M15xN15xK15/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M15xN15xK15/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M15xN15xK15/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M15xN15xK15/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M15xN15xK15/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize3/M15xN15xK15/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize3/M15xN15xK15/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M15xN15xK15/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize3/M15xN15xK15/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M15xN15xK15/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize3/M15xN15xK15/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M15xN15xK15/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize3/M15xN15xK15/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M16xN16xK16/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M16xN16xK16/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M16xN16xK16/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M16xN16xK16/Alpha1/Beta0 (1 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M16xN16xK16/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M16xN16xK16/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M16xN16xK16/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M16xN16xK16/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M32xN32xK32/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M32xN32xK32/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M32xN32xK32/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M32xN32xK32/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M32xN32xK32/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M32xN32xK32/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M32xN32xK32/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M32xN32xK32/Alpha1/Beta0 (0 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M64xN64xK64/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M64xN64xK64/Alpha1/Beta0 (6 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M64xN64xK64/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M64xN64xK64/Alpha1/Beta0 (5 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M64xN64xK64/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M64xN64xK64/Alpha1/Beta0 (5 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M64xN64xK64/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M64xN64xK64/Alpha1/Beta0 (4 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M128xN128xK128/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M128xN128xK128/Alpha1/Beta0 (34 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M128xN128xK128/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M128xN128xK128/Alpha1/Beta0 (40 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M128xN128xK128/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M128xN128xK128/Alpha1/Beta0 (34 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M128xN128xK128/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M128xN128xK128/Alpha1/Beta0 (34 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M256xN256xK256/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M256xN256xK256/Alpha1/Beta0 (269 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M256xN256xK256/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M256xN256xK256/Alpha1/Beta0 (276 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M256xN256xK256/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M256xN256xK256/Alpha1/Beta0 (265 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M256xN256xK256/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M256xN256xK256/Alpha1/Beta0 (272 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M256xN256xK256/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M256xN256xK256/Alpha1/Beta0 (261 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M256xN256xK256/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M256xN256xK256/Alpha1/Beta0 (276 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M256xN256xK256/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M256xN256xK256/Alpha1/Beta0 (263 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M256xN256xK256/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M256xN256xK256/Alpha1/Beta0 (257 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M288xN288xK288/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M288xN288xK288/Alpha1/Beta0 (371 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M288xN288xK288/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M288xN288xK288/Alpha1/Beta0 (407 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M288xN288xK288/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M288xN288xK288/Alpha1/Beta0 (389 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M288xN288xK288/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M288xN288xK288/Alpha1/Beta0 (373 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M128xN3072xK768/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M128xN3072xK768/Alpha1/Beta0 (5110 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M128xN3072xK768/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M128xN3072xK768/Alpha1/Beta0 (4775 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M128xN3072xK768/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M128xN3072xK768/Alpha1/Beta0 (5267 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M128xN3072xK768/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M128xN3072xK768/Alpha1/Beta0 (4464 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M128xN768xK3072/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M128xN768xK3072/Alpha1/Beta0 (5078 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M128xN768xK3072/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M128xN768xK3072/Alpha1/Beta0 (5080 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M128xN768xK3072/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M128xN768xK3072/Alpha1/Beta0 (5310 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M128xN768xK3072/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M128xN768xK3072/Alpha1/Beta0 (4672 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize7/M25xN81xK79/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize7/M25xN81xK79/Alpha1/Beta0 (16 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize7/M25xN81xK79/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize7/M25xN81xK79/Alpha1/Beta0 (18 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize7/M25xN81xK79/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize7/M25xN81xK79/Alpha1/Beta0 (16 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize7/M25xN81xK79/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize7/M25xN81xK79/Alpha1/Beta0 (17 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/B/BatchSize1/M1024xN1xK512/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/B/BatchSize1/M1024xN1xK512/Alpha1/Beta0 (29 ms)
+[ RUN      ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M1024xN1xK512/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.A/TransB/BatchSize1/M1024xN1xK512/Alpha1/Beta0 (29 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M1024xN1xK512/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/B/BatchSize1/M1024xN1xK512/Alpha1/Beta0 (28 ms)
+[ RUN      ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M1024xN1xK512/Alpha1/Beta0
+[       OK ] SGemm_NoPack_Threaded.TransA/TransB/BatchSize1/M1024xN1xK512/Alpha1/Beta0 (28 ms)
+[----------] 172 tests from SGemm_NoPack_Threaded (43920 ms total)
+
+[----------] Global test environment tear-down
+[==========] 172 tests from 1 test suite ran. (43928 ms total)
+[  PASSED  ] 172 tests.

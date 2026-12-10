@@ -1,0 +1,111 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SequenceOpsTest.*
+[==========] Running 46 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 46 tests from SequenceOpsTest
+[ RUN      ] SequenceOpsTest.ConcatFromSequence_Stack_Axis0
+[       OK ] SequenceOpsTest.ConcatFromSequence_Stack_Axis0 (181 ms)
+[ RUN      ] SequenceOpsTest.ConcatFromSequence_Stack_Axis1
+[       OK ] SequenceOpsTest.ConcatFromSequence_Stack_Axis1 (5 ms)
+[ RUN      ] SequenceOpsTest.ConcatFromSequence_Stack_Axis2
+[       OK ] SequenceOpsTest.ConcatFromSequence_Stack_Axis2 (5 ms)
+[ RUN      ] SequenceOpsTest.ConcatFromSequence_Stack_Axis1_WithEmptyInput
+[       OK ] SequenceOpsTest.ConcatFromSequence_Stack_Axis1_WithEmptyInput (2 ms)
+[ RUN      ] SequenceOpsTest.ConcatFromSequence_Stack_ScalarInputs
+[       OK ] SequenceOpsTest.ConcatFromSequence_Stack_ScalarInputs (3 ms)
+[ RUN      ] SequenceOpsTest.ConcatFromSequence_Concat_Axis0
+[       OK ] SequenceOpsTest.ConcatFromSequence_Concat_Axis0 (3 ms)
+[ RUN      ] SequenceOpsTest.ConcatFromSequence_Concat_Axis1
+[       OK ] SequenceOpsTest.ConcatFromSequence_Concat_Axis1 (3 ms)
+[ RUN      ] SequenceOpsTest.ConcatFromSequence_Concat_Axis2
+[1;31m2026-12-10 06:36:40.247485 [E:onnxruntime:ConcatFromSequence, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ConcatFromSequence node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/common.h:31 int64_t onnxruntime::HandleNegativeAxis(int64_t, int64_t) IsAxisInRange(axis, tensor_rank) was false. axis 2 is not in valid range [-2,1]
+[m
+[       OK ] SequenceOpsTest.ConcatFromSequence_Concat_Axis2 (12 ms)
+[ RUN      ] SequenceOpsTest.ConcatFromSequence_Concat_Axis1_WithEmptyInput
+[       OK ] SequenceOpsTest.ConcatFromSequence_Concat_Axis1_WithEmptyInput (3 ms)
+[ RUN      ] SequenceOpsTest.ConcatFromSequence_Concat_ScalarInputs
+[1;31m2026-12-10 06:36:40.257424 [E:onnxruntime:ConcatFromSequence, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ConcatFromSequence node. Name:'node1' Status Message: concat.cc:104 PrepareForCompute Cannot concatenate scalars[m
+[       OK ] SequenceOpsTest.ConcatFromSequence_Concat_ScalarInputs (3 ms)
+[ RUN      ] SequenceOpsTest.SequenceLengthPositiveFloat
+[       OK ] SequenceOpsTest.SequenceLengthPositiveFloat (5 ms)
+[ RUN      ] SequenceOpsTest.SequenceLengthPositiveInt64
+[       OK ] SequenceOpsTest.SequenceLengthPositiveInt64 (3 ms)
+[ RUN      ] SequenceOpsTest.SequenceAtPositiveIdx
+[       OK ] SequenceOpsTest.SequenceAtPositiveIdx (5 ms)
+[ RUN      ] SequenceOpsTest.SequenceAtNegativeIdx
+[       OK ] SequenceOpsTest.SequenceAtNegativeIdx (4 ms)
+[ RUN      ] SequenceOpsTest.SequenceAtInvalidPositiveIdx
+[1;31m2026-12-10 06:36:40.282217 [E:onnxruntime:SequenceAt, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running SequenceAt node. Name:'node1' Status Message: Invalid sequence index (10) specified for sequence of size (2)[m
+[       OK ] SequenceOpsTest.SequenceAtInvalidPositiveIdx (3 ms)
+[ RUN      ] SequenceOpsTest.SequenceAtInvalidNegativeIdx
+[1;31m2026-12-10 06:36:40.286211 [E:onnxruntime:SequenceAt, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running SequenceAt node. Name:'node1' Status Message: Invalid sequence index (-10) specified for sequence of size (2)[m
+[       OK ] SequenceOpsTest.SequenceAtInvalidNegativeIdx (2 ms)
+[ RUN      ] SequenceOpsTest.SequenceEmptyDefault
+[       OK ] SequenceOpsTest.SequenceEmptyDefault (4 ms)
+[ RUN      ] SequenceOpsTest.SequenceEmptyInt64
+[       OK ] SequenceOpsTest.SequenceEmptyInt64 (1 ms)
+[ RUN      ] SequenceOpsTest.SequenceInsertPositiveDefaultFloat
+[       OK ] SequenceOpsTest.SequenceInsertPositiveDefaultFloat (4 ms)
+[ RUN      ] SequenceOpsTest.SequenceInsertPositiveDefault
+[       OK ] SequenceOpsTest.SequenceInsertPositiveDefault (4 ms)
+[ RUN      ] SequenceOpsTest.SequenceInsertEmptyLast
+[       OK ] SequenceOpsTest.SequenceInsertEmptyLast (5 ms)
+[ RUN      ] SequenceOpsTest.SequenceInsertLast
+[       OK ] SequenceOpsTest.SequenceInsertLast (3 ms)
+[ RUN      ] SequenceOpsTest.SequenceInsertValidPositiveIdx
+[       OK ] SequenceOpsTest.SequenceInsertValidPositiveIdx (4 ms)
+[ RUN      ] SequenceOpsTest.SequenceInsertValidNegativeIdx
+[       OK ] SequenceOpsTest.SequenceInsertValidNegativeIdx (4 ms)
+[ RUN      ] SequenceOpsTest.SequenceInsertInvalidPositiveIdx
+[1;31m2026-12-10 06:36:40.328547 [E:onnxruntime:SequenceInsert, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running SequenceInsert node. Name:'node1' Status Message: Invalid sequence index (99) specified for sequence of size (2)[m
+[       OK ] SequenceOpsTest.SequenceInsertInvalidPositiveIdx (3 ms)
+[ RUN      ] SequenceOpsTest.SequenceInsertInvalidNegativeIdx
+[1;31m2026-12-10 06:36:40.332507 [E:onnxruntime:SequenceInsert, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running SequenceInsert node. Name:'node1' Status Message: Invalid sequence index (-99) specified for sequence of size (2)[m
+[       OK ] SequenceOpsTest.SequenceInsertInvalidNegativeIdx (3 ms)
+[ RUN      ] SequenceOpsTest.SequenceErasePositiveDefault
+[       OK ] SequenceOpsTest.SequenceErasePositiveDefault (2 ms)
+[ RUN      ] SequenceOpsTest.SequenceEraseValidPositiveIdx
+[       OK ] SequenceOpsTest.SequenceEraseValidPositiveIdx (3 ms)
+[ RUN      ] SequenceOpsTest.SequenceEraseValidNegativeIdx
+[       OK ] SequenceOpsTest.SequenceEraseValidNegativeIdx (2 ms)
+[ RUN      ] SequenceOpsTest.SequenceEraseInvalidPositiveIdx
+[1;31m2026-12-10 06:36:40.346751 [E:onnxruntime:SequenceErase, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running SequenceErase node. Name:'node1' Status Message: Invalid sequence index (99) specified for sequence of size (4)[m
+[       OK ] SequenceOpsTest.SequenceEraseInvalidPositiveIdx (3 ms)
+[ RUN      ] SequenceOpsTest.SequenceEraseInvalidNegativeIdx
+[1;31m2026-12-10 06:36:40.350146 [E:onnxruntime:SequenceErase, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running SequenceErase node. Name:'node1' Status Message: Invalid sequence index (-99) specified for sequence of size (4)[m
+[       OK ] SequenceOpsTest.SequenceEraseInvalidNegativeIdx (2 ms)
+[ RUN      ] SequenceOpsTest.SequenceConstructPositive
+[       OK ] SequenceOpsTest.SequenceConstructPositive (4 ms)
+[ RUN      ] SequenceOpsTest.SplitToSequence_DefaultAxis0EqualSplitFloat
+[       OK ] SequenceOpsTest.SplitToSequence_DefaultAxis0EqualSplitFloat (5 ms)
+[ RUN      ] SequenceOpsTest.SplitToSequence_DefaultAxis0EqualSplitMLFloat16
+[       OK ] SequenceOpsTest.SplitToSequence_DefaultAxis0EqualSplitMLFloat16 (5 ms)
+[ RUN      ] SequenceOpsTest.SplitToSequence_DefaultAxis0EqualSplitLong
+[       OK ] SequenceOpsTest.SplitToSequence_DefaultAxis0EqualSplitLong (3 ms)
+[ RUN      ] SequenceOpsTest.SplitToSequence_DefaultAxis0EqualSplitFloatScalarSplit
+[       OK ] SequenceOpsTest.SplitToSequence_DefaultAxis0EqualSplitFloatScalarSplit (3 ms)
+[ RUN      ] SequenceOpsTest.SplitToSequence_Axis0DefaultSplitFloatSetAxisExplicitly
+[       OK ] SequenceOpsTest.SplitToSequence_Axis0DefaultSplitFloatSetAxisExplicitly (3 ms)
+[ RUN      ] SequenceOpsTest.SplitToSequence_PositiveAxisScalarSplit
+[       OK ] SequenceOpsTest.SplitToSequence_PositiveAxisScalarSplit (3 ms)
+[ RUN      ] SequenceOpsTest.SplitToSequence_StringSplit
+[       OK ] SequenceOpsTest.SplitToSequence_StringSplit (5 ms)
+[ RUN      ] SequenceOpsTest.SplitToSequence_DefaultAxis0UnevenSplitFloat
+[       OK ] SequenceOpsTest.SplitToSequence_DefaultAxis0UnevenSplitFloat (4 ms)
+[ RUN      ] SequenceOpsTest.SplitToSequence_DefaultAxis0UnevenSplitFloat2
+[       OK ] SequenceOpsTest.SplitToSequence_DefaultAxis0UnevenSplitFloat2 (4 ms)
+[ RUN      ] SequenceOpsTest.SplitToSequence_PositiveAxisUnevenSplit
+[       OK ] SequenceOpsTest.SplitToSequence_PositiveAxisUnevenSplit (3 ms)
+[ RUN      ] SequenceOpsTest.SplitToSequence_Axis0DefaultSplitFloatSetAxisExplicitlyDontKeepDims3Dim
+[       OK ] SequenceOpsTest.SplitToSequence_Axis0DefaultSplitFloatSetAxisExplicitlyDontKeepDims3Dim (3 ms)
+[ RUN      ] SequenceOpsTest.SplitToSequence_Axis0DefaultSplitFloatSetAxisExplicitlyDontKeepDims2Dim
+[       OK ] SequenceOpsTest.SplitToSequence_Axis0DefaultSplitFloatSetAxisExplicitlyDontKeepDims2Dim (3 ms)
+[ RUN      ] SequenceOpsTest.SplitToSequence_PositiveAxisDontKeepDims
+[       OK ] SequenceOpsTest.SplitToSequence_PositiveAxisDontKeepDims (3 ms)
+[ RUN      ] SequenceOpsTest.SplitToSequence_BoolSplit
+[       OK ] SequenceOpsTest.SplitToSequence_BoolSplit (5 ms)
+[----------] 46 tests from SequenceOpsTest (396 ms total)
+
+[----------] Global test environment tear-down
+[==========] 46 tests from 1 test suite ran. (400 ms total)
+[  PASSED  ] 46 tests.

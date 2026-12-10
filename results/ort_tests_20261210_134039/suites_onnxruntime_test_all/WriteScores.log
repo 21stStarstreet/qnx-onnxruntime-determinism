@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = WriteScores.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from WriteScores
+[ RUN      ] WriteScores.multiple_scores_transform_none
+[       OK ] WriteScores.multiple_scores_transform_none (7 ms)
+[ RUN      ] WriteScores.single_score_transform_none
+[       OK ] WriteScores.single_score_transform_none (0 ms)
+[ RUN      ] WriteScores.single_score_transform_none_add_second_class
+[       OK ] WriteScores.single_score_transform_none_add_second_class (0 ms)
+[----------] 3 tests from WriteScores (11 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (15 ms total)
+[  PASSED  ] 3 tests.

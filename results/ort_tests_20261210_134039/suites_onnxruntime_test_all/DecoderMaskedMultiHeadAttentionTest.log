@@ -1,0 +1,14 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = DecoderMaskedMultiHeadAttentionTest.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from DecoderMaskedMultiHeadAttentionTest
+[ RUN      ] DecoderMaskedMultiHeadAttentionTest.cpu_cross_attn_fp32
+[       OK ] DecoderMaskedMultiHeadAttentionTest.cpu_cross_attn_fp32 (216 ms)
+[ RUN      ] DecoderMaskedMultiHeadAttentionTest.cpu_self_attn_fp32
+[       OK ] DecoderMaskedMultiHeadAttentionTest.cpu_self_attn_fp32 (43 ms)
+[----------] 2 tests from DecoderMaskedMultiHeadAttentionTest (262 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (267 ms total)
+[  PASSED  ] 2 tests.

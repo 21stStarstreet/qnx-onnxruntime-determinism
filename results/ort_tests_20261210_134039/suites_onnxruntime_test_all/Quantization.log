@@ -1,0 +1,36 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = Quantization.*
+[==========] Running 13 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 13 tests from Quantization
+[ RUN      ] Quantization.CreateQuantizationParamsFromTensors
+[       OK ] Quantization.CreateQuantizationParamsFromTensors (6 ms)
+[ RUN      ] Quantization.QuantizeFloat_Int8
+[       OK ] Quantization.QuantizeFloat_Int8 (0 ms)
+[ RUN      ] Quantization.QuantizeFloatValues_Int8
+[       OK ] Quantization.QuantizeFloatValues_Int8 (0 ms)
+[ RUN      ] Quantization.QuantizeLinear_Int8
+[       OK ] Quantization.QuantizeLinear_Int8 (0 ms)
+[ RUN      ] Quantization.Dequantize_Int8
+[       OK ] Quantization.Dequantize_Int8 (0 ms)
+[ RUN      ] Quantization.DequantizeValues_Int8
+[       OK ] Quantization.DequantizeValues_Int8 (0 ms)
+[ RUN      ] Quantization.QuantizeFloat_UInt8
+[       OK ] Quantization.QuantizeFloat_UInt8 (0 ms)
+[ RUN      ] Quantization.QuantizeFloatValues_UInt8
+[       OK ] Quantization.QuantizeFloatValues_UInt8 (0 ms)
+[ RUN      ] Quantization.QuantizeLinear_UInt8
+[       OK ] Quantization.QuantizeLinear_UInt8 (0 ms)
+[ RUN      ] Quantization.Dequantize_UInt8
+[       OK ] Quantization.Dequantize_UInt8 (0 ms)
+[ RUN      ] Quantization.DequantizeValues_UInt8
+[       OK ] Quantization.DequantizeValues_UInt8 (0 ms)
+[ RUN      ] Quantization.QuantizeMismatchedVectorSizes
+[       OK ] Quantization.QuantizeMismatchedVectorSizes (3 ms)
+[ RUN      ] Quantization.QuantizeLinearMismatchedVectorSizes
+[       OK ] Quantization.QuantizeLinearMismatchedVectorSizes (0 ms)
+[----------] 13 tests from Quantization (19 ms total)
+
+[----------] Global test environment tear-down
+[==========] 13 tests from 1 test suite ran. (24 ms total)
+[  PASSED  ] 13 tests.

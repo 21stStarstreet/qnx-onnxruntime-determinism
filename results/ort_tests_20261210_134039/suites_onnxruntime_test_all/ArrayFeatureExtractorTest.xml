@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="6" failures="0" disabled="0" errors="0" time="0.214" timestamp="2026-12-10T06:34:56.132" name="AllTests">
+  <testsuite name="ArrayFeatureExtractorTest" tests="6" failures="0" disabled="0" skipped="0" errors="0" time="0.209" timestamp="2026-12-10T06:34:56.137">
+    <testcase name="Basic" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/array_feature_extractor_test.cc" line="18" status="run" result="completed" time="0.182" timestamp="2026-12-10T06:34:56.137" classname="ArrayFeatureExtractorTest" />
+    <testcase name="HigherDimensionalX" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/array_feature_extractor_test.cc" line="45" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:34:56.321" classname="ArrayFeatureExtractorTest" />
+    <testcase name="OneDimensionalX" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/array_feature_extractor_test.cc" line="84" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:34:56.327" classname="ArrayFeatureExtractorTest" />
+    <testcase name="InvalidInputEmptyX" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/array_feature_extractor_test.cc" line="91" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:34:56.331" classname="ArrayFeatureExtractorTest" />
+    <testcase name="InvalidInputEmptyY" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/array_feature_extractor_test.cc" line="98" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:34:56.339" classname="ArrayFeatureExtractorTest" />
+    <testcase name="InvalidInputOutOfBoundsY" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/array_feature_extractor_test.cc" line="105" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:34:56.342" classname="ArrayFeatureExtractorTest" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,32 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = NhwcTransformerTests.*
+[==========] Running 11 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 11 tests from NhwcTransformerTests
+[ RUN      ] NhwcTransformerTests.Conv
+[       OK ] NhwcTransformerTests.Conv (587 ms)
+[ RUN      ] NhwcTransformerTests.ConvBlockBinary
+[       OK ] NhwcTransformerTests.ConvBlockBinary (72 ms)
+[ RUN      ] NhwcTransformerTests.ConvMaxPool
+[       OK ] NhwcTransformerTests.ConvMaxPool (191 ms)
+[ RUN      ] NhwcTransformerTests.ConvMaxPoolIndexTensor
+[       OK ] NhwcTransformerTests.ConvMaxPoolIndexTensor (21 ms)
+[ RUN      ] NhwcTransformerTests.ConvGlobalAveragePool
+[       OK ] NhwcTransformerTests.ConvGlobalAveragePool (36 ms)
+[ RUN      ] NhwcTransformerTests.ConvAveragePool
+[       OK ] NhwcTransformerTests.ConvAveragePool (39 ms)
+[ RUN      ] NhwcTransformerTests.ConvSplit
+[       OK ] NhwcTransformerTests.ConvSplit (739 ms)
+[ RUN      ] NhwcTransformerTests.ConvSplitQLinearConcat
+[       OK ] NhwcTransformerTests.ConvSplitQLinearConcat (832 ms)
+[ RUN      ] NhwcTransformerTests.ConvPad
+[       OK ] NhwcTransformerTests.ConvPad (112 ms)
+[ RUN      ] NhwcTransformerTests.ConvBlockActivation
+[       OK ] NhwcTransformerTests.ConvBlockActivation (1304 ms)
+[ RUN      ] NhwcTransformerTests.ConvMixTensorRanks
+[       OK ] NhwcTransformerTests.ConvMixTensorRanks (23 ms)
+[----------] 11 tests from NhwcTransformerTests (3978 ms total)
+
+[----------] Global test environment tear-down
+[==========] 11 tests from 1 test suite ran. (3983 ms total)
+[  PASSED  ] 11 tests.

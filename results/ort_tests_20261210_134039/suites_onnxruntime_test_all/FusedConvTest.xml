@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" disabled="0" errors="0" time="0.222" timestamp="2026-12-10T06:30:29.841" name="AllTests">
+  <testsuite name="FusedConvTest" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.217" timestamp="2026-12-10T06:30:29.846">
+    <testcase name="Conv2D_HardSigmoid" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/fused_conv_test.cc" line="131" status="run" result="completed" time="0.196" timestamp="2026-12-10T06:30:29.846" classname="FusedConvTest" />
+    <testcase name="Conv2D_Relu" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/fused_conv_test.cc" line="152" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:30:30.044" classname="FusedConvTest" />
+    <testcase name="Conv2D_Bias_Relu" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/fused_conv_test.cc" line="172" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:30:30.051" classname="FusedConvTest" />
+    <testcase name="Cpu_Conv2D_Bias_Z_Relu" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/fused_conv_test.cc" line="222" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:30:30.057" classname="FusedConvTest" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.255" timestamp="2026-12-10T06:07:23.567" name="AllTests">
+  <testsuite name="SessionStateTestSharedInitalizersWithPrePacking" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.251" timestamp="2026-12-10T06:07:23.572">
+    <testcase name="test1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/session_state_test.cc" line="881" status="run" result="completed" time="0.164" timestamp="2026-12-10T06:07:23.572" classname="SessionStateTestSharedInitalizersWithPrePacking" />
+    <testcase name="test2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/session_state_test.cc" line="948" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:07:23.738" classname="SessionStateTestSharedInitalizersWithPrePacking" />
+    <testcase name="test3" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/session_state_test.cc" line="1023" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:07:23.742" classname="SessionStateTestSharedInitalizersWithPrePacking" />
+    <testcase name="test4" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/session_state_test.cc" line="1111" status="run" result="completed" time="0.026" timestamp="2026-12-10T06:07:23.746" classname="SessionStateTestSharedInitalizersWithPrePacking" />
+    <testcase name="TestPrepackedSerialization" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/session_state_test.cc" line="1236" status="run" result="completed" time="0.05" timestamp="2026-12-10T06:07:23.773" classname="SessionStateTestSharedInitalizersWithPrePacking" />
+  </testsuite>
+</testsuites>

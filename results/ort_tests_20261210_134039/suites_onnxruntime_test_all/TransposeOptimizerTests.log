@@ -1,0 +1,336 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TransposeOptimizerTests.*
+[==========] Running 163 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 163 tests from TransposeOptimizerTests
+[ RUN      ] TransposeOptimizerTests.TestSplit
+[       OK ] TransposeOptimizerTests.TestSplit (239 ms)
+[ RUN      ] TransposeOptimizerTests.TestSplitDefaultAxis
+[       OK ] TransposeOptimizerTests.TestSplitDefaultAxis (25 ms)
+[ RUN      ] TransposeOptimizerTests.TestSplitNegativeAxis
+[       OK ] TransposeOptimizerTests.TestSplitNegativeAxis (23 ms)
+[ RUN      ] TransposeOptimizerTests.TestConcat
+[       OK ] TransposeOptimizerTests.TestConcat (26 ms)
+[ RUN      ] TransposeOptimizerTests.TestPad
+[       OK ] TransposeOptimizerTests.TestPad (43 ms)
+[ RUN      ] TransposeOptimizerTests.TestPadOpset15
+[       OK ] TransposeOptimizerTests.TestPadOpset15 (31 ms)
+[ RUN      ] TransposeOptimizerTests.TestPadNonconst
+[       OK ] TransposeOptimizerTests.TestPadNonconst (44 ms)
+[ RUN      ] TransposeOptimizerTests.TestResize
+[       OK ] TransposeOptimizerTests.TestResize (47 ms)
+[ RUN      ] TransposeOptimizerTests.TestResizeOpset11
+[       OK ] TransposeOptimizerTests.TestResizeOpset11 (29 ms)
+[ RUN      ] TransposeOptimizerTests.TestResizeOpset15
+[       OK ] TransposeOptimizerTests.TestResizeOpset15 (31 ms)
+[ RUN      ] TransposeOptimizerTests.TestResizeSizeRoi
+[       OK ] TransposeOptimizerTests.TestResizeSizeRoi (33 ms)
+[ RUN      ] TransposeOptimizerTests.TestResizeRoiScalesZeroRank0
+[       OK ] TransposeOptimizerTests.TestResizeRoiScalesZeroRank0 (130 ms)
+[ RUN      ] TransposeOptimizerTests.TestResizeNonconst
+[       OK ] TransposeOptimizerTests.TestResizeNonconst (33 ms)
+[ RUN      ] TransposeOptimizerTests.TestResizeNonconstOpset13
+[       OK ] TransposeOptimizerTests.TestResizeNonconstOpset13 (33 ms)
+[ RUN      ] TransposeOptimizerTests.TestAdd
+[       OK ] TransposeOptimizerTests.TestAdd (24 ms)
+[ RUN      ] TransposeOptimizerTests.TestShape
+[       OK ] TransposeOptimizerTests.TestShape (21 ms)
+[ RUN      ] TransposeOptimizerTests.TestShapeOpset15
+[       OK ] TransposeOptimizerTests.TestShapeOpset15 (19 ms)
+[ RUN      ] TransposeOptimizerTests.TestShapeSliceNoStart
+[       OK ] TransposeOptimizerTests.TestShapeSliceNoStart (20 ms)
+[ RUN      ] TransposeOptimizerTests.TestShapeSliceNegativeEnd
+[       OK ] TransposeOptimizerTests.TestShapeSliceNegativeEnd (20 ms)
+[ RUN      ] TransposeOptimizerTests.TestShapeSliceNegativeStartNoEnd
+[       OK ] TransposeOptimizerTests.TestShapeSliceNegativeStartNoEnd (20 ms)
+[ RUN      ] TransposeOptimizerTests.TestShapeSliceStartAndEnd
+[       OK ] TransposeOptimizerTests.TestShapeSliceStartAndEnd (18 ms)
+[ RUN      ] TransposeOptimizerTests.TestShapeSliceEmptyResult
+[       OK ] TransposeOptimizerTests.TestShapeSliceEmptyResult (20 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumKeepdimsTrue
+[       OK ] TransposeOptimizerTests.TestReduceSumKeepdimsTrue (27 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsTrue
+[       OK ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsTrue (21 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumKeepdimsFalse
+[       OK ] TransposeOptimizerTests.TestReduceSumKeepdimsFalse (22 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsFalse
+[       OK ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsFalse (18 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumKeepdimsTrueOpset15
+[       OK ] TransposeOptimizerTests.TestReduceSumKeepdimsTrueOpset15 (11 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsTrueOpset15
+[       OK ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsTrueOpset15 (10 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsTrueNoopEmptyTrueOpset15
+[       OK ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsTrueNoopEmptyTrueOpset15 (12 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsTrueNoopEmptyFalseOpset15
+[       OK ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsTrueNoopEmptyFalseOpset15 (10 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumNoAxesInputOpset15
+[       OK ] TransposeOptimizerTests.TestReduceSumNoAxesInputOpset15 (10 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumKeepdimsFalseOpset15
+[       OK ] TransposeOptimizerTests.TestReduceSumKeepdimsFalseOpset15 (12 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsFalseOpset15
+[       OK ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsFalseOpset15 (10 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsFalseNoopEmptyTrueOpset15
+[       OK ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsFalseNoopEmptyTrueOpset15 (12 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsFalseNoopEmptyFalseOpset15
+[       OK ] TransposeOptimizerTests.TestReduceSumEmptyAxesKeepdimsFalseNoopEmptyFalseOpset15 (10 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumNoAxesInput_2Opset15
+[       OK ] TransposeOptimizerTests.TestReduceSumNoAxesInput_2Opset15 (10 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumNonconstKeepdimsTrueNoOptOpset13
+[       OK ] TransposeOptimizerTests.TestReduceSumNonconstKeepdimsTrueNoOptOpset13 (14 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceSumNonconstKeepdimsFalseNoOptOpset13
+[       OK ] TransposeOptimizerTests.TestReduceSumNonconstKeepdimsFalseNoOptOpset13 (13 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceMaxKeepdimsTrue
+[       OK ] TransposeOptimizerTests.TestReduceMaxKeepdimsTrue (24 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceMaxKeepdimsTrueDefaultAxes
+[       OK ] TransposeOptimizerTests.TestReduceMaxKeepdimsTrueDefaultAxes (21 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceMaxKeepdimsFalse
+[       OK ] TransposeOptimizerTests.TestReduceMaxKeepdimsFalse (24 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceMaxKeepdimsFalseDefaultAxes
+[       OK ] TransposeOptimizerTests.TestReduceMaxKeepdimsFalseDefaultAxes (21 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceMax
+[       OK ] TransposeOptimizerTests.TestReduceMax (25 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceMaxDefaultAxes
+[       OK ] TransposeOptimizerTests.TestReduceMaxDefaultAxes (22 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceOpsReduceLogSum
+[       OK ] TransposeOptimizerTests.TestReduceOpsReduceLogSum (25 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceOpsReduceLogSumExp
+[       OK ] TransposeOptimizerTests.TestReduceOpsReduceLogSumExp (27 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceOpsReduceMax
+[       OK ] TransposeOptimizerTests.TestReduceOpsReduceMax (27 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceOpsReduceMean
+[       OK ] TransposeOptimizerTests.TestReduceOpsReduceMean (25 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceOpsReduceMin
+[       OK ] TransposeOptimizerTests.TestReduceOpsReduceMin (24 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceOpsReduceProd
+[       OK ] TransposeOptimizerTests.TestReduceOpsReduceProd (22 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceOpsReduceSumSquare
+[       OK ] TransposeOptimizerTests.TestReduceOpsReduceSumSquare (22 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceOpsReduceL1
+[       OK ] TransposeOptimizerTests.TestReduceOpsReduceL1 (22 ms)
+[ RUN      ] TransposeOptimizerTests.TestReduceOpsReduceL2
+[       OK ] TransposeOptimizerTests.TestReduceOpsReduceL2 (22 ms)
+[ RUN      ] TransposeOptimizerTests.TestSqueezeOpset7
+[       OK ] TransposeOptimizerTests.TestSqueezeOpset7 (11 ms)
+[ RUN      ] TransposeOptimizerTests.TestSqueezeOpset11
+[       OK ] TransposeOptimizerTests.TestSqueezeOpset11 (10 ms)
+[ RUN      ] TransposeOptimizerTests.TestSqueezeOpset15
+[       OK ] TransposeOptimizerTests.TestSqueezeOpset15 (13 ms)
+[ RUN      ] TransposeOptimizerTests.TestSqueezeEmptyNoOpt
+[       OK ] TransposeOptimizerTests.TestSqueezeEmptyNoOpt (18 ms)
+[ RUN      ] TransposeOptimizerTests.TestSqueezeEmptyNoOptOpset15
+[       OK ] TransposeOptimizerTests.TestSqueezeEmptyNoOptOpset15 (8 ms)
+[ RUN      ] TransposeOptimizerTests.TestSqueezeNonconstNoOpt
+[       OK ] TransposeOptimizerTests.TestSqueezeNonconstNoOpt (19 ms)
+[ RUN      ] TransposeOptimizerTests.TestUnsqueezeOpset7
+[       OK ] TransposeOptimizerTests.TestUnsqueezeOpset7 (11 ms)
+[ RUN      ] TransposeOptimizerTests.TestUnsqueezeOpset11
+[       OK ] TransposeOptimizerTests.TestUnsqueezeOpset11 (12 ms)
+[ RUN      ] TransposeOptimizerTests.TestUnsqueezeOpset15
+[       OK ] TransposeOptimizerTests.TestUnsqueezeOpset15 (12 ms)
+[ RUN      ] TransposeOptimizerTests.TestUnsqueezeNonconstNoOpt
+[       OK ] TransposeOptimizerTests.TestUnsqueezeNonconstNoOpt (12 ms)
+[ RUN      ] TransposeOptimizerTests.TestSlice
+[       OK ] TransposeOptimizerTests.TestSlice (14 ms)
+[ RUN      ] TransposeOptimizerTests.TestSliceNoAxes
+[       OK ] TransposeOptimizerTests.TestSliceNoAxes (10 ms)
+[ RUN      ] TransposeOptimizerTests.TestSliceOpset15
+[       OK ] TransposeOptimizerTests.TestSliceOpset15 (26 ms)
+[ RUN      ] TransposeOptimizerTests.TestSliceNoAxesOpset15
+[       OK ] TransposeOptimizerTests.TestSliceNoAxesOpset15 (25 ms)
+[ RUN      ] TransposeOptimizerTests.TestSliceNegativeAxesInt32
+[       OK ] TransposeOptimizerTests.TestSliceNegativeAxesInt32 (26 ms)
+[ RUN      ] TransposeOptimizerTests.TestSliceStepsInt32
+[       OK ] TransposeOptimizerTests.TestSliceStepsInt32 (26 ms)
+[ RUN      ] TransposeOptimizerTests.TestSliceNegativeAxes
+[       OK ] TransposeOptimizerTests.TestSliceNegativeAxes (26 ms)
+[ RUN      ] TransposeOptimizerTests.TestSliceSteps
+[       OK ] TransposeOptimizerTests.TestSliceSteps (25 ms)
+[ RUN      ] TransposeOptimizerTests.TestSliceNonconstNoOpt
+[       OK ] TransposeOptimizerTests.TestSliceNonconstNoOpt (28 ms)
+[ RUN      ] TransposeOptimizerTests.TestSliceNonconstInt32NoOpt
+[       OK ] TransposeOptimizerTests.TestSliceNonconstInt32NoOpt (26 ms)
+[ RUN      ] TransposeOptimizerTests.TestSliceDefaultAxesNonconstStarts
+[       OK ] TransposeOptimizerTests.TestSliceDefaultAxesNonconstStarts (27 ms)
+[ RUN      ] TransposeOptimizerTests.TestSliceDefaultAxesNonconstStartsUnknownLengthNoOpt
+[       OK ] TransposeOptimizerTests.TestSliceDefaultAxesNonconstStartsUnknownLengthNoOpt (25 ms)
+[ RUN      ] TransposeOptimizerTests.TestSliceDefaultAxesNonconstStartsInt32
+[       OK ] TransposeOptimizerTests.TestSliceDefaultAxesNonconstStartsInt32 (26 ms)
+[ RUN      ] TransposeOptimizerTests.TestSliceDefaultAxesNonconstStartsUnknownLengthInt32NoOpt
+[       OK ] TransposeOptimizerTests.TestSliceDefaultAxesNonconstStartsUnknownLengthInt32NoOpt (25 ms)
+[ RUN      ] TransposeOptimizerTests.TestTile
+[       OK ] TransposeOptimizerTests.TestTile (23 ms)
+[ RUN      ] TransposeOptimizerTests.TestTileNonconstReps
+[       OK ] TransposeOptimizerTests.TestTileNonconstReps (24 ms)
+[ RUN      ] TransposeOptimizerTests.TestArgMinNoAxisKeepdimsTrue
+[       OK ] TransposeOptimizerTests.TestArgMinNoAxisKeepdimsTrue (25 ms)
+[ RUN      ] TransposeOptimizerTests.TestArgMinNoAxisKeepdimsFalse
+[       OK ] TransposeOptimizerTests.TestArgMinNoAxisKeepdimsFalse (23 ms)
+[ RUN      ] TransposeOptimizerTests.TestArgMinNoAxis
+[       OK ] TransposeOptimizerTests.TestArgMinNoAxis (22 ms)
+[ RUN      ] TransposeOptimizerTests.TestArgMinKeepdimsTrue
+[       OK ] TransposeOptimizerTests.TestArgMinKeepdimsTrue (23 ms)
+[ RUN      ] TransposeOptimizerTests.TestArgMinKeepdimsFalse
+[       OK ] TransposeOptimizerTests.TestArgMinKeepdimsFalse (23 ms)
+[ RUN      ] TransposeOptimizerTests.TestArgMin
+[       OK ] TransposeOptimizerTests.TestArgMin (24 ms)
+[ RUN      ] TransposeOptimizerTests.TestArgMax
+[       OK ] TransposeOptimizerTests.TestArgMax (23 ms)
+[ RUN      ] TransposeOptimizerTests.TestSoftmax
+[       OK ] TransposeOptimizerTests.TestSoftmax (12 ms)
+[ RUN      ] TransposeOptimizerTests.TestSoftmaxNoAxis
+[       OK ] TransposeOptimizerTests.TestSoftmaxNoAxis (11 ms)
+[ RUN      ] TransposeOptimizerTests.TestSoftmax_2
+[       OK ] TransposeOptimizerTests.TestSoftmax_2 (10 ms)
+[ RUN      ] TransposeOptimizerTests.TestSoftmaxNoOptimization
+[       OK ] TransposeOptimizerTests.TestSoftmaxNoOptimization (10 ms)
+[ RUN      ] TransposeOptimizerTests.TestSoftmaxNoOptimization_2
+[       OK ] TransposeOptimizerTests.TestSoftmaxNoOptimization_2 (10 ms)
+[ RUN      ] TransposeOptimizerTests.TestSoftmaxNoOptimization_3
+[       OK ] TransposeOptimizerTests.TestSoftmaxNoOptimization_3 (11 ms)
+[ RUN      ] TransposeOptimizerTests.TestSoftmaxNoAxisOpset15
+[       OK ] TransposeOptimizerTests.TestSoftmaxNoAxisOpset15 (11 ms)
+[ RUN      ] TransposeOptimizerTests.TestSoftmaxOpset15
+[       OK ] TransposeOptimizerTests.TestSoftmaxOpset15 (10 ms)
+[ RUN      ] TransposeOptimizerTests.TestHardmaxAndLogSoftmaxNoAxis
+[       OK ] TransposeOptimizerTests.TestHardmaxAndLogSoftmaxNoAxis (10 ms)
+[ RUN      ] TransposeOptimizerTests.TestHardmaxAndLogSoftmaxNoAxis_2
+[       OK ] TransposeOptimizerTests.TestHardmaxAndLogSoftmaxNoAxis_2 (10 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsAdd
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsAdd (30 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsMul
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsMul (28 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsSub
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsSub (27 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsDiv
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsDiv (27 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsPRelu
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsPRelu (27 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsGreater
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsGreater (32 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsLess
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsLess (30 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsPow
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsPow (27 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsMax
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsMax (28 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsMin
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsMin (27 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsMean
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsMean (25 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsSum
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsSum (26 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsGreaterOrEqual
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsGreaterOrEqual (26 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsLessOrEqual
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsLessOrEqual (25 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsEqual
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsEqual (29 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsAnd
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsAnd (28 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsOr
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsOr (26 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsXor
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsXor (26 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsMod
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsMod (26 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastOpsBitShift
+[       OK ] TransposeOptimizerTests.TestBroadcastOpsBitShift (27 ms)
+[ RUN      ] TransposeOptimizerTests.TestWhere
+[       OK ] TransposeOptimizerTests.TestWhere (29 ms)
+[ RUN      ] TransposeOptimizerTests.TestQuantizeLinearScalar
+[       OK ] TransposeOptimizerTests.TestQuantizeLinearScalar (188 ms)
+[ RUN      ] TransposeOptimizerTests.TestQuantizeLinearScalarIgnoreAxis
+[       OK ] TransposeOptimizerTests.TestQuantizeLinearScalarIgnoreAxis (178 ms)
+[ RUN      ] TransposeOptimizerTests.TestQuantizeLinearVector
+[       OK ] TransposeOptimizerTests.TestQuantizeLinearVector (180 ms)
+[ RUN      ] TransposeOptimizerTests.TestQuantizeLinearVectorUnknownRank
+[       OK ] TransposeOptimizerTests.TestQuantizeLinearVectorUnknownRank (178 ms)
+[ RUN      ] TransposeOptimizerTests.TestQuantizeLinearScalarOpset10
+[       OK ] TransposeOptimizerTests.TestQuantizeLinearScalarOpset10 (13 ms)
+[ RUN      ] TransposeOptimizerTests.TestDequantizeLinearScalarIgnoreAxis
+[       OK ] TransposeOptimizerTests.TestDequantizeLinearScalarIgnoreAxis (191 ms)
+[ RUN      ] TransposeOptimizerTests.TestDequantizeLinearVector
+[       OK ] TransposeOptimizerTests.TestDequantizeLinearVector (183 ms)
+[ RUN      ] TransposeOptimizerTests.TestDequantizeLinearNoAxis
+[       OK ] TransposeOptimizerTests.TestDequantizeLinearNoAxis (184 ms)
+[ RUN      ] TransposeOptimizerTests.TestCast
+[       OK ] TransposeOptimizerTests.TestCast (22 ms)
+[ RUN      ] TransposeOptimizerTests.TestQLinearSoftmax
+[       OK ] TransposeOptimizerTests.TestQLinearSoftmax (480 ms)
+[ RUN      ] TransposeOptimizerTests.TestBroadcastReusedInputs
+[       OK ] TransposeOptimizerTests.TestBroadcastReusedInputs (33 ms)
+[ RUN      ] TransposeOptimizerTests.TestTransposeGraphOutput
+[       OK ] TransposeOptimizerTests.TestTransposeGraphOutput (20 ms)
+[ RUN      ] TransposeOptimizerTests.TestSimpleReshapeAsTranspose
+[       OK ] TransposeOptimizerTests.TestSimpleReshapeAsTranspose (29 ms)
+[ RUN      ] TransposeOptimizerTests.TestReshapeAsTransposeGraphOutput
+[       OK ] TransposeOptimizerTests.TestReshapeAsTransposeGraphOutput (25 ms)
+[ RUN      ] TransposeOptimizerTests.TestReshapeCanMerge
+[       OK ] TransposeOptimizerTests.TestReshapeCanMerge (86 ms)
+[ RUN      ] TransposeOptimizerTests.TestReshapeCancelsTranspose
+[       OK ] TransposeOptimizerTests.TestReshapeCancelsTranspose (44 ms)
+[ RUN      ] TransposeOptimizerTests.TestReshapeCantMerge
+[       OK ] TransposeOptimizerTests.TestReshapeCantMerge (41 ms)
+[ RUN      ] TransposeOptimizerTests.TestReshapeWithZero
+[       OK ] TransposeOptimizerTests.TestReshapeWithZero (54 ms)
+[ RUN      ] TransposeOptimizerTests.TestReshapeWithMinusOne
+[       OK ] TransposeOptimizerTests.TestReshapeWithMinusOne (27 ms)
+[ RUN      ] TransposeOptimizerTests.TestCancelingNodesGraphOutputs
+[       OK ] TransposeOptimizerTests.TestCancelingNodesGraphOutputs (25 ms)
+[ RUN      ] TransposeOptimizerTests.TestNonCancelingReshapeDueToNonConstShape
+[       OK ] TransposeOptimizerTests.TestNonCancelingReshapeDueToNonConstShape (28 ms)
+[ RUN      ] TransposeOptimizerTests.TestPushBroadcastUnsqueezeTranspose
+[       OK ] TransposeOptimizerTests.TestPushBroadcastUnsqueezeTranspose (33 ms)
+[ RUN      ] TransposeOptimizerTests.TestOptimizeTowardsTranspose
+[       OK ] TransposeOptimizerTests.TestOptimizeTowardsTranspose (28 ms)
+[ RUN      ] TransposeOptimizerTests.TestOnlyOptimizeTowardsTranspose
+[       OK ] TransposeOptimizerTests.TestOnlyOptimizeTowardsTranspose (24 ms)
+[ RUN      ] TransposeOptimizerTests.TestDontOptimizeWrongInput
+[       OK ] TransposeOptimizerTests.TestDontOptimizeWrongInput (28 ms)
+[ RUN      ] TransposeOptimizerTests.TestOptimizeBothInputs
+[       OK ] TransposeOptimizerTests.TestOptimizeBothInputs (23 ms)
+[ RUN      ] TransposeOptimizerTests.TestOmitIdentityTranspose
+[       OK ] TransposeOptimizerTests.TestOmitIdentityTranspose (20 ms)
+[ RUN      ] TransposeOptimizerTests.RegressionTest_GitHubIssue9671
+[       OK ] TransposeOptimizerTests.RegressionTest_GitHubIssue9671 (64 ms)
+[ RUN      ] TransposeOptimizerTests.RegressionTest_GitHubIssue10305
+[       OK ] TransposeOptimizerTests.RegressionTest_GitHubIssue10305 (23 ms)
+[ RUN      ] TransposeOptimizerTests.RegressionTest_GitHubIssue12151
+[       OK ] TransposeOptimizerTests.RegressionTest_GitHubIssue12151 (20 ms)
+[ RUN      ] TransposeOptimizerTests.RegressionTest_GitHubIssue12151_NegativeDQAxis
+[       OK ] TransposeOptimizerTests.RegressionTest_GitHubIssue12151_NegativeDQAxis (16 ms)
+[ RUN      ] TransposeOptimizerTests.QnnTransposeReshape
+[       OK ] TransposeOptimizerTests.QnnTransposeReshape (40 ms)
+[ RUN      ] TransposeOptimizerTests.QnnTransposeReshapeQDQ
+[       OK ] TransposeOptimizerTests.QnnTransposeReshapeQDQ (54 ms)
+[ RUN      ] TransposeOptimizerTests.QnnResizeOpset11
+[       OK ] TransposeOptimizerTests.QnnResizeOpset11 (17 ms)
+[ RUN      ] TransposeOptimizerTests.QnnTransposeNonConstBroadcastInput
+[       OK ] TransposeOptimizerTests.QnnTransposeNonConstBroadcastInput (29 ms)
+[ RUN      ] TransposeOptimizerTests.LayoutTransformFixStuckTransposeWithoutDQ
+[       OK ] TransposeOptimizerTests.LayoutTransformFixStuckTransposeWithoutDQ (25 ms)
+[ RUN      ] TransposeOptimizerTests.LayoutTransformConstantFoldTransposeAndSqueeze
+[       OK ] TransposeOptimizerTests.LayoutTransformConstantFoldTransposeAndSqueeze (60 ms)
+[ RUN      ] TransposeOptimizerTests.ConstantFoldTransposeAndSqueezeOutputCorrectness
+[       OK ] TransposeOptimizerTests.ConstantFoldTransposeAndSqueezeOutputCorrectness (46 ms)
+[ RUN      ] TransposeOptimizerTests.FixQDQNodeUnitWithPerAxisDQUnsqueezeTranspose
+[       OK ] TransposeOptimizerTests.FixQDQNodeUnitWithPerAxisDQUnsqueezeTranspose (35 ms)
+[ RUN      ] TransposeOptimizerTests.RemoveEmptyDQQAtGraphOutput
+[       OK ] TransposeOptimizerTests.RemoveEmptyDQQAtGraphOutput (33 ms)
+[ RUN      ] TransposeOptimizerTests.InPlaceUnsqueezeTransposePerAxisDQ
+[       OK ] TransposeOptimizerTests.InPlaceUnsqueezeTransposePerAxisDQ (31 ms)
+[ RUN      ] TransposeOptimizerTests.CancelTransposeBeforePerAxisDQ
+[       OK ] TransposeOptimizerTests.CancelTransposeBeforePerAxisDQ (29 ms)
+[ RUN      ] TransposeOptimizerTests.CancelSqueezeBeforePerAxisDQ
+[       OK ] TransposeOptimizerTests.CancelSqueezeBeforePerAxisDQ (27 ms)
+[ RUN      ] TransposeOptimizerTests.SharedInitializerHandling
+[       OK ] TransposeOptimizerTests.SharedInitializerHandling (26 ms)
+[ RUN      ] TransposeOptimizerTests.SharedInitializerHandlingBroadcast
+[       OK ] TransposeOptimizerTests.SharedInitializerHandlingBroadcast (27 ms)
+[ RUN      ] TransposeOptimizerTests.SharedInitializerHandlingBroadcast2
+[       OK ] TransposeOptimizerTests.SharedInitializerHandlingBroadcast2 (32 ms)
+[----------] 163 tests from TransposeOptimizerTests (6044 ms total)
+
+[----------] Global test environment tear-down
+[==========] 163 tests from 1 test suite ran. (6049 ms total)
+[  PASSED  ] 163 tests.

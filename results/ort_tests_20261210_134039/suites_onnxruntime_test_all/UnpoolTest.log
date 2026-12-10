@@ -1,0 +1,36 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = UnpoolTest.*
+[==========] Running 13 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 13 tests from UnpoolTest
+[ RUN      ] UnpoolTest.MaxUnPool1D
+[       OK ] UnpoolTest.MaxUnPool1D (183 ms)
+[ RUN      ] UnpoolTest.MaxUnPool2D
+[       OK ] UnpoolTest.MaxUnPool2D (4 ms)
+[ RUN      ] UnpoolTest.MaxUnPool3D
+[       OK ] UnpoolTest.MaxUnPool3D (4 ms)
+[ RUN      ] UnpoolTest.MaxUnPool1D_Without_OutputShape
+[       OK ] UnpoolTest.MaxUnPool1D_Without_OutputShape (4 ms)
+[ RUN      ] UnpoolTest.MaxUnPool2D_Without_OutputShape
+[       OK ] UnpoolTest.MaxUnPool2D_Without_OutputShape (3 ms)
+[ RUN      ] UnpoolTest.MaxUnPool3D_Without_OutputShape
+[       OK ] UnpoolTest.MaxUnPool3D_Without_OutputShape (4 ms)
+[ RUN      ] UnpoolTest.MaxUnPool1D_Padding
+[       OK ] UnpoolTest.MaxUnPool1D_Padding (4 ms)
+[ RUN      ] UnpoolTest.MaxUnPool2D_Padding
+[       OK ] UnpoolTest.MaxUnPool2D_Padding (3 ms)
+[ RUN      ] UnpoolTest.MaxUnPool3D_Padding
+[       OK ] UnpoolTest.MaxUnPool3D_Padding (3 ms)
+[ RUN      ] UnpoolTest.MaxUnPool1D_WithOutputShape
+[       OK ] UnpoolTest.MaxUnPool1D_WithOutputShape (4 ms)
+[ RUN      ] UnpoolTest.MaxUnPool2D_WithOutputShape
+[       OK ] UnpoolTest.MaxUnPool2D_WithOutputShape (4 ms)
+[ RUN      ] UnpoolTest.MaxUnPool3D_WithOutputShape
+[       OK ] UnpoolTest.MaxUnPool3D_WithOutputShape (3 ms)
+[ RUN      ] UnpoolTest.MaxUnPool_DefaultStrides
+[       OK ] UnpoolTest.MaxUnPool_DefaultStrides (4 ms)
+[----------] 13 tests from UnpoolTest (241 ms total)
+
+[----------] Global test environment tear-down
+[==========] 13 tests from 1 test suite ran. (245 ms total)
+[  PASSED  ] 13 tests.

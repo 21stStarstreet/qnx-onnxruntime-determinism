@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="2" failures="0" disabled="0" errors="0" time="0.197" timestamp="2026-12-10T06:33:36.691" name="AllTests">
+  <testsuite name="CropContribOpTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.193" timestamp="2026-12-10T06:33:36.695">
+    <testcase name="CropBorderOnly" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tensor_op_test.cc" line="18" status="run" result="completed" time="0.186" timestamp="2026-12-10T06:33:36.696" classname="CropContribOpTest" />
+    <testcase name="CropBorderAndScale" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tensor_op_test.cc" line="41" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:33:36.883" classname="CropContribOpTest" />
+  </testsuite>
+</testsuites>

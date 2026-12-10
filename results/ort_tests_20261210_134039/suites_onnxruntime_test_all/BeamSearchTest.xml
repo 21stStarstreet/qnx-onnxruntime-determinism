@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="9" failures="0" disabled="0" errors="0" time="1.01" timestamp="2026-12-10T06:29:39.789" name="AllTests">
+  <testsuite name="BeamSearchTest" tests="9" failures="0" disabled="0" skipped="0" errors="0" time="1.005" timestamp="2026-12-10T06:29:39.794">
+    <testcase name="GptBeamSearchFp32" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/beam_search_test.cc" line="112" status="run" result="completed" time="0.544" timestamp="2026-12-10T06:29:39.794" classname="BeamSearchTest" />
+    <testcase name="GptBeamSearchFp32_DisableFastTopK" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/beam_search_test.cc" line="116" status="run" result="completed" time="0.246" timestamp="2026-12-10T06:29:40.339" classname="BeamSearchTest" />
+    <testcase name="GptBeamSearchFp16" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/beam_search_test.cc" line="122" status="run" result="completed" time="0." timestamp="2026-12-10T06:29:40.586" classname="BeamSearchTest" />
+    <testcase name="GptBeamSearchWithInitDecoderFp16" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/beam_search_test.cc" line="217" status="run" result="completed" time="0." timestamp="2026-12-10T06:29:40.587" classname="BeamSearchTest" />
+    <testcase name="GptBeamSearchFp16_VocabPadded" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/beam_search_test.cc" line="311" status="run" result="completed" time="0." timestamp="2026-12-10T06:29:40.588" classname="BeamSearchTest" />
+    <testcase name="DummyT5" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/beam_search_test.cc" line="405" status="run" result="completed" time="0.08" timestamp="2026-12-10T06:29:40.589" classname="BeamSearchTest" />
+    <testcase name="DummyT5WithOuterScopeInitializers" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/beam_search_test.cc" line="418" status="run" result="completed" time="0.042" timestamp="2026-12-10T06:29:40.670" classname="BeamSearchTest" />
+    <testcase name="DummyT5WithSequenceInputIds" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/beam_search_test.cc" line="431" status="run" result="completed" time="0.04" timestamp="2026-12-10T06:29:40.713" classname="BeamSearchTest" />
+    <testcase name="DummyT5PointerGenerator" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/beam_search_test.cc" line="444" status="run" result="completed" time="0.043" timestamp="2026-12-10T06:29:40.755" classname="BeamSearchTest" />
+  </testsuite>
+</testsuites>

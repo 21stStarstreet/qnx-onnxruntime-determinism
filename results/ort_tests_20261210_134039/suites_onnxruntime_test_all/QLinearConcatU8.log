@@ -1,0 +1,40 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = QLinearConcatU8.*
+[==========] Running 9 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 9 tests from QLinearConcatU8
+[ RUN      ] QLinearConcatU8.Input3_DynamicDynamicDynamic
+[       OK ] QLinearConcatU8.Input3_DynamicDynamicDynamic (201 ms)
+[ RUN      ] QLinearConcatU8.Input3_ConstConstConst
+[       OK ] QLinearConcatU8.Input3_ConstConstConst (18 ms)
+[ RUN      ] QLinearConcatU8.Input3_MixedConstDynamic
+[       OK ] QLinearConcatU8.Input3_MixedConstDynamic (41 ms)
+[ RUN      ] QLinearConcatU8.ExpectFail_WrongScaleType_0
+[       OK ] QLinearConcatU8.ExpectFail_WrongScaleType_0 (3 ms)
+[ RUN      ] QLinearConcatU8.ExpectFail_WrongScaleType_1
+[       OK ] QLinearConcatU8.ExpectFail_WrongScaleType_1 (2 ms)
+[ RUN      ] QLinearConcatU8.ExpectFail_WrongTensorType_0
+[1;31m2026-12-10 06:32:34.531860 [E:onnxruntime:QLinearConcat, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running QLinearConcat node. Name:'node1' Status Message: concat.cc:212 PrepareForCompute Data type mismatch[m
+[1;31m2026-12-10 06:32:34.538709 [E:onnxruntime:QLinearConcat, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running QLinearConcat node. Name:'node1' Status Message: concat.cc:212 PrepareForCompute Data type mismatch[m
+[       OK ] QLinearConcatU8.ExpectFail_WrongTensorType_0 (16 ms)
+[ RUN      ] QLinearConcatU8.ExpectFail_WrongTensorType_1
+[1;31m2026-12-10 06:32:34.545309 [E:onnxruntime:QLinearConcat, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running QLinearConcat node. Name:'node1' Status Message: concat.cc:212 PrepareForCompute Data type mismatch[m
+[1;31m2026-12-10 06:32:34.550763 [E:onnxruntime:QLinearConcat, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running QLinearConcat node. Name:'node1' Status Message: concat.cc:212 PrepareForCompute Data type mismatch[m
+[       OK ] QLinearConcatU8.ExpectFail_WrongTensorType_1 (11 ms)
+[ RUN      ] QLinearConcatU8.ExpectFail_WrongZeroPointType_0
+[1;31m2026-12-10 06:32:34.558944 [E:onnxruntime:QLinearConcat, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running QLinearConcat node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/qlinear_concat.cc:96 virtual onnxruntime::common::Status onnxruntime::contrib::QLinearConcat::Compute(onnxruntime::OpKernelContext*) const tensor_x_zero_point->GetElementType() == tensor_y_zero_point->GetElementType() was false. Wrong input type encountered for zero point of quantized input @4
+[m
+[1;31m2026-12-10 06:32:34.563243 [E:onnxruntime:QLinearConcat, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running QLinearConcat node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/qlinear_concat.cc:96 virtual onnxruntime::common::Status onnxruntime::contrib::QLinearConcat::Compute(onnxruntime::OpKernelContext*) const tensor_x_zero_point->GetElementType() == tensor_y_zero_point->GetElementType() was false. Wrong input type encountered for zero point of quantized input @4
+[m
+[       OK ] QLinearConcatU8.ExpectFail_WrongZeroPointType_0 (11 ms)
+[ RUN      ] QLinearConcatU8.ExpectFail_WrongZeroPointType_1
+[1;31m2026-12-10 06:32:34.569499 [E:onnxruntime:QLinearConcat, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running QLinearConcat node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/qlinear_concat.cc:96 virtual onnxruntime::common::Status onnxruntime::contrib::QLinearConcat::Compute(onnxruntime::OpKernelContext*) const tensor_x_zero_point->GetElementType() == tensor_y_zero_point->GetElementType() was false. Wrong input type encountered for zero point of quantized input @4
+[m
+[1;31m2026-12-10 06:32:34.575043 [E:onnxruntime:QLinearConcat, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running QLinearConcat node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/qlinear_concat.cc:96 virtual onnxruntime::common::Status onnxruntime::contrib::QLinearConcat::Compute(onnxruntime::OpKernelContext*) const tensor_x_zero_point->GetElementType() == tensor_y_zero_point->GetElementType() was false. Wrong input type encountered for zero point of quantized input @4
+[m
+[       OK ] QLinearConcatU8.ExpectFail_WrongZeroPointType_1 (11 ms)
+[----------] 9 tests from QLinearConcatU8 (324 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 1 test suite ran. (328 ms total)
+[  PASSED  ] 9 tests.

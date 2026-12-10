@@ -1,0 +1,14 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = UnfoldTensorOpTest.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from UnfoldTensorOpTest
+[ RUN      ] UnfoldTensorOpTest.LastDim
+[       OK ] UnfoldTensorOpTest.LastDim (185 ms)
+[ RUN      ] UnfoldTensorOpTest.NormalDim
+[       OK ] UnfoldTensorOpTest.NormalDim (5 ms)
+[----------] 2 tests from UnfoldTensorOpTest (192 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (197 ms total)
+[  PASSED  ] 2 tests.

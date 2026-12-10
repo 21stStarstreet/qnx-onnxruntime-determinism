@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.256" timestamp="2026-12-10T06:37:23.307" name="AllTests">
+  <testsuite name="NonZeroOpTest" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.251" timestamp="2026-12-10T06:37:23.312">
+    <testcase name="BasicNumeric" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/nonzero_op_test.cc" line="33" status="run" result="completed" time="0.187" timestamp="2026-12-10T06:37:23.313" classname="NonZeroOpTest" />
+    <testcase name="BasicBool" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/nonzero_op_test.cc" line="39" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:37:23.501" classname="NonZeroOpTest" />
+    <testcase name="ThreeDims" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/nonzero_op_test.cc" line="52" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:37:23.506" classname="NonZeroOpTest" />
+    <testcase name="Scalar" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/nonzero_op_test.cc" line="71" status="run" result="completed" time="0.048" timestamp="2026-12-10T06:37:23.512" classname="NonZeroOpTest" />
+    <testcase name="EmptyInput" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/nonzero_op_test.cc" line="101" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:37:23.561" classname="NonZeroOpTest" />
+  </testsuite>
+</testsuites>

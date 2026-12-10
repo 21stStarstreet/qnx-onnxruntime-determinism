@@ -1,0 +1,56 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = QuantizeLinearOpTest.*
+[==========] Running 23 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 23 tests from QuantizeLinearOpTest
+[ RUN      ] QuantizeLinearOpTest.DynamicQuantizeLinear
+[       OK ] QuantizeLinearOpTest.DynamicQuantizeLinear (186 ms)
+[ RUN      ] QuantizeLinearOpTest.DynamicQuantizeLinear_Min_Adjusted
+[       OK ] QuantizeLinearOpTest.DynamicQuantizeLinear_Min_Adjusted (5 ms)
+[ RUN      ] QuantizeLinearOpTest.DynamicQuantizeLinear_Max_Adjusted
+[       OK ] QuantizeLinearOpTest.DynamicQuantizeLinear_Max_Adjusted (4 ms)
+[ RUN      ] QuantizeLinearOpTest.Uint8
+[       OK ] QuantizeLinearOpTest.Uint8 (7 ms)
+[ RUN      ] QuantizeLinearOpTest.Int8
+[       OK ] QuantizeLinearOpTest.Int8 (5 ms)
+[ RUN      ] QuantizeLinearOpTest.Uint16
+[       OK ] QuantizeLinearOpTest.Uint16 (14 ms)
+[ RUN      ] QuantizeLinearOpTest.Int16
+[       OK ] QuantizeLinearOpTest.Int16 (6 ms)
+[ RUN      ] QuantizeLinearOpTest.Int4
+[       OK ] QuantizeLinearOpTest.Int4 (6 ms)
+[ RUN      ] QuantizeLinearOpTest.UInt4
+[       OK ] QuantizeLinearOpTest.UInt4 (6 ms)
+[ RUN      ] QuantizeLinearOpTest.OddLarge_Int4
+[       OK ] QuantizeLinearOpTest.OddLarge_Int4 (5 ms)
+[ RUN      ] QuantizeLinearOpTest.OddLarge_UInt4
+[       OK ] QuantizeLinearOpTest.OddLarge_UInt4 (5 ms)
+[ RUN      ] QuantizeLinearOpTest.Int8_NegativeZeroPoint
+[       OK ] QuantizeLinearOpTest.Int8_NegativeZeroPoint (3 ms)
+[ RUN      ] QuantizeLinearOpTest.Int8_PositiveZeroPoint
+[       OK ] QuantizeLinearOpTest.Int8_PositiveZeroPoint (3 ms)
+[ RUN      ] QuantizeLinearOpTest.2D
+[       OK ] QuantizeLinearOpTest.2D (3 ms)
+[ RUN      ] QuantizeLinearOpTest.Scalar
+[       OK ] QuantizeLinearOpTest.Scalar (4 ms)
+[ RUN      ] QuantizeLinearOpTest.QuantizeLinear_Without_Zero_Point_Opset10
+[       OK ] QuantizeLinearOpTest.QuantizeLinear_Without_Zero_Point_Opset10 (4 ms)
+[ RUN      ] QuantizeLinearOpTest.QuantizeLinear_Without_Zero_Point_Opset13
+[       OK ] QuantizeLinearOpTest.QuantizeLinear_Without_Zero_Point_Opset13 (4 ms)
+[ RUN      ] QuantizeLinearOpTest.QuantizeLinear_With_Zero_Point0
+[       OK ] QuantizeLinearOpTest.QuantizeLinear_With_Zero_Point0 (3 ms)
+[ RUN      ] QuantizeLinearOpTest.QuantizeLinear_With_Zero_Dim1
+[       OK ] QuantizeLinearOpTest.QuantizeLinear_With_Zero_Dim1 (4 ms)
+[ RUN      ] QuantizeLinearOpTest.Per_Channel_Axis_Default
+[       OK ] QuantizeLinearOpTest.Per_Channel_Axis_Default (4 ms)
+[ RUN      ] QuantizeLinearOpTest.Per_Channel_Axis_0
+[       OK ] QuantizeLinearOpTest.Per_Channel_Axis_0 (4 ms)
+[ RUN      ] QuantizeLinearOpTest.Per_Channel_Axis_neg
+[       OK ] QuantizeLinearOpTest.Per_Channel_Axis_neg (4 ms)
+[ RUN      ] QuantizeLinearOpTest.Float8
+[       OK ] QuantizeLinearOpTest.Float8 (40 ms)
+[----------] 23 tests from QuantizeLinearOpTest (354 ms total)
+
+[----------] Global test environment tear-down
+[==========] 23 tests from 1 test suite ran. (359 ms total)
+[  PASSED  ] 23 tests.

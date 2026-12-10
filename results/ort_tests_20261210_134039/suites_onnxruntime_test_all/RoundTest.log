@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = RoundTest.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from RoundTest
+[ RUN      ] RoundTest.SimpleTestFloat
+[       OK ] RoundTest.SimpleTestFloat (182 ms)
+[ RUN      ] RoundTest.SimpleTestDouble
+[       OK ] RoundTest.SimpleTestDouble (5 ms)
+[ RUN      ] RoundTest.SimpleTestFloat16
+[       OK ] RoundTest.SimpleTestFloat16 (4 ms)
+[----------] 3 tests from RoundTest (194 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (199 ms total)
+[  PASSED  ] 3 tests.

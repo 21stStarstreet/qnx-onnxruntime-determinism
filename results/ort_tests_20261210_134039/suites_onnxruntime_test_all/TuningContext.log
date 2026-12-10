@@ -1,0 +1,15 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TuningContext.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from TuningContext
+[ RUN      ] TuningContext.TunableOpRespectTuningContext
+[1;31m2026-12-10 06:07:47.681907 [E:onnxruntime:Default, tunable.h:153 operator()] Invalid TunableOp kernel id for onnxruntime::test::tuning::TunableVecAddSelectFast, id:1000000, registered op:2[m
+[       OK ] TuningContext.TunableOpRespectTuningContext (3048 ms)
+[ RUN      ] TuningContext.GetAndLoadTuningResults
+[       OK ] TuningContext.GetAndLoadTuningResults (1504 ms)
+[----------] 2 tests from TuningContext (4554 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (4559 ms total)
+[  PASSED  ] 2 tests.

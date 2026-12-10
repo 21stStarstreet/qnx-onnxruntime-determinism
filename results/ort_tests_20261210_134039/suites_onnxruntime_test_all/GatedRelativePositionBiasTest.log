@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GatedRelativePositionBiasTest.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from GatedRelativePositionBiasTest
+[ RUN      ] GatedRelativePositionBiasTest.FP16_BSNHD_1x3x2x4x8
+[       OK ] GatedRelativePositionBiasTest.FP16_BSNHD_1x3x2x4x8 (0 ms)
+[ RUN      ] GatedRelativePositionBiasTest.FP32_BSNHD_2x3x2x4x8
+[       OK ] GatedRelativePositionBiasTest.FP32_BSNHD_2x3x2x4x8 (0 ms)
+[ RUN      ] GatedRelativePositionBiasTest.FP32_LongSeq_BSNHD_2x5x2x4x4
+[       OK ] GatedRelativePositionBiasTest.FP32_LongSeq_BSNHD_2x5x2x4x4 (0 ms)
+[ RUN      ] GatedRelativePositionBiasTest.FP16_BSNHD_2x8x2x4x8_NoPadding
+[       OK ] GatedRelativePositionBiasTest.FP16_BSNHD_2x8x2x4x8_NoPadding (0 ms)
+[----------] 4 tests from GatedRelativePositionBiasTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (8 ms total)
+[  PASSED  ] 4 tests.

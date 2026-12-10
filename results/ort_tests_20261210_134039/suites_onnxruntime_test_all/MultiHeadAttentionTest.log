@@ -1,0 +1,46 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = MultiHeadAttentionTest.*
+[==========] Running 16 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 16 tests from MultiHeadAttentionTest
+[ RUN      ] MultiHeadAttentionTest.CrossAttention_Batch2_HeadSize40
+[       OK ] MultiHeadAttentionTest.CrossAttention_Batch2_HeadSize40 (549 ms)
+[ RUN      ] MultiHeadAttentionTest.CrossAttention_Batch2_HeadSize32_RightSidePadding_Mask1D
+[       OK ] MultiHeadAttentionTest.CrossAttention_Batch2_HeadSize32_RightSidePadding_Mask1D (1 ms)
+[ RUN      ] MultiHeadAttentionTest.CrossAttention_Batch2_HeadSize32_RightSidePadding_Mask2D
+[       OK ] MultiHeadAttentionTest.CrossAttention_Batch2_HeadSize32_RightSidePadding_Mask2D (0 ms)
+[ RUN      ] MultiHeadAttentionTest.CrossAttention_Batch1_HeadSize32_LeftSidePadding_Mask2D
+[       OK ] MultiHeadAttentionTest.CrossAttention_Batch1_HeadSize32_LeftSidePadding_Mask2D (1 ms)
+[ RUN      ] MultiHeadAttentionTest.CrossAttention_Batch2_HeadSize32_NoBias_NoMask_PackedKV
+[       OK ] MultiHeadAttentionTest.CrossAttention_Batch2_HeadSize32_NoBias_NoMask_PackedKV (0 ms)
+[ RUN      ] MultiHeadAttentionTest.SelfAttention_Batch2_HeadSize32_NoBias_NoMask_PackedQKV
+[       OK ] MultiHeadAttentionTest.SelfAttention_Batch2_HeadSize32_NoBias_NoMask_PackedQKV (0 ms)
+[ RUN      ] MultiHeadAttentionTest.CrossAttention_Batch2_HeadSize16_8
+[       OK ] MultiHeadAttentionTest.CrossAttention_Batch2_HeadSize16_8 (21 ms)
+[ RUN      ] MultiHeadAttentionTest.CrossAttention_Batch1_HeadSize16
+[       OK ] MultiHeadAttentionTest.CrossAttention_Batch1_HeadSize16 (22 ms)
+[ RUN      ] MultiHeadAttentionTest.CrossAttention_Batch1_HeadSize8
+[       OK ] MultiHeadAttentionTest.CrossAttention_Batch1_HeadSize8 (10 ms)
+[ RUN      ] MultiHeadAttentionTest.CrossAttentionWithPast
+[       OK ] MultiHeadAttentionTest.CrossAttentionWithPast (13 ms)
+[ RUN      ] MultiHeadAttentionTest.SelfAttention_WithPast_WithAttnBias_ForT5
+[       OK ] MultiHeadAttentionTest.SelfAttention_WithPast_WithAttnBias_ForT5 (0 ms)
+[ RUN      ] MultiHeadAttentionTest.AttentionCutlassRelPosBias
+[       OK ] MultiHeadAttentionTest.AttentionCutlassRelPosBias (0 ms)
+[ RUN      ] MultiHeadAttentionTest.CrossAttention_DiffSequenceLengths
+[       OK ] MultiHeadAttentionTest.CrossAttention_DiffSequenceLengths (37 ms)
+[ RUN      ] MultiHeadAttentionTest.SelfAttention_WithPastAndPresent_NoMask_NoRelPosBias
+[       OK ] MultiHeadAttentionTest.SelfAttention_WithPastAndPresent_NoMask_NoRelPosBias (34 ms)
+[ DISABLED ] MultiHeadAttentionTest.DISABLED_CrossAttention_WithPastPassedInDirectly_NoMask
+[ RUN      ] MultiHeadAttentionTest.SelfAttention_PastPresentBufferShare_UsingDMMHAInsideMHA
+[       OK ] MultiHeadAttentionTest.SelfAttention_PastPresentBufferShare_UsingDMMHAInsideMHA (0 ms)
+[ RUN      ] MultiHeadAttentionTest.CrossAttention_DiffSequenceLengths_UsingDMMHAInsideMHA
+[       OK ] MultiHeadAttentionTest.CrossAttention_DiffSequenceLengths_UsingDMMHAInsideMHA (0 ms)
+[----------] 16 tests from MultiHeadAttentionTest (707 ms total)
+
+[----------] Global test environment tear-down
+[==========] 16 tests from 1 test suite ran. (712 ms total)
+[  PASSED  ] 16 tests.
+
+  YOU HAVE 1 DISABLED TEST
+

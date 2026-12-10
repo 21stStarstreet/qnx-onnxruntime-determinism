@@ -1,0 +1,150 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = CastOpTest.*
+[==========] Running 70 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 70 tests from CastOpTest
+[ RUN      ] CastOpTest.NonStringTypes
+[       OK ] CastOpTest.NonStringTypes (827 ms)
+[ RUN      ] CastOpTest.FromString
+[       OK ] CastOpTest.FromString (15 ms)
+[ RUN      ] CastOpTest.ToString
+[       OK ] CastOpTest.ToString (12 ms)
+[ RUN      ] CastOpTest.Int4x2ToInt8
+[       OK ] CastOpTest.Int4x2ToInt8 (4 ms)
+[ RUN      ] CastOpTest.Int4x2ToUInt8
+[       OK ] CastOpTest.Int4x2ToUInt8 (4 ms)
+[ RUN      ] CastOpTest.Int4x2ToInt16
+[       OK ] CastOpTest.Int4x2ToInt16 (3 ms)
+[ RUN      ] CastOpTest.Int4x2ToUInt16
+[       OK ] CastOpTest.Int4x2ToUInt16 (3 ms)
+[ RUN      ] CastOpTest.Int4x2ToInt32
+[       OK ] CastOpTest.Int4x2ToInt32 (3 ms)
+[ RUN      ] CastOpTest.Int4x2ToUInt32
+[       OK ] CastOpTest.Int4x2ToUInt32 (3 ms)
+[ RUN      ] CastOpTest.Int4x2ToInt32OddNumberOfElements
+[       OK ] CastOpTest.Int4x2ToInt32OddNumberOfElements (3 ms)
+[ RUN      ] CastOpTest.Int4x2ToInt64
+[       OK ] CastOpTest.Int4x2ToInt64 (3 ms)
+[ RUN      ] CastOpTest.Int4x2ToUInt64
+[       OK ] CastOpTest.Int4x2ToUInt64 (3 ms)
+[ RUN      ] CastOpTest.UInt4x2ToUInt8
+[       OK ] CastOpTest.UInt4x2ToUInt8 (4 ms)
+[ RUN      ] CastOpTest.UInt4x2ToInt8
+[       OK ] CastOpTest.UInt4x2ToInt8 (3 ms)
+[ RUN      ] CastOpTest.UInt4x2ToUInt16
+[       OK ] CastOpTest.UInt4x2ToUInt16 (3 ms)
+[ RUN      ] CastOpTest.UInt4x2ToInt16
+[       OK ] CastOpTest.UInt4x2ToInt16 (3 ms)
+[ RUN      ] CastOpTest.UInt4x2ToUInt32
+[       OK ] CastOpTest.UInt4x2ToUInt32 (3 ms)
+[ RUN      ] CastOpTest.UInt4x2ToInt32
+[       OK ] CastOpTest.UInt4x2ToInt32 (3 ms)
+[ RUN      ] CastOpTest.UInt4x2ToUInt64
+[       OK ] CastOpTest.UInt4x2ToUInt64 (3 ms)
+[ RUN      ] CastOpTest.UInt4x2ToInt64
+[       OK ] CastOpTest.UInt4x2ToInt64 (3 ms)
+[ RUN      ] CastOpTest.Int4x2ToBool
+[       OK ] CastOpTest.Int4x2ToBool (3 ms)
+[ RUN      ] CastOpTest.UInt4x2ToBool
+[       OK ] CastOpTest.UInt4x2ToBool (3 ms)
+[ RUN      ] CastOpTest.Int4x2ToFloat
+[       OK ] CastOpTest.Int4x2ToFloat (3 ms)
+[ RUN      ] CastOpTest.UInt4x2ToFloat
+[       OK ] CastOpTest.UInt4x2ToFloat (3 ms)
+[ RUN      ] CastOpTest.Int4x2ToDouble
+[       OK ] CastOpTest.Int4x2ToDouble (3 ms)
+[ RUN      ] CastOpTest.UInt4x2ToDouble
+[       OK ] CastOpTest.UInt4x2ToDouble (3 ms)
+[ RUN      ] CastOpTest.Int4x2ToMLFloat16
+[       OK ] CastOpTest.Int4x2ToMLFloat16 (4 ms)
+[ RUN      ] CastOpTest.UInt4x2ToMLFloat16
+[       OK ] CastOpTest.UInt4x2ToMLFloat16 (4 ms)
+[ RUN      ] CastOpTest.Int4x2ToBFloat16
+[       OK ] CastOpTest.Int4x2ToBFloat16 (4 ms)
+[ RUN      ] CastOpTest.UInt4x2ToBFloat16
+[       OK ] CastOpTest.UInt4x2ToBFloat16 (4 ms)
+[ RUN      ] CastOpTest.Int4x2ToString
+[       OK ] CastOpTest.Int4x2ToString (4 ms)
+[ RUN      ] CastOpTest.UInt4x2ToString
+[       OK ] CastOpTest.UInt4x2ToString (3 ms)
+[ RUN      ] CastOpTest.Int4x2ToUInt4x2
+[       OK ] CastOpTest.Int4x2ToUInt4x2 (3 ms)
+[ RUN      ] CastOpTest.UInt4x2ToInt4x2
+[       OK ] CastOpTest.UInt4x2ToInt4x2 (4 ms)
+[ RUN      ] CastOpTest.Int8ToInt4x2
+[       OK ] CastOpTest.Int8ToInt4x2 (3 ms)
+[ RUN      ] CastOpTest.UInt8ToUInt4x2
+[       OK ] CastOpTest.UInt8ToUInt4x2 (3 ms)
+[ RUN      ] CastOpTest.Int16ToInt4x2
+[       OK ] CastOpTest.Int16ToInt4x2 (3 ms)
+[ RUN      ] CastOpTest.UInt16ToUInt4x2
+[       OK ] CastOpTest.UInt16ToUInt4x2 (3 ms)
+[ RUN      ] CastOpTest.Int32ToInt4x2
+[       OK ] CastOpTest.Int32ToInt4x2 (4 ms)
+[ RUN      ] CastOpTest.Int32ToInt4x2OddNumberOfElements
+[       OK ] CastOpTest.Int32ToInt4x2OddNumberOfElements (3 ms)
+[ RUN      ] CastOpTest.Int32ToInt4x2EmptyTensor
+[       OK ] CastOpTest.Int32ToInt4x2EmptyTensor (2 ms)
+[ RUN      ] CastOpTest.UInt32ToUInt4x2
+[       OK ] CastOpTest.UInt32ToUInt4x2 (3 ms)
+[ RUN      ] CastOpTest.Int64ToInt4x2
+[       OK ] CastOpTest.Int64ToInt4x2 (3 ms)
+[ RUN      ] CastOpTest.UInt64ToUInt4x2
+[       OK ] CastOpTest.UInt64ToUInt4x2 (4 ms)
+[ RUN      ] CastOpTest.FloatToInt4x2
+[       OK ] CastOpTest.FloatToInt4x2 (3 ms)
+[ RUN      ] CastOpTest.DoubleToUInt4x2
+[       OK ] CastOpTest.DoubleToUInt4x2 (3 ms)
+[ RUN      ] CastOpTest.MLFloat16ToInt4x2
+[       OK ] CastOpTest.MLFloat16ToInt4x2 (3 ms)
+[ RUN      ] CastOpTest.MLFloat16ToUInt4x2
+[       OK ] CastOpTest.MLFloat16ToUInt4x2 (4 ms)
+[ RUN      ] CastOpTest.MLFloat16ToInt4x2BoundaryValues
+[       OK ] CastOpTest.MLFloat16ToInt4x2BoundaryValues (3 ms)
+[ RUN      ] CastOpTest.MLFloat16ToUInt4x2BoundaryValues
+[       OK ] CastOpTest.MLFloat16ToUInt4x2BoundaryValues (3 ms)
+[ RUN      ] CastOpTest.BFloat16ToInt4x2
+[       OK ] CastOpTest.BFloat16ToInt4x2 (3 ms)
+[ RUN      ] CastOpTest.BFloat16ToUInt4x2
+[       OK ] CastOpTest.BFloat16ToUInt4x2 (3 ms)
+[ RUN      ] CastOpTest.BFloat16ToUInt4x2BoundaryValues
+[       OK ] CastOpTest.BFloat16ToUInt4x2BoundaryValues (3 ms)
+[ RUN      ] CastOpTest.BoolToInt4x2
+[       OK ] CastOpTest.BoolToInt4x2 (5 ms)
+[ RUN      ] CastOpTest.BoolToUInt4x2
+[       OK ] CastOpTest.BoolToUInt4x2 (3 ms)
+[ RUN      ] CastOpTest.StringToInt4x2
+[       OK ] CastOpTest.StringToInt4x2 (3 ms)
+[ RUN      ] CastOpTest.StringToUInt4x2
+[       OK ] CastOpTest.StringToUInt4x2 (4 ms)
+[ RUN      ] CastOpTest.StringToUInt4x2BoundaryValues
+[       OK ] CastOpTest.StringToUInt4x2BoundaryValues (3 ms)
+[ RUN      ] CastOpTest.FloatStringToInt4x2
+[       OK ] CastOpTest.FloatStringToInt4x2 (3 ms)
+[ RUN      ] CastOpTest.ToFloat8E4M3FN
+[       OK ] CastOpTest.ToFloat8E4M3FN (15 ms)
+[ RUN      ] CastOpTest.ToFloat8E4M3FNUZ
+[       OK ] CastOpTest.ToFloat8E4M3FNUZ (14 ms)
+[ RUN      ] CastOpTest.ToFloat8E5M2
+[       OK ] CastOpTest.ToFloat8E5M2 (14 ms)
+[ RUN      ] CastOpTest.ToFloat8E5M2FNUZ
+[       OK ] CastOpTest.ToFloat8E5M2FNUZ (13 ms)
+[ RUN      ] CastOpTest.Int4x2ToFloat8E4M3FN
+[       OK ] CastOpTest.Int4x2ToFloat8E4M3FN (7 ms)
+[ RUN      ] CastOpTest.UInt4x2ToFloat8E4M3FN
+[       OK ] CastOpTest.UInt4x2ToFloat8E4M3FN (6 ms)
+[ RUN      ] CastOpTest.Int4x2ToFloat8E5M2
+[       OK ] CastOpTest.Int4x2ToFloat8E5M2 (7 ms)
+[ RUN      ] CastOpTest.UInt4x2ToFloat8E5M2
+[       OK ] CastOpTest.UInt4x2ToFloat8E5M2 (7 ms)
+[ RUN      ] CastOpTest.Float8E4M3FNToInt4x2
+[       OK ] CastOpTest.Float8E4M3FNToInt4x2 (4 ms)
+[ RUN      ] CastOpTest.Float8E4M3FNToInt4x2_OddShape
+[       OK ] CastOpTest.Float8E4M3FNToInt4x2_OddShape (3 ms)
+[ RUN      ] CastOpTest.Float8E4M3FNToUInt4x2
+[       OK ] CastOpTest.Float8E4M3FNToUInt4x2 (3 ms)
+[----------] 70 tests from CastOpTest (1205 ms total)
+
+[----------] Global test environment tear-down
+[==========] 70 tests from 1 test suite ran. (1209 ms total)
+[  PASSED  ] 70 tests.

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="6" failures="0" disabled="0" errors="0" time="0.301" timestamp="2026-12-10T06:32:30.600" name="AllTests">
+  <testsuite name="QEmbedLayerNormTest" tests="6" failures="0" disabled="0" skipped="0" errors="0" time="0.297" timestamp="2026-12-10T06:32:30.604">
+    <testcase name="EmbedLayerNormBatch1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qembed_layer_norm_op_test.cc" line="173" status="run" result="completed" time="0.217" timestamp="2026-12-10T06:32:30.605" classname="QEmbedLayerNormTest" />
+    <testcase name="EmbedLayerNormBatch1_Float16" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qembed_layer_norm_op_test.cc" line="178" status="run" result="completed" time="0.015" timestamp="2026-12-10T06:32:30.823" classname="QEmbedLayerNormTest" />
+    <testcase name="EmbedLayerNormBatch2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qembed_layer_norm_op_test.cc" line="183" status="run" result="completed" time="0.015" timestamp="2026-12-10T06:32:30.839" classname="QEmbedLayerNormTest" />
+    <testcase name="EmbedLayerNormBatch2_NoMask" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qembed_layer_norm_op_test.cc" line="188" status="run" result="completed" time="0.014" timestamp="2026-12-10T06:32:30.856" classname="QEmbedLayerNormTest" />
+    <testcase name="EmbedLayerNormLargeBatchSmallHiddenSize" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qembed_layer_norm_op_test.cc" line="194" status="run" result="completed" time="0.014" timestamp="2026-12-10T06:32:30.871" classname="QEmbedLayerNormTest" />
+    <testcase name="EmbedLayerNormBatch_Distill" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qembed_layer_norm_op_test.cc" line="199" status="run" result="completed" time="0.014" timestamp="2026-12-10T06:32:30.887" classname="QEmbedLayerNormTest" />
+  </testsuite>
+</testsuites>

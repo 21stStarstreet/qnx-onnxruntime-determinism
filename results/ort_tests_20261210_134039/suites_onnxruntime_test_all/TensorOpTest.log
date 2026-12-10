@@ -1,0 +1,104 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TensorOpTest.*
+[==========] Running 44 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 44 tests from TensorOpTest
+[ RUN      ] TensorOpTest.SpaceToDepthTest_1
+[       OK ] TensorOpTest.SpaceToDepthTest_1 (179 ms)
+[ RUN      ] TensorOpTest.SpaceToDepthTest_1_double
+[       OK ] TensorOpTest.SpaceToDepthTest_1_double (8 ms)
+[ RUN      ] TensorOpTest.SpaceToDepthTest_2
+[       OK ] TensorOpTest.SpaceToDepthTest_2 (4 ms)
+[ RUN      ] TensorOpTest.SpaceToDepthTest_3
+[       OK ] TensorOpTest.SpaceToDepthTest_3 (3 ms)
+[ RUN      ] TensorOpTest.DepthToSpaceTest_1
+[       OK ] TensorOpTest.DepthToSpaceTest_1 (3 ms)
+[ RUN      ] TensorOpTest.DepthToSpaceTest_1_double
+[       OK ] TensorOpTest.DepthToSpaceTest_1_double (3 ms)
+[ RUN      ] TensorOpTest.DepthToSpaceTest_2
+[       OK ] TensorOpTest.DepthToSpaceTest_2 (3 ms)
+[ RUN      ] TensorOpTest.DepthToSpaceTest_CRD_Batched
+[       OK ] TensorOpTest.DepthToSpaceTest_CRD_Batched (4 ms)
+[ RUN      ] TensorOpTest.DepthToSpaceTest_WebGPU_DefaultMode1
+[       OK ] TensorOpTest.DepthToSpaceTest_WebGPU_DefaultMode1 (3 ms)
+[ RUN      ] TensorOpTest.DepthToSpaceTest_WebGPU_DefaultMode2
+[       OK ] TensorOpTest.DepthToSpaceTest_WebGPU_DefaultMode2 (3 ms)
+[ RUN      ] TensorOpTest.DepthToSpaceTest_WebGPU_DCR1
+[       OK ] TensorOpTest.DepthToSpaceTest_WebGPU_DCR1 (3 ms)
+[ RUN      ] TensorOpTest.DepthToSpaceTest_WebGPU_DCR2
+[       OK ] TensorOpTest.DepthToSpaceTest_WebGPU_DCR2 (3 ms)
+[ RUN      ] TensorOpTest.DepthToSpaceTest_WebGPU_CRD1
+[       OK ] TensorOpTest.DepthToSpaceTest_WebGPU_CRD1 (3 ms)
+[ RUN      ] TensorOpTest.DepthToSpaceTest_WebGPU_CRD2
+[       OK ] TensorOpTest.DepthToSpaceTest_WebGPU_CRD2 (4 ms)
+[ RUN      ] TensorOpTest.Reshape
+[       OK ] TensorOpTest.Reshape (6 ms)
+[ RUN      ] TensorOpTest.ReshapeWithEmptyDim
+[       OK ] TensorOpTest.ReshapeWithEmptyDim (8 ms)
+[ RUN      ] TensorOpTest.ReshapeWithEmptyInput
+[       OK ] TensorOpTest.ReshapeWithEmptyInput (2 ms)
+[ RUN      ] TensorOpTest.ReshapeWithEmptyInputAndDynamicShape
+[1;31m2026-12-10 06:38:05.735765 [E:onnxruntime:Reshape, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Reshape node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/tensor/reshape_helper.h:39 onnxruntime::ReshapeHelper::ReshapeHelper(const onnxruntime::TensorShape&, onnxruntime::TensorShapeVector&, bool) size != 0 && (input_shape_size % size) == 0 was false. The input tensor cannot be reshaped to the requested shape. Input shape:{1,0}, requested shape:{1,0,-1}
+[m
+[       OK ] TensorOpTest.ReshapeWithEmptyInputAndDynamicShape (14 ms)
+[ RUN      ] TensorOpTest.ReshapeWithInitializer
+[       OK ] TensorOpTest.ReshapeWithInitializer (4 ms)
+[ RUN      ] TensorOpTest.Reshape_WithOutAllowZero
+[       OK ] TensorOpTest.Reshape_WithOutAllowZero (4 ms)
+[ RUN      ] TensorOpTest.Reshape_WithOutAllowZeroToDiffRank
+[       OK ] TensorOpTest.Reshape_WithOutAllowZeroToDiffRank (4 ms)
+[ RUN      ] TensorOpTest.Reshape_WithOutAllowZeroToDiffRankOneZero
+[       OK ] TensorOpTest.Reshape_WithOutAllowZeroToDiffRankOneZero (4 ms)
+[ RUN      ] TensorOpTest.Reshape_WithOutAllowZeroToDiffRankTwoZeroes
+[       OK ] TensorOpTest.Reshape_WithOutAllowZeroToDiffRankTwoZeroes (3 ms)
+[ RUN      ] TensorOpTest.Reshape_WithAllowZero
+[1;31m2026-12-10 06:38:05.768412 [E:onnxruntime:Reshape, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Reshape node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/tensor/reshape_helper.h:45 onnxruntime::ReshapeHelper::ReshapeHelper(const onnxruntime::TensorShape&, onnxruntime::TensorShapeVector&, bool) input_shape_size == size was false. The input tensor cannot be reshaped to the requested shape. Input shape:{2,3}, requested shape:{0,3}
+[m
+[       OK ] TensorOpTest.Reshape_WithAllowZero (3 ms)
+[ RUN      ] TensorOpTest.Reshape_EmptyInputWithoutAllowZero
+[1;31m2026-12-10 06:38:05.772296 [E:onnxruntime:Reshape, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Reshape node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/tensor/reshape_helper.h:45 onnxruntime::ReshapeHelper::ReshapeHelper(const onnxruntime::TensorShape&, onnxruntime::TensorShapeVector&, bool) input_shape_size == size was false. The input tensor cannot be reshaped to the requested shape. Input shape:{0,3,4}, requested shape:{3,4,4}
+[m
+[       OK ] TensorOpTest.Reshape_EmptyInputWithoutAllowZero (3 ms)
+[ RUN      ] TensorOpTest.Reshape_EmptyInputWithAllowZero
+[       OK ] TensorOpTest.Reshape_EmptyInputWithAllowZero (2 ms)
+[ RUN      ] TensorOpTest.Reshape_UnknownDimWithoutAllowZero
+[       OK ] TensorOpTest.Reshape_UnknownDimWithoutAllowZero (3 ms)
+[ RUN      ] TensorOpTest.Reshape_UnknownDimWithAllowZero
+[       OK ] TensorOpTest.Reshape_UnknownDimWithAllowZero (3 ms)
+[ RUN      ] TensorOpTest.ReshapeSixDimNewShape
+[       OK ] TensorOpTest.ReshapeSixDimNewShape (4 ms)
+[ RUN      ] TensorOpTest.ReshapeSixDimInputShape
+[       OK ] TensorOpTest.ReshapeSixDimInputShape (3 ms)
+[ RUN      ] TensorOpTest.ShapeTest2D
+[       OK ] TensorOpTest.ShapeTest2D (3 ms)
+[ RUN      ] TensorOpTest.ShapeTest3D
+[       OK ] TensorOpTest.ShapeTest3D (3 ms)
+[ RUN      ] TensorOpTest.TileFloatType
+[       OK ] TensorOpTest.TileFloatType (89 ms)
+[ RUN      ] TensorOpTest.TileDoubleType
+[       OK ] TensorOpTest.TileDoubleType (85 ms)
+[ RUN      ] TensorOpTest.TileInt8Type
+[       OK ] TensorOpTest.TileInt8Type (87 ms)
+[ RUN      ] TensorOpTest.TileUint8Type
+[       OK ] TensorOpTest.TileUint8Type (87 ms)
+[ RUN      ] TensorOpTest.TileInt16Type
+[       OK ] TensorOpTest.TileInt16Type (92 ms)
+[ RUN      ] TensorOpTest.TileUint16Type
+[       OK ] TensorOpTest.TileUint16Type (88 ms)
+[ RUN      ] TensorOpTest.TileInt32Type
+[       OK ] TensorOpTest.TileInt32Type (86 ms)
+[ RUN      ] TensorOpTest.TileUint32Type
+[       OK ] TensorOpTest.TileUint32Type (85 ms)
+[ RUN      ] TensorOpTest.TileInt64Type
+[       OK ] TensorOpTest.TileInt64Type (85 ms)
+[ RUN      ] TensorOpTest.TileUint64Type
+[       OK ] TensorOpTest.TileUint64Type (88 ms)
+[ RUN      ] TensorOpTest.TileStringType
+[       OK ] TensorOpTest.TileStringType (92 ms)
+[ RUN      ] TensorOpTest.TileBoolType
+[       OK ] TensorOpTest.TileBoolType (30 ms)
+[----------] 44 tests from TensorOpTest (1342 ms total)
+
+[----------] Global test environment tear-down
+[==========] 44 tests from 1 test suite ran. (1347 ms total)
+[  PASSED  ] 44 tests.

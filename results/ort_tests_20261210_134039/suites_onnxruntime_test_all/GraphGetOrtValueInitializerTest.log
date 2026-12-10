@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GraphGetOrtValueInitializerTest.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from GraphGetOrtValueInitializerTest
+[ RUN      ] GraphGetOrtValueInitializerTest.ReturnsOrtValueForExistingInitializer
+[       OK ] GraphGetOrtValueInitializerTest.ReturnsOrtValueForExistingInitializer (5 ms)
+[ RUN      ] GraphGetOrtValueInitializerTest.ReturnsFalseForNonExistentInitializer
+[       OK ] GraphGetOrtValueInitializerTest.ReturnsFalseForNonExistentInitializer (0 ms)
+[ RUN      ] GraphGetOrtValueInitializerTest.ReturnsOrtValueFromOuterScope
+[       OK ] GraphGetOrtValueInitializerTest.ReturnsOrtValueFromOuterScope (1 ms)
+[----------] 3 tests from GraphGetOrtValueInitializerTest (9 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (14 ms total)
+[  PASSED  ] 3 tests.

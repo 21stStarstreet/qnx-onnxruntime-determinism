@@ -1,0 +1,22 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = QuantizeLinearContribOpTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from QuantizeLinearContribOpTest
+[ RUN      ] QuantizeLinearContribOpTest.QuantizeLinear_per_tensor_float_uint8
+[       OK ] QuantizeLinearContribOpTest.QuantizeLinear_per_tensor_float_uint8 (197 ms)
+[ RUN      ] QuantizeLinearContribOpTest.QuantizeLinear_per_tensor_float_int8
+[       OK ] QuantizeLinearContribOpTest.QuantizeLinear_per_tensor_float_int8 (7 ms)
+[ RUN      ] QuantizeLinearContribOpTest.QuantizeLinear_per_tensor_float_uint16
+[       OK ] QuantizeLinearContribOpTest.QuantizeLinear_per_tensor_float_uint16 (13 ms)
+[ RUN      ] QuantizeLinearContribOpTest.QuantizeLinear_per_tensor_float_int16
+[       OK ] QuantizeLinearContribOpTest.QuantizeLinear_per_tensor_float_int16 (8 ms)
+[ RUN      ] QuantizeLinearContribOpTest.QuantizeLinear_per_channel
+[       OK ] QuantizeLinearContribOpTest.QuantizeLinear_per_channel (8 ms)
+[ RUN      ] QuantizeLinearContribOpTest.QuantizeLinear_per_channel_negative_axis
+[       OK ] QuantizeLinearContribOpTest.QuantizeLinear_per_channel_negative_axis (6 ms)
+[----------] 6 tests from QuantizeLinearContribOpTest (251 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (261 ms total)
+[  PASSED  ] 6 tests.

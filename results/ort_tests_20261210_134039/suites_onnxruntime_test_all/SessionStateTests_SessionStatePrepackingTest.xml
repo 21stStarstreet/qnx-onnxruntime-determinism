@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" disabled="0" errors="0" time="0.191" timestamp="2026-12-10T06:38:53.764" name="AllTests">
+  <testsuite name="SessionStateTests/SessionStatePrepackingTest" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.185" timestamp="2026-12-10T06:38:53.769">
+    <testcase name="PrePackingTest/0" value_param="2-byte object &lt;00-00&gt;" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/session_state_test.cc" line="766" status="run" result="completed" time="0.153" timestamp="2026-12-10T06:38:53.769" classname="SessionStateTests/SessionStatePrepackingTest" />
+    <testcase name="PrePackingTest/1" value_param="2-byte object &lt;00-01&gt;" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/session_state_test.cc" line="766" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:38:53.925" classname="SessionStateTests/SessionStatePrepackingTest" />
+    <testcase name="PrePackingTest/2" value_param="2-byte object &lt;01-00&gt;" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/session_state_test.cc" line="766" status="run" result="completed" time="0.02" timestamp="2026-12-10T06:38:53.930" classname="SessionStateTests/SessionStatePrepackingTest" />
+    <testcase name="PrePackingTest/3" value_param="2-byte object &lt;01-01&gt;" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/session_state_test.cc" line="766" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:38:53.951" classname="SessionStateTests/SessionStatePrepackingTest" />
+  </testsuite>
+</testsuites>

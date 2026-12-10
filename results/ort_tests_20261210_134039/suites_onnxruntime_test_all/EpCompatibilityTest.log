@@ -1,0 +1,36 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = EpCompatibilityTest.*
+[==========] Running 12 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 12 tests from EpCompatibilityTest
+[ RUN      ] EpCompatibilityTest.TestCompatibilityStringGeneration
+[       OK ] EpCompatibilityTest.TestCompatibilityStringGeneration (197 ms)
+[ RUN      ] EpCompatibilityTest.TestCompatibilityStringStorage
+[       OK ] EpCompatibilityTest.TestCompatibilityStringStorage (1 ms)
+[ RUN      ] EpCompatibilityTest.TestMultipleEpCompatibilityStrings
+[       OK ] EpCompatibilityTest.TestMultipleEpCompatibilityStrings (1 ms)
+[ RUN      ] EpCompatibilityTest.TestEmptyCompatibilityString
+[       OK ] EpCompatibilityTest.TestEmptyCompatibilityString (4 ms)
+[ RUN      ] EpCompatibilityTest.TestCompatibilityValidation_Optimal
+[       OK ] EpCompatibilityTest.TestCompatibilityValidation_Optimal (5 ms)
+[ RUN      ] EpCompatibilityTest.TestCompatibilityValidation_Suboptimal_DefaultSettings
+[0;93m2026-12-10 06:06:28.942281 [W:onnxruntime:EpCompatibilityTest, utils.cc:290 ValidateCompiledModelCompatibility] EP TestCompatibilityExecutionProvider reports compiled model is supported but suboptimal. Consider recompiling for better performance.[m
+[       OK ] EpCompatibilityTest.TestCompatibilityValidation_Suboptimal_DefaultSettings (8 ms)
+[ RUN      ] EpCompatibilityTest.TestCompatibilityValidation_Suboptimal_FailEnabled
+[       OK ] EpCompatibilityTest.TestCompatibilityValidation_Suboptimal_FailEnabled (5 ms)
+[ RUN      ] EpCompatibilityTest.TestCompatibilityValidation_Unsupported
+[       OK ] EpCompatibilityTest.TestCompatibilityValidation_Unsupported (4 ms)
+[ RUN      ] EpCompatibilityTest.TestCompatibilityValidation_NotApplicable
+[       OK ] EpCompatibilityTest.TestCompatibilityValidation_NotApplicable (4 ms)
+[ RUN      ] EpCompatibilityTest.TestMissingCompatibilityInfo
+[       OK ] EpCompatibilityTest.TestMissingCompatibilityInfo (3 ms)
+[ RUN      ] EpCompatibilityTest.TestEpValidationFailure
+[       OK ] EpCompatibilityTest.TestEpValidationFailure (4 ms)
+[ RUN      ] EpCompatibilityTest.TestSessionOptionConfiguration
+[0;93m2026-12-10 06:06:28.969834 [W:onnxruntime:Default, config_options.cc:45 AddConfigEntry] Config with key [session.fail_on_suboptimal_compiled_model] already exists with value [1]. It will be overwritten[m
+[       OK ] EpCompatibilityTest.TestSessionOptionConfiguration (1 ms)
+[----------] 12 tests from EpCompatibilityTest (248 ms total)
+
+[----------] Global test environment tear-down
+[==========] 12 tests from 1 test suite ran. (252 ms total)
+[  PASSED  ] 12 tests.

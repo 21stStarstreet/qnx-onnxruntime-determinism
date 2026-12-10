@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.179" timestamp="2026-12-10T06:07:16.533" name="AllTests">
+  <testsuite name="SessionStateTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.175" timestamp="2026-12-10T06:07:16.536">
+    <testcase name="TestInitializerMemoryAllocatedUsingNonArenaMemory" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/session_state_test.cc" line="317" status="run" result="completed" time="0.174" timestamp="2026-12-10T06:07:16.537" classname="SessionStateTest" />
+  </testsuite>
+</testsuites>

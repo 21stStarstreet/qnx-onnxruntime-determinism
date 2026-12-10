@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ConstantOpTest.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from ConstantOpTest
+[ RUN      ] ConstantOpTest.MultiValueConstant_floats
+[       OK ] ConstantOpTest.MultiValueConstant_floats (169 ms)
+[ RUN      ] ConstantOpTest.MultiValueConstant_ints
+[       OK ] ConstantOpTest.MultiValueConstant_ints (4 ms)
+[ RUN      ] ConstantOpTest.MultiValueConstant_strings
+[       OK ] ConstantOpTest.MultiValueConstant_strings (4 ms)
+[ RUN      ] ConstantOpTest.GH11091
+[       OK ] ConstantOpTest.GH11091 (52 ms)
+[----------] 4 tests from ConstantOpTest (233 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (238 ms total)
+[  PASSED  ] 4 tests.

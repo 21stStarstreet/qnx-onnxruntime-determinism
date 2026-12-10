@@ -1,0 +1,30 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = Random.*
+[==========] Running 10 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 10 tests from Random
+[ RUN      ] Random.RandomNormal2DDouble
+[       OK ] Random.RandomNormal2DDouble (184 ms)
+[ RUN      ] Random.RandomNormalLike3DDouble
+[       OK ] Random.RandomNormalLike3DDouble (11 ms)
+[ RUN      ] Random.RandomNormalLikeInferDType
+[       OK ] Random.RandomNormalLikeInferDType (4 ms)
+[ RUN      ] Random.RandomUniform1DFloat
+[       OK ] Random.RandomUniform1DFloat (5 ms)
+[ RUN      ] Random.RandomUniformLike2DDouble
+[       OK ] Random.RandomUniformLike2DDouble (5 ms)
+[ RUN      ] Random.RandomUniformLikeInferDType
+[       OK ] Random.RandomUniformLikeInferDType (4 ms)
+[ RUN      ] Random.InvalidDType
+[       OK ] Random.InvalidDType (7 ms)
+[ RUN      ] Random.MultinomialGoodCase
+[       OK ] Random.MultinomialGoodCase (6 ms)
+[ RUN      ] Random.MultinomialDefaultDType
+[       OK ] Random.MultinomialDefaultDType (10 ms)
+[ RUN      ] Random.MultinomialInvalidDtype
+[       OK ] Random.MultinomialInvalidDtype (1 ms)
+[----------] 10 tests from Random (248 ms total)
+
+[----------] Global test environment tear-down
+[==========] 10 tests from 1 test suite ran. (253 ms total)
+[  PASSED  ] 10 tests.

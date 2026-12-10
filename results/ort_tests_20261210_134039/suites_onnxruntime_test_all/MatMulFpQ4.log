@@ -1,0 +1,23 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = MatMulFpQ4.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from MatMulFpQ4
+[ RUN      ] MatMulFpQ4.MatMul2DSym
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/matmul_fpq4_test.cc:34: Skipped
+
+
+[  SKIPPED ] MatMulFpQ4.MatMul2DSym (2 ms)
+[ RUN      ] MatMulFpQ4.MatMul2DBlkZp
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/matmul_fpq4_test.cc:90: Skipped
+
+
+[  SKIPPED ] MatMulFpQ4.MatMul2DBlkZp (0 ms)
+[----------] 2 tests from MatMulFpQ4 (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (9 ms total)
+[  PASSED  ] 0 tests.
+[  SKIPPED ] 2 tests, listed below:
+[  SKIPPED ] MatMulFpQ4.MatMul2DSym
+[  SKIPPED ] MatMulFpQ4.MatMul2DBlkZp

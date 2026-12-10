@@ -1,0 +1,82 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = QLinearPoolTest.*
+[==========] Running 36 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 36 tests from QLinearPoolTest
+[ RUN      ] QLinearPoolTest.AveragePool1D_ExcludePadPixel
+[       OK ] QLinearPoolTest.AveragePool1D_ExcludePadPixel (209 ms)
+[ RUN      ] QLinearPoolTest.AveragePool1D_IncludePadPixel
+[       OK ] QLinearPoolTest.AveragePool1D_IncludePadPixel (12 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_ExcludePadPixel
+[       OK ] QLinearPoolTest.AveragePool2D_ExcludePadPixel (13 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_IncludePadPixel
+[       OK ] QLinearPoolTest.AveragePool2D_IncludePadPixel (12 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_MultiChannel
+[       OK ] QLinearPoolTest.AveragePool2D_MultiChannel (13 ms)
+[ RUN      ] QLinearPoolTest.AveragePool3D_ExcludePadPixel
+[       OK ] QLinearPoolTest.AveragePool3D_ExcludePadPixel (13 ms)
+[ RUN      ] QLinearPoolTest.AveragePool3D_IncludePadPixel
+[       OK ] QLinearPoolTest.AveragePool3D_IncludePadPixel (14 ms)
+[ RUN      ] QLinearPoolTest.AveragePool1D_ExcludePadPixel_nhwc
+[       OK ] QLinearPoolTest.AveragePool1D_ExcludePadPixel_nhwc (6 ms)
+[ RUN      ] QLinearPoolTest.AveragePool1D_IncludePadPixel_nhwc
+[       OK ] QLinearPoolTest.AveragePool1D_IncludePadPixel_nhwc (4 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_ExcludePadPixel_nhwc
+[       OK ] QLinearPoolTest.AveragePool2D_ExcludePadPixel_nhwc (4 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_IncludePadPixel_nhwc
+[       OK ] QLinearPoolTest.AveragePool2D_IncludePadPixel_nhwc (4 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_MultiChannel_nhwc
+[       OK ] QLinearPoolTest.AveragePool2D_MultiChannel_nhwc (4 ms)
+[ RUN      ] QLinearPoolTest.AveragePool3D_ExcludePadPixel_nhwc
+[       OK ] QLinearPoolTest.AveragePool3D_ExcludePadPixel_nhwc (5 ms)
+[ RUN      ] QLinearPoolTest.AveragePool3D_IncludePadPixel_nhwc
+[       OK ] QLinearPoolTest.AveragePool3D_IncludePadPixel_nhwc (4 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_BigImage
+[       OK ] QLinearPoolTest.AveragePool2D_BigImage (30 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_BigImage_nhwc
+[       OK ] QLinearPoolTest.AveragePool2D_BigImage_nhwc (10 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_Global
+[       OK ] QLinearPoolTest.AveragePool2D_Global (13 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_Global_nhwc
+[       OK ] QLinearPoolTest.AveragePool2D_Global_nhwc (5 ms)
+[ RUN      ] QLinearPoolTest.AveragePool1D_ExcludePadPixel_S8
+[       OK ] QLinearPoolTest.AveragePool1D_ExcludePadPixel_S8 (15 ms)
+[ RUN      ] QLinearPoolTest.AveragePool1D_IncludePadPixel_S8
+[       OK ] QLinearPoolTest.AveragePool1D_IncludePadPixel_S8 (12 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_ExcludePadPixel_S8
+[       OK ] QLinearPoolTest.AveragePool2D_ExcludePadPixel_S8 (13 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_IncludePadPixel_S8
+[       OK ] QLinearPoolTest.AveragePool2D_IncludePadPixel_S8 (13 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_MultiChannel_S8
+[       OK ] QLinearPoolTest.AveragePool2D_MultiChannel_S8 (14 ms)
+[ RUN      ] QLinearPoolTest.AveragePool3D_ExcludePadPixel_S8
+[       OK ] QLinearPoolTest.AveragePool3D_ExcludePadPixel_S8 (14 ms)
+[ RUN      ] QLinearPoolTest.AveragePool3D_IncludePadPixel_S8
+[       OK ] QLinearPoolTest.AveragePool3D_IncludePadPixel_S8 (13 ms)
+[ RUN      ] QLinearPoolTest.AveragePool1D_ExcludePadPixel_nhwc_S8
+[       OK ] QLinearPoolTest.AveragePool1D_ExcludePadPixel_nhwc_S8 (5 ms)
+[ RUN      ] QLinearPoolTest.AveragePool1D_IncludePadPixel_nhwc_S8
+[       OK ] QLinearPoolTest.AveragePool1D_IncludePadPixel_nhwc_S8 (6 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_ExcludePadPixel_nhwc_S8
+[       OK ] QLinearPoolTest.AveragePool2D_ExcludePadPixel_nhwc_S8 (5 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_IncludePadPixel_nhwc_S8
+[       OK ] QLinearPoolTest.AveragePool2D_IncludePadPixel_nhwc_S8 (4 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_MultiChannel_nhwc_S8
+[       OK ] QLinearPoolTest.AveragePool2D_MultiChannel_nhwc_S8 (4 ms)
+[ RUN      ] QLinearPoolTest.AveragePool3D_ExcludePadPixel_nhwc_S8
+[       OK ] QLinearPoolTest.AveragePool3D_ExcludePadPixel_nhwc_S8 (5 ms)
+[ RUN      ] QLinearPoolTest.AveragePool3D_IncludePadPixel_nhwc_S8
+[       OK ] QLinearPoolTest.AveragePool3D_IncludePadPixel_nhwc_S8 (4 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_BigImage_S8
+[       OK ] QLinearPoolTest.AveragePool2D_BigImage_S8 (32 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_BigImage_nhwc_S8
+[       OK ] QLinearPoolTest.AveragePool2D_BigImage_nhwc_S8 (10 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_Global_S8
+[       OK ] QLinearPoolTest.AveragePool2D_Global_S8 (14 ms)
+[ RUN      ] QLinearPoolTest.AveragePool2D_Global_nhwc_S8
+[       OK ] QLinearPoolTest.AveragePool2D_Global_nhwc_S8 (4 ms)
+[----------] 36 tests from QLinearPoolTest (601 ms total)
+
+[----------] Global test environment tear-down
+[==========] 36 tests from 1 test suite ran. (605 ms total)
+[  PASSED  ] 36 tests.

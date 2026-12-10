@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GetExecutionProvidersTest.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from GetExecutionProvidersTest
+[ RUN      ] GetExecutionProvidersTest.CpuEpAlwaysLast
+[       OK ] GetExecutionProvidersTest.CpuEpAlwaysLast (0 ms)
+[ RUN      ] GetExecutionProvidersTest.ConsistentOrdering
+[       OK ] GetExecutionProvidersTest.ConsistentOrdering (0 ms)
+[ RUN      ] GetExecutionProvidersTest.NoDuplicates
+[       OK ] GetExecutionProvidersTest.NoDuplicates (0 ms)
+[----------] 3 tests from GetExecutionProvidersTest (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (8 ms total)
+[  PASSED  ] 3 tests.

@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = MatmulInteger16OpTest.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from MatmulInteger16OpTest
+[ RUN      ] MatmulInteger16OpTest.MatMulInteger16_1
+[       OK ] MatmulInteger16OpTest.MatMulInteger16_1 (189 ms)
+[ RUN      ] MatmulInteger16OpTest.MatMulInteger16_2
+[       OK ] MatmulInteger16OpTest.MatMulInteger16_2 (4 ms)
+[ RUN      ] MatmulInteger16OpTest.MatMulInteger16_Empty_input
+[       OK ] MatmulInteger16OpTest.MatMulInteger16_Empty_input (3 ms)
+[ RUN      ] MatmulInteger16OpTest.MatMulInteger16_3
+[       OK ] MatmulInteger16OpTest.MatMulInteger16_3 (4 ms)
+[----------] 4 tests from MatmulInteger16OpTest (204 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (209 ms total)
+[  PASSED  ] 4 tests.

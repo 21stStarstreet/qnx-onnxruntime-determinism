@@ -1,0 +1,26 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GridsampleContribOpTest.*
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from GridsampleContribOpTest
+[ RUN      ] GridsampleContribOpTest.gridsample_default
+[       OK ] GridsampleContribOpTest.gridsample_default (193 ms)
+[ RUN      ] GridsampleContribOpTest.gridsample_paddingmode_zeros
+[       OK ] GridsampleContribOpTest.gridsample_paddingmode_zeros (5 ms)
+[ RUN      ] GridsampleContribOpTest.gridsample_paddingmode_border
+[       OK ] GridsampleContribOpTest.gridsample_paddingmode_border (4 ms)
+[ RUN      ] GridsampleContribOpTest.gridsample_paddingmode_reflection
+[       OK ] GridsampleContribOpTest.gridsample_paddingmode_reflection (5 ms)
+[ RUN      ] GridsampleContribOpTest.gridsample_aligncorners_true
+[       OK ] GridsampleContribOpTest.gridsample_aligncorners_true (5 ms)
+[ RUN      ] GridsampleContribOpTest.gridsample_mode_bilinear
+[       OK ] GridsampleContribOpTest.gridsample_mode_bilinear (5 ms)
+[ RUN      ] GridsampleContribOpTest.gridsample_mode_nearest
+[       OK ] GridsampleContribOpTest.gridsample_mode_nearest (4 ms)
+[ RUN      ] GridsampleContribOpTest.gridsample_mode_bicubic
+[       OK ] GridsampleContribOpTest.gridsample_mode_bicubic (5 ms)
+[----------] 8 tests from GridsampleContribOpTest (234 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (239 ms total)
+[  PASSED  ] 8 tests.

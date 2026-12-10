@@ -1,0 +1,58 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GatherOpTest.*
+[==========] Running 23 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 23 tests from GatherOpTest
+[ RUN      ] GatherOpTest.Gather_axis0
+[       OK ] GatherOpTest.Gather_axis0 (205 ms)
+[ RUN      ] GatherOpTest.Gather_negative_axis
+[       OK ] GatherOpTest.Gather_negative_axis (6 ms)
+[ RUN      ] GatherOpTest.Gather_invalid_axis
+[       OK ] GatherOpTest.Gather_invalid_axis (4 ms)
+[ RUN      ] GatherOpTest.Gather_invalid_index_cpu
+[0;93m2026-12-10 06:37:13.008053 [W:onnxruntime:Default, graph.cc:120 MergeShapeInfo] Error merging shape info for output. 'output' source:{3,4} target:{1}. Falling back to lenient merge.[m
+[1;31m2026-12-10 06:37:13.040175 [E:onnxruntime:, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Gather node. Name:'node1' Status Message: indices element out of data bounds, idx=1000 must be within the inclusive range [-3,2][m
+[       OK ] GatherOpTest.Gather_invalid_index_cpu (41 ms)
+[ RUN      ] GatherOpTest.Gather_axis1
+[       OK ] GatherOpTest.Gather_axis1 (8 ms)
+[ RUN      ] GatherOpTest.Gather_axis2
+[       OK ] GatherOpTest.Gather_axis2 (8 ms)
+[ RUN      ] GatherOpTest.Gather_axis0_indices2d
+[       OK ] GatherOpTest.Gather_axis0_indices2d (7 ms)
+[ RUN      ] GatherOpTest.Gather_axis1_indices2d
+[       OK ] GatherOpTest.Gather_axis1_indices2d (6 ms)
+[ RUN      ] GatherOpTest.Gather_axis0_indicesInt32
+[       OK ] GatherOpTest.Gather_axis0_indicesInt32 (3 ms)
+[ RUN      ] GatherOpTest.Gather_axis0_indices2dInt32
+[       OK ] GatherOpTest.Gather_axis0_indices2dInt32 (3 ms)
+[ RUN      ] GatherOpTest.Gather_axis1_indices2d_int64
+[       OK ] GatherOpTest.Gather_axis1_indices2d_int64 (4 ms)
+[ RUN      ] GatherOpTest.Gather_axis1_indices2d_uint64
+[       OK ] GatherOpTest.Gather_axis1_indices2d_uint64 (4 ms)
+[ RUN      ] GatherOpTest.Gather_axis1_indices2d_int32
+[       OK ] GatherOpTest.Gather_axis1_indices2d_int32 (4 ms)
+[ RUN      ] GatherOpTest.Gather_axis1_indices2d_uint32
+[       OK ] GatherOpTest.Gather_axis1_indices2d_uint32 (4 ms)
+[ RUN      ] GatherOpTest.Gather_axis1_indices2d_int16
+[       OK ] GatherOpTest.Gather_axis1_indices2d_int16 (5 ms)
+[ RUN      ] GatherOpTest.Gather_axis1_indices2d_uint16
+[       OK ] GatherOpTest.Gather_axis1_indices2d_uint16 (4 ms)
+[ RUN      ] GatherOpTest.Gather_axis1_indices2d_int8
+[       OK ] GatherOpTest.Gather_axis1_indices2d_int8 (4 ms)
+[ RUN      ] GatherOpTest.Gather_axis1_indices2d_string
+[       OK ] GatherOpTest.Gather_axis1_indices2d_string (4 ms)
+[ RUN      ] GatherOpTest.Gather_axis1_indices2d_bool
+[       OK ] GatherOpTest.Gather_axis1_indices2d_bool (4 ms)
+[ RUN      ] GatherOpTest.Gather_perf
+[       OK ] GatherOpTest.Gather_perf (36 ms)
+[ RUN      ] GatherOpTest.Gather_axis1_neg_indices2d_int8
+[       OK ] GatherOpTest.Gather_axis1_neg_indices2d_int8 (4 ms)
+[ RUN      ] GatherOpTest.Gather_axis0_scalar_indices
+[       OK ] GatherOpTest.Gather_axis0_scalar_indices (7 ms)
+[ RUN      ] GatherOpTest.Gather_axis1_scalar_indices
+[       OK ] GatherOpTest.Gather_axis1_scalar_indices (6 ms)
+[----------] 23 tests from GatherOpTest (409 ms total)
+
+[----------] Global test environment tear-down
+[==========] 23 tests from 1 test suite ran. (413 ms total)
+[  PASSED  ] 23 tests.

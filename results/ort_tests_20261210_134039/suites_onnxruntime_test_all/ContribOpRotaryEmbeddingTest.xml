@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="6" failures="0" disabled="0" errors="0" time="0.251" timestamp="2026-12-10T06:33:28.735" name="AllTests">
+  <testsuite name="ContribOpRotaryEmbeddingTest" tests="6" failures="0" disabled="0" skipped="0" errors="0" time="0.246" timestamp="2026-12-10T06:33:28.739">
+    <testcase name="RotaryEmbedding_Interleaved_SmallData_LlamaMSFT" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/rotary_embedding_op_test.cc" line="189" status="run" result="completed" time="0.196" timestamp="2026-12-10T06:33:28.740" classname="ContribOpRotaryEmbeddingTest" />
+    <testcase name="RotaryEmbedding_Interleaved_LargeData_LlamaMSFT" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/rotary_embedding_op_test.cc" line="233" status="run" result="completed" time="0.01" timestamp="2026-12-10T06:33:28.938" classname="ContribOpRotaryEmbeddingTest" />
+    <testcase name="RotaryEmbedding_NotInterleaved_LargeData_LlamaMSFT" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/rotary_embedding_op_test.cc" line="433" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:33:28.949" classname="ContribOpRotaryEmbeddingTest" />
+    <testcase name="RotaryEmbedding_NotInterleaved_SmallData_LlamaMSFT" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/rotary_embedding_op_test.cc" line="633" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:33:28.958" classname="ContribOpRotaryEmbeddingTest" />
+    <testcase name="RotaryEmbedding_CustomRotaryDim_SmallData_Phi" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/rotary_embedding_op_test.cc" line="680" status="run" result="completed" time="0.009" timestamp="2026-12-10T06:33:28.967" classname="ContribOpRotaryEmbeddingTest" />
+    <testcase name="RotaryEmbedding_CustomRotaryDim_SmallData_Phi_Packed_Batching" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/rotary_embedding_op_test.cc" line="721" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:33:28.977" classname="ContribOpRotaryEmbeddingTest" />
+  </testsuite>
+</testsuites>

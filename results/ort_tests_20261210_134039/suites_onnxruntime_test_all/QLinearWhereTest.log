@@ -1,0 +1,20 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = QLinearWhereTest.*
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from QLinearWhereTest
+[ RUN      ] QLinearWhereTest.QLinearWhereScalarAll
+[       OK ] QLinearWhereTest.QLinearWhereScalarAll (202 ms)
+[ RUN      ] QLinearWhereTest.QLinearWhereVectorAll
+[       OK ] QLinearWhereTest.QLinearWhereVectorAll (9 ms)
+[ RUN      ] QLinearWhereTest.QLinearWhereMatrixAll
+[       OK ] QLinearWhereTest.QLinearWhereMatrixAll (10 ms)
+[ RUN      ] QLinearWhereTest.QLinearWhereScalarX_VectorY_MatrixCondition
+[       OK ] QLinearWhereTest.QLinearWhereScalarX_VectorY_MatrixCondition (10 ms)
+[ RUN      ] QLinearWhereTest.QLinearWhereVectorX_VectorY_MatrixCondition
+[       OK ] QLinearWhereTest.QLinearWhereVectorX_VectorY_MatrixCondition (10 ms)
+[----------] 5 tests from QLinearWhereTest (247 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (252 ms total)
+[  PASSED  ] 5 tests.

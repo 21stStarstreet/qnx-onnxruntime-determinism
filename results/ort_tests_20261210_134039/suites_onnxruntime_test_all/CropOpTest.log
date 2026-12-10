@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = CropOpTest.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from CropOpTest
+[ RUN      ] CropOpTest.Crop_Border
+[0;93m2026-12-10 06:30:02.789235 [W:onnxruntime:Crop, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] CropOpTest.Crop_Border (196 ms)
+[ RUN      ] CropOpTest.Crop_Scale
+[0;93m2026-12-10 06:30:02.832042 [W:onnxruntime:Crop, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] CropOpTest.Crop_Scale (5 ms)
+[----------] 2 tests from CropOpTest (203 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (208 ms total)
+[  PASSED  ] 2 tests.

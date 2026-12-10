@@ -1,0 +1,22 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = LpNormalizationTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from LpNormalizationTest
+[ RUN      ] LpNormalizationTest.L1Normalization
+[       OK ] LpNormalizationTest.L1Normalization (243 ms)
+[ RUN      ] LpNormalizationTest.L2Normalization
+[       OK ] LpNormalizationTest.L2Normalization (8 ms)
+[ RUN      ] LpNormalizationTest.LpNormalizationDefaultAxisAndP
+[       OK ] LpNormalizationTest.LpNormalizationDefaultAxisAndP (8 ms)
+[ RUN      ] LpNormalizationTest.L1NormalizationWithValidNegativeAxis
+[       OK ] LpNormalizationTest.L1NormalizationWithValidNegativeAxis (8 ms)
+[ RUN      ] LpNormalizationTest.L1NormalizationWithZeroNorm
+[       OK ] LpNormalizationTest.L1NormalizationWithZeroNorm (9 ms)
+[ RUN      ] LpNormalizationTest.L2NormalizationWithZeroNorm
+[       OK ] LpNormalizationTest.L2NormalizationWithZeroNorm (7 ms)
+[----------] 6 tests from LpNormalizationTest (290 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (296 ms total)
+[  PASSED  ] 6 tests.

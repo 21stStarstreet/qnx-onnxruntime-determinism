@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" disabled="0" errors="0" time="0.025" timestamp="2026-12-10T06:07:38.349" name="AllTests">
+  <testsuite name="CApiTensorTest" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.019" timestamp="2026-12-10T06:07:38.354">
+    <testcase name="load_simple_float_tensor_not_enough_space" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/test_tensor_loader.cc" line="21" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:07:38.354" classname="CApiTensorTest" />
+    <testcase name="load_simple_float_tensor_membuffer" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/test_tensor_loader.cc" line="42" status="run" result="completed" time="0." timestamp="2026-12-10T06:07:38.357" classname="CApiTensorTest" />
+    <testcase name="load_simple_float_tensor_allocator" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/test_tensor_loader.cc" line="71" status="run" result="completed" time="0." timestamp="2026-12-10T06:07:38.358" classname="CApiTensorTest" />
+    <testcase name="load_float_tensor_with_external_data" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/test_tensor_loader.cc" line="170" status="run" result="completed" time="0.013" timestamp="2026-12-10T06:07:38.360" classname="CApiTensorTest" />
+  </testsuite>
+</testsuites>

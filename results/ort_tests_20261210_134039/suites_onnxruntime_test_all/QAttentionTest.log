@@ -1,0 +1,36 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = QAttentionTest.*
+[==========] Running 13 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 13 tests from QAttentionTest
+[ RUN      ] QAttentionTest.QAttentionBatch1
+[       OK ] QAttentionTest.QAttentionBatch1 (204 ms)
+[ RUN      ] QAttentionTest.QAttentionBatch1_Float16
+[       OK ] QAttentionTest.QAttentionBatch1_Float16 (0 ms)
+[ RUN      ] QAttentionTest.QAttentionBatch2
+[       OK ] QAttentionTest.QAttentionBatch2 (11 ms)
+[ RUN      ] QAttentionTest.QAttentionMaskPartialSequence
+[       OK ] QAttentionTest.QAttentionMaskPartialSequence (10 ms)
+[ RUN      ] QAttentionTest.QAttentionMaskExceedSequence
+[       OK ] QAttentionTest.QAttentionMaskExceedSequence (9 ms)
+[ RUN      ] QAttentionTest.QAttentionNoMaskIndex
+[       OK ] QAttentionTest.QAttentionNoMaskIndex (10 ms)
+[ RUN      ] QAttentionTest.QAttentionUnidirectional_U8U8
+[       OK ] QAttentionTest.QAttentionUnidirectional_U8U8 (5 ms)
+[ RUN      ] QAttentionTest.QAttentionUnidirectional_U8S8
+[       OK ] QAttentionTest.QAttentionUnidirectional_U8S8 (6 ms)
+[ RUN      ] QAttentionTest.QAttentionUnidirectional_CUDA
+[       OK ] QAttentionTest.QAttentionUnidirectional_CUDA (0 ms)
+[ RUN      ] QAttentionTest.QAttentionPastState_u8u8
+[       OK ] QAttentionTest.QAttentionPastState_u8u8 (1633 ms)
+[ RUN      ] QAttentionTest.QAttentionPastState_u8s8
+[       OK ] QAttentionTest.QAttentionPastState_u8s8 (1532 ms)
+[ RUN      ] QAttentionTest.QAttentionPrunedModel
+[       OK ] QAttentionTest.QAttentionPrunedModel (9 ms)
+[ RUN      ] QAttentionTest.SharedPrepackedWeights
+[       OK ] QAttentionTest.SharedPrepackedWeights (43 ms)
+[----------] 13 tests from QAttentionTest (3487 ms total)
+
+[----------] Global test environment tear-down
+[==========] 13 tests from 1 test suite ran. (3492 ms total)
+[  PASSED  ] 13 tests.

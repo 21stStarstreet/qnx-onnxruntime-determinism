@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.209" timestamp="2026-12-10T06:38:30.300" name="AllTests">
+  <testsuite name="StringConcat" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.204" timestamp="2026-12-10T06:38:30.304">
+    <testcase name="BasicConcatenation" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/string_concat_test.cc" line="16" status="run" result="completed" time="0.181" timestamp="2026-12-10T06:38:30.304" classname="StringConcat" />
+    <testcase name="TwoDimensionalConcatenation" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/string_concat_test.cc" line="20" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:38:30.487" classname="StringConcat" />
+    <testcase name="LeftToRightBroadcastingConcatenation" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/string_concat_test.cc" line="25" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:38:30.492" classname="StringConcat" />
+    <testcase name="RightToLeftBroadcastingConcatenation" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/string_concat_test.cc" line="33" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:38:30.497" classname="StringConcat" />
+    <testcase name="BidirectionalBroadcastingConcatenation" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/string_concat_test.cc" line="41" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:38:30.502" classname="StringConcat" />
+  </testsuite>
+</testsuites>

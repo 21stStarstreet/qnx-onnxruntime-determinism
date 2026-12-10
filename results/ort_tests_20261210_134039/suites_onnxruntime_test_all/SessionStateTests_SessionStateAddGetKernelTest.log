@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SessionStateTests/SessionStateAddGetKernelTest.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from SessionStateTests/SessionStateAddGetKernelTest
+[ RUN      ] SessionStateTests/SessionStateAddGetKernelTest.AddGetKernelTest/0
+node_idx: 0
+orig: 1 new: 1
+[       OK ] SessionStateTests/SessionStateAddGetKernelTest.AddGetKernelTest/0 (228 ms)
+[ RUN      ] SessionStateTests/SessionStateAddGetKernelTest.AddGetKernelTest/1
+node_idx: 0
+orig: 1 new: 1
+[       OK ] SessionStateTests/SessionStateAddGetKernelTest.AddGetKernelTest/1 (1 ms)
+[----------] 2 tests from SessionStateTests/SessionStateAddGetKernelTest (230 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (234 ms total)
+[  PASSED  ] 2 tests.

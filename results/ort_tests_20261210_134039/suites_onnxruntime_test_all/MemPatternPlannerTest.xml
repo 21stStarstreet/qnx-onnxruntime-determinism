@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.007" timestamp="2026-12-10T06:07:04.477" name="AllTests">
+  <testsuite name="MemPatternPlannerTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.002" timestamp="2026-12-10T06:07:04.482">
+    <testcase name="TraceAllocaitonTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/mem_pattern_planner_test.cc" line="9" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:07:04.482" classname="MemPatternPlannerTest" />
+  </testsuite>
+</testsuites>

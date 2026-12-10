@@ -1,0 +1,38 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = RNNTest.*
+[==========] Running 10 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 10 tests from RNNTest
+[ RUN      ] RNNTest.RNN_bidirectional_bias_initial_zigged_batch
+[       OK ] RNNTest.RNN_bidirectional_bias_initial_zigged_batch (192 ms)
+[ RUN      ] RNNTest.RNN_bidirectional_zigged_batch
+[       OK ] RNNTest.RNN_bidirectional_zigged_batch (6 ms)
+[ RUN      ] RNNTest.RNN_reverse_direction_zigged_batch
+[       OK ] RNNTest.RNN_reverse_direction_zigged_batch (6 ms)
+[ RUN      ] RNNTest.RNN_forward_direction_zigged_batch
+[       OK ] RNNTest.RNN_forward_direction_zigged_batch (6 ms)
+[ RUN      ] RNNTest.RNN_bidirectional_0
+[       OK ] RNNTest.RNN_bidirectional_0 (6 ms)
+[ RUN      ] RNNTest.RNN_bidirectional_1
+[       OK ] RNNTest.RNN_bidirectional_1 (6 ms)
+[ DISABLED ] RNNTest.DISABLED_RNN_default_attributes_and_forward_direction
+[ RUN      ] RNNTest.RNN_reverse_direction
+[       OK ] RNNTest.RNN_reverse_direction (30 ms)
+[ RUN      ] RNNTest.RNN_invalid_sequence_lens
+[1;31m2026-12-10 06:36:38.496122 [E:onnxruntime:RNN, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running RNN node. Name:'node1' Status Message: Input sequence_lens must have shape {2}. Actual:{1}[m
+[1;31m2026-12-10 06:36:38.502588 [E:onnxruntime:RNN, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running RNN node. Name:'node1' Status Message: Invalid value/s in sequence_lens. All values must be > 0 and < seq_length. seq_length=3[m
+[       OK ] RNNTest.RNN_invalid_sequence_lens (15 ms)
+[ RUN      ] RNNTest.RNN_bidirectional_with_sequence_lens
+[       OK ] RNNTest.RNN_bidirectional_with_sequence_lens (6 ms)
+[ RUN      ] RNNTest.RNN_with_invalid_activation_load_failure
+[1;31m2026-12-10 06:36:38.518369 [E:onnxruntime:RNN, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/rnn/rnn.h:40 onnxruntime::RNN<T>::RNN(const onnxruntime::OpKernelInfo&) [with T = float] allowed_activations.find(activations_[direction]) != allowed_activations.end() was false. RNN op: Invalid activation attribute - Invalid_activation
+[m
+[       OK ] RNNTest.RNN_with_invalid_activation_load_failure (8 ms)
+[----------] 10 tests from RNNTest (291 ms total)
+
+[----------] Global test environment tear-down
+[==========] 10 tests from 1 test suite ran. (296 ms total)
+[  PASSED  ] 10 tests.
+
+  YOU HAVE 1 DISABLED TEST
+

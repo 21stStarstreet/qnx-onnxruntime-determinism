@@ -1,0 +1,28 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SwapByteOrderInplaceTest.*
+[==========] Running 9 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 9 tests from SwapByteOrderInplaceTest
+[ RUN      ] SwapByteOrderInplaceTest.ElementSize1
+[       OK ] SwapByteOrderInplaceTest.ElementSize1 (0 ms)
+[ RUN      ] SwapByteOrderInplaceTest.ElementSize2_SingleElement
+[       OK ] SwapByteOrderInplaceTest.ElementSize2_SingleElement (0 ms)
+[ RUN      ] SwapByteOrderInplaceTest.ElementSize2_MultipleElements
+[       OK ] SwapByteOrderInplaceTest.ElementSize2_MultipleElements (0 ms)
+[ RUN      ] SwapByteOrderInplaceTest.ElementSize4_SingleElement
+[       OK ] SwapByteOrderInplaceTest.ElementSize4_SingleElement (0 ms)
+[ RUN      ] SwapByteOrderInplaceTest.ElementSize4_MultipleElements
+[       OK ] SwapByteOrderInplaceTest.ElementSize4_MultipleElements (0 ms)
+[ RUN      ] SwapByteOrderInplaceTest.ElementSize8_SingleElement
+[       OK ] SwapByteOrderInplaceTest.ElementSize8_SingleElement (0 ms)
+[ RUN      ] SwapByteOrderInplaceTest.ElementSize8_MultipleElements
+[       OK ] SwapByteOrderInplaceTest.ElementSize8_MultipleElements (0 ms)
+[ RUN      ] SwapByteOrderInplaceTest.EmptyBuffer
+[       OK ] SwapByteOrderInplaceTest.EmptyBuffer (0 ms)
+[ RUN      ] SwapByteOrderInplaceTest.ElementSize3_OddElementSize
+[       OK ] SwapByteOrderInplaceTest.ElementSize3_OddElementSize (0 ms)
+[----------] 9 tests from SwapByteOrderInplaceTest (6 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 1 test suite ran. (11 ms total)
+[  PASSED  ] 9 tests.

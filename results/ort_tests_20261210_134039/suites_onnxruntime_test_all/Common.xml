@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.007" timestamp="2026-12-10T06:02:41.450" name="AllTests">
+  <testsuite name="Common" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.003" timestamp="2026-12-10T06:02:41.454">
+    <testcase name="SpanUtilsTests" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/span_utils_test.cc" line="20" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:02:41.454" classname="Common" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,34 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = StringSplit.*
+[==========] Running 12 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 12 tests from StringSplit
+[ RUN      ] StringSplit.BasicSplitTest
+[       OK ] StringSplit.BasicSplitTest (225 ms)
+[ RUN      ] StringSplit.MaxSplitTest
+[       OK ] StringSplit.MaxSplitTest (4 ms)
+[ RUN      ] StringSplit.EmptyStringDelimiterTest
+[       OK ] StringSplit.EmptyStringDelimiterTest (4 ms)
+[ RUN      ] StringSplit.SubsequentWhitespaceDefaultTest
+[       OK ] StringSplit.SubsequentWhitespaceDefaultTest (4 ms)
+[ RUN      ] StringSplit.SubsequentWhitespaceWithLimitTest
+[       OK ] StringSplit.SubsequentWhitespaceWithLimitTest (4 ms)
+[ RUN      ] StringSplit.SingleTokenTest
+[       OK ] StringSplit.SingleTokenTest (3 ms)
+[ RUN      ] StringSplit.SingleTokenWhitespaceTest
+[       OK ] StringSplit.SingleTokenWhitespaceTest (3 ms)
+[ RUN      ] StringSplit.EdgeWhitespaceTest
+[       OK ] StringSplit.EdgeWhitespaceTest (3 ms)
+[ RUN      ] StringSplit.EmptyInputTest
+[       OK ] StringSplit.EmptyInputTest (4 ms)
+[ RUN      ] StringSplit.OnlyEmptyInputTest
+[       OK ] StringSplit.OnlyEmptyInputTest (3 ms)
+[ RUN      ] StringSplit.OnlyEmptyNoDelimiterInputTest
+[       OK ] StringSplit.OnlyEmptyNoDelimiterInputTest (3 ms)
+[ RUN      ] StringSplit.NoInputTest
+[       OK ] StringSplit.NoInputTest (2 ms)
+[----------] 12 tests from StringSplit (276 ms total)
+
+[----------] Global test environment tear-down
+[==========] 12 tests from 1 test suite ran. (280 ms total)
+[  PASSED  ] 12 tests.

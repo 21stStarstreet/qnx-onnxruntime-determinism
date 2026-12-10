@@ -1,0 +1,64 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ActivationOpTest.*
+[==========] Running 23 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 23 tests from ActivationOpTest
+[ RUN      ] ActivationOpTest.ThresholdedRelu_version_1_to_9
+[0;93m2026-12-10 06:29:27.938767 [W:onnxruntime:ThresholdedRelu, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[0;93m2026-12-10 06:29:27.980854 [W:onnxruntime:ThresholdedRelu, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[0;93m2026-12-10 06:29:27.987572 [W:onnxruntime:ThresholdedRelu, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[0;93m2026-12-10 06:29:27.992461 [W:onnxruntime:ThresholdedRelu, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[0;93m2026-12-10 06:29:27.997121 [W:onnxruntime:ThresholdedRelu, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[0;93m2026-12-10 06:29:28.006181 [W:onnxruntime:ThresholdedRelu, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] ActivationOpTest.ThresholdedRelu_version_1_to_9 (279 ms)
+[ RUN      ] ActivationOpTest.ScaledTanh
+[       OK ] ActivationOpTest.ScaledTanh (73 ms)
+[ RUN      ] ActivationOpTest.ParametricSoftplus
+[       OK ] ActivationOpTest.ParametricSoftplus (82 ms)
+[ RUN      ] ActivationOpTest.Gelu
+[       OK ] ActivationOpTest.Gelu (81 ms)
+[ RUN      ] ActivationOpTest.QuickGelu
+[       OK ] ActivationOpTest.QuickGelu (16 ms)
+[ RUN      ] ActivationOpTest.Sigmoid
+[       OK ] ActivationOpTest.Sigmoid (129 ms)
+[ RUN      ] ActivationOpTest.HardSigmoid
+[       OK ] ActivationOpTest.HardSigmoid (50 ms)
+[ RUN      ] ActivationOpTest.Tanh
+[       OK ] ActivationOpTest.Tanh (71 ms)
+[ RUN      ] ActivationOpTest.Relu
+[0;93m2026-12-10 06:29:28.592561 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ActivationOpTest.Relu (57 ms)
+[ RUN      ] ActivationOpTest.Elu
+[       OK ] ActivationOpTest.Elu (53 ms)
+[ RUN      ] ActivationOpTest.Celu
+[       OK ] ActivationOpTest.Celu (77 ms)
+[ RUN      ] ActivationOpTest.LeakyRelu
+[       OK ] ActivationOpTest.LeakyRelu (45 ms)
+[ RUN      ] ActivationOpTest.LeakyRelu_fp16
+[0;93m2026-12-10 06:29:28.777700 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] ActivationOpTest.LeakyRelu_fp16 (6 ms)
+[ RUN      ] ActivationOpTest.ThresholdedRelu
+[       OK ] ActivationOpTest.ThresholdedRelu (44 ms)
+[ RUN      ] ActivationOpTest.Selu
+[       OK ] ActivationOpTest.Selu (54 ms)
+[ RUN      ] ActivationOpTest.Selu_Attributes
+[       OK ] ActivationOpTest.Selu_Attributes (53 ms)
+[ RUN      ] ActivationOpTest.Selu_GH10726
+[       OK ] ActivationOpTest.Selu_GH10726 (7 ms)
+[ RUN      ] ActivationOpTest.PRelu
+[       OK ] ActivationOpTest.PRelu (11 ms)
+[ RUN      ] ActivationOpTest.PRelu_SingleSlope
+[       OK ] ActivationOpTest.PRelu_SingleSlope (17 ms)
+[ RUN      ] ActivationOpTest.PRelu_MultiChannel3D
+[       OK ] ActivationOpTest.PRelu_MultiChannel3D (8 ms)
+[ RUN      ] ActivationOpTest.PRelu_MultiChannel4D
+[       OK ] ActivationOpTest.PRelu_MultiChannel4D (20 ms)
+[ RUN      ] ActivationOpTest.Softplus
+[       OK ] ActivationOpTest.Softplus (83 ms)
+[ RUN      ] ActivationOpTest.ONNX_Gelu
+[       OK ] ActivationOpTest.ONNX_Gelu (230 ms)
+[----------] 23 tests from ActivationOpTest (1571 ms total)
+
+[----------] Global test environment tear-down
+[==========] 23 tests from 1 test suite ran. (1576 ms total)
+[  PASSED  ] 23 tests.

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="46" failures="7" disabled="0" errors="0" time="0.478" timestamp="2026-12-10T06:29:57.514" name="AllTests">
+  <testsuite name="ContribOpTest" tests="46" failures="7" disabled="0" skipped="0" errors="0" time="0.472" timestamp="2026-12-10T06:29:57.520">
+    <testcase name="ConvTransposeWithDynamicPads" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/conv_transpose_with_dynamic_pads_test.cc" line="9" status="run" result="completed" time="0.201" timestamp="2026-12-10T06:29:57.520" classname="ContribOpTest" />
+    <testcase name="ExpandDims_0" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/expand_dims_test.cc" line="10" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:29:57.722" classname="ContribOpTest" />
+    <testcase name="ExpandDims_1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/expand_dims_test.cc" line="18" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:29:57.729" classname="ContribOpTest" />
+    <testcase name="Rfft" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/fft_op_test.cc" line="10" status="run" result="completed" time="0." timestamp="2026-12-10T06:29:57.734" classname="ContribOpTest" />
+    <testcase name="Irfft" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/fft_op_test.cc" line="32" status="run" result="completed" time="0." timestamp="2026-12-10T06:29:57.735" classname="ContribOpTest" />
+    <testcase name="MaxPoolWithMask" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/maxpool_mask_test.cc" line="10" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:29:57.735" classname="ContribOpTest" />
+    <testcase name="TokenizerCharLevel_LatinCharsNoMarkersC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="37" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:29:57.744" classname="ContribOpTest" />
+    <testcase name="TokenizerCharLevel_LatinCharsWithMarkersC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="72" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:29:57.753" classname="ContribOpTest" />
+    <testcase name="TokenizerCharLevel_LatinCharsNoMarkersNC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="111" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:29:57.759" classname="ContribOpTest" />
+    <testcase name="TokenizerCharLevel_LatinCharsWithMarkersNC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="158" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:29:57.764" classname="ContribOpTest" />
+    <testcase name="TokenizerCharLevel_CyrillicCharsWithMarkersC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="213" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:29:57.769" classname="ContribOpTest" />
+    <testcase name="TokenizerCharLevel_MixedCharsWithMarkersC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="246" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:29:57.773" classname="ContribOpTest" />
+    <testcase name="TokenizerCharLevel_EmptyOutputC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="280" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:29:57.778" classname="ContribOpTest" />
+    <testcase name="TokenizerCharLevel_EmptyOutputNC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="301" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:29:57.782" classname="ContribOpTest" />
+    <testcase name="TokenizerWithSeparators_MixCharsWithMarkersC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="322" status="run" result="completed" time="0.016" timestamp="2026-12-10T06:29:57.786" classname="ContribOpTest" />
+    <testcase name="TokenizerWithSeparators_MixCharsWithMarkersCompleteMatchEmptyOutputC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="354" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:29:57.802" classname="ContribOpTest" />
+    <testcase name="TokenizerWithSeparators_MixCharsWithMarkersStartMatchC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="378" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:29:57.809" classname="ContribOpTest" />
+    <testcase name="TokenizerWithSeparators_MixCharsWithMarkersEndMatchC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="407" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:29:57.815" classname="ContribOpTest" />
+    <testcase name="TokenizerWithSeparators_MixCharsWithMarkersEndMatchAtLeast4CharsC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="436" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:29:57.820" classname="ContribOpTest" />
+    <testcase name="TokenizerWithSeparators_MixCharsWithMarkersEmptyInputEmptyOutputC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="466" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:29:57.825" classname="ContribOpTest" />
+    <testcase name="TokenizerWithSeparators_MixCharsWithMarkersEmptyInputEmptyOutputNC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="488" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:29:57.830" classname="ContribOpTest" />
+    <testcase name="TokenizerWithSeparators_MixCharsNoMarkersSeparatorsOverlapShortFirstC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="510" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:29:57.834" classname="ContribOpTest" />
+    <testcase name="TokenizerWithSeparators_MixCharsNoMarkersSeparatorsOverlapLongFirstC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="538" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:29:57.840" classname="ContribOpTest" />
+    <testcase name="TokenizerWithSeparators_MixCharsNoMarkersSeparatorsOverlapLongFirstRepeatedShortC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="568" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:29:57.847" classname="ContribOpTest" />
+    <testcase name="TokenizerWithSeparators_MixCharsNoMarkersSeparatorsOverlapingMatchC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="598" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:29:57.852" classname="ContribOpTest" />
+    <testcase name="TokenizerWithSeparators_MixCharCommonPrefixC" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="630" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:29:57.858" classname="ContribOpTest" />
+    <testcase name="TokenizerExpression_RegEx" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="680" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:29:57.864" classname="ContribOpTest" />
+    <testcase name="TokenizerExpression_RegRep" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="710" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:29:57.871" classname="ContribOpTest" />
+    <testcase name="TokenizerExpression_Grouping" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="739" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:29:57.877" classname="ContribOpTest" />
+    <testcase name="TokenizerExpression_RegDot" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="772" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:29:57.882" classname="ContribOpTest" />
+    <testcase name="TokenizerExpression_RegChar" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="796" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:29:57.887" classname="ContribOpTest" />
+    <testcase name="Tokenizer_EmptyInput" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tokenizer_test.cc" line="817" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:29:57.893" classname="ContribOpTest" />
+    <testcase name="WordConvEmbedding" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/word_conv_embedding_test.cc" line="44" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:29:57.901" classname="ContribOpTest" />
+    <testcase name="WordConvEmbedding_valid_attribute" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/word_conv_embedding_test.cc" line="51" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:29:57.909" classname="ContribOpTest" />
+    <testcase name="WordConvEmbedding_embedding_size_mismatch" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/word_conv_embedding_test.cc" line="61" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:29:57.916" classname="ContribOpTest" />
+    <testcase name="WordConvEmbedding_conv_window_size_mismatch" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/word_conv_embedding_test.cc" line="71" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:29:57.925" classname="ContribOpTest" />
+    <testcase name="WordConvEmbedding_char_embedding_size_mismatch" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/word_conv_embedding_test.cc" line="81" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:29:57.929" classname="ContribOpTest" />
+    <testcase name="WordConvEmbedding_char_embedding_shape_conv_shape_not_match" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/word_conv_embedding_test.cc" line="91" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:29:57.934" classname="ContribOpTest" />
+    <testcase name="StringNormalizerSensitiveNoCase" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/string_normalizer_test.cc" line="46" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:29:57.938" classname="ContribOpTest" />
+    <testcase name="StringNormalizerSensitiveFilterOutNoCase" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/string_normalizer_test.cc" line="61" status="run" result="completed" time="0.011" timestamp="2026-12-10T06:29:57.945" classname="ContribOpTest">
+      <failure message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342&#x0A;Expected equality of these values:&#x0A;  expect_result&#x0A;    Which is: 4-byte object &lt;00-00 00-00&gt;&#x0A;  ExpectResult::kExpectFailure&#x0A;    Which is: 4-byte object &lt;01-00 00-00&gt;&#x0A;Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:&apos;node1&apos; Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&amp;)::&lt;lambda()&gt; Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales&#x0A;&#x0A;Google Test trace:&#x0A;/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider&#x0A;" type=""><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342
+Expected equality of these values:
+  expect_result
+    Which is: 4-byte object <00-00 00-00>
+  ExpectResult::kExpectFailure
+    Which is: 4-byte object <01-00 00-00>
+Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+
+Google Test trace:
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider
+]]></failure>
+    </testcase>
+    <testcase name="StringNormalizerSensitiveFilterOutLower" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/string_normalizer_test.cc" line="79" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:29:57.957" classname="ContribOpTest">
+      <failure message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342&#x0A;Expected equality of these values:&#x0A;  expect_result&#x0A;    Which is: 4-byte object &lt;00-00 00-00&gt;&#x0A;  ExpectResult::kExpectFailure&#x0A;    Which is: 4-byte object &lt;01-00 00-00&gt;&#x0A;Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:&apos;node1&apos; Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&amp;)::&lt;lambda()&gt; Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales&#x0A;&#x0A;Google Test trace:&#x0A;/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider&#x0A;" type=""><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342
+Expected equality of these values:
+  expect_result
+    Which is: 4-byte object <00-00 00-00>
+  ExpectResult::kExpectFailure
+    Which is: 4-byte object <01-00 00-00>
+Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+
+Google Test trace:
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider
+]]></failure>
+    </testcase>
+    <testcase name="StringNormalizerSensitiveFilterOutUpper" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/string_normalizer_test.cc" line="96" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:29:57.963" classname="ContribOpTest">
+      <failure message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342&#x0A;Expected equality of these values:&#x0A;  expect_result&#x0A;    Which is: 4-byte object &lt;00-00 00-00&gt;&#x0A;  ExpectResult::kExpectFailure&#x0A;    Which is: 4-byte object &lt;01-00 00-00&gt;&#x0A;Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:&apos;node1&apos; Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&amp;)::&lt;lambda()&gt; Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales&#x0A;&#x0A;Google Test trace:&#x0A;/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider&#x0A;" type=""><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342
+Expected equality of these values:
+  expect_result
+    Which is: 4-byte object <00-00 00-00>
+  ExpectResult::kExpectFailure
+    Which is: 4-byte object <01-00 00-00>
+Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+
+Google Test trace:
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider
+]]></failure>
+    </testcase>
+    <testcase name="StringNormalizerSensitiveFilterOutUpperWithLocale" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/string_normalizer_test.cc" line="114" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:29:57.968" classname="ContribOpTest">
+      <failure message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342&#x0A;Expected equality of these values:&#x0A;  expect_result&#x0A;    Which is: 4-byte object &lt;00-00 00-00&gt;&#x0A;  ExpectResult::kExpectFailure&#x0A;    Which is: 4-byte object &lt;01-00 00-00&gt;&#x0A;Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:&apos;node1&apos; Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&amp;)::&lt;lambda()&gt; Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales&#x0A;&#x0A;Google Test trace:&#x0A;/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider&#x0A;" type=""><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342
+Expected equality of these values:
+  expect_result
+    Which is: 4-byte object <00-00 00-00>
+  ExpectResult::kExpectFailure
+    Which is: 4-byte object <01-00 00-00>
+Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+
+Google Test trace:
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider
+]]></failure>
+    </testcase>
+    <testcase name="StringNormalizerInsensitiveFilterOutUpperWithLocale" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/string_normalizer_test.cc" line="155" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:29:57.974" classname="ContribOpTest">
+      <failure message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:317&#x0A;Expected equality of these values:&#x0A;  expect_result&#x0A;    Which is: 4-byte object &lt;00-00 00-00&gt;&#x0A;  ExpectResult::kExpectFailure&#x0A;    Which is: 4-byte object &lt;01-00 00-00&gt;&#x0A;Initialize failed but expected success: Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&amp;)::&lt;lambda()&gt; Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales&#x0A;&#x0A;Google Test trace:&#x0A;/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider&#x0A;" type=""><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:317
+Expected equality of these values:
+  expect_result
+    Which is: 4-byte object <00-00 00-00>
+  ExpectResult::kExpectFailure
+    Which is: 4-byte object <01-00 00-00>
+Initialize failed but expected success: Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+
+Google Test trace:
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider
+]]></failure>
+    </testcase>
+    <testcase name="StringNormalizerSensitiveFilterOutUpperEmptyCase" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/string_normalizer_test.cc" line="197" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:29:57.981" classname="ContribOpTest">
+      <failure message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342&#x0A;Expected equality of these values:&#x0A;  expect_result&#x0A;    Which is: 4-byte object &lt;00-00 00-00&gt;&#x0A;  ExpectResult::kExpectFailure&#x0A;    Which is: 4-byte object &lt;01-00 00-00&gt;&#x0A;Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:&apos;node1&apos; Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&amp;)::&lt;lambda()&gt; Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales&#x0A;&#x0A;Google Test trace:&#x0A;/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider&#x0A;" type=""><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342
+Expected equality of these values:
+  expect_result
+    Which is: 4-byte object <00-00 00-00>
+  ExpectResult::kExpectFailure
+    Which is: 4-byte object <01-00 00-00>
+Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+
+Google Test trace:
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider
+]]></failure>
+    </testcase>
+    <testcase name="StringNormalizerSensitiveFilterOutUpperSameOutput" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/string_normalizer_test.cc" line="217" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:29:57.986" classname="ContribOpTest">
+      <failure message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342&#x0A;Expected equality of these values:&#x0A;  expect_result&#x0A;    Which is: 4-byte object &lt;00-00 00-00&gt;&#x0A;  ExpectResult::kExpectFailure&#x0A;    Which is: 4-byte object &lt;01-00 00-00&gt;&#x0A;Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:&apos;node1&apos; Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&amp;)::&lt;lambda()&gt; Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales&#x0A;&#x0A;Google Test trace:&#x0A;/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider&#x0A;" type=""><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342
+Expected equality of these values:
+  expect_result
+    Which is: 4-byte object <00-00 00-00>
+  ExpectResult::kExpectFailure
+    Which is: 4-byte object <01-00 00-00>
+Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+
+Google Test trace:
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider
+]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>

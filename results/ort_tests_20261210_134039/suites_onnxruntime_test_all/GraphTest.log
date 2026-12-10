@@ -1,0 +1,119 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GraphTest.*
+[==========] Running 50 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 50 tests from GraphTest
+[ RUN      ] GraphTest.SimpleAddWithoutDomain
+[       OK ] GraphTest.SimpleAddWithoutDomain (19 ms)
+[ RUN      ] GraphTest.SimpleAddDefaultDomain
+[       OK ] GraphTest.SimpleAddDefaultDomain (0 ms)
+[ RUN      ] GraphTest.SimpleAddFutureOpSet
+[       OK ] GraphTest.SimpleAddFutureOpSet (4 ms)
+[ RUN      ] GraphTest.SimpleAddONNXDomain
+[       OK ] GraphTest.SimpleAddONNXDomain (1 ms)
+[ RUN      ] GraphTest.SimpleAddONNXDomain2
+[       OK ] GraphTest.SimpleAddONNXDomain2 (1 ms)
+[ RUN      ] GraphTest.SimpleAddWrongDomain
+[       OK ] GraphTest.SimpleAddWrongDomain (1 ms)
+[ RUN      ] GraphTest.SimpleAddWrongDomain2
+[       OK ] GraphTest.SimpleAddWrongDomain2 (0 ms)
+[ RUN      ] GraphTest.SimpleUnique
+[       OK ] GraphTest.SimpleUnique (1 ms)
+[ RUN      ] GraphTest.UnusedValueInfoSerializes
+[       OK ] GraphTest.UnusedValueInfoSerializes (10 ms)
+[ RUN      ] GraphTest.WrongOpset
+[0;93m2026-12-10 06:02:47.868599 [W:onnxruntime:GraphTest, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] GraphTest.WrongOpset (6 ms)
+[ RUN      ] GraphTest.ExtraInput
+[       OK ] GraphTest.ExtraInput (1 ms)
+[ RUN      ] GraphTest.LocalCustomRegistry
+[       OK ] GraphTest.LocalCustomRegistry (3 ms)
+[ RUN      ] GraphTest.FunctionOpsetImportTest
+[       OK ] GraphTest.FunctionOpsetImportTest (7 ms)
+[ RUN      ] GraphTest.LocalCustomRegistryWrongOpsetImportVersion
+[       OK ] GraphTest.LocalCustomRegistryWrongOpsetImportVersion (1 ms)
+[ RUN      ] GraphTest.ReverseDFS
+[       OK ] GraphTest.ReverseDFS (6 ms)
+[ RUN      ] GraphTest.GraphConstruction_VerifyNoDuplicateName
+[       OK ] GraphTest.GraphConstruction_VerifyNoDuplicateName (1 ms)
+[ RUN      ] GraphTest.GraphConstruction_VerifyNodeAndOpMatch
+[       OK ] GraphTest.GraphConstruction_VerifyNodeAndOpMatch (1 ms)
+[ RUN      ] GraphTest.GraphConstruction_CheckIsAcyclic
+[       OK ] GraphTest.GraphConstruction_CheckIsAcyclic (8 ms)
+[ RUN      ] GraphTest.GraphConstruction_CheckInputNodeOrderMaintained
+[       OK ] GraphTest.GraphConstruction_CheckInputNodeOrderMaintained (1 ms)
+[ RUN      ] GraphTest.GraphConstruction_PriorityBasedTopologicalSort_CompressDecompress
+[       OK ] GraphTest.GraphConstruction_PriorityBasedTopologicalSort_CompressDecompress (2 ms)
+[ RUN      ] GraphTest.GraphConstruction_PriorityBasedTopologicalSort_CompressDecompress_Nested
+[       OK ] GraphTest.GraphConstruction_PriorityBasedTopologicalSort_CompressDecompress_Nested (2 ms)
+[ RUN      ] GraphTest.GraphConstruction_PriorityBasedTopologicalSort_Recompute
+[       OK ] GraphTest.GraphConstruction_PriorityBasedTopologicalSort_Recompute (1 ms)
+[ RUN      ] GraphTest.GraphConstruction_PriorityBasedTopologicalSort_MultiLayerRecompute
+[       OK ] GraphTest.GraphConstruction_PriorityBasedTopologicalSort_MultiLayerRecompute (2 ms)
+[ RUN      ] GraphTest.GraphConstruction_CheckGraphInputOutputOrderMaintained
+[       OK ] GraphTest.GraphConstruction_CheckGraphInputOutputOrderMaintained (4 ms)
+[ RUN      ] GraphTest.UnusedInitializerAndNodeArgsAreIgnored
+[0;93m2026-12-10 06:02:47.927646 [W:onnxruntime:GraphTest, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'unused_initializer'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTest.UnusedInitializerAndNodeArgsAreIgnored (3 ms)
+[ RUN      ] GraphTest.UnusedSparseInitializerIsIgnored
+[0;93m2026-12-10 06:02:47.934980 [W:onnxruntime:GraphTest, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'unused_sparse_initializer'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTest.UnusedSparseInitializerIsIgnored (5 ms)
+[ RUN      ] GraphTest.GraphConstruction_CheckIsNotAcyclic
+[       OK ] GraphTest.GraphConstruction_CheckIsNotAcyclic (0 ms)
+[ RUN      ] GraphTest.GraphConstruction_OnlyInitializer
+[0;93m2026-12-10 06:02:47.938574 [W:onnxruntime:GraphTest, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'node_1_in_2'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTest.GraphConstruction_OnlyInitializer (1 ms)
+[ RUN      ] GraphTest.GraphConstruction_TypeInference
+[       OK ] GraphTest.GraphConstruction_TypeInference (6 ms)
+[ RUN      ] GraphTest.ShapeInferenceErrorHandling
+[       OK ] GraphTest.ShapeInferenceErrorHandling (1 ms)
+[ RUN      ] GraphTest.AddTensorAttribute
+[       OK ] GraphTest.AddTensorAttribute (1 ms)
+[ RUN      ] GraphTest.TypeAttribute
+[       OK ] GraphTest.TypeAttribute (1 ms)
+[ RUN      ] GraphTest.VariadicOutput
+[       OK ] GraphTest.VariadicOutput (1 ms)
+[ RUN      ] GraphTest.NonConstInitializer
+[0;93m2026-12-10 06:02:47.957521 [W:onnxruntime:GraphTest, graph.cc:1363 Graph] Initializer Y_Initializer appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[       OK ] GraphTest.NonConstInitializer (2 ms)
+[ RUN      ] GraphTest.DuplicateName
+[       OK ] GraphTest.DuplicateName (0 ms)
+[ RUN      ] GraphTest.ReplaceInitializedTensor
+[       OK ] GraphTest.ReplaceInitializedTensor (4 ms)
+[ RUN      ] GraphTest.InjectExternalInitializedTensors
+[       OK ] GraphTest.InjectExternalInitializedTensors (4 ms)
+[ RUN      ] GraphTest.AddRemoveInitializerHandling
+[0;93m2026-12-10 06:02:47.971915 [W:onnxruntime:GraphTest, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '1'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:02:47.972269 [W:onnxruntime:GraphTest, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '2'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTest.AddRemoveInitializerHandling (2 ms)
+[ RUN      ] GraphTest.SparseInitializerHandling
+[0;93m2026-12-10 06:02:47.974832 [W:onnxruntime:GraphTest, graph.cc:1363 Graph] Initializer x appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[       OK ] GraphTest.SparseInitializerHandling (3 ms)
+[ RUN      ] GraphTest.SetInputsAndSetOutputs_NewInputAndOutput
+[       OK ] GraphTest.SetInputsAndSetOutputs_NewInputAndOutput (2 ms)
+[ RUN      ] GraphTest.LoadModelMissingInput
+[       OK ] GraphTest.LoadModelMissingInput (1 ms)
+[ RUN      ] GraphTest.DontRemoveUnusedInitializerWithGraphInput
+[0;93m2026-12-10 06:02:47.984396 [W:onnxruntime:GraphTest, graph.cc:1363 Graph] Initializer truncation:0 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[       OK ] GraphTest.DontRemoveUnusedInitializerWithGraphInput (4 ms)
+[ RUN      ] GraphTest.ConstantsBecomeInitializersAndInputs
+[       OK ] GraphTest.ConstantsBecomeInitializersAndInputs (5 ms)
+[ RUN      ] GraphTest.SubgraphOutputIsOuterScopeValue
+[       OK ] GraphTest.SubgraphOutputIsOuterScopeValue (11 ms)
+[ RUN      ] GraphTest.AddInitializedOrtValueWithExternalData
+[       OK ] GraphTest.AddInitializedOrtValueWithExternalData (1 ms)
+[ RUN      ] GraphTest.AddInitializedOrtValueMismatch
+[       OK ] GraphTest.AddInitializedOrtValueMismatch (0 ms)
+[ RUN      ] GraphTest.AddInitializedOrtValueDuplicate
+[       OK ] GraphTest.AddInitializedOrtValueDuplicate (0 ms)
+[ RUN      ] GraphTest.ShapeInferenceWithInMemoryExternalData
+[       OK ] GraphTest.ShapeInferenceWithInMemoryExternalData (3 ms)
+[ RUN      ] GraphTest.ShapeInferenceWithInMemoryExternalDataViaSession
+[       OK ] GraphTest.ShapeInferenceWithInMemoryExternalDataViaSession (173 ms)
+[ RUN      ] GraphTest.ShapeInferenceAfterInitializerExternalization
+[       OK ] GraphTest.ShapeInferenceAfterInitializerExternalization (3 ms)
+[----------] 50 tests from GraphTest (374 ms total)
+
+[----------] Global test environment tear-down
+[==========] 50 tests from 1 test suite ran. (379 ms total)
+[  PASSED  ] 50 tests.

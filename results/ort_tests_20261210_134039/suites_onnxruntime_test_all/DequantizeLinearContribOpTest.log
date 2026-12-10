@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = DequantizeLinearContribOpTest.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from DequantizeLinearContribOpTest
+[ RUN      ] DequantizeLinearContribOpTest.DequantizeLinear_0
+[       OK ] DequantizeLinearContribOpTest.DequantizeLinear_0 (187 ms)
+[ RUN      ] DequantizeLinearContribOpTest.DequantizeLinear_1
+[       OK ] DequantizeLinearContribOpTest.DequantizeLinear_1 (6 ms)
+[ RUN      ] DequantizeLinearContribOpTest.DequantizeLinear_2
+[       OK ] DequantizeLinearContribOpTest.DequantizeLinear_2 (4 ms)
+[ RUN      ] DequantizeLinearContribOpTest.DequantizeLinear_3
+[       OK ] DequantizeLinearContribOpTest.DequantizeLinear_3 (5 ms)
+[----------] 4 tests from DequantizeLinearContribOpTest (208 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (212 ms total)
+[  PASSED  ] 4 tests.

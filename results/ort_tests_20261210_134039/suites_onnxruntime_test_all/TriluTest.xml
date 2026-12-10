@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.192" timestamp="2026-12-10T06:38:19.138" name="AllTests">
+  <testsuite name="TriluTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.187" timestamp="2026-12-10T06:38:19.143">
+    <testcase name="small_k_float_upper" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/trilu_op_test.cc" line="188" status="run" result="completed" time="0.186" timestamp="2026-12-10T06:38:19.144" classname="TriluTest" />
+  </testsuite>
+</testsuites>

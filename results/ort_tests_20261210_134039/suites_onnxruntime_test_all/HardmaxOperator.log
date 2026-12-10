@@ -1,0 +1,28 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = HardmaxOperator.*
+[==========] Running 9 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 9 tests from HardmaxOperator
+[ RUN      ] HardmaxOperator.Simple
+[       OK ] HardmaxOperator.Simple (187 ms)
+[ RUN      ] HardmaxOperator.LargeNumber
+[       OK ] HardmaxOperator.LargeNumber (5 ms)
+[ RUN      ] HardmaxOperator.ThreeDimsAxis0
+[       OK ] HardmaxOperator.ThreeDimsAxis0 (4 ms)
+[ RUN      ] HardmaxOperator.ThreeDimsAxis1
+[       OK ] HardmaxOperator.ThreeDimsAxis1 (3 ms)
+[ RUN      ] HardmaxOperator.ThreeDimsAxis1_opset13
+[       OK ] HardmaxOperator.ThreeDimsAxis1_opset13 (5 ms)
+[ RUN      ] HardmaxOperator.ThreeDimsAxis2
+[       OK ] HardmaxOperator.ThreeDimsAxis2 (3 ms)
+[ RUN      ] HardmaxOperator.ThreeDimsAxis2_opset13
+[       OK ] HardmaxOperator.ThreeDimsAxis2_opset13 (3 ms)
+[ RUN      ] HardmaxOperator.ThreeDimsDefaultAxis_opset13
+[       OK ] HardmaxOperator.ThreeDimsDefaultAxis_opset13 (3 ms)
+[ RUN      ] HardmaxOperator.ThreeDimsNegAxis2
+[       OK ] HardmaxOperator.ThreeDimsNegAxis2 (3 ms)
+[----------] 9 tests from HardmaxOperator (226 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 1 test suite ran. (231 ms total)
+[  PASSED  ] 9 tests.

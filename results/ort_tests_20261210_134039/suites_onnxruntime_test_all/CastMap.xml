@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="8" failures="0" disabled="0" errors="0" time="0.235" timestamp="2026-12-10T06:34:57.777" name="AllTests">
+  <testsuite name="CastMap" tests="8" failures="0" disabled="0" skipped="0" errors="0" time="0.23" timestamp="2026-12-10T06:34:57.781">
+    <testcase name="DenseStringToFloat" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/cast_map_test.cc" line="42" status="run" result="completed" time="0.179" timestamp="2026-12-10T06:34:57.781" classname="CastMap" />
+    <testcase name="SparseFloatToFloat" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/cast_map_test.cc" line="54" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:34:57.962" classname="CastMap" />
+    <testcase name="SparseStringToInt64" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/cast_map_test.cc" line="66" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:34:57.967" classname="CastMap" />
+    <testcase name="DenseFloatToInt64" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/cast_map_test.cc" line="74" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:34:57.973" classname="CastMap" />
+    <testcase name="StringToString" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/cast_map_test.cc" line="85" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:34:57.978" classname="CastMap" />
+    <testcase name="FloatToString" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/cast_map_test.cc" line="93" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:34:57.982" classname="CastMap" />
+    <testcase name="InvalidAttributes" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/cast_map_test.cc" line="129" status="run" result="completed" time="0.017" timestamp="2026-12-10T06:34:57.988" classname="CastMap" />
+    <testcase name="InvalidIndexInMap" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/cast_map_test.cc" line="140" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:34:58.006" classname="CastMap" />
+  </testsuite>
+</testsuites>

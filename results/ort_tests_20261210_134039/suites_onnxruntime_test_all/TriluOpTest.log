@@ -1,0 +1,44 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TriluOpTest.*
+[==========] Running 17 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 17 tests from TriluOpTest
+[ RUN      ] TriluOpTest.two_by_two_float_upper
+[       OK ] TriluOpTest.two_by_two_float_upper (190 ms)
+[ RUN      ] TriluOpTest.two_by_two_float_lower
+[       OK ] TriluOpTest.two_by_two_float_lower (3 ms)
+[ RUN      ] TriluOpTest.two_by_two_double_upper
+[       OK ] TriluOpTest.two_by_two_double_upper (6 ms)
+[ RUN      ] TriluOpTest.two_by_two_double_lower
+[       OK ] TriluOpTest.two_by_two_double_lower (3 ms)
+[ RUN      ] TriluOpTest.two_by_two_long_upper
+[       OK ] TriluOpTest.two_by_two_long_upper (4 ms)
+[ RUN      ] TriluOpTest.two_by_two_long_lower
+[       OK ] TriluOpTest.two_by_two_long_lower (3 ms)
+[ RUN      ] TriluOpTest.two_by_two_bool_upper
+[       OK ] TriluOpTest.two_by_two_bool_upper (3 ms)
+[ RUN      ] TriluOpTest.three_by_three_bool_lower
+[       OK ] TriluOpTest.three_by_three_bool_lower (3 ms)
+[ RUN      ] TriluOpTest.three_dim_float_upper
+[       OK ] TriluOpTest.three_dim_float_upper (3 ms)
+[ RUN      ] TriluOpTest.three_dim_float_lower
+[       OK ] TriluOpTest.three_dim_float_lower (3 ms)
+[ RUN      ] TriluOpTest.neg_k_float_upper
+[       OK ] TriluOpTest.neg_k_float_upper (3 ms)
+[ RUN      ] TriluOpTest.neg_k_float_lower
+[       OK ] TriluOpTest.neg_k_float_lower (4 ms)
+[ RUN      ] TriluOpTest.small_k_float_lower
+[       OK ] TriluOpTest.small_k_float_lower (3 ms)
+[ RUN      ] TriluOpTest.zero_dim_upper
+[       OK ] TriluOpTest.zero_dim_upper (2 ms)
+[ RUN      ] TriluOpTest.zero_dim_lower
+[       OK ] TriluOpTest.zero_dim_lower (2 ms)
+[ RUN      ] TriluOpTest.zero_dim_2_upper
+[       OK ] TriluOpTest.zero_dim_2_upper (2 ms)
+[ RUN      ] TriluOpTest.zero_dim_2_lower
+[       OK ] TriluOpTest.zero_dim_2_lower (2 ms)
+[----------] 17 tests from TriluOpTest (256 ms total)
+
+[----------] Global test environment tear-down
+[==========] 17 tests from 1 test suite ran. (260 ms total)
+[  PASSED  ] 17 tests.

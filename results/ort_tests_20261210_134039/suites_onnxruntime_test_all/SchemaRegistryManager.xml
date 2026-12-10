@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="7" failures="0" disabled="0" errors="0" time="0.013" timestamp="2026-12-10T06:03:07.110" name="AllTests">
+  <testsuite name="SchemaRegistryManager" tests="7" failures="0" disabled="0" skipped="0" errors="0" time="0.009" timestamp="2026-12-10T06:03:07.114">
+    <testcase name="search_onnx_op" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/schema_registry_manager_test.cc" line="13" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:03:07.115" classname="SchemaRegistryManager" />
+    <testcase name="search_memcpy_op" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/schema_registry_manager_test.cc" line="18" status="run" result="completed" time="0." timestamp="2026-12-10T06:03:07.117" classname="SchemaRegistryManager" />
+    <testcase name="search_memcpy_op_wrong_version" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/schema_registry_manager_test.cc" line="23" status="run" result="completed" time="0." timestamp="2026-12-10T06:03:07.117" classname="SchemaRegistryManager" />
+    <testcase name="search_onnxml_op" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/schema_registry_manager_test.cc" line="29" status="run" result="completed" time="0." timestamp="2026-12-10T06:03:07.118" classname="SchemaRegistryManager" />
+    <testcase name="search_onnxml_op_wrong_opset_version" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/schema_registry_manager_test.cc" line="34" status="run" result="completed" time="0." timestamp="2026-12-10T06:03:07.119" classname="SchemaRegistryManager" />
+    <testcase name="search_custom_op_wrong_opset_version" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/schema_registry_manager_test.cc" line="40" status="run" result="completed" time="0." timestamp="2026-12-10T06:03:07.119" classname="SchemaRegistryManager" />
+    <testcase name="OpsetRegTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/schema_registry_manager_test.cc" line="47" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:03:07.120" classname="SchemaRegistryManager" />
+  </testsuite>
+</testsuites>

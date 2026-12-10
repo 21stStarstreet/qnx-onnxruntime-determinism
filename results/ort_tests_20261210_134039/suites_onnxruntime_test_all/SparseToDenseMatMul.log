@@ -1,0 +1,14 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SparseToDenseMatMul.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from SparseToDenseMatMul
+[ RUN      ] SparseToDenseMatMul.TestCsr
+[       OK ] SparseToDenseMatMul.TestCsr (217 ms)
+[ RUN      ] SparseToDenseMatMul.TestCoo
+[       OK ] SparseToDenseMatMul.TestCoo (19 ms)
+[----------] 2 tests from SparseToDenseMatMul (238 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (242 ms total)
+[  PASSED  ] 2 tests.

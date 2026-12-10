@@ -1,0 +1,26 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = EyeLikeOpTest.*
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from EyeLikeOpTest
+[ RUN      ] EyeLikeOpTest.EyeLikeDefault
+[       OK ] EyeLikeOpTest.EyeLikeDefault (179 ms)
+[ RUN      ] EyeLikeOpTest.EyeLike_DifferentDtype
+[       OK ] EyeLikeOpTest.EyeLike_DifferentDtype (5 ms)
+[ RUN      ] EyeLikeOpTest.EyeLike_K_EgdeCase_1
+[       OK ] EyeLikeOpTest.EyeLike_K_EgdeCase_1 (3 ms)
+[ RUN      ] EyeLikeOpTest.EyeLike_K_EgdeCase_2
+[       OK ] EyeLikeOpTest.EyeLike_K_EgdeCase_2 (3 ms)
+[ RUN      ] EyeLikeOpTest.EyeLike_UpperDiagonal
+[       OK ] EyeLikeOpTest.EyeLike_UpperDiagonal (3 ms)
+[ RUN      ] EyeLikeOpTest.EyeLike_UpperrDiagonal2
+[       OK ] EyeLikeOpTest.EyeLike_UpperrDiagonal2 (3 ms)
+[ RUN      ] EyeLikeOpTest.EyeLike_LowerDiagonal
+[       OK ] EyeLikeOpTest.EyeLike_LowerDiagonal (3 ms)
+[ RUN      ] EyeLikeOpTest.EyeLike_LowerDiagonal2
+[       OK ] EyeLikeOpTest.EyeLike_LowerDiagonal2 (3 ms)
+[----------] 8 tests from EyeLikeOpTest (211 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (215 ms total)
+[  PASSED  ] 8 tests.

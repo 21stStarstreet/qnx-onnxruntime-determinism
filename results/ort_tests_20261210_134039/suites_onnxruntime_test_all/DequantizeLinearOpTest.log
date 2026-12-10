@@ -1,0 +1,72 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = DequantizeLinearOpTest.*
+[==========] Running 31 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 31 tests from DequantizeLinearOpTest
+[ RUN      ] DequantizeLinearOpTest.DequantizeLinear_per_tensor_float_uint8
+[       OK ] DequantizeLinearOpTest.DequantizeLinear_per_tensor_float_uint8 (193 ms)
+[ RUN      ] DequantizeLinearOpTest.DequantizeLinear_per_tensor_float_uint8_use_initializer_except_x
+[       OK ] DequantizeLinearOpTest.DequantizeLinear_per_tensor_float_uint8_use_initializer_except_x (10 ms)
+[ RUN      ] DequantizeLinearOpTest.DequantizeLinear_per_tensor_float_int8
+[       OK ] DequantizeLinearOpTest.DequantizeLinear_per_tensor_float_int8 (6 ms)
+[ RUN      ] DequantizeLinearOpTest.DequantizeLinear_per_tensor_float_int16_cpu
+[       OK ] DequantizeLinearOpTest.DequantizeLinear_per_tensor_float_int16_cpu (6 ms)
+[ RUN      ] DequantizeLinearOpTest.DequantizeLinear_per_tensor_float_uint16_cpu
+[       OK ] DequantizeLinearOpTest.DequantizeLinear_per_tensor_float_uint16_cpu (6 ms)
+[ RUN      ] DequantizeLinearOpTest.DequantizeLinear_per_tensor_float_int32_cpu
+[       OK ] DequantizeLinearOpTest.DequantizeLinear_per_tensor_float_int32_cpu (6 ms)
+[ RUN      ] DequantizeLinearOpTest.DequantizeLinearOpTest_BroadcastTensorOfOne
+[       OK ] DequantizeLinearOpTest.DequantizeLinearOpTest_BroadcastTensorOfOne (7 ms)
+[ RUN      ] DequantizeLinearOpTest.Uint8
+[       OK ] DequantizeLinearOpTest.Uint8 (5 ms)
+[ RUN      ] DequantizeLinearOpTest.Int8
+[       OK ] DequantizeLinearOpTest.Int8 (4 ms)
+[ RUN      ] DequantizeLinearOpTest.Uint8_Large
+[       OK ] DequantizeLinearOpTest.Uint8_Large (5 ms)
+[ RUN      ] DequantizeLinearOpTest.Int8_Large
+[       OK ] DequantizeLinearOpTest.Int8_Large (5 ms)
+[ RUN      ] DequantizeLinearOpTest.Int4
+[       OK ] DequantizeLinearOpTest.Int4 (8 ms)
+[ RUN      ] DequantizeLinearOpTest.Int4NoZeroPoint
+[       OK ] DequantizeLinearOpTest.Int4NoZeroPoint (6 ms)
+[ RUN      ] DequantizeLinearOpTest.UInt4
+[       OK ] DequantizeLinearOpTest.UInt4 (6 ms)
+[ RUN      ] DequantizeLinearOpTest.UInt4NoZeroPoint
+[       OK ] DequantizeLinearOpTest.UInt4NoZeroPoint (6 ms)
+[ RUN      ] DequantizeLinearOpTest.Int16
+[       OK ] DequantizeLinearOpTest.Int16 (5 ms)
+[ RUN      ] DequantizeLinearOpTest.Uint16
+[       OK ] DequantizeLinearOpTest.Uint16 (5 ms)
+[ RUN      ] DequantizeLinearOpTest.Int32
+[       OK ] DequantizeLinearOpTest.Int32 (4 ms)
+[ RUN      ] DequantizeLinearOpTest.2D
+[       OK ] DequantizeLinearOpTest.2D (4 ms)
+[ RUN      ] DequantizeLinearOpTest.Scalar
+[       OK ] DequantizeLinearOpTest.Scalar (4 ms)
+[ RUN      ] DequantizeLinearOpTest.Without_Zero_Point
+[       OK ] DequantizeLinearOpTest.Without_Zero_Point (3 ms)
+[ RUN      ] DequantizeLinearOpTest.No_Zero_Point_int8
+[       OK ] DequantizeLinearOpTest.No_Zero_Point_int8 (4 ms)
+[ RUN      ] DequantizeLinearOpTest.No_Zero_Point_uint8
+[       OK ] DequantizeLinearOpTest.No_Zero_Point_uint8 (3 ms)
+[ RUN      ] DequantizeLinearOpTest.Zero_Point_int8
+[       OK ] DequantizeLinearOpTest.Zero_Point_int8 (4 ms)
+[ RUN      ] DequantizeLinearOpTest.Zero_Point_uint8
+[       OK ] DequantizeLinearOpTest.Zero_Point_uint8 (4 ms)
+[ RUN      ] DequantizeLinearOpTest.Per_Channel_Axis_Default
+[       OK ] DequantizeLinearOpTest.Per_Channel_Axis_Default (5 ms)
+[ RUN      ] DequantizeLinearOpTest.Per_Channel_Axis_0
+[       OK ] DequantizeLinearOpTest.Per_Channel_Axis_0 (5 ms)
+[ RUN      ] DequantizeLinearOpTest.Per_Channel_Axis_1_int8
+[       OK ] DequantizeLinearOpTest.Per_Channel_Axis_1_int8 (5 ms)
+[ RUN      ] DequantizeLinearOpTest.Per_Channel_Axis_1_int32
+[       OK ] DequantizeLinearOpTest.Per_Channel_Axis_1_int32 (5 ms)
+[ RUN      ] DequantizeLinearOpTest.Per_Channel_Neg_2
+[       OK ] DequantizeLinearOpTest.Per_Channel_Neg_2 (4 ms)
+[ RUN      ] DequantizeLinearOpTest.Float8
+[       OK ] DequantizeLinearOpTest.Float8 (22 ms)
+[----------] 31 tests from DequantizeLinearOpTest (400 ms total)
+
+[----------] Global test environment tear-down
+[==========] 31 tests from 1 test suite ran. (405 ms total)
+[  PASSED  ] 31 tests.

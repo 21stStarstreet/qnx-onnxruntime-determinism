@@ -1,0 +1,20 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ScopedResourceTest.*
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from ScopedResourceTest
+[ RUN      ] ScopedResourceTest.Basic
+[       OK ] ScopedResourceTest.Basic (0 ms)
+[ RUN      ] ScopedResourceTest.MoveAssign
+[       OK ] ScopedResourceTest.MoveAssign (0 ms)
+[ RUN      ] ScopedResourceTest.MoveConstruct
+[       OK ] ScopedResourceTest.MoveConstruct (0 ms)
+[ RUN      ] ScopedResourceTest.Reset
+[       OK ] ScopedResourceTest.Reset (0 ms)
+[ RUN      ] ScopedResourceTest.Release
+[       OK ] ScopedResourceTest.Release (0 ms)
+[----------] 5 tests from ScopedResourceTest (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (8 ms total)
+[  PASSED  ] 5 tests.

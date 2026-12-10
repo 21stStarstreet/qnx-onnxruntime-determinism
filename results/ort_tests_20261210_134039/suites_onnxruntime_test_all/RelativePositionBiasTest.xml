@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" disabled="0" errors="0" time="0.007" timestamp="2026-12-10T06:33:22.522" name="AllTests">
+  <testsuite name="RelativePositionBiasTest" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.003" timestamp="2026-12-10T06:33:22.526">
+    <testcase name="RelativePositionBiasTest_FP32" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/relative_attention_bias_test.cc" line="61" status="run" result="completed" time="0." timestamp="2026-12-10T06:33:22.527" classname="RelativePositionBiasTest" />
+    <testcase name="RelativePositionBiasTest_FP16" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/relative_attention_bias_test.cc" line="85" status="run" result="completed" time="0." timestamp="2026-12-10T06:33:22.528" classname="RelativePositionBiasTest" />
+    <testcase name="RelativePositionBiasTest2_FP16" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/relative_attention_bias_test.cc" line="110" status="run" result="completed" time="0." timestamp="2026-12-10T06:33:22.529" classname="RelativePositionBiasTest" />
+    <testcase name="RelativePositionBiasTest_FP16_No_Bidirectional" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/relative_attention_bias_test.cc" line="135" status="run" result="completed" time="0." timestamp="2026-12-10T06:33:22.529" classname="RelativePositionBiasTest" />
+  </testsuite>
+</testsuites>

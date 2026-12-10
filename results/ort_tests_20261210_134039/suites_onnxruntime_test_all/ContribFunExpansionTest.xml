@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="6" failures="0" disabled="0" errors="0" time="0.537" timestamp="2026-12-10T06:30:26.258" name="AllTests">
+  <testsuite name="ContribFunExpansionTest" tests="6" failures="0" disabled="0" skipped="0" errors="0" time="0.532" timestamp="2026-12-10T06:30:26.263">
+    <testcase name="LayerNorm" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/function_ops_test.cc" line="48" status="run" result="completed" time="0.321" timestamp="2026-12-10T06:30:26.263" classname="ContribFunExpansionTest" />
+    <testcase name="LayerNorm_OptionalOutputs" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/function_ops_test.cc" line="55" status="run" result="completed" time="0.106" timestamp="2026-12-10T06:30:26.586" classname="ContribFunExpansionTest" />
+    <testcase name="LayerNorm_OtherShapes" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/function_ops_test.cc" line="62" status="run" result="completed" time="0.036" timestamp="2026-12-10T06:30:26.694" classname="ContribFunExpansionTest" />
+    <testcase name="Gelu" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/function_ops_test.cc" line="79" status="run" result="completed" time="0.013" timestamp="2026-12-10T06:30:26.731" classname="ContribFunExpansionTest" />
+    <testcase name="FastGeluWithBias" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/function_ops_test.cc" line="104" status="run" result="completed" time="0.026" timestamp="2026-12-10T06:30:26.745" classname="ContribFunExpansionTest" />
+    <testcase name="FastGeluWithoutBias" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/function_ops_test.cc" line="110" status="run" result="completed" time="0.024" timestamp="2026-12-10T06:30:26.771" classname="ContribFunExpansionTest" />
+  </testsuite>
+</testsuites>

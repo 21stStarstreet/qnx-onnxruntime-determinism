@@ -1,0 +1,60 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = UpsampleOpTest.*
+[==========] Running 25 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 25 tests from UpsampleOpTest
+[ RUN      ] UpsampleOpTest.UpsampleOpNearestTest
+[       OK ] UpsampleOpTest.UpsampleOpNearestTest (189 ms)
+[ RUN      ] UpsampleOpTest.NhwcUpsampleOpNearestTest
+[       OK ] UpsampleOpTest.NhwcUpsampleOpNearestTest (5 ms)
+[ RUN      ] UpsampleOpTest.UpsampleOpNearestTest_int32
+[       OK ] UpsampleOpTest.UpsampleOpNearestTest_int32 (6 ms)
+[ RUN      ] UpsampleOpTest.NhwcUpsampleOpNearestTest_int32
+[       OK ] UpsampleOpTest.NhwcUpsampleOpNearestTest_int32 (3 ms)
+[ RUN      ] UpsampleOpTest.UpsampleOpNearestTest_uint8
+[       OK ] UpsampleOpTest.UpsampleOpNearestTest_uint8 (5 ms)
+[ RUN      ] UpsampleOpTest.NhwcUpsampleOpNearestTest_uint8
+[       OK ] UpsampleOpTest.NhwcUpsampleOpNearestTest_uint8 (3 ms)
+[ RUN      ] UpsampleOpTest.UpsampleOpNearest2XTest
+[       OK ] UpsampleOpTest.UpsampleOpNearest2XTest (3 ms)
+[ RUN      ] UpsampleOpTest.NhwcUpsampleOpNearest2XTest
+[       OK ] UpsampleOpTest.NhwcUpsampleOpNearest2XTest (3 ms)
+[ RUN      ] UpsampleOpTest.UpsampleOpNearest222XTest
+[       OK ] UpsampleOpTest.UpsampleOpNearest222XTest (3 ms)
+[ RUN      ] UpsampleOpTest.NhwcUpsampleOpNearest222XTest
+[       OK ] UpsampleOpTest.NhwcUpsampleOpNearest222XTest (3 ms)
+[ RUN      ] UpsampleOpTest.UpsampleOpNearest15XTest
+[       OK ] UpsampleOpTest.UpsampleOpNearest15XTest (3 ms)
+[ RUN      ] UpsampleOpTest.NhwcUpsampleOpNearest15XTest
+[       OK ] UpsampleOpTest.NhwcUpsampleOpNearest15XTest (4 ms)
+[ RUN      ] UpsampleOpTest.UpsampleOpNearestTest_NoScale
+[       OK ] UpsampleOpTest.UpsampleOpNearestTest_NoScale (3 ms)
+[ RUN      ] UpsampleOpTest.UpsampleOpNearest2XTest_int32
+[       OK ] UpsampleOpTest.UpsampleOpNearest2XTest_int32 (3 ms)
+[ RUN      ] UpsampleOpTest.NhwcUpsampleOpNearest2XTest_int32
+[       OK ] UpsampleOpTest.NhwcUpsampleOpNearest2XTest_int32 (3 ms)
+[ RUN      ] UpsampleOpTest.UpsampleOp4DBilinearTest
+[       OK ] UpsampleOpTest.UpsampleOp4DBilinearTest (4 ms)
+[ RUN      ] UpsampleOpTest.NhwcUpsampleOp4D1CBilinearTest
+[       OK ] UpsampleOpTest.NhwcUpsampleOp4D1CBilinearTest (4 ms)
+[ RUN      ] UpsampleOpTest.NhwcUpsampleOp4DBilinearTest
+[       OK ] UpsampleOpTest.NhwcUpsampleOp4DBilinearTest (3 ms)
+[ RUN      ] UpsampleOpTest.UpsampleOp2DBilinearTest
+[       OK ] UpsampleOpTest.UpsampleOp2DBilinearTest (3 ms)
+[ RUN      ] UpsampleOpTest.UpsampleOp4DBilinearTest_ScalesNoOp
+[       OK ] UpsampleOpTest.UpsampleOp4DBilinearTest_ScalesNoOp (3 ms)
+[ RUN      ] UpsampleOpTest.UpsampleOp4DBilinearTest_int32
+[       OK ] UpsampleOpTest.UpsampleOp4DBilinearTest_int32 (4 ms)
+[ RUN      ] UpsampleOpTest.NhwcUpsampleOp4DBilinearTest_int32
+[       OK ] UpsampleOpTest.NhwcUpsampleOp4DBilinearTest_int32 (3 ms)
+[ RUN      ] UpsampleOpTest.UpsampleOpNearestTest_1D
+[       OK ] UpsampleOpTest.UpsampleOpNearestTest_1D (3 ms)
+[ RUN      ] UpsampleOpTest.UpsampleOpNearest2XTest_opset9
+[       OK ] UpsampleOpTest.UpsampleOpNearest2XTest_opset9 (6 ms)
+[ RUN      ] UpsampleOpTest.NhwcUpsampleOpNearest2XTest_opset9
+[       OK ] UpsampleOpTest.NhwcUpsampleOpNearest2XTest_opset9 (3 ms)
+[----------] 25 tests from UpsampleOpTest (300 ms total)
+
+[----------] Global test environment tear-down
+[==========] 25 tests from 1 test suite ran. (310 ms total)
+[  PASSED  ] 25 tests.

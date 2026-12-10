@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.013" timestamp="2026-12-10T06:03:00.316" name="AllTests">
+  <testsuite name="OpRegistrationTest" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.009" timestamp="2026-12-10T06:03:00.321">
+    <testcase name="AffineOp" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/op_reg_test.cc" line="15" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:03:00.321" classname="OpRegistrationTest" />
+    <testcase name="OpRegTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/op_test.cc" line="86" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:03:00.323" classname="OpRegistrationTest" />
+    <testcase name="TypeConstraintTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/op_test.cc" line="118" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:03:00.325" classname="OpRegistrationTest" />
+    <testcase name="AttributeDefaultValueTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/op_test.cc" line="148" status="run" result="completed" time="0." timestamp="2026-12-10T06:03:00.327" classname="OpRegistrationTest" />
+    <testcase name="AttributeDefaultValueListTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/op_test.cc" line="183" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:03:00.328" classname="OpRegistrationTest" />
+  </testsuite>
+</testsuites>

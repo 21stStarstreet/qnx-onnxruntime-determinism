@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" disabled="0" errors="0" time="0.008" timestamp="2026-12-10T06:33:24.158" name="AllTests">
+  <testsuite name="GatedRelativePositionBiasTest" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.004" timestamp="2026-12-10T06:33:24.163">
+    <testcase name="FP16_BSNHD_1x3x2x4x8" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/relative_attention_bias_test.cc" line="283" status="run" result="completed" time="0." timestamp="2026-12-10T06:33:24.163" classname="GatedRelativePositionBiasTest" />
+    <testcase name="FP32_BSNHD_2x3x2x4x8" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/relative_attention_bias_test.cc" line="326" status="run" result="completed" time="0." timestamp="2026-12-10T06:33:24.164" classname="GatedRelativePositionBiasTest" />
+    <testcase name="FP32_LongSeq_BSNHD_2x5x2x4x4" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/relative_attention_bias_test.cc" line="374" status="run" result="completed" time="0." timestamp="2026-12-10T06:33:24.165" classname="GatedRelativePositionBiasTest" />
+    <testcase name="FP16_BSNHD_2x8x2x4x8_NoPadding" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/relative_attention_bias_test.cc" line="436" status="run" result="completed" time="0." timestamp="2026-12-10T06:33:24.166" classname="GatedRelativePositionBiasTest" />
+  </testsuite>
+</testsuites>

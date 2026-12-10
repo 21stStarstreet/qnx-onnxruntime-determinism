@@ -1,0 +1,12 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = MemcpyTest.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MemcpyTest
+[ RUN      ] MemcpyTest.copy1
+[       OK ] MemcpyTest.copy1 (179 ms)
+[----------] 1 test from MemcpyTest (180 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (185 ms total)
+[  PASSED  ] 1 test.

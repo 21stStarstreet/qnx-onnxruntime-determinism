@@ -1,0 +1,48 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ScatterNDOpTest.*
+[==========] Running 19 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 19 tests from ScatterNDOpTest
+[ RUN      ] ScatterNDOpTest.ScatterND_scaler_string_int64
+[       OK ] ScatterNDOpTest.ScatterND_scaler_string_int64 (189 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_matrice_int64_int64
+[       OK ] ScatterNDOpTest.ScatterND_matrice_int64_int64 (4 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_matrice_int64_int64_neg_indices
+[       OK ] ScatterNDOpTest.ScatterND_matrice_int64_int64_neg_indices (4 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_matrice_string_int64
+[       OK ] ScatterNDOpTest.ScatterND_matrice_string_int64 (8 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_matrice_string_int64_neg_indices
+[       OK ] ScatterNDOpTest.ScatterND_matrice_string_int64_neg_indices (7 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_slice_float_int64_t
+[       OK ] ScatterNDOpTest.ScatterND_slice_float_int64_t (4 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_slice_double_int64_t
+[       OK ] ScatterNDOpTest.ScatterND_slice_double_int64_t (4 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_3tensor_int64
+[       OK ] ScatterNDOpTest.ScatterND_3tensor_int64 (12 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_batched_index_int64
+[       OK ] ScatterNDOpTest.ScatterND_batched_index_int64 (4 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_batched_index_bool_int64
+[       OK ] ScatterNDOpTest.ScatterND_batched_index_bool_int64 (4 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_sliced_index_int64
+[       OK ] ScatterNDOpTest.ScatterND_sliced_index_int64 (3 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_sliced_index_string_int64
+[       OK ] ScatterNDOpTest.ScatterND_sliced_index_string_int64 (4 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_batched_3tensor_int64
+[       OK ] ScatterNDOpTest.ScatterND_batched_3tensor_int64 (12 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_18_add
+[       OK ] ScatterNDOpTest.ScatterND_18_add (6 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_18_mul
+[       OK ] ScatterNDOpTest.ScatterND_18_mul (4 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_18_mul_long_shape
+[       OK ] ScatterNDOpTest.ScatterND_18_mul_long_shape (4 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_18_min
+[       OK ] ScatterNDOpTest.ScatterND_18_min (4 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_18_max
+[       OK ] ScatterNDOpTest.ScatterND_18_max (4 ms)
+[ RUN      ] ScatterNDOpTest.ScatterND_empty_indices
+[       OK ] ScatterNDOpTest.ScatterND_empty_indices (3 ms)
+[----------] 19 tests from ScatterNDOpTest (306 ms total)
+
+[----------] Global test environment tear-down
+[==========] 19 tests from 1 test suite ran. (310 ms total)
+[  PASSED  ] 19 tests.

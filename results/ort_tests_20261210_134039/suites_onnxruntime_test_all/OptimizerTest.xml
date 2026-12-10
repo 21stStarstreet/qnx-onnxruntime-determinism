@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.17" timestamp="2026-12-10T06:03:53.986" name="AllTests">
+  <testsuite name="OptimizerTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.165" timestamp="2026-12-10T06:03:53.991">
+    <testcase name="Basic" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/optimizer_test.cc" line="27" status="run" result="completed" time="0.164" timestamp="2026-12-10T06:03:53.991" classname="OptimizerTest" />
+  </testsuite>
+</testsuites>

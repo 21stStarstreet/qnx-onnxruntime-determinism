@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.018" timestamp="2026-12-10T06:32:59.826" name="AllTests">
+  <testsuite name="DequantizeBFPTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.014" timestamp="2026-12-10T06:32:59.830">
+    <testcase name="CreateDequantizeGraph" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/quantize_bfp_test.cc" line="63" status="run" result="completed" time="0.013" timestamp="2026-12-10T06:32:59.830" classname="DequantizeBFPTest" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,34 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = EmbedLayerNormTest.*
+[==========] Running 12 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 12 tests from EmbedLayerNormTest
+[ RUN      ] EmbedLayerNormTest.EmbedLayerNormBatch1
+[       OK ] EmbedLayerNormTest.EmbedLayerNormBatch1 (321 ms)
+[ RUN      ] EmbedLayerNormTest.EmbedLayerNormBatch1_Float16
+[       OK ] EmbedLayerNormTest.EmbedLayerNormBatch1_Float16 (0 ms)
+[ RUN      ] EmbedLayerNormTest.EmbedLayerNormBatch1_PositionIds
+[       OK ] EmbedLayerNormTest.EmbedLayerNormBatch1_PositionIds (58 ms)
+[ RUN      ] EmbedLayerNormTest.EmbedLayerNormBatch1_PositionIdsDiffOrder
+[       OK ] EmbedLayerNormTest.EmbedLayerNormBatch1_PositionIdsDiffOrder (5 ms)
+[ RUN      ] EmbedLayerNormTest.EmbedLayerNormBatch3_PositionIds_BroadCast
+[       OK ] EmbedLayerNormTest.EmbedLayerNormBatch3_PositionIds_BroadCast (6 ms)
+[ RUN      ] EmbedLayerNormTest.EmbedLayerNormBatch1_EmbeddingSum
+[       OK ] EmbedLayerNormTest.EmbedLayerNormBatch1_EmbeddingSum (6 ms)
+[ RUN      ] EmbedLayerNormTest.EmbedLayerNormBatch1_EmbeddingSum_Float16
+[       OK ] EmbedLayerNormTest.EmbedLayerNormBatch1_EmbeddingSum_Float16 (0 ms)
+[ RUN      ] EmbedLayerNormTest.EmbedLayerNormBatch1_EmbeddingSum_NoMaskIndex
+[       OK ] EmbedLayerNormTest.EmbedLayerNormBatch1_EmbeddingSum_NoMaskIndex (5 ms)
+[ RUN      ] EmbedLayerNormTest.EmbedLayerNormBatch2
+[       OK ] EmbedLayerNormTest.EmbedLayerNormBatch2 (6 ms)
+[ RUN      ] EmbedLayerNormTest.EmbedLayerNormBatch2_NoMask
+[       OK ] EmbedLayerNormTest.EmbedLayerNormBatch2_NoMask (6 ms)
+[ RUN      ] EmbedLayerNormTest.EmbedLayerNormLargeBatchSmallHiddenSize
+[       OK ] EmbedLayerNormTest.EmbedLayerNormLargeBatchSmallHiddenSize (5 ms)
+[ RUN      ] EmbedLayerNormTest.EmbedLayerNormBatch_Distill
+[       OK ] EmbedLayerNormTest.EmbedLayerNormBatch_Distill (5 ms)
+[----------] 12 tests from EmbedLayerNormTest (443 ms total)
+
+[----------] Global test environment tear-down
+[==========] 12 tests from 1 test suite ran. (448 ms total)
+[  PASSED  ] 12 tests.

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.02" timestamp="2026-12-10T06:07:25.370" name="AllTests">
+  <testsuite name="ShapeInferenceTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.015" timestamp="2026-12-10T06:07:25.375">
+    <testcase name="BasicTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/shape_inference_test.cc" line="65" status="run" result="completed" time="0.014" timestamp="2026-12-10T06:07:25.375" classname="ShapeInferenceTest" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="8" failures="0" disabled="0" errors="0" time="0.039" timestamp="2026-12-10T06:02:33.449" name="AllTests">
+  <testsuite name="LoggingTestsFixture" tests="8" failures="0" disabled="0" skipped="0" errors="0" time="0.034" timestamp="2026-12-10T06:02:33.453">
+    <testcase name="TestWhereMacro" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc" line="59" status="run" result="completed" time="0.012" timestamp="2026-12-10T06:02:33.454" classname="LoggingTestsFixture" />
+    <testcase name="TestDefaultFiltering" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc" line="91" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:02:33.468" classname="LoggingTestsFixture" />
+    <testcase name="TestLoggerFiltering" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc" line="121" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:02:33.472" classname="LoggingTestsFixture" />
+    <testcase name="TestLoggingManagerCtor" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc" line="152" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:02:33.475" classname="LoggingTestsFixture" />
+    <testcase name="TestConditionalMacros" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc" line="169" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:02:33.479" classname="LoggingTestsFixture" />
+    <testcase name="TestVLog" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc" line="203" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:33.482" classname="LoggingTestsFixture" />
+    <testcase name="TestTruncation" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc" line="257" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:33.483" classname="LoggingTestsFixture" />
+    <testcase name="TestStreamMacroFromConditionalWithoutCompoundStatement" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc" line="283" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:02:33.484" classname="LoggingTestsFixture" />
+  </testsuite>
+</testsuites>

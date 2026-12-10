@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="2" failures="0" disabled="0" errors="0" time="0.008" timestamp="2026-12-10T06:07:33.484" name="AllTests">
+  <testsuite name="TensorShapeTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.003" timestamp="2026-12-10T06:07:33.489">
+    <testcase name="VariousSizes" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/tensor_shape_test.cc" line="31" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:07:33.489" classname="TensorShapeTest" />
+    <testcase name="FromExistingBuffer" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/tensor_shape_test.cc" line="54" status="run" result="completed" time="0." timestamp="2026-12-10T06:07:33.492" classname="TensorShapeTest" />
+  </testsuite>
+</testsuites>

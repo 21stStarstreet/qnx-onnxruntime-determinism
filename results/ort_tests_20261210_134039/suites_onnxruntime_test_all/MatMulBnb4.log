@@ -1,0 +1,12 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = MatMulBnb4.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MatMulBnb4
+[ RUN      ] MatMulBnb4.Float32
+[       OK ] MatMulBnb4.Float32 (17733 ms)
+[----------] 1 test from MatMulBnb4 (17735 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (17739 ms total)
+[  PASSED  ] 1 test.

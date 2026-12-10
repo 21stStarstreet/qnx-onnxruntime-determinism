@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.012" timestamp="2026-12-10T06:06:15.619" name="AllTests">
+  <testsuite name="StreamAwareArenaTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.007" timestamp="2026-12-10T06:06:15.623">
+    <testcase name="TwoStreamAllocation" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/bfc_arena_test.cc" line="341" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:06:15.624" classname="StreamAwareArenaTest" />
+  </testsuite>
+</testsuites>

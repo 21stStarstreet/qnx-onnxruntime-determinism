@@ -1,0 +1,46 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ShapeOpTest.*
+[==========] Running 18 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 18 tests from ShapeOpTest
+[ RUN      ] ShapeOpTest.ShapeTestBool
+[       OK ] ShapeOpTest.ShapeTestBool (181 ms)
+[ RUN      ] ShapeOpTest.ShapeTestFloat
+[       OK ] ShapeOpTest.ShapeTestFloat (4 ms)
+[ RUN      ] ShapeOpTest.ShapeTestDouble
+[       OK ] ShapeOpTest.ShapeTestDouble (3 ms)
+[ RUN      ] ShapeOpTest.ShapeTestInt8
+[       OK ] ShapeOpTest.ShapeTestInt8 (3 ms)
+[ RUN      ] ShapeOpTest.ShapeTestInt16
+[       OK ] ShapeOpTest.ShapeTestInt16 (4 ms)
+[ RUN      ] ShapeOpTest.ShapeTestInt32
+[       OK ] ShapeOpTest.ShapeTestInt32 (4 ms)
+[ RUN      ] ShapeOpTest.ShapeTestInt64
+[       OK ] ShapeOpTest.ShapeTestInt64 (3 ms)
+[ RUN      ] ShapeOpTest.ShapeTestUint8
+[       OK ] ShapeOpTest.ShapeTestUint8 (4 ms)
+[ RUN      ] ShapeOpTest.ShapeTestUint16
+[       OK ] ShapeOpTest.ShapeTestUint16 (3 ms)
+[ RUN      ] ShapeOpTest.ShapeTestUint32
+[       OK ] ShapeOpTest.ShapeTestUint32 (3 ms)
+[ RUN      ] ShapeOpTest.ShapeTestUint64
+[       OK ] ShapeOpTest.ShapeTestUint64 (3 ms)
+[ RUN      ] ShapeOpTest.ShapeTestString
+[       OK ] ShapeOpTest.ShapeTestString (3 ms)
+[ RUN      ] ShapeOpTest.ShapeOpset15_Default
+[       OK ] ShapeOpTest.ShapeOpset15_Default (5 ms)
+[ RUN      ] ShapeOpTest.ShapeOpset15_StartOnly
+[       OK ] ShapeOpTest.ShapeOpset15_StartOnly (4 ms)
+[ RUN      ] ShapeOpTest.ShapeOpset15_EndOnly
+[       OK ] ShapeOpTest.ShapeOpset15_EndOnly (3 ms)
+[ RUN      ] ShapeOpTest.ShapeOpset15_StartAndEnd
+[       OK ] ShapeOpTest.ShapeOpset15_StartAndEnd (3 ms)
+[ RUN      ] ShapeOpTest.ShapeOpset15_StartAndEndNegative
+[       OK ] ShapeOpTest.ShapeOpset15_StartAndEndNegative (4 ms)
+[ RUN      ] ShapeOpTest.ShapeOpset15_StartAndEndProducingEmptySlice
+[       OK ] ShapeOpTest.ShapeOpset15_StartAndEndProducingEmptySlice (2 ms)
+[----------] 18 tests from ShapeOpTest (258 ms total)
+
+[----------] Global test environment tear-down
+[==========] 18 tests from 1 test suite ran. (262 ms total)
+[  PASSED  ] 18 tests.

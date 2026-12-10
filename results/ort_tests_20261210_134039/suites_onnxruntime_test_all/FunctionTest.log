@@ -1,0 +1,51 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = FunctionTest.*
+[==========] Running 20 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 20 tests from FunctionTest
+[ RUN      ] FunctionTest.Basic
+[       OK ] FunctionTest.Basic (224 ms)
+[ RUN      ] FunctionTest.Renaming
+[       OK ] FunctionTest.Renaming (20 ms)
+[ RUN      ] FunctionTest.InputInSubgraph
+[       OK ] FunctionTest.InputInSubgraph (27 ms)
+[ RUN      ] FunctionTest.TempInSubgraph
+[       OK ] FunctionTest.TempInSubgraph (18 ms)
+[ RUN      ] FunctionTest.NestedCall
+[       OK ] FunctionTest.NestedCall (12 ms)
+[ RUN      ] FunctionTest.CallInConditional
+[       OK ] FunctionTest.CallInConditional (19 ms)
+[ RUN      ] FunctionTest.AttrName
+[       OK ] FunctionTest.AttrName (13 ms)
+[ RUN      ] FunctionTest.AttrWithDefault
+[       OK ] FunctionTest.AttrWithDefault (16 ms)
+[ RUN      ] FunctionTest.AttrSaturate
+[       OK ] FunctionTest.AttrSaturate (21 ms)
+[ RUN      ] FunctionTest.AttrSaturateNan
+[       OK ] FunctionTest.AttrSaturateNan (9 ms)
+[ RUN      ] FunctionTest.NestedConstant
+[       OK ] FunctionTest.NestedConstant (35 ms)
+[ RUN      ] FunctionTest.Variadics
+[       OK ] FunctionTest.Variadics (13 ms)
+[ RUN      ] FunctionTest.VariadicsNonInputOutput
+[       OK ] FunctionTest.VariadicsNonInputOutput (9 ms)
+[ RUN      ] FunctionTest.OuterScopeName
+[       OK ] FunctionTest.OuterScopeName (15 ms)
+[ RUN      ] FunctionTest.UnusedFunctionInputs
+[       OK ] FunctionTest.UnusedFunctionInputs (8 ms)
+[ RUN      ] FunctionTest.ConstantFoldingInSubGraph
+[       OK ] FunctionTest.ConstantFoldingInSubGraph (19 ms)
+[ RUN      ] FunctionTest.TestInlinedLocalFunctionRemoved
+[       OK ] FunctionTest.TestInlinedLocalFunctionRemoved (7 ms)
+[ RUN      ] FunctionTest.TestInlinedLocalFunctionNotRemoved
+[       OK ] FunctionTest.TestInlinedLocalFunctionNotRemoved (8 ms)
+[ RUN      ] FunctionTest.TestInlinedFunctionDoesNotReserrectNonExistingArgs
+[0;93m2026-12-10 06:06:48.060155 [W:onnxruntime:, constant_folding.cc:278 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '_inlfunc__aten_linalg_vector_norm_no_dim_onnx_n5'[m
+[       OK ] FunctionTest.TestInlinedFunctionDoesNotReserrectNonExistingArgs (199 ms)
+[ RUN      ] FunctionTest.Test_GH_issue_16438
+[       OK ] FunctionTest.Test_GH_issue_16438 (32 ms)
+[----------] 20 tests from FunctionTest (745 ms total)
+
+[----------] Global test environment tear-down
+[==========] 20 tests from 1 test suite ran. (750 ms total)
+[  PASSED  ] 20 tests.

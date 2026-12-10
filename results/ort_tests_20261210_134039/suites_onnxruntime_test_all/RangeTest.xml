@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="12" failures="0" disabled="0" errors="0" time="0.283" timestamp="2026-12-10T06:34:13.232" name="AllTests">
+  <testsuite name="RangeTest" tests="12" failures="0" disabled="0" skipped="0" errors="0" time="0.278" timestamp="2026-12-10T06:34:13.236">
+    <testcase name="Int32_DeltaDefault" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/generator/range_test.cc" line="43" status="run" result="completed" time="0.189" timestamp="2026-12-10T06:34:13.237" classname="RangeTest" />
+    <testcase name="Int64_DeltaDefault" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/generator/range_test.cc" line="47" status="run" result="completed" time="0.009" timestamp="2026-12-10T06:34:13.427" classname="RangeTest" />
+    <testcase name="Float_DeltaDefault" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/generator/range_test.cc" line="51" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:34:13.437" classname="RangeTest" />
+    <testcase name="Double_DeltaDefault" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/generator/range_test.cc" line="55" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:34:13.446" classname="RangeTest" />
+    <testcase name="Int32_Delta_NonDefault" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/generator/range_test.cc" line="59" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:34:13.455" classname="RangeTest" />
+    <testcase name="Int64_Delta_NonDefault_0" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/generator/range_test.cc" line="63" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:34:13.463" classname="RangeTest" />
+    <testcase name="Int64_Delta_NonDefault_1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/generator/range_test.cc" line="67" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:34:13.473" classname="RangeTest" />
+    <testcase name="Int32_NegativeDelta_0" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/generator/range_test.cc" line="71" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:34:13.481" classname="RangeTest" />
+    <testcase name="Int32_NegativeDelta_1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/generator/range_test.cc" line="75" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:34:13.488" classname="RangeTest" />
+    <testcase name="Float_NegativeDelta_0" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/generator/range_test.cc" line="79" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:34:13.494" classname="RangeTest" />
+    <testcase name="Float_SameStartAndLimit" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/generator/range_test.cc" line="83" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:34:13.501" classname="RangeTest" />
+    <testcase name="AlmostSameStartAndLimitHighDelta" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/generator/range_test.cc" line="87" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:34:13.507" classname="RangeTest" />
+  </testsuite>
+</testsuites>

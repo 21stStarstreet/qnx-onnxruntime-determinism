@@ -1,0 +1,14 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = DequantizeLinearOpMLFloat16Test.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from DequantizeLinearOpMLFloat16Test
+[ RUN      ] DequantizeLinearOpMLFloat16Test.Scalar
+[       OK ] DequantizeLinearOpMLFloat16Test.Scalar (190 ms)
+[ RUN      ] DequantizeLinearOpMLFloat16Test.Float8
+[       OK ] DequantizeLinearOpMLFloat16Test.Float8 (23 ms)
+[----------] 2 tests from DequantizeLinearOpMLFloat16Test (216 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (220 ms total)
+[  PASSED  ] 2 tests.

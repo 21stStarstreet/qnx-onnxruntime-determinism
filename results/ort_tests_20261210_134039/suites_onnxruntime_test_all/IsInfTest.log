@@ -1,0 +1,60 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = IsInfTest.*
+[==========] Running 25 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 25 tests from IsInfTest
+[ RUN      ] IsInfTest.test_isinf_float10
+[       OK ] IsInfTest.test_isinf_float10 (188 ms)
+[ RUN      ] IsInfTest.test_isinf_float20
+[       OK ] IsInfTest.test_isinf_float20 (4 ms)
+[ RUN      ] IsInfTest.test_isinf_double10
+[       OK ] IsInfTest.test_isinf_double10 (4 ms)
+[ RUN      ] IsInfTest.test_isinf_double20
+[       OK ] IsInfTest.test_isinf_double20 (3 ms)
+[ RUN      ] IsInfTest.test_isinf_positive_float10
+[       OK ] IsInfTest.test_isinf_positive_float10 (3 ms)
+[ RUN      ] IsInfTest.test_isinf_positive_float20
+[       OK ] IsInfTest.test_isinf_positive_float20 (3 ms)
+[ RUN      ] IsInfTest.test_isinf_positive_double10
+[       OK ] IsInfTest.test_isinf_positive_double10 (3 ms)
+[ RUN      ] IsInfTest.test_isinf_positive_double20
+[       OK ] IsInfTest.test_isinf_positive_double20 (3 ms)
+[ RUN      ] IsInfTest.test_isinf_negative_float10
+[       OK ] IsInfTest.test_isinf_negative_float10 (2 ms)
+[ RUN      ] IsInfTest.test_isinf_negative_float20
+[       OK ] IsInfTest.test_isinf_negative_float20 (3 ms)
+[ RUN      ] IsInfTest.test_isinf_negative_double10
+[       OK ] IsInfTest.test_isinf_negative_double10 (3 ms)
+[ RUN      ] IsInfTest.test_isinf_negative_double20
+[       OK ] IsInfTest.test_isinf_negative_double20 (3 ms)
+[ RUN      ] IsInfTest.test_isinf_mlfloat16
+[       OK ] IsInfTest.test_isinf_mlfloat16 (3 ms)
+[ RUN      ] IsInfTest.test_isinf_positive_mlfloat16
+[       OK ] IsInfTest.test_isinf_positive_mlfloat16 (3 ms)
+[ RUN      ] IsInfTest.test_isinf_negative_mlfloat16
+[       OK ] IsInfTest.test_isinf_negative_mlfloat16 (3 ms)
+[ RUN      ] IsInfTest.test_isinf_bfloat16
+[       OK ] IsInfTest.test_isinf_bfloat16 (4 ms)
+[ RUN      ] IsInfTest.test_isinf_positive_bfloat16
+[       OK ] IsInfTest.test_isinf_positive_bfloat16 (3 ms)
+[ RUN      ] IsInfTest.test_isinf_negative_bfloat16
+[       OK ] IsInfTest.test_isinf_negative_bfloat16 (3 ms)
+[ RUN      ] IsInfTest.test_Float8E4M3FN
+[       OK ] IsInfTest.test_Float8E4M3FN (3 ms)
+[ RUN      ] IsInfTest.test_Float8E4M3FNUZ
+[       OK ] IsInfTest.test_Float8E4M3FNUZ (3 ms)
+[ RUN      ] IsInfTest.test_Float8E5M2_detect_both
+[       OK ] IsInfTest.test_Float8E5M2_detect_both (3 ms)
+[ RUN      ] IsInfTest.test_Float8E5M2_detect_positive
+[       OK ] IsInfTest.test_Float8E5M2_detect_positive (3 ms)
+[ RUN      ] IsInfTest.test_Float8E5M2_detect_negative
+[       OK ] IsInfTest.test_Float8E5M2_detect_negative (3 ms)
+[ RUN      ] IsInfTest.test_Float8E5M2_none
+[       OK ] IsInfTest.test_Float8E5M2_none (3 ms)
+[ RUN      ] IsInfTest.test_Float8E5M2FNUZ
+[       OK ] IsInfTest.test_Float8E5M2FNUZ (3 ms)
+[----------] 25 tests from IsInfTest (288 ms total)
+
+[----------] Global test environment tear-down
+[==========] 25 tests from 1 test suite ran. (293 ms total)
+[  PASSED  ] 25 tests.

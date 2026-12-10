@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="2" failures="0" disabled="0" errors="0" time="0.267" timestamp="2026-12-10T06:30:05.688" name="AllTests">
+  <testsuite name="DecoderMaskedMultiHeadAttentionTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.262" timestamp="2026-12-10T06:30:05.692">
+    <testcase name="cpu_cross_attn_fp32" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/decoder_masked_multihead_attention_op_test.cc" line="928" status="run" result="completed" time="0.216" timestamp="2026-12-10T06:30:05.693" classname="DecoderMaskedMultiHeadAttentionTest" />
+    <testcase name="cpu_self_attn_fp32" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/decoder_masked_multihead_attention_op_test.cc" line="932" status="run" result="completed" time="0.043" timestamp="2026-12-10T06:30:05.911" classname="DecoderMaskedMultiHeadAttentionTest" />
+  </testsuite>
+</testsuites>

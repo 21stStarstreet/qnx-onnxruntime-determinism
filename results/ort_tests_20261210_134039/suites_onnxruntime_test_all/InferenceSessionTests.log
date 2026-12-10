@@ -1,0 +1,208 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = InferenceSessionTests.*
+[==========] Running 43 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 43 tests from InferenceSessionTests
+[ RUN      ] InferenceSessionTests.NoTimeout
+[       OK ] InferenceSessionTests.NoTimeout (211 ms)
+[ RUN      ] InferenceSessionTests.OnlyExecutePathToFetches
+[       OK ] InferenceSessionTests.OnlyExecutePathToFetches (9 ms)
+[ RUN      ] InferenceSessionTests.DisableCPUArena
+[       OK ] InferenceSessionTests.DisableCPUArena (7 ms)
+[ RUN      ] InferenceSessionTests.TestModelSerialization
+[       OK ] InferenceSessionTests.TestModelSerialization (40 ms)
+[ RUN      ] InferenceSessionTests.RequestLoadCancellation
+[       OK ] InferenceSessionTests.RequestLoadCancellation (14 ms)
+[ RUN      ] InferenceSessionTests.CheckRunLogger
+[       OK ] InferenceSessionTests.CheckRunLogger (8 ms)
+[ RUN      ] InferenceSessionTests.CheckRunProfilerWithSessionOptions
+[       OK ] InferenceSessionTests.CheckRunProfilerWithSessionOptions (17 ms)
+[ RUN      ] InferenceSessionTests.CheckRunProfilerWithSessionOptions2
+[       OK ] InferenceSessionTests.CheckRunProfilerWithSessionOptions2 (11 ms)
+[ RUN      ] InferenceSessionTests.CheckRunProfilerWithStartProfile
+[       OK ] InferenceSessionTests.CheckRunProfilerWithStartProfile (12 ms)
+[ RUN      ] InferenceSessionTests.CheckRunProfilerStartTime
+[       OK ] InferenceSessionTests.CheckRunProfilerStartTime (7 ms)
+[ RUN      ] InferenceSessionTests.CheckRunProfilerWithOptionalValues
+[       OK ] InferenceSessionTests.CheckRunProfilerWithOptionalValues (38 ms)
+[ RUN      ] InferenceSessionTests.MultipleSessionsNoTimeout
+[       OK ] InferenceSessionTests.MultipleSessionsNoTimeout (10 ms)
+[ RUN      ] InferenceSessionTests.PreAllocateOutputVector
+[       OK ] InferenceSessionTests.PreAllocateOutputVector (9 ms)
+[ RUN      ] InferenceSessionTests.ConfigureVerbosityLevel
+[       OK ] InferenceSessionTests.ConfigureVerbosityLevel (15 ms)
+[ RUN      ] InferenceSessionTests.UseUserSpecifiedLoggingFunctionInSession
+[       OK ] InferenceSessionTests.UseUserSpecifiedLoggingFunctionInSession (10 ms)
+[ RUN      ] InferenceSessionTests.TestWithIstream
+[       OK ] InferenceSessionTests.TestWithIstream (9 ms)
+[ RUN      ] InferenceSessionTests.TestRegisterExecutionProvider
+[       OK ] InferenceSessionTests.TestRegisterExecutionProvider (7 ms)
+[ RUN      ] InferenceSessionTests.TestBindCpu
+Run returned status: 
+[       OK ] InferenceSessionTests.TestBindCpu (13 ms)
+[ RUN      ] InferenceSessionTests.TestIOBindingReuse
+[       OK ] InferenceSessionTests.TestIOBindingReuse (7 ms)
+[ RUN      ] InferenceSessionTests.InvalidInputTypeOfTensorElement
+Run returned status: Unexpected input data type. Actual: (tensor(int64)) , expected: (tensor(float))
+[       OK ] InferenceSessionTests.InvalidInputTypeOfTensorElement (9 ms)
+[ RUN      ] InferenceSessionTests.ModelWithoutOpset
+[       OK ] InferenceSessionTests.ModelWithoutOpset (3 ms)
+[ RUN      ] InferenceSessionTests.TestOptionalInputs
+[0;93m2026-12-10 06:06:50.082639 [W:onnxruntime:RunOptionalInputTest, graph.cc:1363 Graph] Initializer optional_input appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.095637 [W:onnxruntime:RunOptionalInputTest, graph.cc:1363 Graph] Initializer optional_input appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.108692 [W:onnxruntime:RunOptionalInputTest, graph.cc:1363 Graph] Initializer optional_input appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.119978 [W:onnxruntime:RunOptionalInputTest, graph.cc:1363 Graph] Initializer optional_input appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[1;31m2026-12-10 06:06:50.128342 [E:onnxruntime:RunOptionalInputTest:RunOptionalInputTest, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Add node. Name:'add' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/include/onnxruntime/core/framework/op_kernel_context.h:42 const T* onnxruntime::OpKernelContext::Input(int) const [with T = onnxruntime::Tensor] Missing Input: required_input
+[m
+[       OK ] InferenceSessionTests.TestOptionalInputs (100 ms)
+[ RUN      ] InferenceSessionTests.Test3LayerNestedSubgraph
+[0;93m2026-12-10 06:06:50.152709 [W:onnxruntime:InferenceSessionTests.Test3LayerNestedSubgraph, graph_utils.cc:144 CanUpdateImplicitInputNameInSubgraphs]  Implicit input name graph_if_input cannot be safely updated to if_cond_input in one of the subgraphs.[m
+[0;93m2026-12-10 06:06:50.153262 [W:onnxruntime:InferenceSessionTests.Test3LayerNestedSubgraph, graph_utils.cc:144 CanUpdateImplicitInputNameInSubgraphs]  Implicit input name graph_if_input cannot be safely updated to if_cond_input in one of the subgraphs.[m
+[       OK ] InferenceSessionTests.Test3LayerNestedSubgraph (37 ms)
+[ RUN      ] InferenceSessionTests.Test2LayerNestedSubgraph
+[       OK ] InferenceSessionTests.Test2LayerNestedSubgraph (19 ms)
+[ RUN      ] InferenceSessionTests.TestTruncatedSequence
+[0;93m2026-12-10 06:06:50.199943 [W:onnxruntime:, graph.cc:1363 Graph] Initializer b appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.200465 [W:onnxruntime:, graph.cc:1363 Graph] Initializer W appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.201003 [W:onnxruntime:, graph.cc:1363 Graph] Initializer H appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.201449 [W:onnxruntime:, graph.cc:1363 Graph] Initializer b_0 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.201775 [W:onnxruntime:, graph.cc:1363 Graph] Initializer W_0 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.202388 [W:onnxruntime:, graph.cc:1363 Graph] Initializer H_0 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.202711 [W:onnxruntime:, graph.cc:1363 Graph] Initializer b_1 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.202997 [W:onnxruntime:, graph.cc:1363 Graph] Initializer W_1 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.203285 [W:onnxruntime:, graph.cc:1363 Graph] Initializer H_1 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.203604 [W:onnxruntime:, graph.cc:1363 Graph] Initializer b_2 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.204067 [W:onnxruntime:, graph.cc:1363 Graph] Initializer W_2 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.204534 [W:onnxruntime:, graph.cc:1363 Graph] Initializer H_2 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.204875 [W:onnxruntime:, graph.cc:1363 Graph] Initializer Constant13649PastValue16544 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.205225 [W:onnxruntime:, graph.cc:1363 Graph] Initializer Constant13649PastValue16566 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.205677 [W:onnxruntime:, graph.cc:1363 Graph] Initializer Constant14356PastValue16519 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.205979 [W:onnxruntime:, graph.cc:1363 Graph] Initializer Constant14356PastValue16541 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.206324 [W:onnxruntime:, graph.cc:1363 Graph] Initializer Constant15063PastValue16494 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.206630 [W:onnxruntime:, graph.cc:1363 Graph] Initializer Constant15063PastValue16516 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.206919 [W:onnxruntime:, graph.cc:1363 Graph] Initializer Constant15770PastValue16469 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:06:50.207220 [W:onnxruntime:, graph.cc:1363 Graph] Initializer Constant15770PastValue16491 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[       OK ] InferenceSessionTests.TestTruncatedSequence (122 ms)
+[ RUN      ] InferenceSessionTests.TestCopyToFromDevices
+[       OK ] InferenceSessionTests.TestCopyToFromDevices (7 ms)
+[ RUN      ] InferenceSessionTests.TestRegisterTransformers
+[       OK ] InferenceSessionTests.TestRegisterTransformers (74 ms)
+[ RUN      ] InferenceSessionTests.TestL1AndL2Transformers
+[0;93m2026-12-10 06:06:50.419051 [W:onnxruntime:InferenceSessionTests.TestL1AndL2Transformers, graph.cc:1363 Graph] Initializer endsG appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[       OK ] InferenceSessionTests.TestL1AndL2Transformers (70 ms)
+[ RUN      ] InferenceSessionTests.TestStrictShapeInference
+[0;93m2026-12-10 06:06:50.473527 [W:onnxruntime:Default, graph.cc:120 MergeShapeInfo] Error merging shape info for output. 'shape_output' source:{2} target:{1,2}. Falling back to lenient merge.[m
+[0;93m2026-12-10 06:06:50.483121 [W:onnxruntime:Default, config_options.cc:45 AddConfigEntry] Config with key [session.strict_shape_type_inference] already exists with value [0]. It will be overwritten[m
+[       OK ] InferenceSessionTests.TestStrictShapeInference (18 ms)
+[ RUN      ] InferenceSessionTests.ModelThatTriggersAllocationPlannerToReuseDoubleTensorForStringTensor
+2026-12-10 06:06:50.486705 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, inference_session.cc:606 TraceSessionOptions] Session Options {  execution_mode:0 execution_order:DEFAULT enable_profiling:0 optimized_model_filepath:"" enable_mem_pattern:1 enable_mem_reuse:1 enable_cpu_mem_arena:1 profile_file_prefix:onnxruntime_profile_ session_logid:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug session_log_severity_level:0 session_log_verbosity_level:0 max_num_graph_transformation_steps:10 graph_optimization_level:4 intra_op_param:OrtThreadPoolParams { thread_pool_size: 0 auto_set_affinity: 0 allow_spinning: 1 dynamic_block_base_: 0 stack_size: 0 affinity_str:  set_denormal_as_zero: 0 } inter_op_param:OrtThreadPoolParams { thread_pool_size: 0 auto_set_affinity: 0 allow_spinning: 1 dynamic_block_base_: 0 stack_size: 0 affinity_str:  set_denormal_as_zero: 0 } use_per_session_threads:1 thread_pool_allow_spinning:1 use_deterministic_compute:0 ep_selection_policy:0 config_options: {  } }
+2026-12-10 06:06:50.487078 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, inference_session.cc:422 ConstructorCommon] Creating and using per session threadpools since use_per_session_threads_ is true
+2026-12-10 06:06:50.487420 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, inference_session.cc:446 ConstructorCommon] Dynamic block base set to 0
+2026-12-10 06:06:50.491325 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, inference_session.cc:2042 Initialize] Initializing session.
+2026-12-10 06:06:50.491639 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, inference_session.cc:2080 Initialize] Adding default CPU execution provider.
+2026-12-10 06:06:50.492860 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_partitioner.cc:1209 InlineFunctionsAOT] This model does not have any local functions defined. AOT Inlining is not performed
+2026-12-10 06:06:50.494122 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer EnsureUniqueDQForNodeUnit modified: 0 with status: OK
+2026-12-10 06:06:50.494785 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer Level1_RuleBasedTransformer modified: 1 with status: OK
+2026-12-10 06:06:50.495726 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer DoubleQDQPairsRemover modified: 0 with status: OK
+2026-12-10 06:06:50.496053 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer ConstantSharing modified: 0 with status: OK
+2026-12-10 06:06:50.496491 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer CommonSubexpressionElimination modified: 0 with status: OK
+2026-12-10 06:06:50.497001 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer ConstantFolding modified: 0 with status: OK
+2026-12-10 06:06:50.497326 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer MatMulAddFusion modified: 0 with status: OK
+2026-12-10 06:06:50.497635 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer ReshapeFusion modified: 0 with status: OK
+2026-12-10 06:06:50.498024 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer FreeDimensionOverrideTransformer modified: 0 with status: OK
+2026-12-10 06:06:50.498293 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer GeluFusionL1 modified: 0 with status: OK
+2026-12-10 06:06:50.498567 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer LayerNormFusionL1 modified: 0 with status: OK
+2026-12-10 06:06:50.498948 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer QDQPropagationTransformer modified: 0 with status: OK
+2026-12-10 06:06:50.499260 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer WeightBiasQuantization modified: 0 with status: OK
+2026-12-10 06:06:50.499563 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer EnsureUniqueDQForNodeUnit modified: 0 with status: OK
+2026-12-10 06:06:50.500121 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer RocmBlasAltImpl modified: 0 with status: OK
+2026-12-10 06:06:50.500549 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer TransposeOptimizer modified: 0 with status: OK
+2026-12-10 06:06:50.501049 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer Level1_RuleBasedTransformer modified: 0 with status: OK
+2026-12-10 06:06:50.501382 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer DoubleQDQPairsRemover modified: 0 with status: OK
+2026-12-10 06:06:50.501776 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer CommonSubexpressionElimination modified: 0 with status: OK
+2026-12-10 06:06:50.502234 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer ConstantFolding modified: 0 with status: OK
+2026-12-10 06:06:50.502559 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer MatMulAddFusion modified: 0 with status: OK
+2026-12-10 06:06:50.502870 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer ReshapeFusion modified: 0 with status: OK
+2026-12-10 06:06:50.503149 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer FreeDimensionOverrideTransformer modified: 0 with status: OK
+2026-12-10 06:06:50.503411 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer GeluFusionL1 modified: 0 with status: OK
+2026-12-10 06:06:50.503694 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer LayerNormFusionL1 modified: 0 with status: OK
+2026-12-10 06:06:50.504011 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer QDQPropagationTransformer modified: 0 with status: OK
+2026-12-10 06:06:50.504321 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer WeightBiasQuantization modified: 0 with status: OK
+2026-12-10 06:06:50.504801 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer EnsureUniqueDQForNodeUnit modified: 0 with status: OK
+2026-12-10 06:06:50.505442 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer RocmBlasAltImpl modified: 0 with status: OK
+2026-12-10 06:06:50.506423 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, inference_session.cc:1465 TransformGraph] Running graph optimizations in loop 1 time/s (Graph Optimizations Loop Level : 1)
+2026-12-10 06:06:50.507011 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer Level2_RuleBasedTransformer modified: 0 with status: OK
+2026-12-10 06:06:50.507433 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer TransposeOptimizer_CPUExecutionProvider modified: 0 with status: OK
+2026-12-10 06:06:50.507764 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer QDQSelectorActionTransformer modified: 0 with status: OK
+2026-12-10 06:06:50.508078 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer GemmActivationFusion modified: 0 with status: OK
+2026-12-10 06:06:50.508377 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer MatMulIntegerToFloatFusion modified: 0 with status: OK
+2026-12-10 06:06:50.508732 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer DynamicQuantizeMatMulFusion modified: 0 with status: OK
+2026-12-10 06:06:50.509156 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer ConvActivationFusion modified: 0 with status: OK
+2026-12-10 06:06:50.509474 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer GeluFusionL2 modified: 0 with status: OK
+2026-12-10 06:06:50.509794 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer LayerNormFusionL2 modified: 0 with status: OK
+2026-12-10 06:06:50.510260 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer SimplifiedLayerNormFusion modified: 0 with status: OK
+2026-12-10 06:06:50.510577 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer AttentionFusion modified: 0 with status: OK
+2026-12-10 06:06:50.510888 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer EmbedLayerNormFusion modified: 0 with status: OK
+2026-12-10 06:06:50.511266 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer GatherSliceToSplitFusion modified: 0 with status: OK
+2026-12-10 06:06:50.511627 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer GatherToSliceFusion modified: 0 with status: OK
+2026-12-10 06:06:50.512062 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer MatmulTransposeFusion modified: 0 with status: OK
+2026-12-10 06:06:50.512369 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer BiasGeluFusion modified: 0 with status: OK
+2026-12-10 06:06:50.512681 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer GroupQueryAttentionFusion modified: 0 with status: OK
+2026-12-10 06:06:50.513128 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer MatMulAddFusion modified: 0 with status: OK
+2026-12-10 06:06:50.513451 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer SkipLayerNormFusion modified: 0 with status: OK
+2026-12-10 06:06:50.513815 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer FastGeluFusion modified: 0 with status: OK
+2026-12-10 06:06:50.514176 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer QuickGeluFusion modified: 0 with status: OK
+2026-12-10 06:06:50.514484 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer BiasSoftmaxFusion modified: 0 with status: OK
+2026-12-10 06:06:50.514793 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer BiasDropoutFusion modified: 0 with status: OK
+2026-12-10 06:06:50.515103 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer MatMulScaleFusion modified: 0 with status: OK
+2026-12-10 06:06:50.515399 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer MatMulActivationFusion modified: 0 with status: OK
+2026-12-10 06:06:50.515702 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer MatMulNBitsFusion modified: 0 with status: OK
+2026-12-10 06:06:50.516013 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer QDQFinalCleanupTransformer modified: 0 with status: OK
+2026-12-10 06:06:50.516451 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer NhwcTransformer modified: 0 with status: OK
+2026-12-10 06:06:50.516769 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer ConvAddActivationFusion modified: 0 with status: OK
+2026-12-10 06:06:50.518111 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer RemoveDuplicateCastTransformer modified: 1 with status: OK
+2026-12-10 06:06:50.519165 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer CastFloat16Transformer modified: 1 with status: OK
+2026-12-10 06:06:50.519604 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer FuseFp16InitializerToFp32NodeTransformer modified: 0 with status: OK
+2026-12-10 06:06:50.519888 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, graph_transformer.cc:15 Apply] GraphTransformer MemcpyTransformer modified: 0 with status: OK
+2026-12-10 06:06:50.520396 [V:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, session_state.cc:1296 VerifyEachNodeIsAssignedToAnEp] Node placements
+2026-12-10 06:06:50.520687 [V:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, session_state.cc:1299 VerifyEachNodeIsAssignedToAnEp]  All nodes placed on [CPUExecutionProvider]. Number of nodes: 7
+2026-12-10 06:06:50.521298 [V:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, session_state.cc:175 CreateGraphInfo] SaveMLValueNameIndexMapping
+2026-12-10 06:06:50.521740 [V:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, session_state.cc:221 CreateGraphInfo] Done saving OrtValue mappings.
+2026-12-10 06:06:50.522085 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, allocation_planner.cc:2659 CreateGraphPartitioner] Use DeviceBasedPartition as default
+2026-12-10 06:06:50.522798 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, session_state_utils.cc:243 SaveInitializedTensors] Saving initialized tensors.
+2026-12-10 06:06:50.523206 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, session_state_utils.cc:438 SaveInitializedTensors] Done saving initialized tensors
+2026-12-10 06:06:50.523797 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, inference_session.cc:2532 Initialize] Session successfully initialized.
+2026-12-10 06:06:50.525361 [I:onnxruntime:InferenceSessionTests.ModelThatTriggersAllocationPlannerBug, inference_session.cc:3010 Run] Running with tag: one session/one tag
+[       OK ] InferenceSessionTests.ModelThatTriggersAllocationPlannerToReuseDoubleTensorForStringTensor (42 ms)
+[ RUN      ] InferenceSessionTests.LoadModelWithValidOrtConfigJson
+[       OK ] InferenceSessionTests.LoadModelWithValidOrtConfigJson (32 ms)
+[ RUN      ] InferenceSessionTests.LoadModelWithInValidOrtConfigJson
+[1;31m2026-12-10 06:06:50.566543 [E:onnxruntime:Default, inference_session_utils.cc:153 operator()] Json stored in the `ort_config` key cannot be parsed. Error message: [json.exception.parse_error.101] parse error at line 1, column 151: syntax error while parsing value - unexpected '}'; expected end of input[m
+[       OK ] InferenceSessionTests.LoadModelWithInValidOrtConfigJson (12 ms)
+[ RUN      ] InferenceSessionTests.LoadModelWithNoOrtConfigJson
+[       OK ] InferenceSessionTests.LoadModelWithNoOrtConfigJson (12 ms)
+[ RUN      ] InferenceSessionTests.LoadModelWithEnvVarSetToUnsupportedVal
+[       OK ] InferenceSessionTests.LoadModelWithEnvVarSetToUnsupportedVal (2 ms)
+[ RUN      ] InferenceSessionTests.CheckIfPerSessionThreadPoolsAreBeingUsed
+[       OK ] InferenceSessionTests.CheckIfPerSessionThreadPoolsAreBeingUsed (7 ms)
+[ RUN      ] InferenceSessionTests.CheckIfGlobalThreadPoolsAreBeingUsed
+[       OK ] InferenceSessionTests.CheckIfGlobalThreadPoolsAreBeingUsed (10 ms)
+[ RUN      ] InferenceSessionTests.CheckIfPerSessionThreadPoolsAreBeingUsed2
+[       OK ] InferenceSessionTests.CheckIfPerSessionThreadPoolsAreBeingUsed2 (9 ms)
+[ RUN      ] InferenceSessionTests.InvalidSessionEnvCombination
+[       OK ] InferenceSessionTests.InvalidSessionEnvCombination (1 ms)
+[ RUN      ] InferenceSessionTests.AllocatorSharing_EnsureSessionsUseSameOrtCreatedAllocator
+[       OK ] InferenceSessionTests.AllocatorSharing_EnsureSessionsUseSameOrtCreatedAllocator (12 ms)
+[ RUN      ] InferenceSessionTests.AllocatorSharing_EnsureSessionsDontUseSameOrtCreatedAllocator
+[       OK ] InferenceSessionTests.AllocatorSharing_EnsureSessionsDontUseSameOrtCreatedAllocator (14 ms)
+[ RUN      ] InferenceSessionTests.InitializerSharing_EnsureSessionsUseUserAddedInitializer
+[       OK ] InferenceSessionTests.InitializerSharing_EnsureSessionsUseUserAddedInitializer (18 ms)
+[ RUN      ] InferenceSessionTests.GlobalThreadPoolWithDenormalAsZero
+[       OK ] InferenceSessionTests.GlobalThreadPoolWithDenormalAsZero (0 ms)
+[ RUN      ] InferenceSessionTests.InterThreadPoolWithDenormalAsZero
+[       OK ] InferenceSessionTests.InterThreadPoolWithDenormalAsZero (0 ms)
+[----------] 43 tests from InferenceSessionTests (1126 ms total)
+
+[----------] Global test environment tear-down
+[==========] 43 tests from 1 test suite ran. (1131 ms total)
+[  PASSED  ] 43 tests.

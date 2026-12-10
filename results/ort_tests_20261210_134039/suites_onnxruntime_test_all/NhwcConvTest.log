@@ -1,0 +1,22 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = NhwcConvTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from NhwcConvTest
+[ RUN      ] NhwcConvTest.Conv2D_2
+[       OK ] NhwcConvTest.Conv2D_2 (1 ms)
+[ RUN      ] NhwcConvTest.Conv2D_Bias_1
+[       OK ] NhwcConvTest.Conv2D_Bias_1 (0 ms)
+[ RUN      ] NhwcConvTest.Conv2D_AutoPad1
+[       OK ] NhwcConvTest.Conv2D_AutoPad1 (0 ms)
+[ RUN      ] NhwcConvTest.Conv2D_AutoPad2
+[       OK ] NhwcConvTest.Conv2D_AutoPad2 (0 ms)
+[ RUN      ] NhwcConvTest.Conv2D_asymmetric_padding1
+[       OK ] NhwcConvTest.Conv2D_asymmetric_padding1 (0 ms)
+[ RUN      ] NhwcConvTest.Conv2D_asymmetric_padding2
+[       OK ] NhwcConvTest.Conv2D_asymmetric_padding2 (0 ms)
+[----------] 6 tests from NhwcConvTest (6 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (10 ms total)
+[  PASSED  ] 6 tests.

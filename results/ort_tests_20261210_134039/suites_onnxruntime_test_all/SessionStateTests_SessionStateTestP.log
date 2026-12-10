@@ -1,0 +1,30 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SessionStateTests/SessionStateTestP.*
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from SessionStateTests/SessionStateTestP
+[ RUN      ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/0
+[       OK ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/0 (173 ms)
+[ RUN      ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/1
+[0;93m2026-12-10 06:38:52.233483 [W:onnxruntime:Default, graph.cc:1363 Graph] Initializer optional_input appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[       OK ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/1 (10 ms)
+[ RUN      ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/2
+[       OK ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/2 (3 ms)
+[ RUN      ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/3
+[0;93m2026-12-10 06:38:52.243535 [W:onnxruntime:Default, graph.cc:1363 Graph] Initializer optional_input appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[       OK ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/3 (2 ms)
+[ RUN      ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/4
+[       OK ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/4 (2 ms)
+[ RUN      ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/5
+[0;93m2026-12-10 06:38:52.250544 [W:onnxruntime:Default, graph.cc:1363 Graph] Initializer optional_input appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[       OK ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/5 (3 ms)
+[ RUN      ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/6
+[       OK ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/6 (2 ms)
+[ RUN      ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/7
+[0;93m2026-12-10 06:38:52.257980 [W:onnxruntime:Default, graph.cc:1363 Graph] Initializer optional_input appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[       OK ] SessionStateTests/SessionStateTestP.TestInitializerProcessing/7 (3 ms)
+[----------] 8 tests from SessionStateTests/SessionStateTestP (207 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (211 ms total)
+[  PASSED  ] 8 tests.

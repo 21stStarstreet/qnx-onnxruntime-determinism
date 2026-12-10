@@ -1,0 +1,24 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = DecoderAttentionTest.*
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from DecoderAttentionTest
+[ RUN      ] DecoderAttentionTest.SelfAttentionNoStateNoCache
+[       OK ] DecoderAttentionTest.SelfAttentionNoStateNoCache (0 ms)
+[ RUN      ] DecoderAttentionTest.CrossAttentionNoStateNoCache
+[       OK ] DecoderAttentionTest.CrossAttentionNoStateNoCache (0 ms)
+[ RUN      ] DecoderAttentionTest.SelfAttentionNoStateOutputCache
+[       OK ] DecoderAttentionTest.SelfAttentionNoStateOutputCache (0 ms)
+[ RUN      ] DecoderAttentionTest.CrossAttentionNoStateOutputCache
+[       OK ] DecoderAttentionTest.CrossAttentionNoStateOutputCache (0 ms)
+[ RUN      ] DecoderAttentionTest.SelfAttentionWithCache
+[       OK ] DecoderAttentionTest.SelfAttentionWithCache (0 ms)
+[ RUN      ] DecoderAttentionTest.CrossAttentionWithCache
+[       OK ] DecoderAttentionTest.CrossAttentionWithCache (0 ms)
+[ RUN      ] DecoderAttentionTest.SelfAttentionNoStateNoCachePaddingMask
+[       OK ] DecoderAttentionTest.SelfAttentionNoStateNoCachePaddingMask (0 ms)
+[----------] 7 tests from DecoderAttentionTest (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (10 ms total)
+[  PASSED  ] 7 tests.

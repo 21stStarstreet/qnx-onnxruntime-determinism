@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="8" failures="0" disabled="0" errors="0" time="19.5" timestamp="2026-12-10T06:32:05.218" name="AllTests">
+  <testsuite name="PackedAttentionTest" tests="8" failures="0" disabled="0" skipped="0" errors="0" time="19.495" timestamp="2026-12-10T06:32:05.223">
+    <testcase name="NoPack" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/packed_attention_op_test.cc" line="135" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:32:05.223" classname="PackedAttentionTest" />
+    <testcase name="NoPackWithAttentionBias" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/packed_attention_op_test.cc" line="175" status="run" result="completed" time="0." timestamp="2026-12-10T06:32:05.225" classname="PackedAttentionTest" />
+    <testcase name="PackedWithAttentionBias" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/packed_attention_op_test.cc" line="226" status="run" result="completed" time="0." timestamp="2026-12-10T06:32:05.226" classname="PackedAttentionTest" />
+    <testcase name="PackedBatch" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/packed_attention_op_test.cc" line="285" status="run" result="completed" time="0." timestamp="2026-12-10T06:32:05.227" classname="PackedAttentionTest" />
+    <testcase name="PackedBatchWithQKV" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/packed_attention_op_test.cc" line="330" status="run" result="completed" time="0." timestamp="2026-12-10T06:32:05.227" classname="PackedAttentionTest" />
+    <testcase name="TestWithRandomData" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/packed_attention_op_test.cc" line="471" status="run" result="completed" time="12.638" timestamp="2026-12-10T06:32:05.228" classname="PackedAttentionTest" />
+    <testcase name="TestWithRandomDataWithRBP" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/packed_attention_op_test.cc" line="490" status="run" result="completed" time="6.325" timestamp="2026-12-10T06:32:17.867" classname="PackedAttentionTest" />
+    <testcase name="TestWithRandomDataLargeSeq" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/packed_attention_op_test.cc" line="504" status="run" result="completed" time="0.523" timestamp="2026-12-10T06:32:24.194" classname="PackedAttentionTest" />
+  </testsuite>
+</testsuites>

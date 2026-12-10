@@ -1,0 +1,30 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = NhwcMaxPoolContribOpTest.*
+[==========] Running 10 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 10 tests from NhwcMaxPoolContribOpTest
+[ RUN      ] NhwcMaxPoolContribOpTest.MaxPool1D
+[       OK ] NhwcMaxPoolContribOpTest.MaxPool1D (495 ms)
+[ RUN      ] NhwcMaxPoolContribOpTest.MaxPool2D
+[       OK ] NhwcMaxPoolContribOpTest.MaxPool2D (445 ms)
+[ RUN      ] NhwcMaxPoolContribOpTest.MaxPool3D
+[       OK ] NhwcMaxPoolContribOpTest.MaxPool3D (1509 ms)
+[ RUN      ] NhwcMaxPoolContribOpTest.MaxPoolStrides
+[       OK ] NhwcMaxPoolContribOpTest.MaxPoolStrides (7 ms)
+[ RUN      ] NhwcMaxPoolContribOpTest.MaxPoolDilations
+[       OK ] NhwcMaxPoolContribOpTest.MaxPoolDilations (8 ms)
+[ RUN      ] NhwcMaxPoolContribOpTest.MaxPool1D_S8
+[       OK ] NhwcMaxPoolContribOpTest.MaxPool1D_S8 (295 ms)
+[ RUN      ] NhwcMaxPoolContribOpTest.MaxPool2D_S8
+[       OK ] NhwcMaxPoolContribOpTest.MaxPool2D_S8 (483 ms)
+[ RUN      ] NhwcMaxPoolContribOpTest.MaxPool3D_S8
+[       OK ] NhwcMaxPoolContribOpTest.MaxPool3D_S8 (1447 ms)
+[ RUN      ] NhwcMaxPoolContribOpTest.MaxPoolStrides_S8
+[       OK ] NhwcMaxPoolContribOpTest.MaxPoolStrides_S8 (7 ms)
+[ RUN      ] NhwcMaxPoolContribOpTest.MaxPoolDilations_S8
+[       OK ] NhwcMaxPoolContribOpTest.MaxPoolDilations_S8 (7 ms)
+[----------] 10 tests from NhwcMaxPoolContribOpTest (4714 ms total)
+
+[----------] Global test environment tear-down
+[==========] 10 tests from 1 test suite ran. (4719 ms total)
+[  PASSED  ] 10 tests.

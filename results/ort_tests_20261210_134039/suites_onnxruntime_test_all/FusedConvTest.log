@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = FusedConvTest.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from FusedConvTest
+[ RUN      ] FusedConvTest.Conv2D_HardSigmoid
+[       OK ] FusedConvTest.Conv2D_HardSigmoid (196 ms)
+[ RUN      ] FusedConvTest.Conv2D_Relu
+[       OK ] FusedConvTest.Conv2D_Relu (6 ms)
+[ RUN      ] FusedConvTest.Conv2D_Bias_Relu
+[       OK ] FusedConvTest.Conv2D_Bias_Relu (5 ms)
+[ RUN      ] FusedConvTest.Cpu_Conv2D_Bias_Z_Relu
+[       OK ] FusedConvTest.Cpu_Conv2D_Bias_Z_Relu (5 ms)
+[----------] 4 tests from FusedConvTest (217 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (222 ms total)
+[  PASSED  ] 4 tests.

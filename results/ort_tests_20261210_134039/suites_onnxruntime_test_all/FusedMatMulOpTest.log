@@ -1,0 +1,22 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = FusedMatMulOpTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from FusedMatMulOpTest
+[ RUN      ] FusedMatMulOpTest.FloatTypeNoTranspose
+[       OK ] FusedMatMulOpTest.FloatTypeNoTranspose (228 ms)
+[ RUN      ] FusedMatMulOpTest.FloatTypeTransposeA
+[       OK ] FusedMatMulOpTest.FloatTypeTransposeA (41 ms)
+[ RUN      ] FusedMatMulOpTest.FloatTypeTransposeB
+[       OK ] FusedMatMulOpTest.FloatTypeTransposeB (96 ms)
+[ RUN      ] FusedMatMulOpTest.FloatTypeTransposeAB
+[       OK ] FusedMatMulOpTest.FloatTypeTransposeAB (92 ms)
+[ RUN      ] FusedMatMulOpTest.FloatTypeScale
+[       OK ] FusedMatMulOpTest.FloatTypeScale (266 ms)
+[ RUN      ] FusedMatMulOpTest.FloatTypeTransposeBatch
+[       OK ] FusedMatMulOpTest.FloatTypeTransposeBatch (181 ms)
+[----------] 6 tests from FusedMatMulOpTest (911 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (915 ms total)
+[  PASSED  ] 6 tests.

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.014" timestamp="2026-12-10T09:23:36.601" name="AllTests">
+  <testsuite name="SQ8BitGemmKernel" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.007" timestamp="2026-12-10T09:23:36.609">
+    <testcase name="ShortExecute" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/mlas/unittest/test_util.h" line="236" status="run" result="completed" time="0.006" timestamp="2026-12-10T09:23:36.610" classname="SQ8BitGemmKernel" />
+  </testsuite>
+</testsuites>

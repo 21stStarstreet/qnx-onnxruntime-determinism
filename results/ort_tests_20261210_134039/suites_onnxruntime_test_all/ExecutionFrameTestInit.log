@@ -1,0 +1,14 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ExecutionFrameTestInit.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from ExecutionFrameTestInit
+[ RUN      ] ExecutionFrameTestInit.InitializerAsOutput
+[       OK ] ExecutionFrameTestInit.InitializerAsOutput (198 ms)
+[ RUN      ] ExecutionFrameTestInit.SparseInitializerAsOutput
+[       OK ] ExecutionFrameTestInit.SparseInitializerAsOutput (11 ms)
+[----------] 2 tests from ExecutionFrameTestInit (211 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (216 ms total)
+[  PASSED  ] 2 tests.

@@ -1,0 +1,28 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = PadOpTest.*
+[==========] Running 9 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 9 tests from PadOpTest
+[ RUN      ] PadOpTest.BoolType
+[       OK ] PadOpTest.BoolType (188 ms)
+[ RUN      ] PadOpTest.ConstantPadAxes
+[       OK ] PadOpTest.ConstantPadAxes (8 ms)
+[ RUN      ] PadOpTest.ConstantPadAxesTest1
+[       OK ] PadOpTest.ConstantPadAxesTest1 (12 ms)
+[ RUN      ] PadOpTest.ConstantPadAxesTest2
+[       OK ] PadOpTest.ConstantPadAxesTest2 (5 ms)
+[ RUN      ] PadOpTest.ConstantPadAxesTest3
+[       OK ] PadOpTest.ConstantPadAxesTest3 (4 ms)
+[ RUN      ] PadOpTest.ConstantPadAxesTest4
+[       OK ] PadOpTest.ConstantPadAxesTest4 (5 ms)
+[ RUN      ] PadOpTest.ConstantPadAxesOutOfOrder
+[       OK ] PadOpTest.ConstantPadAxesOutOfOrder (5 ms)
+[ RUN      ] PadOpTest.ConstantPadAxesWithOneDimensionSpecified
+[       OK ] PadOpTest.ConstantPadAxesWithOneDimensionSpecified (4 ms)
+[ RUN      ] PadOpTest.ConstantPadNegativeAxes
+[       OK ] PadOpTest.ConstantPadNegativeAxes (5 ms)
+[----------] 9 tests from PadOpTest (246 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 1 test suite ran. (251 ms total)
+[  PASSED  ] 9 tests.

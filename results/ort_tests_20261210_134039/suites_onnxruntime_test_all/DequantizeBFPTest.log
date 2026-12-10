@@ -1,0 +1,12 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = DequantizeBFPTest.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DequantizeBFPTest
+[ RUN      ] DequantizeBFPTest.CreateDequantizeGraph
+[       OK ] DequantizeBFPTest.CreateDequantizeGraph (13 ms)
+[----------] 1 test from DequantizeBFPTest (14 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (18 ms total)
+[  PASSED  ] 1 test.

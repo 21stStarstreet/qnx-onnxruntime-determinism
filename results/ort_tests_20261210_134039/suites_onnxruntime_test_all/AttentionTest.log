@@ -1,0 +1,9 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = AttentionTest.*
+[==========] Running 24 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 24 tests from AttentionTest
+[ RUN      ] AttentionTest.Attention3DDefault
+[       OK ] AttentionTest.Attention3DDefault (189 ms)
+[ RUN      ] AttentionTest.Attention3DDefaultFloat16
+Illegal instruction 

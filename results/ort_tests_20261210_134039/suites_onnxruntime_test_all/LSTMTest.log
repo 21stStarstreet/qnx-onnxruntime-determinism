@@ -1,0 +1,64 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = LSTMTest.*
+[==========] Running 27 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 27 tests from LSTMTest
+[ RUN      ] LSTMTest.ForwardSimpleWeightsNoBiasTwoRows
+[       OK ] LSTMTest.ForwardSimpleWeightsNoBiasTwoRows (201 ms)
+[ RUN      ] LSTMTest.ReverseSimpleWeightsNoBiasTwoRows
+[       OK ] LSTMTest.ReverseSimpleWeightsNoBiasTwoRows (9 ms)
+[ RUN      ] LSTMTest.BidirectionalSimpleWeightsNoBiasTwoRows
+[       OK ] LSTMTest.BidirectionalSimpleWeightsNoBiasTwoRows (10 ms)
+[ RUN      ] LSTMTest.MixedSequenceLengths
+[       OK ] LSTMTest.MixedSequenceLengths (19 ms)
+[ RUN      ] LSTMTest.MixedSequenceLengthsReverse
+[       OK ] LSTMTest.MixedSequenceLengthsReverse (18 ms)
+[ RUN      ] LSTMTest.BatchParallelFalseSeqLengthGreaterThanOne
+[       OK ] LSTMTest.BatchParallelFalseSeqLengthGreaterThanOne (28 ms)
+[ RUN      ] LSTMTest.LargeBatchNoClipping
+[       OK ] LSTMTest.LargeBatchNoClipping (20 ms)
+[ RUN      ] LSTMTest.LargeBatchWithClip
+[       OK ] LSTMTest.LargeBatchWithClip (17 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMForwardPeepHole
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMForwardPeepHole (10 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMBidirectionalBasic
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMBidirectionalBasic (9 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMForwardNoBiasUsePeepholes
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMForwardNoBiasUsePeepholes (10 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMForwardInputForget
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMForwardInputForget (10 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMForwardClip
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMForwardClip (9 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMBackward
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMBackward (9 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMBackward_gpu
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMBackward_gpu (8 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMForwardHiddenState
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMForwardHiddenState (10 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMForwardCellState
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMForwardCellState (9 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMActivation
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMActivation (8 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMBatchReallocation
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMBatchReallocation (17 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMOutputWrite
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMOutputWrite (18 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMSequenceLengthAllZeros
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMSequenceLengthAllZeros (10 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMSequenceLengthPartialZeros
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMSequenceLengthPartialZeros (10 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMSequenceLengthShorterThanInputSequenceLength
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMSequenceLengthShorterThanInputSequenceLength (14 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMSequenceLengthShorterThanInputSequenceLengthNoP
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMSequenceLengthShorterThanInputSequenceLengthNoP (10 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMShorterSeqInMiddle
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMShorterSeqInMiddle (10 ms)
+[ RUN      ] LSTMTest.ONNXRuntime_TestLSTMZeroSeqInMiddle
+[       OK ] LSTMTest.ONNXRuntime_TestLSTMZeroSeqInMiddle (10 ms)
+[ RUN      ] LSTMTest.SharedPrepackedWeights
+[       OK ] LSTMTest.SharedPrepackedWeights (44 ms)
+[----------] 27 tests from LSTMTest (594 ms total)
+
+[----------] Global test environment tear-down
+[==========] 27 tests from 1 test suite ran. (598 ms total)
+[  PASSED  ] 27 tests.

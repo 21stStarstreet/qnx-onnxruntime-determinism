@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" disabled="0" errors="0" time="0.046" timestamp="2026-12-10T06:02:55.912" name="AllTests">
+  <testsuite name="FunctionVerification" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.042" timestamp="2026-12-10T06:02:55.916">
+    <testcase name="TestModelLocalFunctions" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/onnx_model_test.cc" line="159" status="run" result="completed" time="0.027" timestamp="2026-12-10T06:02:55.916" classname="FunctionVerification" />
+    <testcase name="TestModelLocalFunctionsWithMultipleOutputs" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/onnx_model_test.cc" line="191" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:02:55.945" classname="FunctionVerification" />
+    <testcase name="TestNestedModelLocalFunctions" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/onnx_model_test.cc" line="229" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:02:55.948" classname="FunctionVerification" />
+    <testcase name="TestNestedModelLocalFunctionsWithMultipleReferences" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/onnx_model_test.cc" line="275" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:02:55.953" classname="FunctionVerification" />
+  </testsuite>
+</testsuites>

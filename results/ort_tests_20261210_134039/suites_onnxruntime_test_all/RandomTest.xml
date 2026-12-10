@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="3" failures="0" disabled="0" errors="0" time="0.007" timestamp="2026-12-10T06:07:13.221" name="AllTests">
+  <testsuite name="RandomTest" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0.002" timestamp="2026-12-10T06:07:13.225">
+    <testcase name="RandomSeedTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/random_test.cc" line="11" status="run" result="completed" time="0." timestamp="2026-12-10T06:07:13.226" classname="RandomTest" />
+    <testcase name="RandomGeneratorTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/random_test.cc" line="20" status="run" result="completed" time="0." timestamp="2026-12-10T06:07:13.227" classname="RandomTest" />
+    <testcase name="PhiloxGeneratorTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/random_test.cc" line="31" status="run" result="completed" time="0." timestamp="2026-12-10T06:07:13.228" classname="RandomTest" />
+  </testsuite>
+</testsuites>

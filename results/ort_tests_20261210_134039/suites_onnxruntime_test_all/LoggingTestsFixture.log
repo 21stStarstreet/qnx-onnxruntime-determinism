@@ -1,0 +1,38 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = LoggingTestsFixture.*
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from LoggingTestsFixture
+[ RUN      ] LoggingTestsFixture.TestWhereMacro
+TestBody
+TestWhereMacro@2026-12-10 06:02:33.461322 E:onnxruntime:/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc:85 TestBody Testing the WHERE macro.
+[       OK ] LoggingTestsFixture.TestWhereMacro (12 ms)
+[ RUN      ] LoggingTestsFixture.TestDefaultFiltering
+TestDefaultFiltering@2026-12-10 06:02:33.469062 E:onnxruntime:/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc:109 TestBody hello
+[0;93m2026-12-10 06:02:33.470464 [W:onnxruntime:Default, logging_test.cc:112 TestBody] Warning[m
+[1;31m2026-12-10 06:02:33.471620 [E:onnxruntime:Default, logging_test.cc:113 TestBody] Default logger doesn't filter user data[m
+[0;93m2026-12-10 06:02:33.471986 [W:onnxruntime:Default, logging_test.cc:115 TestBody] Default logger doesn't filter user data[m
+[       OK ] LoggingTestsFixture.TestDefaultFiltering (4 ms)
+[ RUN      ] LoggingTestsFixture.TestLoggerFiltering
+TestLoggerFiltering@2026-12-10 06:02:33.473225 V:onnxruntime:/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc:143 TestBody VERBOSE enabled in this logger
+TestLoggerFiltering@2026-12-10 06:02:33.474419 E:onnxruntime:/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc:144 TestBody USER data not filtered in this logger
+[       OK ] LoggingTestsFixture.TestLoggerFiltering (2 ms)
+[ RUN      ] LoggingTestsFixture.TestLoggingManagerCtor
+[       OK ] LoggingTestsFixture.TestLoggingManagerCtor (3 ms)
+[ RUN      ] LoggingTestsFixture.TestConditionalMacros
+TestConditionalMacros@2026-12-10 06:02:33.479933 I:onnxruntime:/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc:189 TestBody Valid logger
+TestConditionalMacros@2026-12-10 06:02:33.481274 I:onnxruntime:/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc:190 TestBody Logger is 0x3706e58560
+[       OK ] LoggingTestsFixture.TestConditionalMacros (2 ms)
+[ RUN      ] LoggingTestsFixture.TestVLog
+[       OK ] LoggingTestsFixture.TestVLog (0 ms)
+[ RUN      ] LoggingTestsFixture.TestTruncation
+[       OK ] LoggingTestsFixture.TestTruncation (0 ms)
+[ RUN      ] LoggingTestsFixture.TestStreamMacroFromConditionalWithoutCompoundStatement
+TestStreamMacroFromConditionalWithoutCompoundStatement@2026-12-10 06:02:33.486009 V:onnxruntime:/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc:309 operator() true
+TestStreamMacroFromConditionalWithoutCompoundStatement@2026-12-10 06:02:33.487267 V:onnxruntime:/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/logging_test.cc:311 operator() false
+[       OK ] LoggingTestsFixture.TestStreamMacroFromConditionalWithoutCompoundStatement (3 ms)
+[----------] 8 tests from LoggingTestsFixture (34 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (39 ms total)
+[  PASSED  ] 8 tests.

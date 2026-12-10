@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="3" failures="0" disabled="0" errors="0" time="0.242" timestamp="2026-12-10T06:35:26.844" name="AllTests">
+  <testsuite name="InstanceNormalizationOpTest" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0.237" timestamp="2026-12-10T06:35:26.849">
+    <testcase name="InstanceNormBatch2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/instance_norm_op_test.cc" line="99" status="run" result="completed" time="0.224" timestamp="2026-12-10T06:35:26.849" classname="InstanceNormalizationOpTest" />
+    <testcase name="InstanceNorm_2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/instance_norm_op_test.cc" line="227" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:35:27.075" classname="InstanceNormalizationOpTest" />
+    <testcase name="InstanceNormNCHW" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/instance_norm_op_test.cc" line="270" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:35:27.081" classname="InstanceNormalizationOpTest" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ConvAddActivationFusionTests.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from ConvAddActivationFusionTests
+[ RUN      ] ConvAddActivationFusionTests.ConvExpandThenGemm
+[       OK ] ConvAddActivationFusionTests.ConvExpandThenGemm (243 ms)
+[ RUN      ] ConvAddActivationFusionTests.ConvDepthwise
+[       OK ] ConvAddActivationFusionTests.ConvDepthwise (16 ms)
+[ RUN      ] ConvAddActivationFusionTests.ConvGemmDirect
+[       OK ] ConvAddActivationFusionTests.ConvGemmDirect (28 ms)
+[----------] 3 tests from ConvAddActivationFusionTests (290 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (295 ms total)
+[  PASSED  ] 3 tests.

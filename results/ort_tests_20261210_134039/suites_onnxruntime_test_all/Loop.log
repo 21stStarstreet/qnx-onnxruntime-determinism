@@ -1,0 +1,68 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = Loop.*
+[==========] Running 20 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 20 tests from Loop
+[ RUN      ] Loop.ExitDueToCond_DimsInMainGraph
+[0;93m2026-12-10 06:33:58.773030 [W:onnxruntime:Default, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'optional_float'. It is not used by any node and should be removed from the model.[m
+[       OK ] Loop.ExitDueToCond_DimsInMainGraph (237 ms)
+[ RUN      ] Loop.ExitDueToCond_DimsInMainGraph_ScalarIter
+[0;93m2026-12-10 06:33:58.985711 [W:onnxruntime:Default, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'optional_float'. It is not used by any node and should be removed from the model.[m
+[       OK ] Loop.ExitDueToCond_DimsInMainGraph_ScalarIter (17 ms)
+[ RUN      ] Loop.ExitDueToCond_DimsInMainGraph_ScalarCond
+[0;93m2026-12-10 06:33:59.002985 [W:onnxruntime:Default, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'optional_float'. It is not used by any node and should be removed from the model.[m
+[       OK ] Loop.ExitDueToCond_DimsInMainGraph_ScalarCond (13 ms)
+[ RUN      ] Loop.ExitDueToCond_DimsInMainGraph_ScalarBoth
+[0;93m2026-12-10 06:33:59.017100 [W:onnxruntime:Default, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'optional_float'. It is not used by any node and should be removed from the model.[m
+[       OK ] Loop.ExitDueToCond_DimsInMainGraph_ScalarBoth (15 ms)
+[ RUN      ] Loop.ExitDueToCond_DimsInSubGraph
+[0;93m2026-12-10 06:33:59.033063 [W:onnxruntime:Default, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'optional_float'. It is not used by any node and should be removed from the model.[m
+[       OK ] Loop.ExitDueToCond_DimsInSubGraph (13 ms)
+[ RUN      ] Loop.ExitDueToCond_DimsInSubGraph_ScalarIter
+[0;93m2026-12-10 06:33:59.046749 [W:onnxruntime:Default, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'optional_float'. It is not used by any node and should be removed from the model.[m
+[       OK ] Loop.ExitDueToCond_DimsInSubGraph_ScalarIter (13 ms)
+[ RUN      ] Loop.ExitDueToCond_DimsInSubGraph_ScalarCond
+[0;93m2026-12-10 06:33:59.061538 [W:onnxruntime:Default, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'optional_float'. It is not used by any node and should be removed from the model.[m
+[       OK ] Loop.ExitDueToCond_DimsInSubGraph_ScalarCond (13 ms)
+[ RUN      ] Loop.ExitDueToCond_DimsInSubGraph_ScalarBoth
+[0;93m2026-12-10 06:33:59.075717 [W:onnxruntime:Default, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'optional_float'. It is not used by any node and should be removed from the model.[m
+[       OK ] Loop.ExitDueToCond_DimsInSubGraph_ScalarBoth (13 ms)
+[ RUN      ] Loop.LoopSubgraphRankMismatch
+[0;93m2026-12-10 06:33:59.089681 [W:onnxruntime:Default, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'optional_float'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:33:59.102604 [W:onnxruntime:Default, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'optional_float'. It is not used by any node and should be removed from the model.[m
+[       OK ] Loop.LoopSubgraphRankMismatch (25 ms)
+[ RUN      ] Loop.ExitDueToMaxIterations
+[0;93m2026-12-10 06:33:59.117004 [W:onnxruntime:Default, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'optional_float'. It is not used by any node and should be removed from the model.[m
+[       OK ] Loop.ExitDueToMaxIterations (13 ms)
+[ RUN      ] Loop.ZeroIterations
+[0;93m2026-12-10 06:33:59.130693 [W:onnxruntime:Default, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'optional_float'. It is not used by any node and should be removed from the model.[m
+[       OK ] Loop.ZeroIterations (12 ms)
+[ RUN      ] Loop.InfiniteLoopTermination
+[0;93m2026-12-10 06:34:02.144437 [W:onnxruntime:Default, loop_test.cc:567 operator()] Setting terminate flag in run options.[m
+[1;31m2026-12-10 06:34:02.145973 [E:onnxruntime:Loop:Loop.InfiniteLoopTermination, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Loop node. Name:'loop' Status Message: Exiting due to terminate flag being set to true.[m
+[       OK ] Loop.InfiniteLoopTermination (3006 ms)
+[ RUN      ] Loop.SubgraphTypeOverride
+[       OK ] Loop.SubgraphTypeOverride (13 ms)
+[ RUN      ] Loop.SubgraphInputShadowsOuterScopeValue
+[0;93m2026-12-10 06:34:02.208278 [W:onnxruntime:SubgraphInputShadowsOuterScopeValue, execution_frame.cc:874 VerifyOutputSizes] Expected shape from model of {10,1} does not match actual shape of {2,1} for output user_defined_vals[m
+[       OK ] Loop.SubgraphInputShadowsOuterScopeValue (51 ms)
+[ RUN      ] Loop.Opset11WithNoVariadicInputsAndOutputs
+[       OK ] Loop.Opset11WithNoVariadicInputsAndOutputs (9 ms)
+[ RUN      ] Loop.PassThroughSubgraphInputNoTypeOrShape
+[       OK ] Loop.PassThroughSubgraphInputNoTypeOrShape (19 ms)
+[ RUN      ] Loop.BugFixIssue4031_implicit_input_handling
+[       OK ] Loop.BugFixIssue4031_implicit_input_handling (27 ms)
+[ RUN      ] Loop.IterationCountAsOutput
+[       OK ] Loop.IterationCountAsOutput (7 ms)
+[ RUN      ] Loop.SequenceAsLoopCarriedDependency
+[       OK ] Loop.SequenceAsLoopCarriedDependency (12 ms)
+[ RUN      ] Loop.OptionalTypeAsLoopCarriedDependency
+[0;93m2026-12-10 06:34:02.314158 [W:onnxruntime:Loop, execution_frame.cc:874 VerifyOutputSizes] Expected shape from model of {1} does not match actual shape of {2} for output loop_var_0_out[m
+[0;93m2026-12-10 06:34:02.314734 [W:onnxruntime:Loop, execution_frame.cc:874 VerifyOutputSizes] Expected shape from model of {1} does not match actual shape of {2} for output loop_var_0_out[m
+[0;93m2026-12-10 06:34:02.315103 [W:onnxruntime:Loop, execution_frame.cc:874 VerifyOutputSizes] Expected shape from model of {1} does not match actual shape of {2} for output loop_var_0_out[m
+[       OK ] Loop.OptionalTypeAsLoopCarriedDependency (38 ms)
+[----------] 20 tests from Loop (3591 ms total)
+
+[----------] Global test environment tear-down
+[==========] 20 tests from 1 test suite ran. (3595 ms total)
+[  PASSED  ] 20 tests.

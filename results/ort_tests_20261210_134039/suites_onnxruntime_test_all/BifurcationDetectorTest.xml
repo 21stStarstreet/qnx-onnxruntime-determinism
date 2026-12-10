@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="2" failures="0" disabled="0" errors="0" time="0.217" timestamp="2026-12-10T06:29:53.627" name="AllTests">
+  <testsuite name="BifurcationDetectorTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.212" timestamp="2026-12-10T06:29:53.631">
+    <testcase name="Test1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/bifurcation_detector_op_test.cc" line="12" status="run" result="completed" time="0.205" timestamp="2026-12-10T06:29:53.631" classname="BifurcationDetectorTest" />
+    <testcase name="Test2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/bifurcation_detector_op_test.cc" line="27" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:29:53.838" classname="BifurcationDetectorTest" />
+  </testsuite>
+</testsuites>

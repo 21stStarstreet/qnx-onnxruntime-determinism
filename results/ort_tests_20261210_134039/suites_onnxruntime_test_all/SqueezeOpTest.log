@@ -1,0 +1,44 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SqueezeOpTest.*
+[==========] Running 16 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 16 tests from SqueezeOpTest
+[ RUN      ] SqueezeOpTest.Squeeze_1
+[       OK ] SqueezeOpTest.Squeeze_1 (179 ms)
+[ RUN      ] SqueezeOpTest.Squeeze_Empty_Axes_1
+[       OK ] SqueezeOpTest.Squeeze_Empty_Axes_1 (4 ms)
+[ RUN      ] SqueezeOpTest.Squeeze_Empty_Axes_2
+[       OK ] SqueezeOpTest.Squeeze_Empty_Axes_2 (3 ms)
+[ RUN      ] SqueezeOpTest.Squeeze_Empty_Axes_3
+[       OK ] SqueezeOpTest.Squeeze_Empty_Axes_3 (3 ms)
+[ RUN      ] SqueezeOpTest.Squeeze_1_int32
+[       OK ] SqueezeOpTest.Squeeze_1_int32 (4 ms)
+[ RUN      ] SqueezeOpTest.Squeeze_string
+[       OK ] SqueezeOpTest.Squeeze_string (4 ms)
+[ RUN      ] SqueezeOpTest.Squeeze_2
+[       OK ] SqueezeOpTest.Squeeze_2 (3 ms)
+[ RUN      ] SqueezeOpTest.UnsortedAxes
+[       OK ] SqueezeOpTest.UnsortedAxes (3 ms)
+[ RUN      ] SqueezeOpTest.DuplicateAxes
+[       OK ] SqueezeOpTest.DuplicateAxes (3 ms)
+[ RUN      ] SqueezeOpTest.BadAxes
+[1;31m2026-12-10 06:38:11.911517 [E:onnxruntime:Squeeze, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Squeeze node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/tensor/squeeze.h:52 static onnxruntime::TensorShapeVector onnxruntime::SqueezeBase::ComputeOutputShape(const onnxruntime::TensorShape&, const onnxruntime::TensorShapeVector&) input_shape[i] == 1 was false. Dimension of input 0 must be 1 instead of 3. shape={3,1,4,5}
+[m
+[       OK ] SqueezeOpTest.BadAxes (10 ms)
+[ RUN      ] SqueezeOpTest.SqueezeNegAxis_2
+[       OK ] SqueezeOpTest.SqueezeNegAxis_2 (4 ms)
+[ RUN      ] SqueezeOpTest.Squeeze_2_axes_input
+[       OK ] SqueezeOpTest.Squeeze_2_axes_input (14 ms)
+[ RUN      ] SqueezeOpTest.Squeeze_Empty_Axes_opset13
+[       OK ] SqueezeOpTest.Squeeze_Empty_Axes_opset13 (3 ms)
+[ RUN      ] SqueezeOpTest.SqueezeNegAxis_axes_input
+[       OK ] SqueezeOpTest.SqueezeNegAxis_axes_input (6 ms)
+[ RUN      ] SqueezeOpTest.Squeeze_4d_2_axes_input
+[       OK ] SqueezeOpTest.Squeeze_4d_2_axes_input (6 ms)
+[ RUN      ] SqueezeOpTest.Squeeze_4d_NegAxis_axes_input
+[       OK ] SqueezeOpTest.Squeeze_4d_NegAxis_axes_input (7 ms)
+[----------] 16 tests from SqueezeOpTest (274 ms total)
+
+[----------] Global test environment tear-down
+[==========] 16 tests from 1 test suite ran. (278 ms total)
+[  PASSED  ] 16 tests.

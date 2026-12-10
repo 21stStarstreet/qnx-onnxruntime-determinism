@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="10" failures="0" disabled="0" errors="0" time="0.295" timestamp="2026-12-10T06:31:42.761" name="AllTests">
+  <testsuite name="MoETest" tests="10" failures="0" disabled="0" skipped="5" errors="0" time="0.291" timestamp="2026-12-10T06:31:42.765">
+    <testcase name="MoETest_Gelu" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc" line="190" status="run" result="completed" time="0." timestamp="2026-12-10T06:31:42.765" classname="MoETest" />
+    <testcase name="MoETest_Relu" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc" line="368" status="run" result="completed" time="0." timestamp="2026-12-10T06:31:42.767" classname="MoETest" />
+    <testcase name="MoETest_Mixtral" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc" line="546" status="run" result="completed" time="0." timestamp="2026-12-10T06:31:42.768" classname="MoETest" />
+    <testcase name="QMoETest_Mixtral_Int4" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc" line="688" status="run" result="completed" time="0." timestamp="2026-12-10T06:31:42.768" classname="MoETest" />
+    <testcase name="QMoETest_CPU_Int4_MLAS" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc" line="1331" status="run" result="skipped" time="0.001" timestamp="2026-12-10T06:31:42.769" classname="MoETest">
+      <skipped message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1404&#x0A;Skipping CPU QMoE test&#x0A;"><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1404
+Skipping CPU QMoE test
+]]></skipped>
+    </testcase>
+    <testcase name="QMoETest_CPU_Int8_MLAS" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc" line="1408" status="run" result="skipped" time="0." timestamp="2026-12-10T06:31:42.772" classname="MoETest">
+      <skipped message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1473&#x0A;Skipping CPU QMoE test&#x0A;"><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1473
+Skipping CPU QMoE test
+]]></skipped>
+    </testcase>
+    <testcase name="QMoETest_CPU_FC3_Error" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc" line="1477" status="run" result="skipped" time="0." timestamp="2026-12-10T06:31:42.773" classname="MoETest">
+      <skipped message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1543&#x0A;Skipping CPU QMoE test&#x0A;"><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1543
+Skipping CPU QMoE test
+]]></skipped>
+    </testcase>
+    <testcase name="QMoETest_CPU_SwiGLU_Int4" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc" line="1547" status="run" result="skipped" time="0." timestamp="2026-12-10T06:31:42.774" classname="MoETest">
+      <skipped message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1620&#x0A;Skipping CPU QMoE test&#x0A;"><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1620
+Skipping CPU QMoE test
+]]></skipped>
+    </testcase>
+    <testcase name="QMoETest_CPU_SwiGLU_Int8" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc" line="1624" status="run" result="skipped" time="0." timestamp="2026-12-10T06:31:42.775" classname="MoETest">
+      <skipped message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1689&#x0A;Skipping CPU QMoE test&#x0A;"><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1689
+Skipping CPU QMoE test
+]]></skipped>
+    </testcase>
+    <testcase name="MoECpuTest_BasicSwiGLU" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc" line="1753" status="run" result="completed" time="0.28" timestamp="2026-12-10T06:31:42.776" classname="MoETest" />
+  </testsuite>
+</testsuites>

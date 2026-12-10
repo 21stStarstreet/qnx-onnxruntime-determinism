@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.268" timestamp="2026-12-10T06:30:09.511" name="AllTests">
+  <testsuite name="DynamicSliceTest" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.263" timestamp="2026-12-10T06:30:09.516">
+    <testcase name="dynamic_slice_varied_types" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/dynamic_slice_op_test.cc" line="10" status="run" result="completed" time="0.221" timestamp="2026-12-10T06:30:09.516" classname="DynamicSliceTest" />
+    <testcase name="dynamic_slice_with_axes" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/dynamic_slice_op_test.cc" line="49" status="run" result="completed" time="0.011" timestamp="2026-12-10T06:30:09.739" classname="DynamicSliceTest" />
+    <testcase name="dynamic_slice_with_negative_axes" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/dynamic_slice_op_test.cc" line="67" status="run" result="completed" time="0.011" timestamp="2026-12-10T06:30:09.751" classname="DynamicSliceTest" />
+    <testcase name="dynamic_slice_ends_out_of_bounds" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/dynamic_slice_op_test.cc" line="85" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:30:09.763" classname="DynamicSliceTest" />
+    <testcase name="dynamic_slice_full_axes" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/dynamic_slice_op_test.cc" line="95" status="run" result="completed" time="0.01" timestamp="2026-12-10T06:30:09.769" classname="DynamicSliceTest" />
+  </testsuite>
+</testsuites>

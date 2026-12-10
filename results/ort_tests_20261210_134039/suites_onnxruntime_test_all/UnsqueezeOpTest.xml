@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="11" failures="0" disabled="0" errors="0" time="0.281" timestamp="2026-12-10T06:38:22.373" name="AllTests">
+  <testsuite name="UnsqueezeOpTest" tests="11" failures="0" disabled="0" skipped="0" errors="0" time="0.277" timestamp="2026-12-10T06:38:22.377">
+    <testcase name="Unsqueeze_1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/unsqueeze_op_test.cc" line="14" status="run" result="completed" time="0.183" timestamp="2026-12-10T06:38:22.377" classname="UnsqueezeOpTest" />
+    <testcase name="Unsqueeze_1_int32" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/unsqueeze_op_test.cc" line="23" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:38:22.562" classname="UnsqueezeOpTest" />
+    <testcase name="Unsqueeze_2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/unsqueeze_op_test.cc" line="32" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:38:22.567" classname="UnsqueezeOpTest" />
+    <testcase name="Unsqueeze_3" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/unsqueeze_op_test.cc" line="41" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:38:22.571" classname="UnsqueezeOpTest" />
+    <testcase name="Unsqueeze_scalar" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/unsqueeze_op_test.cc" line="50" status="run" result="completed" time="0.028" timestamp="2026-12-10T06:38:22.576" classname="UnsqueezeOpTest" />
+    <testcase name="Unsqueeze_scalar_2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/unsqueeze_op_test.cc" line="88" status="run" result="completed" time="0.011" timestamp="2026-12-10T06:38:22.605" classname="UnsqueezeOpTest" />
+    <testcase name="Unsqueeze_Duplicate" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/unsqueeze_op_test.cc" line="108" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:38:22.616" classname="UnsqueezeOpTest" />
+    <testcase name="Unsqueeze_OutOfRange" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/unsqueeze_op_test.cc" line="131" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:38:22.623" classname="UnsqueezeOpTest" />
+    <testcase name="UnsqueezeNegAxis_3" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/unsqueeze_op_test.cc" line="152" status="run" result="completed" time="0.011" timestamp="2026-12-10T06:38:22.625" classname="UnsqueezeOpTest" />
+    <testcase name="Unsqueeze_1_int32_axes_input" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/unsqueeze_op_test.cc" line="174" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:38:22.638" classname="UnsqueezeOpTest" />
+    <testcase name="Unsqueeze_3_axes_input" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/unsqueeze_op_test.cc" line="188" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:38:22.647" classname="UnsqueezeOpTest" />
+  </testsuite>
+</testsuites>

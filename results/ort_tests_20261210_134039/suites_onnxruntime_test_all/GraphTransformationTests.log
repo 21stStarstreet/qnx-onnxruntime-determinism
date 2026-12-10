@@ -1,0 +1,557 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GraphTransformationTests.*
+[==========] Running 243 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 243 tests from GraphTransformationTests
+[ RUN      ] GraphTransformationTests.IdentityElimination
+[       OK ] GraphTransformationTests.IdentityElimination (25 ms)
+[ RUN      ] GraphTransformationTests.IdentityEliminationWithGraphOutput
+[       OK ] GraphTransformationTests.IdentityEliminationWithGraphOutput (4 ms)
+[ RUN      ] GraphTransformationTests.IdentityWithSharedNodeArgNotEliminated
+[       OK ] GraphTransformationTests.IdentityWithSharedNodeArgNotEliminated (8 ms)
+[ RUN      ] GraphTransformationTests.DequantizeLinearNodeNotEliminated
+[       OK ] GraphTransformationTests.DequantizeLinearNodeNotEliminated (73 ms)
+[ RUN      ] GraphTransformationTests.IdentityInputIsGraphOutputNotEliminated
+[0;93m2026-12-10 06:03:25.389180 [W:onnxruntime:GraphTransformationTests, graph.cc:120 MergeShapeInfo] Error merging shape info for output. 'y' source:{2} target:{3,2}. Falling back to lenient merge.[m
+[       OK ] GraphTransformationTests.IdentityInputIsGraphOutputNotEliminated (14 ms)
+[ RUN      ] GraphTransformationTests.NoopElimination
+[       OK ] GraphTransformationTests.NoopElimination (34 ms)
+[ RUN      ] GraphTransformationTests.DropoutElimination
+[       OK ] GraphTransformationTests.DropoutElimination (5 ms)
+[ RUN      ] GraphTransformationTests.SliceElimination
+[0;93m2026-12-10 06:03:25.443365 [W:onnxruntime:GraphTransformationTests, graph.cc:1363 Graph] Initializer endsG appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[       OK ] GraphTransformationTests.SliceElimination (17 ms)
+[ RUN      ] GraphTransformationTests.ConstantFolding
+[       OK ] GraphTransformationTests.ConstantFolding (145 ms)
+[ RUN      ] GraphTransformationTests.ConstantFoldingNodesOnDifferentEP
+[       OK ] GraphTransformationTests.ConstantFoldingNodesOnDifferentEP (7 ms)
+[ RUN      ] GraphTransformationTests.ConstantFoldingUnsupportedFloat16
+[0;93m2026-12-10 06:03:25.613165 [W:onnxruntime:GraphTransformationTests, constant_folding.cc:278 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Mul node 'mul'[m
+[       OK ] GraphTransformationTests.ConstantFoldingUnsupportedFloat16 (6 ms)
+[ RUN      ] GraphTransformationTests.ConstantFoldingSubgraph
+[       OK ] GraphTransformationTests.ConstantFoldingSubgraph (9 ms)
+[ RUN      ] GraphTransformationTests.ConstantFoldingWithShapeToInitializer
+[       OK ] GraphTransformationTests.ConstantFoldingWithShapeToInitializer (16 ms)
+[ RUN      ] GraphTransformationTests.ConstantFoldingWithScalarShapeToInitializer
+[       OK ] GraphTransformationTests.ConstantFoldingWithScalarShapeToInitializer (6 ms)
+[ RUN      ] GraphTransformationTests.ConstantFoldingForOpsWithMissingOptionalInputs
+[       OK ] GraphTransformationTests.ConstantFoldingForOpsWithMissingOptionalInputs (9 ms)
+[ RUN      ] GraphTransformationTests.ConstantFoldingWithDequantizeLinear
+[0;93m2026-12-10 06:03:25.669994 [W:onnxruntime:Default, config_options.cc:45 AddConfigEntry] Config with key [session.disable_quant_qdq] already exists with value [0]. It will be overwritten[m
+[0;93m2026-12-10 06:03:25.679189 [W:onnxruntime:Default, config_options.cc:45 AddConfigEntry] Config with key [session.disable_quant_qdq] already exists with value [0]. It will be overwritten[m
+[0;93m2026-12-10 06:03:25.689774 [W:onnxruntime:Default, config_options.cc:45 AddConfigEntry] Config with key [session.disable_quant_qdq] already exists with value [0]. It will be overwritten[m
+[0;93m2026-12-10 06:03:25.697844 [W:onnxruntime:Default, config_options.cc:45 AddConfigEntry] Config with key [session.disable_quant_qdq] already exists with value [0]. It will be overwritten[m
+[       OK ] GraphTransformationTests.ConstantFoldingWithDequantizeLinear (41 ms)
+[ RUN      ] GraphTransformationTests.ConstantFoldingQDQNodeUnit
+[       OK ] GraphTransformationTests.ConstantFoldingQDQNodeUnit (27 ms)
+[ RUN      ] GraphTransformationTests.ConstantFoldingQDQNodeUnitGraphOutput
+[       OK ] GraphTransformationTests.ConstantFoldingQDQNodeUnitGraphOutput (13 ms)
+[ RUN      ] GraphTransformationTests.ConstantFolding_RemoveDanglingInputNodesToConstantFoldedNode
+[       OK ] GraphTransformationTests.ConstantFolding_RemoveDanglingInputNodesToConstantFoldedNode (6 ms)
+[ RUN      ] GraphTransformationTests.ConstantFoldingAShapeNodeDeepInTheGraph
+[       OK ] GraphTransformationTests.ConstantFoldingAShapeNodeDeepInTheGraph (5 ms)
+[ RUN      ] GraphTransformationTests.ConstantFoldingStringInitializer
+[0;93m2026-12-10 06:03:25.758916 [W:onnxruntime:GraphTransformationTests, graph.cc:120 MergeShapeInfo] Error merging shape info for output. 'Y' source:{2} target:{1}. Falling back to lenient merge.[m
+[       OK ] GraphTransformationTests.ConstantFoldingStringInitializer (5 ms)
+[ RUN      ] GraphTransformationTests.ConstantFoldingIfConstantInlining
+[       OK ] GraphTransformationTests.ConstantFoldingIfConstantInlining (114 ms)
+[ RUN      ] GraphTransformationTests.ConstantFoldingIfConstantInliningRebuildEdges
+[0;93m2026-12-10 06:03:26.047526 [W:onnxruntime:, constant_folding.cc:278 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '_inlfunc__aten_linalg_vector_norm_no_dim_onnx_n5'[m
+[       OK ] GraphTransformationTests.ConstantFoldingIfConstantInliningRebuildEdges (191 ms)
+[ RUN      ] GraphTransformationTests.ConstantFoldingIfConstantInliningEdgesWithMiddleArgNonExisting
+[       OK ] GraphTransformationTests.ConstantFoldingIfConstantInliningEdgesWithMiddleArgNonExisting (47 ms)
+[ RUN      ] GraphTransformationTests.SubgraphWithConstantInputs
+[       OK ] GraphTransformationTests.SubgraphWithConstantInputs (15 ms)
+[ RUN      ] GraphTransformationTests.FuseConvBNNoBias
+[       OK ] GraphTransformationTests.FuseConvBNNoBias (7 ms)
+[ RUN      ] GraphTransformationTests.FusePadWithConv
+[       OK ] GraphTransformationTests.FusePadWithConv (23 ms)
+[ RUN      ] GraphTransformationTests.FusePadWithNoPadsConv
+[       OK ] GraphTransformationTests.FusePadWithNoPadsConv (4 ms)
+[ RUN      ] GraphTransformationTests.FusePadWithMaxPool
+[       OK ] GraphTransformationTests.FusePadWithMaxPool (4 ms)
+[ RUN      ] GraphTransformationTests.FusePadWithMaxPoolOpsetLessThan11
+[       OK ] GraphTransformationTests.FusePadWithMaxPoolOpsetLessThan11 (4 ms)
+[ RUN      ] GraphTransformationTests.FusePadWithAvgPool
+[       OK ] GraphTransformationTests.FusePadWithAvgPool (4 ms)
+[ RUN      ] GraphTransformationTests.FusePadWithAvgPoolWithPad
+[       OK ] GraphTransformationTests.FusePadWithAvgPoolWithPad (4 ms)
+[ RUN      ] GraphTransformationTests.FusePadWithAvgPoolWithPadNoInclude
+[       OK ] GraphTransformationTests.FusePadWithAvgPoolWithPadNoInclude (3 ms)
+[ RUN      ] GraphTransformationTests.FuseMatmulBNWithInBetweenNodes
+[       OK ] GraphTransformationTests.FuseMatmulBNWithInBetweenNodes (6 ms)
+[ RUN      ] GraphTransformationTests.FuseMatmulBNWithEmptyOptionalOutputWithInBetweenNodes
+[       OK ] GraphTransformationTests.FuseMatmulBNWithEmptyOptionalOutputWithInBetweenNodes (4 ms)
+[ RUN      ] GraphTransformationTests.FuseMatmulBNWithOptionalOutputWithInBetweenNodes
+[       OK ] GraphTransformationTests.FuseMatmulBNWithOptionalOutputWithInBetweenNodes (3 ms)
+[ RUN      ] GraphTransformationTests.FuseMatmulBNDirectly
+[       OK ] GraphTransformationTests.FuseMatmulBNDirectly (4 ms)
+[ RUN      ] GraphTransformationTests.DoNotApplyFuseMatmulBNDirectly
+[0;93m2026-12-10 06:03:26.225510 [W:onnxruntime:GraphTransformationTests, graph.cc:120 MergeShapeInfo] Error merging shape info for output. 'output' source:{1,1,5} target:{1,5}. Falling back to lenient merge.[m
+[       OK ] GraphTransformationTests.DoNotApplyFuseMatmulBNDirectly (8 ms)
+[ RUN      ] GraphTransformationTests.FuseMatmulBNWithOnlyReshape
+[       OK ] GraphTransformationTests.FuseMatmulBNWithOnlyReshape (5 ms)
+[ RUN      ] GraphTransformationTests.FuseMatmulBNWithOnlyTranspose
+[       OK ] GraphTransformationTests.FuseMatmulBNWithOnlyTranspose (4 ms)
+[ RUN      ] GraphTransformationTests.FuseMatmulBNWithoutBatchNormalization
+[       OK ] GraphTransformationTests.FuseMatmulBNWithoutBatchNormalization (3 ms)
+[ RUN      ] GraphTransformationTests.FuseMatmulBNWithNonIgnorableNode
+[       OK ] GraphTransformationTests.FuseMatmulBNWithNonIgnorableNode (3 ms)
+[ RUN      ] GraphTransformationTests.DontFuseConvWithBNWithOptionalOutputs
+[       OK ] GraphTransformationTests.DontFuseConvWithBNWithOptionalOutputs (3 ms)
+[ RUN      ] GraphTransformationTests.FuseConvBNMulAddUnsqueeze
+[       OK ] GraphTransformationTests.FuseConvBNMulAddUnsqueeze (29 ms)
+[ RUN      ] GraphTransformationTests.DivMulFusion
+[       OK ] GraphTransformationTests.DivMulFusion (6 ms)
+[ RUN      ] GraphTransformationTests.LabelEncoderFusion
+[       OK ] GraphTransformationTests.LabelEncoderFusion (48 ms)
+[ RUN      ] GraphTransformationTests.NotWhereFusion
+[       OK ] GraphTransformationTests.NotWhereFusion (7 ms)
+[ RUN      ] GraphTransformationTests.FuseCudaConvAddReluIdentity
+[       OK ] GraphTransformationTests.FuseCudaConvAddReluIdentity (4 ms)
+[ RUN      ] GraphTransformationTests.FuseCudaConvAdd
+[       OK ] GraphTransformationTests.FuseCudaConvAdd (3 ms)
+[ RUN      ] GraphTransformationTests.FuseCpuConvAddRelu
+[       OK ] GraphTransformationTests.FuseCpuConvAddRelu (7 ms)
+[ RUN      ] GraphTransformationTests.FuseCpuConvAddReluIdentity
+[       OK ] GraphTransformationTests.FuseCpuConvAddReluIdentity (3 ms)
+[ RUN      ] GraphTransformationTests.FuseCpuConvAdd
+[       OK ] GraphTransformationTests.FuseCpuConvAdd (3 ms)
+[ RUN      ] GraphTransformationTests.FuseConvActivation
+[       OK ] GraphTransformationTests.FuseConvActivation (27 ms)
+[ RUN      ] GraphTransformationTests.FuseConvClip11Activation
+[       OK ] GraphTransformationTests.FuseConvClip11Activation (5 ms)
+[ RUN      ] GraphTransformationTests.FuseConvActivationPreservingAttributes
+[       OK ] GraphTransformationTests.FuseConvActivationPreservingAttributes (4 ms)
+[ RUN      ] GraphTransformationTests.FuseConvMulNoBias
+[       OK ] GraphTransformationTests.FuseConvMulNoBias (6 ms)
+[ RUN      ] GraphTransformationTests.FuseConvAddNoBias
+[       OK ] GraphTransformationTests.FuseConvAddNoBias (5 ms)
+[ RUN      ] GraphTransformationTests.NegativeFuseConvAddNoBias
+[0;93m2026-12-10 06:03:26.424249 [W:onnxruntime:GraphTransformationTests, graph.cc:1363 Graph] Initializer conv1/bn_b_0 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:03:26.424617 [W:onnxruntime:GraphTransformationTests, graph.cc:1363 Graph] Initializer conv1_w_0 appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[       OK ] GraphTransformationTests.NegativeFuseConvAddNoBias (4 ms)
+[ RUN      ] GraphTransformationTests.FuseConvAddMul3D
+[       OK ] GraphTransformationTests.FuseConvAddMul3D (4 ms)
+[ RUN      ] GraphTransformationTests.FuseConvAddMul1D
+[       OK ] GraphTransformationTests.FuseConvAddMul1D (7 ms)
+[ RUN      ] GraphTransformationTests.FuseConvAddMul3D_2
+[       OK ] GraphTransformationTests.FuseConvAddMul3D_2 (5 ms)
+[ RUN      ] GraphTransformationTests.FuseConvAddMul1D_2
+[       OK ] GraphTransformationTests.FuseConvAddMul1D_2 (6 ms)
+[ RUN      ] GraphTransformationTests.MatMulAddFusion_two_input
+[       OK ] GraphTransformationTests.MatMulAddFusion_two_input (5 ms)
+[ RUN      ] GraphTransformationTests.MatMulAddFusion_three_input
+[       OK ] GraphTransformationTests.MatMulAddFusion_three_input (3 ms)
+[ RUN      ] GraphTransformationTests.MatMulAddFusion_three_input_with_1d
+[       OK ] GraphTransformationTests.MatMulAddFusion_three_input_with_1d (5 ms)
+[ RUN      ] GraphTransformationTests.MatMulAddFusion_NotBroadcastable
+[       OK ] GraphTransformationTests.MatMulAddFusion_NotBroadcastable (3 ms)
+[ RUN      ] GraphTransformationTests.MatMulAddFusion_MissingShape
+[       OK ] GraphTransformationTests.MatMulAddFusion_MissingShape (3 ms)
+[ RUN      ] GraphTransformationTests.MatMulAddFusion_NeedReshape_3D
+[       OK ] GraphTransformationTests.MatMulAddFusion_NeedReshape_3D (2 ms)
+[ RUN      ] GraphTransformationTests.MatMulAddFusion_PreserveAttentionPattern
+[       OK ] GraphTransformationTests.MatMulAddFusion_PreserveAttentionPattern (398 ms)
+[ RUN      ] GraphTransformationTests.Gemm_Relu_three_input
+[       OK ] GraphTransformationTests.Gemm_Relu_three_input (5 ms)
+[ RUN      ] GraphTransformationTests.TransposeMatmulFusion
+[       OK ] GraphTransformationTests.TransposeMatmulFusion (5 ms)
+[ RUN      ] GraphTransformationTests.TransposeCastMatmulFusion
+[       OK ] GraphTransformationTests.TransposeCastMatmulFusion (30 ms)
+[ RUN      ] GraphTransformationTests.TransposeMatmulFusionOnTwoTranspose
+[       OK ] GraphTransformationTests.TransposeMatmulFusionOnTwoTranspose (4 ms)
+[ RUN      ] GraphTransformationTests.TransposeMatmulFusionOnThreeTranspose
+[       OK ] GraphTransformationTests.TransposeMatmulFusionOnThreeTranspose (5 ms)
+[ RUN      ] GraphTransformationTests.TransposeMatmulNoFusionOnInvalidInput
+[       OK ] GraphTransformationTests.TransposeMatmulNoFusionOnInvalidInput (12 ms)
+[ RUN      ] GraphTransformationTests.TransposeMatmulFusionFromTransposeMatMul
+[       OK ] GraphTransformationTests.TransposeMatmulFusionFromTransposeMatMul (5 ms)
+[ RUN      ] GraphTransformationTests.TransposeMatmulFusionWithPreservedTranspose
+[       OK ] GraphTransformationTests.TransposeMatmulFusionWithPreservedTranspose (4 ms)
+[ RUN      ] GraphTransformationTests.TransposeMatmulTransBatchFusion
+[       OK ] GraphTransformationTests.TransposeMatmulTransBatchFusion (11 ms)
+[ RUN      ] GraphTransformationTests.TransposeMatmulTransBatchNoFusion
+[       OK ] GraphTransformationTests.TransposeMatmulTransBatchNoFusion (10 ms)
+[ RUN      ] GraphTransformationTests.TransposeMatmulFusion_SameInput_gh_issue_24341
+[       OK ] GraphTransformationTests.TransposeMatmulFusion_SameInput_gh_issue_24341 (4 ms)
+[ RUN      ] GraphTransformationTests.Gemm_LeakyRelu_Fusion
+[       OK ] GraphTransformationTests.Gemm_LeakyRelu_Fusion (4 ms)
+[ RUN      ] GraphTransformationTests.GemmTransposeFusion2Inputs
+[       OK ] GraphTransformationTests.GemmTransposeFusion2Inputs (4 ms)
+[ RUN      ] GraphTransformationTests.GemmTransposeFusion2OutputsFromTranspose
+[       OK ] GraphTransformationTests.GemmTransposeFusion2OutputsFromTranspose (4 ms)
+[ RUN      ] GraphTransformationTests.GemmTransposeFusion2OutputsFromTransposeTo2Gemms
+[       OK ] GraphTransformationTests.GemmTransposeFusion2OutputsFromTransposeTo2Gemms (5 ms)
+[ RUN      ] GraphTransformationTests.GemmTransposeFusionOutput
+[       OK ] GraphTransformationTests.GemmTransposeFusionOutput (4 ms)
+[ RUN      ] GraphTransformationTests.GemmTransposeFusionInputOutput
+[       OK ] GraphTransformationTests.GemmTransposeFusionInputOutput (4 ms)
+[ RUN      ] GraphTransformationTests.GemmTransposeFusionInputOutput2
+[       OK ] GraphTransformationTests.GemmTransposeFusionInputOutput2 (4 ms)
+[ RUN      ] GraphTransformationTests.GemmSumFusionBasic
+[       OK ] GraphTransformationTests.GemmSumFusionBasic (5 ms)
+[ RUN      ] GraphTransformationTests.GemmSumFusionAttributes
+[       OK ] GraphTransformationTests.GemmSumFusionAttributes (4 ms)
+[ RUN      ] GraphTransformationTests.GemmSumFusionInternalNodes
+[       OK ] GraphTransformationTests.GemmSumFusionInternalNodes (5 ms)
+[ RUN      ] GraphTransformationTests.GemmSumFusionNoFusionCUsed
+[       OK ] GraphTransformationTests.GemmSumFusionNoFusionCUsed (4 ms)
+[ RUN      ] GraphTransformationTests.GemmSumFusionNoFusionSumMultipleInputs
+[       OK ] GraphTransformationTests.GemmSumFusionNoFusionSumMultipleInputs (3 ms)
+[ RUN      ] GraphTransformationTests.GemmSumFusionBroadcast
+[       OK ] GraphTransformationTests.GemmSumFusionBroadcast (4 ms)
+[ RUN      ] GraphTransformationTests.GemmSumFusionNoFusionBroadcastFailure
+[       OK ] GraphTransformationTests.GemmSumFusionNoFusionBroadcastFailure (3 ms)
+[ RUN      ] GraphTransformationTests.GemmSumFusionNoFusionOriginalGemmOutputUsed
+[       OK ] GraphTransformationTests.GemmSumFusionNoFusionOriginalGemmOutputUsed (3 ms)
+[ RUN      ] GraphTransformationTests.FuseConvBnAddMulFloat16
+[       OK ] GraphTransformationTests.FuseConvBnAddMulFloat16 (28 ms)
+[ RUN      ] GraphTransformationTests.ReluClip6Fusion
+[       OK ] GraphTransformationTests.ReluClip6Fusion (3 ms)
+[ RUN      ] GraphTransformationTests.ReluClip11Fusion
+[       OK ] GraphTransformationTests.ReluClip11Fusion (5 ms)
+[ RUN      ] GraphTransformationTests.ReluClip11FusionGHIssue9753
+[       OK ] GraphTransformationTests.ReluClip11FusionGHIssue9753 (4 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionTest
+[       OK ] GraphTransformationTests.ReshapeFusionTest (7 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionOneConstTest
+[       OK ] GraphTransformationTests.ReshapeFusionOneConstTest (5 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionInternalNodeIsOutput
+[       OK ] GraphTransformationTests.ReshapeFusionInternalNodeIsOutput (5 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionInternalReuseTest
+[       OK ] GraphTransformationTests.ReshapeFusionInternalReuseTest (6 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionGraphInputsTest
+[       OK ] GraphTransformationTests.ReshapeFusionGraphInputsTest (3 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionMultipleValuesInInitializerSubgraphTest
+[       OK ] GraphTransformationTests.ReshapeFusionMultipleValuesInInitializerSubgraphTest (9 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionMultipleValuesInInitializerAppliesTest
+[       OK ] GraphTransformationTests.ReshapeFusionMultipleValuesInInitializerAppliesTest (4 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionAnotherGraphInput
+[       OK ] GraphTransformationTests.ReshapeFusionAnotherGraphInput (4 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionOverridableInitializer
+[0;93m2026-12-10 06:03:27.161108 [W:onnxruntime:GraphTransformationTests, graph.cc:1363 Graph] Initializer a appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[       OK ] GraphTransformationTests.ReshapeFusionOverridableInitializer (5 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionConcatSubgraphMultipleOutputs
+[       OK ] GraphTransformationTests.ReshapeFusionConcatSubgraphMultipleOutputs (6 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionConcatSubgraph
+[       OK ] GraphTransformationTests.ReshapeFusionConcatSubgraph (6 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionWithSlice1
+[       OK ] GraphTransformationTests.ReshapeFusionWithSlice1 (6 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionConcatSubgraphNotTriggered
+[       OK ] GraphTransformationTests.ReshapeFusionConcatSubgraphNotTriggered (5 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionConcatSubgraphWithDiv
+[       OK ] GraphTransformationTests.ReshapeFusionConcatSubgraphWithDiv (6 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionConcatSubgraphWithMul
+[       OK ] GraphTransformationTests.ReshapeFusionConcatSubgraphWithMul (5 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusionDistilBertTest
+[       OK ] GraphTransformationTests.ReshapeFusionDistilBertTest (5 ms)
+[ RUN      ] GraphTransformationTests.ReshapeFusion_Contiguous_Reshape
+[       OK ] GraphTransformationTests.ReshapeFusion_Contiguous_Reshape (3 ms)
+[ RUN      ] GraphTransformationTests.ConcatSliceEliminationTest
+[       OK ] GraphTransformationTests.ConcatSliceEliminationTest (8 ms)
+[ RUN      ] GraphTransformationTests.ExpandElimination
+[       OK ] GraphTransformationTests.ExpandElimination (7 ms)
+[ RUN      ] GraphTransformationTests.CastEliminationSimple
+[       OK ] GraphTransformationTests.CastEliminationSimple (8 ms)
+[ RUN      ] GraphTransformationTests.CastChainEliminationRepeatedPattern
+[       OK ] GraphTransformationTests.CastChainEliminationRepeatedPattern (5 ms)
+[ RUN      ] GraphTransformationTests.PreShapeNodeElimination
+[0;93m2026-12-10 06:03:27.249738 [W:onnxruntime:GraphTransformationTests, graph.cc:120 MergeShapeInfo] Error merging shape info for output. 'output' source:{2} target:{2,2}. Falling back to lenient merge.[m
+[       OK ] GraphTransformationTests.PreShapeNodeElimination (7 ms)
+[ RUN      ] GraphTransformationTests.AttentionFusionInt32Test
+[0;93m2026-12-10 06:03:27.262877 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '447'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:27.263428 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '443'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:27.263763 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '449'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:27.264059 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '448'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:27.264372 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '446'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:27.264685 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '444'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:27.265101 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '445'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.AttentionFusionInt32Test (19 ms)
+[ RUN      ] GraphTransformationTests.AttentionFusionInt64Test
+[0;93m2026-12-10 06:03:27.282880 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '447'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:27.283329 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '443'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:27.283682 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '449'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:27.284161 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '448'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:27.284566 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '446'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:27.285040 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '444'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:27.285786 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '445'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.AttentionFusionInt64Test (14 ms)
+[ RUN      ] GraphTransformationTests.AttentionFusionFloat32Test
+[       OK ] GraphTransformationTests.AttentionFusionFloat32Test (9 ms)
+[ RUN      ] GraphTransformationTests.AttentionFusionWithPastAndUnidirMaskTest
+[       OK ] GraphTransformationTests.AttentionFusionWithPastAndUnidirMaskTest (28 ms)
+[ RUN      ] GraphTransformationTests.AttentionFusionWithPastAndNoUnidirMaskTest
+[       OK ] GraphTransformationTests.AttentionFusionWithPastAndNoUnidirMaskTest (22 ms)
+[ RUN      ] GraphTransformationTests.AttentionFusionGPTWithPastAndMaskTest
+[       OK ] GraphTransformationTests.AttentionFusionGPTWithPastAndMaskTest (24 ms)
+[ RUN      ] GraphTransformationTests.AttentionFusionGPTWithPastNoMaskTest
+[       OK ] GraphTransformationTests.AttentionFusionGPTWithPastNoMaskTest (25 ms)
+[ RUN      ] GraphTransformationTests.AttentionFusionGPTTest
+[       OK ] GraphTransformationTests.AttentionFusionGPTTest (22 ms)
+[ RUN      ] GraphTransformationTests.AttentionFusionDistilBertTest
+[0;93m2026-12-10 06:03:27.434173 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'reshape_weight_2'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:27.434573 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'reshape_weight_3'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.AttentionFusionDistilBertTest (12 ms)
+[ RUN      ] GraphTransformationTests.GeluFusionTest
+[       OK ] GraphTransformationTests.GeluFusionTest (5 ms)
+[ RUN      ] GraphTransformationTests.GeluFusionTest_Opset20
+[       OK ] GraphTransformationTests.GeluFusionTest_Opset20 (4 ms)
+[ RUN      ] GraphTransformationTests.GeluFusionTestSwitchOrderFormat2
+[       OK ] GraphTransformationTests.GeluFusionTestSwitchOrderFormat2 (4 ms)
+[ RUN      ] GraphTransformationTests.GeluFusionTestFormat2
+[       OK ] GraphTransformationTests.GeluFusionTestFormat2 (4 ms)
+[ RUN      ] GraphTransformationTests.GeluFusionTestFormat2GraphInput
+[       OK ] GraphTransformationTests.GeluFusionTestFormat2GraphInput (3 ms)
+[ RUN      ] GraphTransformationTests.GeluFusionTestFormat2GraphOutput
+[       OK ] GraphTransformationTests.GeluFusionTestFormat2GraphOutput (4 ms)
+[ RUN      ] GraphTransformationTests.BiasGeluTest
+[       OK ] GraphTransformationTests.BiasGeluTest (5 ms)
+[ RUN      ] GraphTransformationTests.BiasOnnxGeluTest
+[       OK ] GraphTransformationTests.BiasOnnxGeluTest (4 ms)
+[ RUN      ] GraphTransformationTests.BiasOnnxFastGeluTest
+[       OK ] GraphTransformationTests.BiasOnnxFastGeluTest (4 ms)
+[ RUN      ] GraphTransformationTests.BiasGeluSwitchedInputOrder
+[       OK ] GraphTransformationTests.BiasGeluSwitchedInputOrder (3958 ms)
+[ RUN      ] GraphTransformationTests.DoubleQDQRemover_SessionOptionConfig
+[0;93m2026-12-10 06:03:31.444766 [W:onnxruntime:Default, config_options.cc:45 AddConfigEntry] Config with key [session.disable_double_qdq_remover] already exists with value [1]. It will be overwritten[m
+[       OK ] GraphTransformationTests.DoubleQDQRemover_SessionOptionConfig (1 ms)
+[ RUN      ] GraphTransformationTests.GeluApproximation_SessionOptionConfig
+[0;93m2026-12-10 06:03:31.448393 [W:onnxruntime:Default, config_options.cc:45 AddConfigEntry] Config with key [optimization.enable_gelu_approximation] already exists with value [1]. It will be overwritten[m
+[       OK ] GraphTransformationTests.GeluApproximation_SessionOptionConfig (2 ms)
+[ RUN      ] GraphTransformationTests.DoublQDQRemover_RemoveDupQDQ_Float16
+[       OK ] GraphTransformationTests.DoublQDQRemover_RemoveDupQDQ_Float16 (21 ms)
+[ RUN      ] GraphTransformationTests.GeluApproximation_Gelu
+[       OK ] GraphTransformationTests.GeluApproximation_Gelu (3 ms)
+[ RUN      ] GraphTransformationTests.GeluApproximation_Gelu_Add_Bias
+[       OK ] GraphTransformationTests.GeluApproximation_Gelu_Add_Bias (3 ms)
+[ RUN      ] GraphTransformationTests.GeluApproximation_Gelu_Add_MatMul
+[       OK ] GraphTransformationTests.GeluApproximation_Gelu_Add_MatMul (3 ms)
+[ RUN      ] GraphTransformationTests.FastGeluFusionTest
+[       OK ] GraphTransformationTests.FastGeluFusionTest (6 ms)
+[ RUN      ] GraphTransformationTests.FastGeluUseGraphInputFusionTest
+[       OK ] GraphTransformationTests.FastGeluUseGraphInputFusionTest (5 ms)
+[ RUN      ] GraphTransformationTests.FastGeluWithBiasFusionTest
+[       OK ] GraphTransformationTests.FastGeluWithBiasFusionTest (6 ms)
+[ RUN      ] GraphTransformationTests.FastGeluWithBiasUseGraphInputFusionTest
+[       OK ] GraphTransformationTests.FastGeluWithBiasUseGraphInputFusionTest (6 ms)
+[ RUN      ] GraphTransformationTests.FastGeluFusionTest2
+[       OK ] GraphTransformationTests.FastGeluFusionTest2 (5 ms)
+[ RUN      ] GraphTransformationTests.FastGeluUseGraphInputFusionTest2
+[       OK ] GraphTransformationTests.FastGeluUseGraphInputFusionTest2 (4 ms)
+[ RUN      ] GraphTransformationTests.FastGeluWithBiasFusionTest2
+[       OK ] GraphTransformationTests.FastGeluWithBiasFusionTest2 (5 ms)
+[ RUN      ] GraphTransformationTests.FastGeluWithBiasUseGraphInputFusionTest2
+[       OK ] GraphTransformationTests.FastGeluWithBiasUseGraphInputFusionTest2 (5 ms)
+[ RUN      ] GraphTransformationTests.FastGeluFusionWithCastsTest3
+[       OK ] GraphTransformationTests.FastGeluFusionWithCastsTest3 (8 ms)
+[ RUN      ] GraphTransformationTests.CseWithConstantOfShape
+[       OK ] GraphTransformationTests.CseWithConstantOfShape (5 ms)
+[ RUN      ] GraphTransformationTests.QuickGelu
+[       OK ] GraphTransformationTests.QuickGelu (14 ms)
+[ RUN      ] GraphTransformationTests.BiasSoftmaxFusionTest_GpuOnly
+[       OK ] GraphTransformationTests.BiasSoftmaxFusionTest_GpuOnly (3 ms)
+[ RUN      ] GraphTransformationTests.BiasSoftmaxFusionTest_Simple_Rocm
+[       OK ] GraphTransformationTests.BiasSoftmaxFusionTest_Simple_Rocm (3 ms)
+[ RUN      ] GraphTransformationTests.BiasSoftmaxFusionTest_Simple_Cuda
+[       OK ] GraphTransformationTests.BiasSoftmaxFusionTest_Simple_Cuda (2 ms)
+[ RUN      ] GraphTransformationTests.BiasSoftmaxFusionTest_Simple_Opset13_DefaultAxis
+[       OK ] GraphTransformationTests.BiasSoftmaxFusionTest_Simple_Opset13_DefaultAxis (2 ms)
+[ RUN      ] GraphTransformationTests.BiasSoftmaxFusionTest_BFloat16_Input
+[       OK ] GraphTransformationTests.BiasSoftmaxFusionTest_BFloat16_Input (3 ms)
+[ RUN      ] GraphTransformationTests.BiasSoftmaxFusionTest_MiddleOnes
+[       OK ] GraphTransformationTests.BiasSoftmaxFusionTest_MiddleOnes (3 ms)
+[ RUN      ] GraphTransformationTests.BiasSoftmaxFusionTest_ReversedInputs
+[       OK ] GraphTransformationTests.BiasSoftmaxFusionTest_ReversedInputs (3 ms)
+[ RUN      ] GraphTransformationTests.BiasSoftmaxFusionTest_BadAxis
+[       OK ] GraphTransformationTests.BiasSoftmaxFusionTest_BadAxis (4 ms)
+[ RUN      ] GraphTransformationTests.BiasSoftmaxFusionTest_AllLeadingOnes
+[       OK ] GraphTransformationTests.BiasSoftmaxFusionTest_AllLeadingOnes (3 ms)
+[ RUN      ] GraphTransformationTests.BiasSoftmaxFusionTest_SomeLeadingOnes
+[       OK ] GraphTransformationTests.BiasSoftmaxFusionTest_SomeLeadingOnes (4 ms)
+[ RUN      ] GraphTransformationTests.BiasSoftmaxFusionTest_NoLeadingOnes
+[       OK ] GraphTransformationTests.BiasSoftmaxFusionTest_NoLeadingOnes (3 ms)
+[ RUN      ] GraphTransformationTests.BiasSoftmaxFusionTest_OuterBroadcast
+[       OK ] GraphTransformationTests.BiasSoftmaxFusionTest_OuterBroadcast (3 ms)
+[ RUN      ] GraphTransformationTests.BiasSoftmaxFusionTest_OpSet13InValidAxis
+[       OK ] GraphTransformationTests.BiasSoftmaxFusionTest_OpSet13InValidAxis (1 ms)
+[ RUN      ] GraphTransformationTests.BiasDropoutFusionTest
+[       OK ] GraphTransformationTests.BiasDropoutFusionTest (47 ms)
+[ RUN      ] GraphTransformationTests.DynamicQuantizeMatMulTest
+[       OK ] GraphTransformationTests.DynamicQuantizeMatMulTest (6 ms)
+[ RUN      ] GraphTransformationTests.DynamicQuantizeMatMulTest_With_Bias
+[       OK ] GraphTransformationTests.DynamicQuantizeMatMulTest_With_Bias (5 ms)
+[ RUN      ] GraphTransformationTests.DynamicQuantizeMatMulTest_With_ND_bias
+[       OK ] GraphTransformationTests.DynamicQuantizeMatMulTest_With_ND_bias (4 ms)
+[ RUN      ] GraphTransformationTests.DynamicQuantizeMatMulTest_With_Bias_No_B_ZP
+[       OK ] GraphTransformationTests.DynamicQuantizeMatMulTest_With_Bias_No_B_ZP (4 ms)
+[ RUN      ] GraphTransformationTests.MatMulIntegerToFloatTest
+[       OK ] GraphTransformationTests.MatMulIntegerToFloatTest (6 ms)
+[ RUN      ] GraphTransformationTests.MatMulIntegerToFloatFusion_Int8Bias_Input0
+[       OK ] GraphTransformationTests.MatMulIntegerToFloatFusion_Int8Bias_Input0 (5 ms)
+[ RUN      ] GraphTransformationTests.MatMulIntegerToFloatFusion_Int8Bias_Input1
+[       OK ] GraphTransformationTests.MatMulIntegerToFloatFusion_Int8Bias_Input1 (4 ms)
+[ RUN      ] GraphTransformationTests.MatMulScaleFusionFusableModels
+[0;93m2026-12-10 06:03:31.704394 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'scale_reciprocal'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.MatMulScaleFusionFusableModels (17 ms)
+[ RUN      ] GraphTransformationTests.MatMulScaleFusionUnfusableModels
+[0;93m2026-12-10 06:03:31.722524 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'scale_non_scalar'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:31.725567 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'scale'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:31.729125 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'scale_non_scalar'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:31.729459 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'scale'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.MatMulScaleFusionUnfusableModels (13 ms)
+[ RUN      ] GraphTransformationTests.MatMulScaleFusionReusedInputScale
+[       OK ] GraphTransformationTests.MatMulScaleFusionReusedInputScale (4 ms)
+[ RUN      ] GraphTransformationTests.MatMulScaleFusionExcludedInitializerName
+[0;93m2026-12-10 06:03:31.741061 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'scale_reciprocal'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.MatMulScaleFusionExcludedInitializerName (3 ms)
+[ RUN      ] GraphTransformationTests.MatMulScaleFusionIncompatibleExecutionProvider
+[0;93m2026-12-10 06:03:31.744444 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'scale_reciprocal'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.MatMulScaleFusionIncompatibleExecutionProvider (3 ms)
+[ RUN      ] GraphTransformationTests.MatMulScaleFusionUnsupportedInputType
+[       OK ] GraphTransformationTests.MatMulScaleFusionUnsupportedInputType (3 ms)
+[ RUN      ] GraphTransformationTests.MatMulScaleFusionWithScaleInput
+[       OK ] GraphTransformationTests.MatMulScaleFusionWithScaleInput (3 ms)
+[ RUN      ] GraphTransformationTests.FilterEnabledOptimizers
+[       OK ] GraphTransformationTests.FilterEnabledOptimizers (9 ms)
+[ RUN      ] GraphTransformationTests.FilterEnabledOptimizersViaSessionOptions
+[       OK ] GraphTransformationTests.FilterEnabledOptimizersViaSessionOptions (8 ms)
+[ RUN      ] GraphTransformationTests.PropagateCastOpsTests
+[       OK ] GraphTransformationTests.PropagateCastOpsTests (3090 ms)
+[ RUN      ] GraphTransformationTests.ConstantSharing_ShareIntTypedInitializer
+[       OK ] GraphTransformationTests.ConstantSharing_ShareIntTypedInitializer (29 ms)
+[ RUN      ] GraphTransformationTests.ConstantSharing_ShareFloatOrHalfTypedInitializer
+[       OK ] GraphTransformationTests.ConstantSharing_ShareFloatOrHalfTypedInitializer (24 ms)
+[ RUN      ] GraphTransformationTests.ConstantSharing_Share2DFloatOrHalfTypedInitializer
+[       OK ] GraphTransformationTests.ConstantSharing_Share2DFloatOrHalfTypedInitializer (26 ms)
+[ RUN      ] GraphTransformationTests.ConstantSharing_ShareFloatAndHalfTypedInitializer
+[       OK ] GraphTransformationTests.ConstantSharing_ShareFloatAndHalfTypedInitializer (9 ms)
+[ RUN      ] GraphTransformationTests.ConstantSharing_Share2DFloatAndHalfTypedInitializer
+[       OK ] GraphTransformationTests.ConstantSharing_Share2DFloatAndHalfTypedInitializer (11 ms)
+[ RUN      ] GraphTransformationTests.ConstantSharing_ShareIntMaxOrFloatInfinityInitializer
+[       OK ] GraphTransformationTests.ConstantSharing_ShareIntMaxOrFloatInfinityInitializer (22 ms)
+[ RUN      ] GraphTransformationTests.ConstantSharing_ShouldNotShareForGraphOutput
+[       OK ] GraphTransformationTests.ConstantSharing_ShouldNotShareForGraphOutput (8 ms)
+[ RUN      ] GraphTransformationTests.GatherSliceToSplitFusion_AllGather
+[       OK ] GraphTransformationTests.GatherSliceToSplitFusion_AllGather (8 ms)
+[ RUN      ] GraphTransformationTests.GatherSliceToSplitFusion_AllSlice_GraphInput
+[       OK ] GraphTransformationTests.GatherSliceToSplitFusion_AllSlice_GraphInput (5 ms)
+[ RUN      ] GraphTransformationTests.GatherSliceToSplitFusion_AllSlice_GraphInput_gh_issue_24203
+[       OK ] GraphTransformationTests.GatherSliceToSplitFusion_AllSlice_GraphInput_gh_issue_24203 (11 ms)
+[ RUN      ] GraphTransformationTests.GatherSliceToSplitFusion_Combined
+[       OK ] GraphTransformationTests.GatherSliceToSplitFusion_Combined (5 ms)
+[ RUN      ] GraphTransformationTests.GatherSliceToSplitFusion_Consume_Initializer
+[       OK ] GraphTransformationTests.GatherSliceToSplitFusion_Consume_Initializer (4 ms)
+[ RUN      ] GraphTransformationTests.GatherSliceToSplitFusion_Invalid
+[       OK ] GraphTransformationTests.GatherSliceToSplitFusion_Invalid (8 ms)
+[ RUN      ] GraphTransformationTests.GatherToSliceFusion
+[       OK ] GraphTransformationTests.GatherToSliceFusion (5 ms)
+[ RUN      ] GraphTransformationTests.MatMulNBitsBiasFusion
+[       OK ] GraphTransformationTests.MatMulNBitsBiasFusion (7 ms)
+[ RUN      ] GraphTransformationTests.LayerNormFusionTest
+[       OK ] GraphTransformationTests.LayerNormFusionTest (7 ms)
+[ RUN      ] GraphTransformationTests.TwoLayerNormShareSameInput
+[       OK ] GraphTransformationTests.TwoLayerNormShareSameInput (6 ms)
+[ RUN      ] GraphTransformationTests.LayerNormWithCastFusionTest
+[       OK ] GraphTransformationTests.LayerNormWithCastFusionTest (4 ms)
+[ RUN      ] GraphTransformationTests.LayerNormWithCastFusionTest_2
+[       OK ] GraphTransformationTests.LayerNormWithCastFusionTest_2 (4 ms)
+[ RUN      ] GraphTransformationTests.LayerNormWithCastFusionTest_3
+[       OK ] GraphTransformationTests.LayerNormWithCastFusionTest_3 (5 ms)
+[ RUN      ] GraphTransformationTests.LayerNormWithCastFusionTest_4
+[       OK ] GraphTransformationTests.LayerNormWithCastFusionTest_4 (4 ms)
+[ RUN      ] GraphTransformationTests.LayerNormWithSubDupFusionTest
+[       OK ] GraphTransformationTests.LayerNormWithSubDupFusionTest (4 ms)
+[ RUN      ] GraphTransformationTests.LayerNormWithCastFusionTest_5
+[       OK ] GraphTransformationTests.LayerNormWithCastFusionTest_5 (7 ms)
+[ RUN      ] GraphTransformationTests.LayerNormWithCastFusionTest_6
+[       OK ] GraphTransformationTests.LayerNormWithCastFusionTest_6 (5 ms)
+[ RUN      ] GraphTransformationTests.LayerNormWithCastFusionTest_7
+[       OK ] GraphTransformationTests.LayerNormWithCastFusionTest_7 (5 ms)
+[ RUN      ] GraphTransformationTests.LayerNormWithCastFusionTest_8
+[       OK ] GraphTransformationTests.LayerNormWithCastFusionTest_8 (4 ms)
+[ RUN      ] GraphTransformationTests.LayerNormWithCastFusionTest_9
+[       OK ] GraphTransformationTests.LayerNormWithCastFusionTest_9 (5 ms)
+[ RUN      ] GraphTransformationTests.SimplifiedLayerNormFusionTest
+[       OK ] GraphTransformationTests.SimplifiedLayerNormFusionTest (5 ms)
+[ RUN      ] GraphTransformationTests.LayerNormScaleBiasTest
+[       OK ] GraphTransformationTests.LayerNormScaleBiasTest (6 ms)
+[ RUN      ] GraphTransformationTests.SimplifiedLayerNormWithCastsFusionTest
+[       OK ] GraphTransformationTests.SimplifiedLayerNormWithCastsFusionTest (4 ms)
+[ RUN      ] GraphTransformationTests.SimplifiedLayerNormWithCastsFusionTestCudaEp
+[       OK ] GraphTransformationTests.SimplifiedLayerNormWithCastsFusionTestCudaEp (3 ms)
+[ RUN      ] GraphTransformationTests.SkipLayerNormFusionTest
+[       OK ] GraphTransformationTests.SkipLayerNormFusionTest (47 ms)
+[ RUN      ] GraphTransformationTests.GroupQueryAttentionFusionTest
+[       OK ] GraphTransformationTests.GroupQueryAttentionFusionTest (1137 ms)
+[ RUN      ] GraphTransformationTests.SkipLayerNormFusionWithCastTest
+[       OK ] GraphTransformationTests.SkipLayerNormFusionWithCastTest (50 ms)
+[ RUN      ] GraphTransformationTests.SkipLayerNormFusion_Input_Output_Check
+[       OK ] GraphTransformationTests.SkipLayerNormFusion_Input_Output_Check (11 ms)
+[ RUN      ] GraphTransformationTests.SkipLayerNormFusion_NoBeta
+[       OK ] GraphTransformationTests.SkipLayerNormFusion_NoBeta (7 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat1
+[0;93m2026-12-10 06:03:36.422390 [W:onnxruntime:GraphTransformationTests, graph.cc:120 MergeShapeInfo] Error merging shape info for output. 'output' source:{2,3,3} target:{2,3,1}. Falling back to lenient merge.[m
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat1 (7 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat2
+[0;93m2026-12-10 06:03:36.432546 [W:onnxruntime:GraphTransformationTests, graph.cc:120 MergeShapeInfo] Error merging shape info for output. 'output' source:{2,3,3} target:{2,3,1}. Falling back to lenient merge.[m
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat2 (8 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat3
+[0;93m2026-12-10 06:03:36.441645 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_1'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:36.442021 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_0'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat3 (10 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat3_OpSet13
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat3_OpSet13 (7 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat3NoCast
+[0;93m2026-12-10 06:03:36.461239 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_1'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:36.461702 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_0'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat3NoCast (9 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat3NoCast_OpSet13
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat3NoCast_OpSet13 (7 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat4
+[0;93m2026-12-10 06:03:36.479240 [W:onnxruntime:GraphTransformationTests, graph.cc:120 MergeShapeInfo] Error merging shape info for output. 'output' source:{2,3,3} target:{2,3,1}. Falling back to lenient merge.[m
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat4 (7 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat5
+[0;93m2026-12-10 06:03:36.485876 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_1'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat5 (6 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat5_OpSet13
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat5_OpSet13 (6 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat6
+[0;93m2026-12-10 06:03:36.502126 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_1'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:36.502468 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_0'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat6 (9 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat6_OpSet13
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat6_OpSet13 (7 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat7
+[0;93m2026-12-10 06:03:36.519137 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_1'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:36.519518 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:36.519812 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'indices_0'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat7 (8 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat7_OpSet13
+[0;93m2026-12-10 06:03:36.528051 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'indices_0'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat7_OpSet13 (7 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat8
+[0;93m2026-12-10 06:03:36.536605 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_1'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:36.537158 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:36.537598 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'indices_0'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat8 (8 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat8_OpSet13
+[0;93m2026-12-10 06:03:36.545287 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'indices_0'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat8_OpSet13 (7 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat9
+[0;93m2026-12-10 06:03:36.553814 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_1'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:36.554338 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_0'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat9 (8 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionFormat9_OpSet13
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionFormat9_OpSet13 (8 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionMultiple
+[0;93m2026-12-10 06:03:36.573794 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_1'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:03:36.574200 [W:onnxruntime:GraphTransformationTests, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer 'axes_0'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionMultiple (12 ms)
+[ RUN      ] GraphTransformationTests.EmbedLayerNormFusionMultiple_OpSet13
+[       OK ] GraphTransformationTests.EmbedLayerNormFusionMultiple_OpSet13 (11 ms)
+[----------] 243 tests from GraphTransformationTests (11328 ms total)
+
+[----------] Global test environment tear-down
+[==========] 243 tests from 1 test suite ran. (11333 ms total)
+[  PASSED  ] 243 tests.

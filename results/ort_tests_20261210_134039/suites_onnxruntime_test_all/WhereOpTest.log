@@ -1,0 +1,20 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = WhereOpTest.*
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from WhereOpTest
+[ RUN      ] WhereOpTest.BasicNumeric
+[       OK ] WhereOpTest.BasicNumeric (199 ms)
+[ RUN      ] WhereOpTest.BasicString
+[       OK ] WhereOpTest.BasicString (6 ms)
+[ RUN      ] WhereOpTest.Broadcast
+[       OK ] WhereOpTest.Broadcast (23 ms)
+[ RUN      ] WhereOpTest.BroadcastDimWithZero
+[       OK ] WhereOpTest.BroadcastDimWithZero (5 ms)
+[ RUN      ] WhereOpTest.BroadcastWithScalar
+[       OK ] WhereOpTest.BroadcastWithScalar (4 ms)
+[----------] 5 tests from WhereOpTest (241 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (246 ms total)
+[  PASSED  ] 5 tests.

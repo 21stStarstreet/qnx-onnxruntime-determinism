@@ -1,0 +1,36 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TunableOp.*
+[==========] Running 13 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 13 tests from TunableOp
+[ RUN      ] TunableOp.OpWrapsFunction
+[       OK ] TunableOp.OpWrapsFunction (1 ms)
+[ RUN      ] TunableOp.OpWrapsLambda
+[       OK ] TunableOp.OpWrapsLambda (0 ms)
+[ RUN      ] TunableOp.OpWrapsMoveOnlyLambda
+[       OK ] TunableOp.OpWrapsMoveOnlyLambda (0 ms)
+[ RUN      ] TunableOp.OpWrapsConstFunctor
+[       OK ] TunableOp.OpWrapsConstFunctor (0 ms)
+[ RUN      ] TunableOp.OpWrapsMutableFunctor
+[       OK ] TunableOp.OpWrapsMutableFunctor (0 ms)
+[ RUN      ] TunableOp.OpWrapsMoveOnlyFunctor
+[       OK ] TunableOp.OpWrapsMoveOnlyFunctor (0 ms)
+[ RUN      ] TunableOp.OpWrapsFunctorWithExtendedIsSupported
+[       OK ] TunableOp.OpWrapsFunctorWithExtendedIsSupported (0 ms)
+[ RUN      ] TunableOp.SelectFastIfTuning
+[       OK ] TunableOp.SelectFastIfTuning (1501 ms)
+[ RUN      ] TunableOp.SelectSupported
+[       OK ] TunableOp.SelectSupported (1488 ms)
+[ RUN      ] TunableOp.DisabledWithManualSelection
+[       OK ] TunableOp.DisabledWithManualSelection (0 ms)
+[ RUN      ] TunableOp.HandleInplaceUpdate
+[       OK ] TunableOp.HandleInplaceUpdate (208 ms)
+[ RUN      ] TunableOp.OpSignatureMustNotChange
+[       OK ] TunableOp.OpSignatureMustNotChange (1 ms)
+[ RUN      ] TunableOp.OpSignatureMustNotCollide
+[       OK ] TunableOp.OpSignatureMustNotCollide (0 ms)
+[----------] 13 tests from TunableOp (3213 ms total)
+
+[----------] Global test environment tear-down
+[==========] 13 tests from 1 test suite ran. (3218 ms total)
+[  PASSED  ] 13 tests.

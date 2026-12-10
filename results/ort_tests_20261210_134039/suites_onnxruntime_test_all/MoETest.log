@@ -1,0 +1,51 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = MoETest.*
+[==========] Running 10 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 10 tests from MoETest
+[ RUN      ] MoETest.MoETest_Gelu
+[       OK ] MoETest.MoETest_Gelu (0 ms)
+[ RUN      ] MoETest.MoETest_Relu
+[       OK ] MoETest.MoETest_Relu (0 ms)
+[ RUN      ] MoETest.MoETest_Mixtral
+[       OK ] MoETest.MoETest_Mixtral (0 ms)
+[ RUN      ] MoETest.QMoETest_Mixtral_Int4
+[       OK ] MoETest.QMoETest_Mixtral_Int4 (0 ms)
+[ RUN      ] MoETest.QMoETest_CPU_Int4_MLAS
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1404: Skipped
+Skipping CPU QMoE test
+
+[  SKIPPED ] MoETest.QMoETest_CPU_Int4_MLAS (1 ms)
+[ RUN      ] MoETest.QMoETest_CPU_Int8_MLAS
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1473: Skipped
+Skipping CPU QMoE test
+
+[  SKIPPED ] MoETest.QMoETest_CPU_Int8_MLAS (0 ms)
+[ RUN      ] MoETest.QMoETest_CPU_FC3_Error
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1543: Skipped
+Skipping CPU QMoE test
+
+[  SKIPPED ] MoETest.QMoETest_CPU_FC3_Error (0 ms)
+[ RUN      ] MoETest.QMoETest_CPU_SwiGLU_Int4
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1620: Skipped
+Skipping CPU QMoE test
+
+[  SKIPPED ] MoETest.QMoETest_CPU_SwiGLU_Int4 (0 ms)
+[ RUN      ] MoETest.QMoETest_CPU_SwiGLU_Int8
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/moe_test.cc:1689: Skipped
+Skipping CPU QMoE test
+
+[  SKIPPED ] MoETest.QMoETest_CPU_SwiGLU_Int8 (0 ms)
+[ RUN      ] MoETest.MoECpuTest_BasicSwiGLU
+[       OK ] MoETest.MoECpuTest_BasicSwiGLU (280 ms)
+[----------] 10 tests from MoETest (291 ms total)
+
+[----------] Global test environment tear-down
+[==========] 10 tests from 1 test suite ran. (295 ms total)
+[  PASSED  ] 5 tests.
+[  SKIPPED ] 5 tests, listed below:
+[  SKIPPED ] MoETest.QMoETest_CPU_Int4_MLAS
+[  SKIPPED ] MoETest.QMoETest_CPU_Int8_MLAS
+[  SKIPPED ] MoETest.QMoETest_CPU_FC3_Error
+[  SKIPPED ] MoETest.QMoETest_CPU_SwiGLU_Int4
+[  SKIPPED ] MoETest.QMoETest_CPU_SwiGLU_Int8

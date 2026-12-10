@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.067" timestamp="2026-12-09T21:50:18.548" name="AllTests">
+  <testsuite name="RealCAPITestsFixture" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.052" timestamp="2026-12-09T21:50:18.553">
+    <testcase name="CCppApiLoggerGetLoggingSeverityLevel" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/logging_apis/test_logging_apis.cc" line="103" status="run" result="completed" time="0.002" timestamp="2026-12-09T21:50:18.553" classname="RealCAPITestsFixture" />
+    <testcase name="CApiLoggerLogMessage" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/logging_apis/test_logging_apis.cc" line="132" status="run" result="completed" time="0.03" timestamp="2026-12-09T21:50:18.557" classname="RealCAPITestsFixture" />
+    <testcase name="CppApiORTCXXLOG" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/logging_apis/test_logging_apis.cc" line="175" status="run" result="completed" time="0.003" timestamp="2026-12-09T21:50:18.588" classname="RealCAPITestsFixture" />
+    <testcase name="CppApiORTCXXLOGF" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/logging_apis/test_logging_apis.cc" line="215" status="run" result="completed" time="0.014" timestamp="2026-12-09T21:50:18.591" classname="RealCAPITestsFixture" />
+  </testsuite>
+  <testsuite name="MockCAPITestsFixture" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.008" timestamp="2026-12-09T21:50:18.606">
+    <testcase name="CppLogMacroBypassCApiCall" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/logging_apis/test_logging_apis.cc" line="274" status="run" result="completed" time="0.008" timestamp="2026-12-09T21:50:18.606" classname="MockCAPITestsFixture" />
+  </testsuite>
+</testsuites>

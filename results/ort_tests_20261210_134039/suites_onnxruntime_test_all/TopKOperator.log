@@ -1,0 +1,116 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TopKOperator.*
+[==========] Running 53 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 53 tests from TopKOperator
+[ RUN      ] TopKOperator.Top1DefaultAxisOpset9
+[       OK ] TopKOperator.Top1DefaultAxisOpset9 (189 ms)
+[ RUN      ] TopKOperator.Top1DefaultAxisOpset9_double
+[       OK ] TopKOperator.Top1DefaultAxisOpset9_double (6 ms)
+[ RUN      ] TopKOperator.Top2DefaultAxisOpset9
+[       OK ] TopKOperator.Top2DefaultAxisOpset9 (4 ms)
+[ RUN      ] TopKOperator.Top2DefaultAxisOpset9_double
+[       OK ] TopKOperator.Top2DefaultAxisOpset9_double (5 ms)
+[ RUN      ] TopKOperator.Top3DefaultAxisOpset9
+[       OK ] TopKOperator.Top3DefaultAxisOpset9 (4 ms)
+[ RUN      ] TopKOperator.Top3DefaultAxisOpset9_double
+[       OK ] TopKOperator.Top3DefaultAxisOpset9_double (4 ms)
+[ RUN      ] TopKOperator.TopAllDefaultAxisOpset9
+[       OK ] TopKOperator.TopAllDefaultAxisOpset9 (5 ms)
+[ RUN      ] TopKOperator.TopAllDefaultAxisOpset9_double
+[       OK ] TopKOperator.TopAllDefaultAxisOpset9_double (4 ms)
+[ RUN      ] TopKOperator.Top1ExplicitAxisOpset9
+[       OK ] TopKOperator.Top1ExplicitAxisOpset9 (4 ms)
+[ RUN      ] TopKOperator.Top1ExplicitAxisOpset9_double
+[       OK ] TopKOperator.Top1ExplicitAxisOpset9_double (4 ms)
+[ RUN      ] TopKOperator.Top2ExplicitAxisOpset9
+[       OK ] TopKOperator.Top2ExplicitAxisOpset9 (4 ms)
+[ RUN      ] TopKOperator.Top2ExplicitAxisOpset9_double
+[       OK ] TopKOperator.Top2ExplicitAxisOpset9_double (4 ms)
+[ RUN      ] TopKOperator.Top3ExplicitAxisOpset9
+[       OK ] TopKOperator.Top3ExplicitAxisOpset9 (4 ms)
+[ RUN      ] TopKOperator.Top3ExplicitAxisOpset9_double
+[       OK ] TopKOperator.Top3ExplicitAxisOpset9_double (4 ms)
+[ RUN      ] TopKOperator.TopAllExplicitAxisOpset9
+[       OK ] TopKOperator.TopAllExplicitAxisOpset9 (4 ms)
+[ RUN      ] TopKOperator.TopAllExplicitAxisOpset9_double
+[       OK ] TopKOperator.TopAllExplicitAxisOpset9_double (4 ms)
+[ RUN      ] TopKOperator.TopAllExplicitAxis1DInputOpset9
+[       OK ] TopKOperator.TopAllExplicitAxis1DInputOpset9 (4 ms)
+[ RUN      ] TopKOperator.TopAllExplicitAxis1DInputOpset9_double
+[       OK ] TopKOperator.TopAllExplicitAxis1DInputOpset9_double (5 ms)
+[ RUN      ] TopKOperator.Top1ExplicitAxisMultiDInputOpset9
+[       OK ] TopKOperator.Top1ExplicitAxisMultiDInputOpset9 (4 ms)
+[ RUN      ] TopKOperator.Top1ExplicitAxisMultiDInputOpset9_double
+[       OK ] TopKOperator.Top1ExplicitAxisMultiDInputOpset9_double (4 ms)
+[ RUN      ] TopKOperator.InvalidKOpset9
+[       OK ] TopKOperator.InvalidKOpset9 (4 ms)
+[ RUN      ] TopKOperator.InvalidKOpset9_double
+[       OK ] TopKOperator.InvalidKOpset9_double (1 ms)
+[ RUN      ] TopKOperator.Top0DefaultAxisLargestElements
+[       OK ] TopKOperator.Top0DefaultAxisLargestElements (23 ms)
+[ RUN      ] TopKOperator.Top1DefaultAxisLargestElements
+[       OK ] TopKOperator.Top1DefaultAxisLargestElements (31 ms)
+[ RUN      ] TopKOperator.Top2DefaultAxisLargestElements
+[       OK ] TopKOperator.Top2DefaultAxisLargestElements (34 ms)
+[ RUN      ] TopKOperator.Top3DefaultAxisLargestElements
+[       OK ] TopKOperator.Top3DefaultAxisLargestElements (32 ms)
+[ RUN      ] TopKOperator.TopAllDefaultAxisLargestElements
+[       OK ] TopKOperator.TopAllDefaultAxisLargestElements (33 ms)
+[ RUN      ] TopKOperator.Top1ExplicitAxisLargestElements
+[       OK ] TopKOperator.Top1ExplicitAxisLargestElements (30 ms)
+[ RUN      ] TopKOperator.Top2ExplicitAxisLargestElements
+[       OK ] TopKOperator.Top2ExplicitAxisLargestElements (29 ms)
+[ RUN      ] TopKOperator.Top3ExplicitAxisLargestElements
+[       OK ] TopKOperator.Top3ExplicitAxisLargestElements (27 ms)
+[ RUN      ] TopKOperator.TopAllExplicitAxisLargestElements
+[       OK ] TopKOperator.TopAllExplicitAxisLargestElements (29 ms)
+[ RUN      ] TopKOperator.TopAllExplicitAxis1DInputLargestElements
+[       OK ] TopKOperator.TopAllExplicitAxis1DInputLargestElements (33 ms)
+[ RUN      ] TopKOperator.TopAllExplicitAxis1DLargeInputLargestElements
+[       OK ] TopKOperator.TopAllExplicitAxis1DLargeInputLargestElements (29 ms)
+[ RUN      ] TopKOperator.Top1ExplicitAxisMultiDInputLargestElements
+[       OK ] TopKOperator.Top1ExplicitAxisMultiDInputLargestElements (29 ms)
+[ RUN      ] TopKOperator.Top2DefaultAxisSmallestElements
+[       OK ] TopKOperator.Top2DefaultAxisSmallestElements (23 ms)
+[ RUN      ] TopKOperator.Top3ExplicitAxisSmallestElements
+[       OK ] TopKOperator.Top3ExplicitAxisSmallestElements (22 ms)
+[ RUN      ] TopKOperator.Top3ExplicitAxisInfinity
+[       OK ] TopKOperator.Top3ExplicitAxisInfinity (17 ms)
+[ RUN      ] TopKOperator.Top1ExplicitAxisMultiDInputSmallestElements
+[       OK ] TopKOperator.Top1ExplicitAxisMultiDInputSmallestElements (48 ms)
+[ RUN      ] TopKOperator.NthElement
+[       OK ] TopKOperator.NthElement (4 ms)
+[ RUN      ] TopKOperator.NthElement_double
+[       OK ] TopKOperator.NthElement_double (4 ms)
+[ RUN      ] TopKOperator.NthElementHalf
+[       OK ] TopKOperator.NthElementHalf (0 ms)
+[ RUN      ] TopKOperator.NthElementHalf_NegtiveVals
+[       OK ] TopKOperator.NthElementHalf_NegtiveVals (0 ms)
+[ RUN      ] TopKOperator.SmallArrayTopKSorted
+[       OK ] TopKOperator.SmallArrayTopKSorted (5 ms)
+[ RUN      ] TopKOperator.SmallArrayTopKSorted_double
+[       OK ] TopKOperator.SmallArrayTopKSorted_double (4 ms)
+[ RUN      ] TopKOperator.MediumArrayTopKSorted
+[       OK ] TopKOperator.MediumArrayTopKSorted (4 ms)
+[ RUN      ] TopKOperator.MediumArrayTopKSorted_double
+[       OK ] TopKOperator.MediumArrayTopKSorted_double (5 ms)
+[ RUN      ] TopKOperator.BigArrayTopKSorted
+[       OK ] TopKOperator.BigArrayTopKSorted (5 ms)
+[ RUN      ] TopKOperator.BigArrayTopKSorted_double
+[       OK ] TopKOperator.BigArrayTopKSorted_double (5 ms)
+[ RUN      ] TopKOperator.BigArrayBigTopKSorted
+[       OK ] TopKOperator.BigArrayBigTopKSorted (6 ms)
+[ RUN      ] TopKOperator.BigArrayBigTopKSorted_double
+[       OK ] TopKOperator.BigArrayBigTopKSorted_double (6 ms)
+[ RUN      ] TopKOperator.Top3AllSame
+[       OK ] TopKOperator.Top3AllSame (35 ms)
+[ RUN      ] TopKOperator.PriorityQueueThreaded
+[       OK ] TopKOperator.PriorityQueueThreaded (8 ms)
+[ RUN      ] TopKOperator.SelectTopKThreaded
+[       OK ] TopKOperator.SelectTopKThreaded (10 ms)
+[----------] 53 tests from TopKOperator (903 ms total)
+
+[----------] Global test environment tear-down
+[==========] 53 tests from 1 test suite ran. (908 ms total)
+[  PASSED  ] 53 tests.

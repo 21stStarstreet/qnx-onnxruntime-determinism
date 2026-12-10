@@ -1,0 +1,13 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = MatMulNBits.*
+[==========] Running 9 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 9 tests from MatMulNBits
+[ RUN      ] MatMulNBits.Float32_4b_Accuracy0
+[       OK ] MatMulNBits.Float32_4b_Accuracy0 (9969 ms)
+[ RUN      ] MatMulNBits.Float32_4b_Accuracy1
+[       OK ] MatMulNBits.Float32_4b_Accuracy1 (6192 ms)
+[ RUN      ] MatMulNBits.Float32_4b_Accuracy4
+[       OK ] MatMulNBits.Float32_4b_Accuracy4 (10116 ms)
+[ RUN      ] MatMulNBits.Float16_4b_Accuracy2
+Illegal instruction 

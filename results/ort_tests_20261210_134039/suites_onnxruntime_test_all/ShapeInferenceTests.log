@@ -1,0 +1,32 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ShapeInferenceTests.*
+[==========] Running 11 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 11 tests from ShapeInferenceTests
+[ RUN      ] ShapeInferenceTests.embedding_float
+[       OK ] ShapeInferenceTests.embedding_float (7 ms)
+[ RUN      ] ShapeInferenceTests.embedding_zero_dim_int
+[       OK ] ShapeInferenceTests.embedding_zero_dim_int (1 ms)
+[ RUN      ] ShapeInferenceTests.embedding_long
+[       OK ] ShapeInferenceTests.embedding_long (0 ms)
+[ RUN      ] ShapeInferenceTests.embedding_with_padding
+[       OK ] ShapeInferenceTests.embedding_with_padding (1 ms)
+[ RUN      ] ShapeInferenceTests.embedding_with_scale_grad
+[       OK ] ShapeInferenceTests.embedding_with_scale_grad (1 ms)
+[ RUN      ] ShapeInferenceTests.tri_upper_float
+[       OK ] ShapeInferenceTests.tri_upper_float (1 ms)
+[ RUN      ] ShapeInferenceTests.tri_upper_zero_dim_int
+[       OK ] ShapeInferenceTests.tri_upper_zero_dim_int (1 ms)
+[ RUN      ] ShapeInferenceTests.tri_upper_4d_long
+[       OK ] ShapeInferenceTests.tri_upper_4d_long (0 ms)
+[ RUN      ] ShapeInferenceTests.tri_lower_float
+[       OK ] ShapeInferenceTests.tri_lower_float (0 ms)
+[ RUN      ] ShapeInferenceTests.tri_lower_4d_int
+[       OK ] ShapeInferenceTests.tri_lower_4d_int (1 ms)
+[ RUN      ] ShapeInferenceTests.tri_lower_zero_dim_long
+[       OK ] ShapeInferenceTests.tri_lower_zero_dim_long (0 ms)
+[----------] 11 tests from ShapeInferenceTests (23 ms total)
+
+[----------] Global test environment tear-down
+[==========] 11 tests from 1 test suite ran. (28 ms total)
+[  PASSED  ] 11 tests.

@@ -1,0 +1,191 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = Conv2d_SingleThread.*
+[==========] Running 88 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 88 tests from Conv2d_SingleThread
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (4 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH2/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH2/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH1/KW2/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH1/KW2/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H2/W2/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H2/W2/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H2/W2/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H2/W2/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H4/W4/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H4/W4/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H4/W4/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H4/W4/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H4/W4/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H4/W4/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H4/W4/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H4/W4/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (1 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H4/W4/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H4/W4/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H4/W4/KH4/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H4/W4/KH4/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H4/W4/KH1/KW4/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H4/W4/KH1/KW4/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H4/W4/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H4/W4/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H4/W4/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H4/W4/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H4/W4/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H4/W4/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H4/W4/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H4/W4/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H8/W8/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H8/W8/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (2 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H8/W8/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H8/W8/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (1 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H8/W8/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H8/W8/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1 (1 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H8/W8/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H8/W8/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (4 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H8/W8/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H8/W8/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H8/W8/KH8/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H8/W8/KH8/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H8/W8/KH1/KW8/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H8/W8/KH1/KW8/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H8/W8/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H8/W8/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H8/W8/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H8/W8/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H8/W8/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H8/W8/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H8/W8/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H8/W8/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H16/W16/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H16/W16/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (15 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H16/W16/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H16/W16/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (6 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H16/W16/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H16/W16/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1 (11 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H16/W16/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H16/W16/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (18 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H16/W16/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H16/W16/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (1 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H16/W16/KH16/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H16/W16/KH16/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (1 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H16/W16/KH1/KW16/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H16/W16/KH1/KW16/Pad0,0,0,0/Dilation1,1/Stride1,1 (1 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H16/W16/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H16/W16/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (1 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H16/W16/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H16/W16/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H16/W16/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H16/W16/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (1 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H16/W16/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H16/W16/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H32/W32/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H32/W32/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (58 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H32/W32/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H32/W32/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (14 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H32/W32/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H32/W32/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1 (46 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H32/W32/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H32/W32/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (63 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H32/W32/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H32/W32/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (8 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H32/W32/KH32/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H32/W32/KH32/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (7 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H32/W32/KH1/KW32/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H32/W32/KH1/KW32/Pad0,0,0,0/Dilation1,1/Stride1,1 (7 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H32/W32/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H32/W32/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (5 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H32/W32/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H32/W32/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (1 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H32/W32/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H32/W32/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (6 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H32/W32/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H32/W32/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2 (1 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H64/W64/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H64/W64/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (251 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H64/W64/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H64/W64/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (57 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H64/W64/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H64/W64/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1 (206 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H64/W64/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H64/W64/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (247 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H64/W64/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H64/W64/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (33 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H64/W64/KH64/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H64/W64/KH64/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (27 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H64/W64/KH1/KW64/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H64/W64/KH1/KW64/Pad0,0,0,0/Dilation1,1/Stride1,1 (26 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H64/W64/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H64/W64/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (19 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H64/W64/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H64/W64/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (5 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H64/W64/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H64/W64/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (19 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H64/W64/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H64/W64/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2 (5 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (1005 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (221 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1 (909 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (910 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H128/W128/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H128/W128/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (119 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H128/W128/KH128/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H128/W128/KH128/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (104 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H128/W128/KH1/KW128/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H128/W128/KH1/KW128/Pad0,0,0,0/Dilation1,1/Stride1,1 (106 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (76 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (21 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (77 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2 (23 ms)
+[----------] 88 tests from Conv2d_SingleThread (4915 ms total)
+
+[----------] Global test environment tear-down
+[==========] 88 tests from 1 test suite ran. (4925 ms total)
+[  PASSED  ] 88 tests.

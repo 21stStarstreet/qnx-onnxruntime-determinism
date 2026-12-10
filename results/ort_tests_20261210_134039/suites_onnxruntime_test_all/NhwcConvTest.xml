@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="6" failures="0" disabled="0" errors="0" time="0.01" timestamp="2026-12-10T06:31:50.168" name="AllTests">
+  <testsuite name="NhwcConvTest" tests="6" failures="0" disabled="0" skipped="0" errors="0" time="0.006" timestamp="2026-12-10T06:31:50.172">
+    <testcase name="Conv2D_2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_conv_op_test.cc" line="111" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:31:50.172" classname="NhwcConvTest" />
+    <testcase name="Conv2D_Bias_1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_conv_op_test.cc" line="157" status="run" result="completed" time="0." timestamp="2026-12-10T06:31:50.174" classname="NhwcConvTest" />
+    <testcase name="Conv2D_AutoPad1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_conv_op_test.cc" line="180" status="run" result="completed" time="0." timestamp="2026-12-10T06:31:50.175" classname="NhwcConvTest" />
+    <testcase name="Conv2D_AutoPad2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_conv_op_test.cc" line="207" status="run" result="completed" time="0." timestamp="2026-12-10T06:31:50.176" classname="NhwcConvTest" />
+    <testcase name="Conv2D_asymmetric_padding1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_conv_op_test.cc" line="238" status="run" result="completed" time="0." timestamp="2026-12-10T06:31:50.177" classname="NhwcConvTest" />
+    <testcase name="Conv2D_asymmetric_padding2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_conv_op_test.cc" line="261" status="run" result="completed" time="0." timestamp="2026-12-10T06:31:50.178" classname="NhwcConvTest" />
+  </testsuite>
+</testsuites>

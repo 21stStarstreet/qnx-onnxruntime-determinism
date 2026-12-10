@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = FeatureVectorizer.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from FeatureVectorizer
+[ RUN      ] FeatureVectorizer.BasicFunctionality
+[       OK ] FeatureVectorizer.BasicFunctionality (187 ms)
+[ RUN      ] FeatureVectorizer.HandleInputDimensionMismatch
+[       OK ] FeatureVectorizer.HandleInputDimensionMismatch (4 ms)
+[ RUN      ] FeatureVectorizer.Batch
+[       OK ] FeatureVectorizer.Batch (5 ms)
+[ RUN      ] FeatureVectorizer.BatchWith3DInput
+[       OK ] FeatureVectorizer.BatchWith3DInput (3 ms)
+[----------] 4 tests from FeatureVectorizer (203 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (207 ms total)
+[  PASSED  ] 4 tests.

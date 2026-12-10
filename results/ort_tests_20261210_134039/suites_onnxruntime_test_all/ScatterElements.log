@@ -1,0 +1,30 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ScatterElements.*
+[==========] Running 10 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 10 tests from ScatterElements
+[ RUN      ] ScatterElements.AddReduction
+[       OK ] ScatterElements.AddReduction (187 ms)
+[ RUN      ] ScatterElements.AddReductionAxis1
+[       OK ] ScatterElements.AddReductionAxis1 (4 ms)
+[ RUN      ] ScatterElements.MulReduction
+[       OK ] ScatterElements.MulReduction (4 ms)
+[ RUN      ] ScatterElements.MulReductionAxis1
+[       OK ] ScatterElements.MulReductionAxis1 (4 ms)
+[ RUN      ] ScatterElements.MaxReduction_MLFloat16
+[       OK ] ScatterElements.MaxReduction_MLFloat16 (5 ms)
+[ RUN      ] ScatterElements.MaxReduction_Float
+[       OK ] ScatterElements.MaxReduction_Float (4 ms)
+[ RUN      ] ScatterElements.MaxReduction_Double
+[       OK ] ScatterElements.MaxReduction_Double (5 ms)
+[ RUN      ] ScatterElements.MinReduction_MLFloat16
+[       OK ] ScatterElements.MinReduction_MLFloat16 (4 ms)
+[ RUN      ] ScatterElements.MinReduction_Float
+[       OK ] ScatterElements.MinReduction_Float (4 ms)
+[ RUN      ] ScatterElements.MinReduction_Double
+[       OK ] ScatterElements.MinReduction_Double (4 ms)
+[----------] 10 tests from ScatterElements (237 ms total)
+
+[----------] Global test environment tear-down
+[==========] 10 tests from 1 test suite ran. (241 ms total)
+[  PASSED  ] 10 tests.

@@ -1,0 +1,82 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = QLinearGlobalAveragePool.*
+[==========] Running 36 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 36 tests from QLinearGlobalAveragePool
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_1x1x32x32
+[       OK ] QLinearGlobalAveragePool.Nhwc_1x1x32x32 (188 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_1x32x32x1
+[       OK ] QLinearGlobalAveragePool.Nchw_1x32x32x1 (4 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_1x256x8x8
+[       OK ] QLinearGlobalAveragePool.Nhwc_1x256x8x8 (6 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_1x8x8x256
+[       OK ] QLinearGlobalAveragePool.Nchw_1x8x8x256 (5 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_1x255x7x7
+[       OK ] QLinearGlobalAveragePool.Nhwc_1x255x7x7 (5 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_1x7x7x255
+[       OK ] QLinearGlobalAveragePool.Nchw_1x7x7x255 (5 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_1x255x8x8
+[       OK ] QLinearGlobalAveragePool.Nhwc_1x255x8x8 (5 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_1x8x8x255
+[       OK ] QLinearGlobalAveragePool.Nchw_1x8x8x255 (6 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_1x256x7x7
+[       OK ] QLinearGlobalAveragePool.Nhwc_1x256x7x7 (5 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_1x7x7x256
+[       OK ] QLinearGlobalAveragePool.Nchw_1x7x7x256 (4 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_3x256x8x8
+[       OK ] QLinearGlobalAveragePool.Nhwc_3x256x8x8 (9 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_3x8x8x256
+[       OK ] QLinearGlobalAveragePool.Nchw_3x8x8x256 (8 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_3x255x7x7
+[       OK ] QLinearGlobalAveragePool.Nhwc_3x255x7x7 (7 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_3x7x7x255
+[       OK ] QLinearGlobalAveragePool.Nchw_3x7x7x255 (8 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_3x255x8x8
+[       OK ] QLinearGlobalAveragePool.Nhwc_3x255x8x8 (8 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_3x8x8x255
+[       OK ] QLinearGlobalAveragePool.Nchw_3x8x8x255 (8 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_3x256x7x7
+[       OK ] QLinearGlobalAveragePool.Nhwc_3x256x7x7 (6 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_3x7x7x256
+[       OK ] QLinearGlobalAveragePool.Nchw_3x7x7x256 (8 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_1x1x32x32_S8
+[       OK ] QLinearGlobalAveragePool.Nhwc_1x1x32x32_S8 (7 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_1x32x32x1_S8
+[       OK ] QLinearGlobalAveragePool.Nchw_1x32x32x1_S8 (4 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_1x256x8x8_S8
+[       OK ] QLinearGlobalAveragePool.Nhwc_1x256x8x8_S8 (5 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_1x8x8x256_S8
+[       OK ] QLinearGlobalAveragePool.Nchw_1x8x8x256_S8 (5 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_1x255x7x7_S8
+[       OK ] QLinearGlobalAveragePool.Nhwc_1x255x7x7_S8 (5 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_1x7x7x255_S8
+[       OK ] QLinearGlobalAveragePool.Nchw_1x7x7x255_S8 (4 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_1x255x8x8_S8
+[       OK ] QLinearGlobalAveragePool.Nhwc_1x255x8x8_S8 (5 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_1x8x8x255_S8
+[       OK ] QLinearGlobalAveragePool.Nchw_1x8x8x255_S8 (5 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_1x256x7x7_S8
+[       OK ] QLinearGlobalAveragePool.Nhwc_1x256x7x7_S8 (6 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_1x7x7x256_S8
+[       OK ] QLinearGlobalAveragePool.Nchw_1x7x7x256_S8 (5 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_3x256x8x8_S8
+[       OK ] QLinearGlobalAveragePool.Nhwc_3x256x8x8_S8 (9 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_3x8x8x256_S8
+[       OK ] QLinearGlobalAveragePool.Nchw_3x8x8x256_S8 (7 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_3x255x7x7_S8
+[       OK ] QLinearGlobalAveragePool.Nhwc_3x255x7x7_S8 (6 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_3x7x7x255_S8
+[       OK ] QLinearGlobalAveragePool.Nchw_3x7x7x255_S8 (7 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_3x255x8x8_S8
+[       OK ] QLinearGlobalAveragePool.Nhwc_3x255x8x8_S8 (7 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_3x8x8x255_S8
+[       OK ] QLinearGlobalAveragePool.Nchw_3x8x8x255_S8 (7 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nhwc_3x256x7x7_S8
+[       OK ] QLinearGlobalAveragePool.Nhwc_3x256x7x7_S8 (7 ms)
+[ RUN      ] QLinearGlobalAveragePool.Nchw_3x7x7x256_S8
+[       OK ] QLinearGlobalAveragePool.Nchw_3x7x7x256_S8 (7 ms)
+[----------] 36 tests from QLinearGlobalAveragePool (449 ms total)
+
+[----------] Global test environment tear-down
+[==========] 36 tests from 1 test suite ran. (453 ms total)
+[  PASSED  ] 36 tests.

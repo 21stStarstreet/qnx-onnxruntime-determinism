@@ -1,0 +1,24 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = Identity.*
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from Identity
+[ RUN      ] Identity.FloatType
+[       OK ] Identity.FloatType (176 ms)
+[ RUN      ] Identity.StringType
+[       OK ] Identity.StringType (4 ms)
+[ RUN      ] Identity.SequenceType
+[       OK ] Identity.SequenceType (7 ms)
+[ RUN      ] Identity.OptionalTensorType_NonNone
+[       OK ] Identity.OptionalTensorType_NonNone (4 ms)
+[ RUN      ] Identity.OptionalTensorType_None
+[       OK ] Identity.OptionalTensorType_None (2 ms)
+[ RUN      ] Identity.OptionalTensorSequenceType_NonNone
+[       OK ] Identity.OptionalTensorSequenceType_NonNone (3 ms)
+[ RUN      ] Identity.OptionalTensorSequenceType_None
+[       OK ] Identity.OptionalTensorSequenceType_None (3 ms)
+[----------] 7 tests from Identity (207 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (212 ms total)
+[  PASSED  ] 7 tests.

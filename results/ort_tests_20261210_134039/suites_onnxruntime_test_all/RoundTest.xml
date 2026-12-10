@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="3" failures="0" disabled="0" errors="0" time="0.199" timestamp="2026-12-10T06:34:50.186" name="AllTests">
+  <testsuite name="RoundTest" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0.194" timestamp="2026-12-10T06:34:50.191">
+    <testcase name="SimpleTestFloat" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/round_test.cc" line="12" status="run" result="completed" time="0.182" timestamp="2026-12-10T06:34:50.191" classname="RoundTest" />
+    <testcase name="SimpleTestDouble" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/round_test.cc" line="19" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:34:50.374" classname="RoundTest" />
+    <testcase name="SimpleTestFloat16" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/round_test.cc" line="26" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:34:50.381" classname="RoundTest" />
+  </testsuite>
+</testsuites>

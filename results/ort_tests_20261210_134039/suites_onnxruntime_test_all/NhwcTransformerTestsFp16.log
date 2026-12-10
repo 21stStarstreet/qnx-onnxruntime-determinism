@@ -1,0 +1,35 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = NhwcTransformerTestsFp16.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from NhwcTransformerTestsFp16
+[ RUN      ] NhwcTransformerTestsFp16.ConvFp16
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc:568: Skipped
+Skipping test because FP16 acceleration support was not detected.
+
+[  SKIPPED ] NhwcTransformerTestsFp16.ConvFp16 (2 ms)
+[ RUN      ] NhwcTransformerTestsFp16.ConvMaxPoolFp16
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc:568: Skipped
+Skipping test because FP16 acceleration support was not detected.
+
+[  SKIPPED ] NhwcTransformerTestsFp16.ConvMaxPoolFp16 (0 ms)
+[ RUN      ] NhwcTransformerTestsFp16.ConvGlobalAveragePoolFp16
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc:568: Skipped
+Skipping test because FP16 acceleration support was not detected.
+
+[  SKIPPED ] NhwcTransformerTestsFp16.ConvGlobalAveragePoolFp16 (0 ms)
+[ RUN      ] NhwcTransformerTestsFp16.ConvAveragePoolFp16
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc:568: Skipped
+Skipping test because FP16 acceleration support was not detected.
+
+[  SKIPPED ] NhwcTransformerTestsFp16.ConvAveragePoolFp16 (0 ms)
+[----------] 4 tests from NhwcTransformerTestsFp16 (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (9 ms total)
+[  PASSED  ] 0 tests.
+[  SKIPPED ] 4 tests, listed below:
+[  SKIPPED ] NhwcTransformerTestsFp16.ConvFp16
+[  SKIPPED ] NhwcTransformerTestsFp16.ConvMaxPoolFp16
+[  SKIPPED ] NhwcTransformerTestsFp16.ConvGlobalAveragePoolFp16
+[  SKIPPED ] NhwcTransformerTestsFp16.ConvAveragePoolFp16

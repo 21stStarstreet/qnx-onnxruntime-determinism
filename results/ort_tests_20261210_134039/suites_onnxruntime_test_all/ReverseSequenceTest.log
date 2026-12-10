@@ -1,0 +1,33 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ReverseSequenceTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from ReverseSequenceTest
+[ RUN      ] ReverseSequenceTest.BatchMajor
+[       OK ] ReverseSequenceTest.BatchMajor (189 ms)
+[ RUN      ] ReverseSequenceTest.TimeMajor
+[       OK ] ReverseSequenceTest.TimeMajor (4 ms)
+[ RUN      ] ReverseSequenceTest.LargerDim2
+[       OK ] ReverseSequenceTest.LargerDim2 (5 ms)
+[ RUN      ] ReverseSequenceTest.Strings
+[       OK ] ReverseSequenceTest.Strings (5 ms)
+[ RUN      ] ReverseSequenceTest.InvalidInput
+[1;31m2026-12-10 06:37:43.600114 [E:onnxruntime:ReverseSequence, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/tensor/reverse_sequence.h:20 onnxruntime::ReverseSequenceOp::ReverseSequenceOp(const onnxruntime::OpKernelInfo&) batch_axis < 2 was false. Invalid batch_axis of 2. Must be 0 or 1
+[m
+[1;31m2026-12-10 06:37:43.605192 [E:onnxruntime:ReverseSequence, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/tensor/reverse_sequence.h:21 onnxruntime::ReverseSequenceOp::ReverseSequenceOp(const onnxruntime::OpKernelInfo&) time_axis < 2 was false. Invalid time_axis of 2. Must be 0 or 1
+[m
+[1;31m2026-12-10 06:37:43.608107 [E:onnxruntime:ReverseSequence, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/tensor/reverse_sequence.h:23 onnxruntime::ReverseSequenceOp::ReverseSequenceOp(const onnxruntime::OpKernelInfo&) batch_axis != time_axis was false. time_axis and batch_axis must have different values but both are 1
+[m
+[1;31m2026-12-10 06:37:43.611416 [E:onnxruntime:ReverseSequence, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ReverseSequence node. Name:'node1' Status Message: sequence_lens shape must be {batch_size}. Got:{3}. batch_size=2[m
+[       OK ] ReverseSequenceTest.InvalidInput (21 ms)
+[ RUN      ] ReverseSequenceTest.BadLength
+[0;93m2026-12-10 06:37:43.616398 [W:onnxruntime:Default, graph.cc:120 MergeShapeInfo] Error merging shape info for output. 'Y' source:{2,4,1} target:{0}. Falling back to lenient merge.[m
+[1;31m2026-12-10 06:37:43.644361 [E:onnxruntime:, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ReverseSequence node. Name:'node1' Status Message: Invalid sequence length: -2. Value must be in range [0,4][m
+[0;93m2026-12-10 06:37:43.649430 [W:onnxruntime:Default, graph.cc:120 MergeShapeInfo] Error merging shape info for output. 'Y' source:{2,4,1} target:{0}. Falling back to lenient merge.[m
+[1;31m2026-12-10 06:37:43.654240 [E:onnxruntime:, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ReverseSequence node. Name:'node1' Status Message: Invalid sequence length: 6. Value must be in range [0,4][m
+[       OK ] ReverseSequenceTest.BadLength (42 ms)
+[----------] 6 tests from ReverseSequenceTest (273 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (278 ms total)
+[  PASSED  ] 6 tests.

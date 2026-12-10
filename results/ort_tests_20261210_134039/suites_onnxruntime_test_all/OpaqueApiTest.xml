@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.206" timestamp="2026-12-10T06:33:48.704" name="AllTests">
+  <testsuite name="OpaqueApiTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.199" timestamp="2026-12-10T06:33:48.710">
+    <testcase name="RunModelWithOpaqueInputOutput" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/opaque_api/test_opaque_api.cc" line="194" status="run" result="completed" time="0.198" timestamp="2026-12-10T06:33:48.710" classname="OpaqueApiTest" />
+  </testsuite>
+</testsuites>

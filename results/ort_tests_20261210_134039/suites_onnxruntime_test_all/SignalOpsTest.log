@@ -1,0 +1,48 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SignalOpsTest.*
+[==========] Running 19 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 19 tests from SignalOpsTest
+[ RUN      ] SignalOpsTest.DFT17_Float_naive
+[       OK ] SignalOpsTest.DFT17_Float_naive (187 ms)
+[ RUN      ] SignalOpsTest.DFT20_Float_naive
+[       OK ] SignalOpsTest.DFT20_Float_naive (7 ms)
+[ RUN      ] SignalOpsTest.DFT17_Float_naive_onesided
+[       OK ] SignalOpsTest.DFT17_Float_naive_onesided (3 ms)
+[ RUN      ] SignalOpsTest.DFT20_Float_naive_onesided
+[       OK ] SignalOpsTest.DFT20_Float_naive_onesided (4 ms)
+[ RUN      ] SignalOpsTest.DFT17_Float_radix2
+[       OK ] SignalOpsTest.DFT17_Float_radix2 (4 ms)
+[ RUN      ] SignalOpsTest.DFT20_Float_radix2
+[       OK ] SignalOpsTest.DFT20_Float_radix2 (3 ms)
+[ RUN      ] SignalOpsTest.DFT17_Float_radix2_onesided
+[       OK ] SignalOpsTest.DFT17_Float_radix2_onesided (3 ms)
+[ RUN      ] SignalOpsTest.DFT20_Float_radix2_onesided
+[       OK ] SignalOpsTest.DFT20_Float_radix2_onesided (3 ms)
+[ RUN      ] SignalOpsTest.DFT17_Float_inverse
+[       OK ] SignalOpsTest.DFT17_Float_inverse (4 ms)
+[ RUN      ] SignalOpsTest.DFT20_Float_inverse
+[       OK ] SignalOpsTest.DFT20_Float_inverse (3 ms)
+[ RUN      ] SignalOpsTest.DFT17_invertible_real
+[       OK ] SignalOpsTest.DFT17_invertible_real (66 ms)
+[ RUN      ] SignalOpsTest.DFT20_invertible_real
+[       OK ] SignalOpsTest.DFT20_invertible_real (131 ms)
+[ RUN      ] SignalOpsTest.DFT17_invertible_complex
+[       OK ] SignalOpsTest.DFT17_invertible_complex (61 ms)
+[ RUN      ] SignalOpsTest.DFT20_invertible_complex
+[       OK ] SignalOpsTest.DFT20_invertible_complex (129 ms)
+[ RUN      ] SignalOpsTest.STFTFloat
+[       OK ] SignalOpsTest.STFTFloat (4 ms)
+[ RUN      ] SignalOpsTest.HannWindowFloat
+[       OK ] SignalOpsTest.HannWindowFloat (4 ms)
+[ RUN      ] SignalOpsTest.HammingWindowFloat
+[       OK ] SignalOpsTest.HammingWindowFloat (3 ms)
+[ RUN      ] SignalOpsTest.BlackmanWindowFloat
+[       OK ] SignalOpsTest.BlackmanWindowFloat (3 ms)
+[ RUN      ] SignalOpsTest.MelWeightMatrixFloat
+[       OK ] SignalOpsTest.MelWeightMatrixFloat (5 ms)
+[----------] 19 tests from SignalOpsTest (647 ms total)
+
+[----------] Global test environment tear-down
+[==========] 19 tests from 1 test suite ran. (652 ms total)
+[  PASSED  ] 19 tests.

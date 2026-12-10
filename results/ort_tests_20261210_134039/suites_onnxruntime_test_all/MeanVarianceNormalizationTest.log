@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = MeanVarianceNormalizationTest.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from MeanVarianceNormalizationTest
+[ RUN      ] MeanVarianceNormalizationTest.DefaultAxes
+[       OK ] MeanVarianceNormalizationTest.DefaultAxes (215 ms)
+[ RUN      ] MeanVarianceNormalizationTest.AllAxes
+[       OK ] MeanVarianceNormalizationTest.AllAxes (12 ms)
+[ RUN      ] MeanVarianceNormalizationTest.AxesSubsets5D
+[       OK ] MeanVarianceNormalizationTest.AxesSubsets5D (17 ms)
+[----------] 3 tests from MeanVarianceNormalizationTest (247 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (251 ms total)
+[  PASSED  ] 3 tests.

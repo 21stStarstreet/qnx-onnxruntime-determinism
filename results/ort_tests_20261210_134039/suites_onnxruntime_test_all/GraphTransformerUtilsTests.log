@@ -1,0 +1,14 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GraphTransformerUtilsTests.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from GraphTransformerUtilsTests
+[ RUN      ] GraphTransformerUtilsTests.TestGenerateRewriterules
+[       OK ] GraphTransformerUtilsTests.TestGenerateRewriterules (2 ms)
+[ RUN      ] GraphTransformerUtilsTests.TestGenerateGraphTransformers
+[       OK ] GraphTransformerUtilsTests.TestGenerateGraphTransformers (15 ms)
+[----------] 2 tests from GraphTransformerUtilsTests (19 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (23 ms total)
+[  PASSED  ] 2 tests.

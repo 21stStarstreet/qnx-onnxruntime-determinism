@@ -1,0 +1,22 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = FlattenOpTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from FlattenOpTest
+[ RUN      ] FlattenOpTest.Flatten_axis0
+[       OK ] FlattenOpTest.Flatten_axis0 (192 ms)
+[ RUN      ] FlattenOpTest.Flatten_default_axis
+[       OK ] FlattenOpTest.Flatten_default_axis (4 ms)
+[ RUN      ] FlattenOpTest.Flatten_invalid_axis
+[       OK ] FlattenOpTest.Flatten_invalid_axis (4 ms)
+[ RUN      ] FlattenOpTest.Flatten_axis3
+[       OK ] FlattenOpTest.Flatten_axis3 (3 ms)
+[ RUN      ] FlattenOpTest.Flatten_axis4
+[       OK ] FlattenOpTest.Flatten_axis4 (3 ms)
+[ RUN      ] FlattenOpTest.Flatten_neg_axis3
+[       OK ] FlattenOpTest.Flatten_neg_axis3 (3 ms)
+[----------] 6 tests from FlattenOpTest (214 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (219 ms total)
+[  PASSED  ] 6 tests.

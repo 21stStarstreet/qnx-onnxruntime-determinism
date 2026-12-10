@@ -1,0 +1,20 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TensorGenerator.*
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from TensorGenerator
+[ RUN      ] TensorGenerator.DiscreteFloat
+[       OK ] TensorGenerator.DiscreteFloat (1 ms)
+[ RUN      ] TensorGenerator.DiscreteInt
+[       OK ] TensorGenerator.DiscreteInt (0 ms)
+[ RUN      ] TensorGenerator.CircularFloat
+[       OK ] TensorGenerator.CircularFloat (0 ms)
+[ RUN      ] TensorGenerator.CircularInt
+[       OK ] TensorGenerator.CircularInt (0 ms)
+[ RUN      ] TensorGenerator.CircularBool
+[       OK ] TensorGenerator.CircularBool (0 ms)
+[----------] 5 tests from TensorGenerator (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (10 ms total)
+[  PASSED  ] 5 tests.

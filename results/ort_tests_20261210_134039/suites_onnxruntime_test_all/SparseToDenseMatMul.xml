@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="2" failures="0" disabled="0" errors="0" time="0.242" timestamp="2026-12-10T06:30:48.013" name="AllTests">
+  <testsuite name="SparseToDenseMatMul" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.238" timestamp="2026-12-10T06:30:48.018">
+    <testcase name="TestCsr" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/math/matmul_sparse_test.cc" line="143" status="run" result="completed" time="0.217" timestamp="2026-12-10T06:30:48.018" classname="SparseToDenseMatMul" />
+    <testcase name="TestCoo" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/math/matmul_sparse_test.cc" line="264" status="run" result="completed" time="0.019" timestamp="2026-12-10T06:30:48.236" classname="SparseToDenseMatMul" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,24 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = NarrowTest.*
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from NarrowTest
+[ RUN      ] NarrowTest.Basic
+[       OK ] NarrowTest.Basic (0 ms)
+[ RUN      ] NarrowTest.CharOutOfRange
+[       OK ] NarrowTest.CharOutOfRange (2 ms)
+[ RUN      ] NarrowTest.MinusOneToUint32OutOfRange
+[       OK ] NarrowTest.MinusOneToUint32OutOfRange (0 ms)
+[ RUN      ] NarrowTest.Int32MinToUint32OutOfRange
+[       OK ] NarrowTest.Int32MinToUint32OutOfRange (0 ms)
+[ RUN      ] NarrowTest.UnsignedOutOfRange
+[       OK ] NarrowTest.UnsignedOutOfRange (0 ms)
+[ RUN      ] NarrowTest.FloatLossyRoundTripConversion
+[       OK ] NarrowTest.FloatLossyRoundTripConversion (0 ms)
+[ RUN      ] NarrowTest.ComplexFloatLossyRoundTripConversion
+[       OK ] NarrowTest.ComplexFloatLossyRoundTripConversion (0 ms)
+[----------] 7 tests from NarrowTest (7 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (12 ms total)
+[  PASSED  ] 7 tests.

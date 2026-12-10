@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.032" timestamp="2026-12-10T06:03:21.604" name="AllTests">
+  <testsuite name="FreeDimensionOverrideDenotationTransformerTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.027" timestamp="2026-12-10T06:03:21.608">
+    <testcase name="Test" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/free_dimension_override_test.cc" line="75" status="run" result="completed" time="0.026" timestamp="2026-12-10T06:03:21.609" classname="FreeDimensionOverrideDenotationTransformerTest" />
+  </testsuite>
+</testsuites>

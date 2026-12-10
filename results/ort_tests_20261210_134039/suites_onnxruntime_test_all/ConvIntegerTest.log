@@ -1,0 +1,30 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ConvIntegerTest.*
+[==========] Running 10 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 10 tests from ConvIntegerTest
+[ RUN      ] ConvIntegerTest.WithoutPadding_2D_u8u8
+[       OK ] ConvIntegerTest.WithoutPadding_2D_u8u8 (199 ms)
+[ RUN      ] ConvIntegerTest.WithPadding_2D_u8u8
+[       OK ] ConvIntegerTest.WithPadding_2D_u8u8 (6 ms)
+[ RUN      ] ConvIntegerTest.WithGroup_2D_u8u8
+[       OK ] ConvIntegerTest.WithGroup_2D_u8u8 (5 ms)
+[ RUN      ] ConvIntegerTest.WithPadding_3D_u8u8
+[       OK ] ConvIntegerTest.WithPadding_3D_u8u8 (4 ms)
+[ RUN      ] ConvIntegerTest.Pointwise_2D_u8u8
+[       OK ] ConvIntegerTest.Pointwise_2D_u8u8 (5 ms)
+[ RUN      ] ConvIntegerTest.Pointwise_3D_u8u8
+[       OK ] ConvIntegerTest.Pointwise_3D_u8u8 (4 ms)
+[ RUN      ] ConvIntegerTest.WithStride2_2D_u8u8
+[       OK ] ConvIntegerTest.WithStride2_2D_u8u8 (5 ms)
+[ RUN      ] ConvIntegerTest.WithStride3_2D_u8u8
+[       OK ] ConvIntegerTest.WithStride3_2D_u8u8 (5 ms)
+[ RUN      ] ConvIntegerTest.NoXZeroPoint
+[       OK ] ConvIntegerTest.NoXZeroPoint (5 ms)
+[ RUN      ] ConvIntegerTest.NoWZeroPoint
+[       OK ] ConvIntegerTest.NoWZeroPoint (4 ms)
+[----------] 10 tests from ConvIntegerTest (253 ms total)
+
+[----------] Global test environment tear-down
+[==========] 10 tests from 1 test suite ran. (258 ms total)
+[  PASSED  ] 10 tests.

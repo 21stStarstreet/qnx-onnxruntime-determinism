@@ -1,0 +1,73 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = InternalTestingEP.*
+[==========] Running 12 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 12 tests from InternalTestingEP
+[ RUN      ] InternalTestingEP.TestSortResultsInSinglePartition
+[0;93m2026-12-10 06:38:33.749988 [W:onnxruntime:, session_state.cc:1316 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-12-10 06:38:33.751601 [W:onnxruntime:, session_state.cc:1318 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[0;93m2026-12-10 06:38:33.780657 [W:onnxruntime:, session_state.cc:1316 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-12-10 06:38:33.781105 [W:onnxruntime:, session_state.cc:1318 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[       OK ] InternalTestingEP.TestSortResultsInSinglePartition (234 ms)
+[ RUN      ] InternalTestingEP.TestResizeWithOptionalInput
+[       OK ] InternalTestingEP.TestResizeWithOptionalInput (10 ms)
+[ RUN      ] InternalTestingEP.TestDependenciesCorrectlyHandled
+[0;93m2026-12-10 06:38:33.811530 [W:onnxruntime:, session_state.cc:1316 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-12-10 06:38:33.812000 [W:onnxruntime:, session_state.cc:1318 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[       OK ] InternalTestingEP.TestDependenciesCorrectlyHandled (19 ms)
+[ DISABLED ] InternalTestingEP.DISABLED_TestNnapiPartitioningMlPerfModels
+[ RUN      ] InternalTestingEP.TestSaveAndLoadOrtModel
+[0;93m2026-12-10 06:38:33.849819 [W:onnxruntime:, session_state.cc:1316 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-12-10 06:38:33.850313 [W:onnxruntime:, session_state.cc:1318 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[0;93m2026-12-10 06:38:33.860695 [W:onnxruntime:, inference_session.cc:2473 Initialize] Serializing optimized model with Graph Optimization level greater than ORT_ENABLE_EXTENDED and the NchwcTransformer enabled. The generated model may contain hardware specific optimizations, and should only be used in the same environment the model was optimized in.[m
+[0;93m2026-12-10 06:38:33.931029 [W:onnxruntime:, session_state.cc:1316 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-12-10 06:38:33.931613 [W:onnxruntime:, session_state.cc:1318 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[       OK ] InternalTestingEP.TestSaveAndLoadOrtModel (121 ms)
+[ RUN      ] InternalTestingEP.PreventSaveOfModelWithCompiledOps
+[0;93m2026-12-10 06:38:33.945818 [W:onnxruntime:, session_state.cc:1316 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-12-10 06:38:33.946268 [W:onnxruntime:, session_state.cc:1318 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[       OK ] InternalTestingEP.PreventSaveOfModelWithCompiledOps (12 ms)
+[ RUN      ] InternalTestingEP.TestMixOfStaticAndCompiledKernels
+[0;93m2026-12-10 06:38:33.969779 [W:onnxruntime:, session_state.cc:1316 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-12-10 06:38:33.970282 [W:onnxruntime:, session_state.cc:1318 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[1;31m2026-12-10 06:38:33.976038 [E:onnxruntime:, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Conv node. Name:'_token_2' Status Message: TODO: add NHWC implementation here.[m
+Compute called with input shape of {1,7,7,1}
+[       OK ] InternalTestingEP.TestMixOfStaticAndCompiledKernels (26 ms)
+[ RUN      ] InternalTestingEP.TestNhwcConversionOfStaticKernels
+[0;93m2026-12-10 06:38:34.094397 [W:onnxruntime:, session_state.cc:1316 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-12-10 06:38:34.095010 [W:onnxruntime:, session_state.cc:1318 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[1;31m2026-12-10 06:38:34.105569 [E:onnxruntime:, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Conv node. Name:'_token_2' Status Message: TODO: add NHWC implementation here.[m
+[0;93m2026-12-10 06:38:34.187593 [W:onnxruntime:, session_state.cc:1316 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-12-10 06:38:34.188161 [W:onnxruntime:, session_state.cc:1318 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[1;31m2026-12-10 06:38:34.206441 [E:onnxruntime:, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Conv node. Name:'_token_2' Status Message: TODO: add NHWC implementation here.[m
+Compute called with input shape of {1,224,224,3}
+Compute called with input shape of {1,224,224,3}
+[       OK ] InternalTestingEP.TestNhwcConversionOfStaticKernels (234 ms)
+[ RUN      ] InternalTestingEP.TestReplaceAllocatorDoesntBreakDueToLocalAllocatorStorage
+[       OK ] InternalTestingEP.TestReplaceAllocatorDoesntBreakDueToLocalAllocatorStorage (112 ms)
+[ RUN      ] InternalTestingEP.TestLoadOrtModel
+[0;93m2026-12-10 06:38:34.333953 [W:onnxruntime:, session_state.cc:1316 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-12-10 06:38:34.334329 [W:onnxruntime:, session_state.cc:1318 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[       OK ] InternalTestingEP.TestLoadOrtModel (10 ms)
+[ RUN      ] InternalTestingEP.TestLoadOrtModelWithReducedOpCoverage
+[0;93m2026-12-10 06:38:34.345016 [W:onnxruntime:, session_state.cc:1316 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-12-10 06:38:34.345408 [W:onnxruntime:, session_state.cc:1318 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[       OK ] InternalTestingEP.TestLoadOrtModelWithReducedOpCoverage (11 ms)
+[ RUN      ] InternalTestingEP.TestModelWithSubgraph
+[0;93m2026-12-10 06:38:34.361985 [W:onnxruntime:, session_state.cc:1316 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-12-10 06:38:34.362427 [W:onnxruntime:, session_state.cc:1318 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[0;93m2026-12-10 06:38:34.392446 [W:onnxruntime:InternalTestingEP.TestModelWithSubgraph, session_state.cc:1316 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-12-10 06:38:34.393006 [W:onnxruntime:InternalTestingEP.TestModelWithSubgraph, session_state.cc:1318 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[       OK ] InternalTestingEP.TestModelWithSubgraph (50 ms)
+[ RUN      ] InternalTestingEP.TestOrtModelWithCompileFailure
+[0;93m2026-12-10 06:38:34.408649 [W:onnxruntime:, session_state.cc:1316 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-12-10 06:38:34.409250 [W:onnxruntime:, session_state.cc:1318 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[       OK ] InternalTestingEP.TestOrtModelWithCompileFailure (17 ms)
+[----------] 12 tests from InternalTestingEP (870 ms total)
+
+[----------] Global test environment tear-down
+[==========] 12 tests from 1 test suite ran. (874 ms total)
+[  PASSED  ] 12 tests.
+
+  YOU HAVE 1 DISABLED TEST
+

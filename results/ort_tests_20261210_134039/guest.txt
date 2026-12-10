@@ -1,0 +1,10 @@
+# fetched 2026-12-10T10:40:42Z from the QNX 8.0 QEMU guest
+# guest: uname -a
+#   QNX noname 8.0.0 2026/10/30-09:09:47EDT QEMU_virt aarch64le
+# guest: pidin info
+#   CPU:AARCH64 Release:8.0.0  FreeMem:850MB/1024MB BootTime:Dec 09 18:01:46 UTC 2026
+#   Processes: 20, Threads: 107
+#   Processor1: 1092604016 Cortex-A57 0MHz FPU 
+#   Processor2: 1092604016 Cortex-A57 0MHz FPU 
+# guest: md5 of the demo binary
+#   1288519763 332152 /tmp/ort/rt_interference_demo

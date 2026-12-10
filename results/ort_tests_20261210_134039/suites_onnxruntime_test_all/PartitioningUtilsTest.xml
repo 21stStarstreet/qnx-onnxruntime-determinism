@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.088" timestamp="2026-12-10T06:33:53.497" name="AllTests">
+  <testsuite name="PartitioningUtilsTest" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.082" timestamp="2026-12-10T06:33:53.503">
+    <testcase name="TestQDQHandling" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/partitioning_utils_test.cc" line="29" status="run" result="completed" time="0.039" timestamp="2026-12-10T06:33:53.503" classname="PartitioningUtilsTest" />
+    <testcase name="TestHandlingQDQNodeUnitWithNoQNodes" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/partitioning_utils_test.cc" line="109" status="run" result="completed" time="0.015" timestamp="2026-12-10T06:33:53.543" classname="PartitioningUtilsTest" />
+    <testcase name="TestQDQNodeGroupWithOutputFromTargetNode" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/partitioning_utils_test.cc" line="142" status="run" result="completed" time="0.009" timestamp="2026-12-10T06:33:53.559" classname="PartitioningUtilsTest" />
+    <testcase name="TestQDQNodeGroupWithRedundantRelu" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/partitioning_utils_test.cc" line="174" status="run" result="completed" time="0.009" timestamp="2026-12-10T06:33:53.570" classname="PartitioningUtilsTest" />
+    <testcase name="TestQDQNodeGroupWithRedundantClip" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/partitioning_utils_test.cc" line="211" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:33:53.580" classname="PartitioningUtilsTest" />
+  </testsuite>
+</testsuites>

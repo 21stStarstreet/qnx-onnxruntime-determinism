@@ -1,0 +1,22 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = StringUtilsTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from StringUtilsTest
+[ RUN      ] StringUtilsTest.TryParseStringWithClassicLocale
+[       OK ] StringUtilsTest.TryParseStringWithClassicLocale (5 ms)
+[ RUN      ] StringUtilsTest.TryParseStringAsString
+[       OK ] StringUtilsTest.TryParseStringAsString (0 ms)
+[ RUN      ] StringUtilsTest.TryParseStringAsBool
+[       OK ] StringUtilsTest.TryParseStringAsBool (0 ms)
+[ RUN      ] StringUtilsTest.MakeStringAndTryParseStringWithCustomType
+[       OK ] StringUtilsTest.MakeStringAndTryParseStringWithCustomType (0 ms)
+[ RUN      ] StringUtilsTest.SplitString
+[       OK ] StringUtilsTest.SplitString (1 ms)
+[ RUN      ] StringUtilsTest.SplitStringWithEmptyDelimiter
+[       OK ] StringUtilsTest.SplitStringWithEmptyDelimiter (2 ms)
+[----------] 6 tests from StringUtilsTest (14 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (19 ms total)
+[  PASSED  ] 6 tests.

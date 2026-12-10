@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="14" failures="0" disabled="0" errors="0" time="1.629" timestamp="2026-12-10T06:37:51.783" name="AllTests">
+  <testsuite name="Scatter" tests="14" failures="0" disabled="0" skipped="0" errors="0" time="1.624" timestamp="2026-12-10T06:37:51.788">
+    <testcase name="int8_t" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/scatter_op_test.cc" line="140" status="run" result="completed" time="0.317" timestamp="2026-12-10T06:37:51.788" classname="Scatter" />
+    <testcase name="int16_t" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/scatter_op_test.cc" line="149" status="run" result="completed" time="0.129" timestamp="2026-12-10T06:37:52.107" classname="Scatter" />
+    <testcase name="int32_t" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/scatter_op_test.cc" line="158" status="run" result="completed" time="0.126" timestamp="2026-12-10T06:37:52.237" classname="Scatter" />
+    <testcase name="int64_t" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/scatter_op_test.cc" line="167" status="run" result="completed" time="0.127" timestamp="2026-12-10T06:37:52.364" classname="Scatter" />
+    <testcase name="uint8_t" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/scatter_op_test.cc" line="176" status="run" result="completed" time="0.125" timestamp="2026-12-10T06:37:52.492" classname="Scatter" />
+    <testcase name="uint16_t" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/scatter_op_test.cc" line="185" status="run" result="completed" time="0.127" timestamp="2026-12-10T06:37:52.619" classname="Scatter" />
+    <testcase name="uint32_t" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/scatter_op_test.cc" line="194" status="run" result="completed" time="0.129" timestamp="2026-12-10T06:37:52.747" classname="Scatter" />
+    <testcase name="uint64_t" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/scatter_op_test.cc" line="203" status="run" result="completed" time="0.132" timestamp="2026-12-10T06:37:52.877" classname="Scatter" />
+    <testcase name="float" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/scatter_op_test.cc" line="212" status="run" result="completed" time="0.124" timestamp="2026-12-10T06:37:53.009" classname="Scatter" />
+    <testcase name="double" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/scatter_op_test.cc" line="221" status="run" result="completed" time="0.123" timestamp="2026-12-10T06:37:53.135" classname="Scatter" />
+    <testcase name="MLFloat16" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/scatter_op_test.cc" line="230" status="run" result="completed" time="0.125" timestamp="2026-12-10T06:37:53.259" classname="Scatter" />
+    <testcase name="IndicesUpdatesDontMatch" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/scatter_op_test.cc" line="251" status="run" result="completed" time="0.011" timestamp="2026-12-10T06:37:53.384" classname="Scatter" />
+    <testcase name="InvalidIndex" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/scatter_op_test.cc" line="274" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:37:53.397" classname="Scatter" />
+    <testcase name="BoolInputWithAxis" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/scatter_op_test.cc" line="301" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:37:53.404" classname="Scatter" />
+  </testsuite>
+</testsuites>

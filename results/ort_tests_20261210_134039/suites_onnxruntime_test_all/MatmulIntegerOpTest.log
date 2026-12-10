@@ -1,0 +1,40 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = MatmulIntegerOpTest.*
+[==========] Running 15 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 15 tests from MatmulIntegerOpTest
+[ RUN      ] MatmulIntegerOpTest.MatMulInteger_2D
+[       OK ] MatmulIntegerOpTest.MatMulInteger_2D (186 ms)
+[ RUN      ] MatmulIntegerOpTest.MatMulInteger_2D_empty_input
+[       OK ] MatmulIntegerOpTest.MatMulInteger_2D_empty_input (3 ms)
+[ RUN      ] MatmulIntegerOpTest.MatMulInteger
+[       OK ] MatmulIntegerOpTest.MatMulInteger (6 ms)
+[ RUN      ] MatmulIntegerOpTest.MatMulInteger_int8_t
+[       OK ] MatmulIntegerOpTest.MatMulInteger_int8_t (6 ms)
+[ RUN      ] MatmulIntegerOpTest.MatMulInteger_int8_t_A_ND
+[       OK ] MatmulIntegerOpTest.MatMulInteger_int8_t_A_ND (5 ms)
+[ RUN      ] MatmulIntegerOpTest.MatMulInteger_int8_t_B_ND
+[       OK ] MatmulIntegerOpTest.MatMulInteger_int8_t_B_ND (5 ms)
+[ RUN      ] MatmulIntegerOpTest.MatMulInteger_int8_t_A_ND_B_ND
+[       OK ] MatmulIntegerOpTest.MatMulInteger_int8_t_A_ND_B_ND (4 ms)
+[ RUN      ] MatmulIntegerOpTest.MatMulInteger_int8_t_A_Has_Zero_Point
+[       OK ] MatmulIntegerOpTest.MatMulInteger_int8_t_A_Has_Zero_Point (5 ms)
+[ RUN      ] MatmulIntegerOpTest.MatMulInteger_int8_t_No_Zero_Point
+[       OK ] MatmulIntegerOpTest.MatMulInteger_int8_t_No_Zero_Point (4 ms)
+[ RUN      ] MatmulIntegerOpTest.MatMulInteger_WithZero_ZeroPoint
+[       OK ] MatmulIntegerOpTest.MatMulInteger_WithZero_ZeroPoint (4 ms)
+[ RUN      ] MatmulIntegerOpTest.MatMulInteger_PerColumn_ND
+[       OK ] MatmulIntegerOpTest.MatMulInteger_PerColumn_ND (4 ms)
+[ RUN      ] MatmulIntegerOpTest.MatMulInteger_Uint8_Int8_Scalar
+[       OK ] MatmulIntegerOpTest.MatMulInteger_Uint8_Int8_Scalar (106 ms)
+[ RUN      ] MatmulIntegerOpTest.MatMulInteger_Uint8_Int8_GEMV
+[       OK ] MatmulIntegerOpTest.MatMulInteger_Uint8_Int8_GEMV (683 ms)
+[ RUN      ] MatmulIntegerOpTest.MatMulInteger_Uint8_Int8_GEMM
+[       OK ] MatmulIntegerOpTest.MatMulInteger_Uint8_Int8_GEMM (127 ms)
+[ RUN      ] MatmulIntegerOpTest.SharedPrepackedWeights
+[       OK ] MatmulIntegerOpTest.SharedPrepackedWeights (45 ms)
+[----------] 15 tests from MatmulIntegerOpTest (1212 ms total)
+
+[----------] Global test environment tear-down
+[==========] 15 tests from 1 test suite ran. (1216 ms total)
+[  PASSED  ] 15 tests.

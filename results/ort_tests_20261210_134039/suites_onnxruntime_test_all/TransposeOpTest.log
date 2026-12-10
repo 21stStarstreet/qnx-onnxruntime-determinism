@@ -1,0 +1,64 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TransposeOpTest.*
+[==========] Running 27 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 27 tests from TransposeOpTest
+[ RUN      ] TransposeOpTest.IsTransposeReshapeTest
+[       OK ] TransposeOpTest.IsTransposeReshapeTest (0 ms)
+[ RUN      ] TransposeOpTest.PermRankDoesNotMatchTensorRank
+[       OK ] TransposeOpTest.PermRankDoesNotMatchTensorRank (18 ms)
+[ RUN      ] TransposeOpTest.TwoDimNoAttrStr
+[       OK ] TransposeOpTest.TwoDimNoAttrStr (173 ms)
+[ RUN      ] TransposeOpTest.TwoDim
+[       OK ] TransposeOpTest.TwoDim (9 ms)
+[ RUN      ] TransposeOpTest.TwoDim_Odd_Int4
+[       OK ] TransposeOpTest.TwoDim_Odd_Int4 (6 ms)
+[ RUN      ] TransposeOpTest.TwoDim_Odd_UInt4
+[       OK ] TransposeOpTest.TwoDim_Odd_UInt4 (4 ms)
+[ RUN      ] TransposeOpTest.TwoDim_double
+[       OK ] TransposeOpTest.TwoDim_double (4 ms)
+[ RUN      ] TransposeOpTest.TwoDim_int32
+[       OK ] TransposeOpTest.TwoDim_int32 (7 ms)
+[ RUN      ] TransposeOpTest.TwoDim_int16
+[       OK ] TransposeOpTest.TwoDim_int16 (7 ms)
+[ RUN      ] TransposeOpTest.TwoDim_mlfloat16
+[       OK ] TransposeOpTest.TwoDim_mlfloat16 (8 ms)
+[ RUN      ] TransposeOpTest.TwoDim_int8
+[       OK ] TransposeOpTest.TwoDim_int8 (8 ms)
+[ RUN      ] TransposeOpTest.TwoDimStr
+[       OK ] TransposeOpTest.TwoDimStr (6 ms)
+[ RUN      ] TransposeOpTest.Transpose021
+[       OK ] TransposeOpTest.Transpose021 (6 ms)
+[ RUN      ] TransposeOpTest.Transpose120
+[       OK ] TransposeOpTest.Transpose120 (6 ms)
+[ RUN      ] TransposeOpTest.Transpose102
+[       OK ] TransposeOpTest.Transpose102 (8 ms)
+[ RUN      ] TransposeOpTest.TransposeReshape
+[       OK ] TransposeOpTest.TransposeReshape (6 ms)
+[ RUN      ] TransposeOpTest.ThreeDimStr
+[       OK ] TransposeOpTest.ThreeDimStr (8 ms)
+[ RUN      ] TransposeOpTest.SixDim
+[       OK ] TransposeOpTest.SixDim (7 ms)
+[ RUN      ] TransposeOpTest.NCHW2NHWC
+[       OK ] TransposeOpTest.NCHW2NHWC (15 ms)
+[ RUN      ] TransposeOpTest.NCHW2NHWCStr
+[       OK ] TransposeOpTest.NCHW2NHWCStr (6 ms)
+[ RUN      ] TransposeOpTest.NHWC2NCHW
+[       OK ] TransposeOpTest.NHWC2NCHW (14 ms)
+[ RUN      ] TransposeOpTest.NHWC2NCHW_String
+[       OK ] TransposeOpTest.NHWC2NCHW_String (8 ms)
+[ RUN      ] TransposeOpTest.SingleAxisMovingInwardsBlockCopy
+[       OK ] TransposeOpTest.SingleAxisMovingInwardsBlockCopy (3 ms)
+[ RUN      ] TransposeOpTest.NDim
+[       OK ] TransposeOpTest.NDim (6 ms)
+[ RUN      ] TransposeOpTest.DoTransposeImpl
+[       OK ] TransposeOpTest.DoTransposeImpl (3 ms)
+[ RUN      ] TransposeOpTest.DoTransposeImplString
+[       OK ] TransposeOpTest.DoTransposeImplString (4 ms)
+[ RUN      ] TransposeOpTest.DoTransposeEltWise
+[       OK ] TransposeOpTest.DoTransposeEltWise (3 ms)
+[----------] 27 tests from TransposeOpTest (384 ms total)
+
+[----------] Global test environment tear-down
+[==========] 27 tests from 1 test suite ran. (389 ms total)
+[  PASSED  ] 27 tests.
