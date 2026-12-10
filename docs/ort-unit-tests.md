@@ -62,12 +62,45 @@ cleaner fix would be for QNX to expose these feature bits, for example as additi
 
 Consequence, as far as we can tell from the source: on QNX, ONNX Runtime uses only baseline NEON kernels. That is safe
 on ARMv8.0 cores such as the Cortex-A57 or the Raspberry Pi 4's Cortex-A72, but on newer cores that do have FP16 or dot
-product instructions the accelerated kernels would not be selected. We have read this in the code; we have not measured
-it on such hardware.
+product instructions the accelerated kernels would not be selected. We read this in the code, and the check with QEMU's `max` CPU below shows it in practice; we have not
+measured the performance effect on real hardware.
 
-**Pending check:** run the same FP16 suites on the guest started with `QNX_QEMU_CPU=max scripts/qnx-qemu.sh run`
-(QEMU's `max` CPU model offers FP16 arithmetic). If the seven crashing suites pass there, the cause is confirmed as the
-missing CPU extension.
+## The FP16 explanation, checked by changing only the CPU model
+
+`scripts/run-ort-tests.sh fp16check` runs every FP16-related suite. We ran it twice on the same guest image, once with
+QEMU's `-cpu cortex-a57` (no FP16 arithmetic) and once with `-cpu max` (QEMU's model with all the architecture
+features it emulates, FP16 arithmetic included), started with `QNX_QEMU_CPU=max scripts/qnx-qemu.sh run`. Each result
+file records the QEMU command line; with `max`, `pidin info` reports the CPU as `984336` (`0xF0510`) `Unknown`.
+
+Raw data: `results/ort_tests_fp16check_20261210_134248.txt` (Cortex-A57) and
+`results/ort_tests_fp16check_20261210_135433.txt` (`max`).
+
+| suite | `-cpu cortex-a57` | `-cpu max` |
+|---|---|---|
+| `Fp16Activation`, `NeonHGemmTransposedB`, `NeonHGemmB`, `NeonHGemmPackedB`, `NeonHGemm`, `NeonFp16DequantB`, `NeonFp16HQ4BitGemmKernel` (mlas) | `Illegal instruction` | **all pass** |
+| `MatMulNBits` (test_all, 9 tests) | `Illegal instruction` after 3 | **9 / 9 pass** |
+| `AttentionTest` (test_all, 24 tests) | `Illegal instruction` after 1 | **24 / 24 pass** |
+| `NeonHGemmPackB`, `NeonFp16Cast`, `NeonFp16Prepack` (mlas) | pass | pass |
+| `Eltwise_Add`, `Tanh`, `Exp`, `Softcap` (mlas) | `<Name>_Fp16 is not supported` | **still** `not supported` |
+| `Softmax_SingleThread`, `Softmax_Threaded` (mlas) | `Memory fault` | **still** `Memory fault` |
+
+This separates two different problems:
+
+1. **FP16 code that runs without checking the CPU.** The suites in the first three rows execute FP16 instructions
+   directly. On a CPU without FP16 arithmetic they crash; on a CPU with it they pass. This confirms the explanation
+   above, and it includes operator code paths of the library (`MatMulNBits`, `Attention`), not only test code.
+2. **FP16 code that checks the CPU, and the check is always negative on QNX.** The suites in the last two rows ask
+   the library whether FP16 is available (`MlasFp16AccelerationSupported()`, which reads ONNX Runtime's `CPUIDInfo`).
+   Even on the `max` CPU, which has FP16 arithmetic, the answer stays "no". This is the missing ARM feature detection on
+   QNX ([qnx-ports/build-files#370](https://github.com/qnx-ports/build-files/issues/370)), now observed directly and not
+   only read in the source: on QNX these accelerated paths are never used, whatever the CPU supports.
+
+Why `Softmax` ends in `Memory fault` rather than a clean failure: `onnxruntime/core/mlas/lib/softmax_kernel_neon.cpp`
+fills the FP16 entries of the softmax dispatch table (`ReduceMax_Fp16`, `SumExp_Fp16`, ...) only if
+`MlasFp16AccelerationSupported()`; on QNX they therefore stay null on every CPU, and `test_softmax.cpp` calls
+`dispatch->ReduceMax_Fp16(...)` and `dispatch->SumExp_Fp16(...)` without checking for null. The library's own softmax
+code does check (`compute.cpp`, the `Softmax_Fp16 == nullptr` tests). That the crash stays the same with `-cpu max` fits
+this explanation.
 
 ## `onnxruntime_test_all`, one process per test suite
 
@@ -98,20 +131,22 @@ passed tests at that same `MatMulNBits` FP16 test, which is why we switched to o
 
 ## `onnxruntime_mlas_test`, one process per test suite
 
-Raw data: `results/ort_tests_20261210_111858/suites_onnxruntime_mlas_test/`. **This run is incomplete:** a mistake in
-our runner (the test program could read the list of suites from its standard input) made it skip 11 of the 98 suites.
-The runner is fixed and the full run is being repeated. From the 87 suites that ran:
+Raw data: `results/ort_tests_20261210_134039/suites_onnxruntime_mlas_test/` (`summary.txt`, per-suite logs and XML).
 
-- the FP16 suites crash with `Illegal instruction` as described above;
-- `Tanh`, `Exp` and `Softcap` each have one failing test; all three report `<Name>_Fp16 is not supported`: the library
-  correctly declines FP16 on this CPU while the test expects support, the same pattern as `Eltwise_Add`;
-- `Softmax_SingleThread` and `Softmax_Threaded` stop with `Memory fault` (a memory access error, not an illegal
-  instruction). The source explains it: `onnxruntime/core/mlas/lib/softmax_kernel_neon.cpp` fills the FP16 entries
-  of the softmax dispatch table (`ReduceMax_Fp16`, `SumExp_Fp16`, ...) only if `MlasFp16AccelerationSupported()`, so
-  on this CPU they stay null, and `test_softmax.cpp` calls `dispatch->ReduceMax_Fp16(...)` and
-  `dispatch->SumExp_Fp16(...)` without checking for null. The library's own softmax code does check
-  (`compute.cpp`, the `Softmax_Fp16 == nullptr` tests). So this is again the test suite assuming FP16 support, here
-  ending in a call through a null function pointer. Read in the source; the `max` CPU check below should confirm it.
+| | |
+|---|---|
+| test suites run | **98 of 98** |
+| suites with every test passing | **85** (every suite that does not involve FP16) |
+| tests passed | **18543** |
+| tests failed | 4: `Eltwise_Add`, `Tanh`, `Exp`, `Softcap`, each `<Name>_Fp16 is not supported` |
+| suites stopped by a crash | 9: seven FP16 suites with `Illegal instruction`, `Softmax_SingleThread` and `Softmax_Threaded` with `Memory fault` |
+
+Two earlier attempts are kept for completeness: `results/ort_tests_20261210_082231/` ran the whole program in one
+process and stopped at the first crash (10708 tests passed before it), and `results/ort_tests_20261210_111858/`
+was a per-suite run in which our runner skipped 11 suites (the test program could read the list of suites from its
+standard input) and in which the last suites ran while the guest's `/data` was full of core files, so their logs are
+incomplete (for example `Pool3dMax_Threaded` with 0 passed tests instead of 42). Both runner problems are fixed; only
+the run above is used for numbers.
 
 ## `onnxruntime_ep_graph_test`: explained
 
