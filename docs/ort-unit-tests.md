@@ -71,9 +71,12 @@ the per-suite logs follow in a later commit). Runner: `scripts/run-ort-tests.sh 
 - **The 7 failures** are all `StringNormalizer` tests. Each reports `Failed to construct locale with name:en_US.UTF-8:
   can not set locale`. The QNX image built by `mkqnximage` for QEMU has no `en_US.UTF-8` locale data installed. This is
   a property of our minimal test image, not of the port; we have not tried to install locale data on the guest.
-- **The 2 crashes:** in the earlier whole-program run (`results/ort_tests_20261210_082231/`), the crash in
-  `MatMulNBits` happened in `MatMulNBits.Float16_4b_Accuracy2`, an FP16 test, consistent with the FP16 explanation
-  above. The test in which `AttentionTest` crashed is in its log, which we still have to check.
+- **The 2 crashes** both happen in FP16 tests (from the per-suite logs): `MatMulNBits.Float16_4b_Accuracy2` and
+  `AttentionTest.Attention3DDefaultFloat16`, each with `Illegal instruction`. Unlike the MLAS unit tests, these are
+  operator tests: they run the CPU execution provider's own operator code. So with this build, running an **FP16
+  model** that uses these operators on a CPU without FP16 arithmetic can stop the process. FP32 models, such as the
+  SqueezeNet model used everywhere else in this repository, are not affected by this. We have not checked whether the
+  same happens on Linux on the same kind of CPU.
 
 An earlier attempt that ran the whole program in one process (`results/ort_tests_20261210_082231/`) stopped after 1757
 passed tests at that same `MatMulNBits` FP16 test, which is why we switched to one process per suite.
@@ -88,7 +91,12 @@ The runner is fixed and the full run is being repeated. From the 87 suites that 
 - `Tanh`, `Exp` and `Softcap` each have one failing test; all three report `<Name>_Fp16 is not supported`: the library
   correctly declines FP16 on this CPU while the test expects support, the same pattern as `Eltwise_Add`;
 - `Softmax_SingleThread` and `Softmax_Threaded` stop with `Memory fault` (a memory access error, not an illegal
-  instruction). Not yet investigated.
+  instruction). The source explains it: `onnxruntime/core/mlas/lib/softmax_kernel_neon.cpp` fills the FP16 entries
+  of the softmax dispatch table (`ReduceMax_Fp16`, `SumExp_Fp16`, ...) only if `MlasFp16AccelerationSupported()`, so
+  on this CPU they stay null, and `test_softmax.cpp` calls `dispatch->ReduceMax_Fp16(...)` and
+  `dispatch->SumExp_Fp16(...)` without checking for null. The library's own softmax code does check
+  (`compute.cpp`, the `Softmax_Fp16 == nullptr` tests). So this is again the test suite assuming FP16 support, here
+  ending in a call through a null function pointer. Read in the source; the `max` CPU check below should confirm it.
 
 ## `onnxruntime_ep_graph_test`: explained
 
