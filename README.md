@@ -21,6 +21,7 @@ This repository has two parts that belong together:
 | Target used for all measurements | QNX 8.0 image built with `mkqnximage --type=qemu --arch=aarch64le`, run in **QEMU (virt, cortex-a57, 2 cores, software emulation, no KVM)** |
 | Toolchain | `qcc -Vgcc_ntoaarch64le_cxx` from the QNX SDP, `-std=gnu++17`; compiler `ntoaarch64-gcc (QNX8.0.0-ra7e8d3cd2255b7b0fd7ed75b5fd7082edd813c9d-1008) 12.2.0` |
 | Upstream | ONNX Runtime: https://github.com/microsoft/onnxruntime; QNX port files: https://github.com/qnx-ports/build-files (`ports/onnxruntime`), source branch https://github.com/qnx-ports/onnxruntime (`qnx-v1.23.2`) |
+| Upstream contribution | [qnx-ports/build-files#368](https://github.com/qnx-ports/build-files/pull/368): document the CMake >= 3.28 requirement for Ubuntu host builds |
 | Licence | MIT (see `LICENSE`) |
 | Author | Mustafa Tıraş (solo entry) |
 
@@ -240,6 +241,6 @@ results/                        raw experiment output
 - [x] ONNX Runtime 1.23.2 built and verified on QNX 8.0 (aarch64le)
 - [x] Determinism experiments (4 result sets, raw data committed)
 - [x] Kernel trace of the sporadic scenario with an analysis tool
-- [ ] Upstream pull request to `qnx-ports/build-files` (documentation of the CMake requirement and the jobserver issue)
+- [x] Upstream pull request to `qnx-ports/build-files`: [#368](https://github.com/qnx-ports/build-files/pull/368) (CMake requirement)
 - [x] Codelab / tutorial: [`docs/codelab.md`](docs/codelab.md)
 - [ ] Demo video (under 3 minutes)
