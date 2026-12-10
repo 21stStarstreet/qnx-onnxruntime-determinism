@@ -61,6 +61,9 @@ for idx, l in enumerate(lines):
 if not ev:
     sys.exit("no THREAD events of pid %d (trace taken with -w? THREAD class not filtered?)" % pid)
 
+# tracelogger records how many events the kernel had to drop because its buffers were full
+dropped = sum(int(m.group(1)) for l in lines for m in [re.search(r"DROPPED\s+dropped_events = (\d+)", l)] if m)
+
 t0 = stamped[0][0]
 ms = lambda c: (c - t0) / cps * 1e3
 
@@ -99,6 +102,12 @@ for k in range(1, len(wakes)):
     items.append((extra, k, interval, ready_after_prev, (run - r) / cps * 1e3, cpu))
 
 ints = sorted(i[2] for i in items)
+span_ms = ms(stamped[-1][0])
+covered_ms = (wakes[-1][1] - wakes[0][1]) / cps * 1e3
+if dropped:
+    print("WARNING: the trace reports %d dropped events; the analysis below covers only what was recorded" % dropped)
+print("wake-ups of the critical thread cover %.1f ms of the %.1f ms trace (%d wake-ups; about %d expected)"
+      % (covered_ms, span_ms, len(wakes), int(span_ms / cycle)))
 print("trace: %s  pid %d  critical thread tid %d  wake-ups %d  span %.1f ms"
       % (a.trace, pid, crit, len(wakes), ms(stamped[-1][0])))
 print("interval between wake-ups (ms): min %.3f  median %.3f  max %.3f"

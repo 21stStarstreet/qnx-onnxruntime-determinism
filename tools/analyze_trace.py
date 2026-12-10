@@ -54,6 +54,9 @@ for l in lines:
                    int(m.group(6)), int(m.group(7))))
 if not ev:
     sys.exit("no THREAD events for pid %d (was the trace taken with tracelogger -w and without -F4?)" % pid)
+dropped = sum(int(m.group(1)) for l in lines for m in [re.search(r"DROPPED\s+dropped_events = (\d+)", l)] if m)
+if dropped:
+    print("WARNING: the trace reports %d dropped events; values below cover only what was recorded" % dropped)
 t0 = ev[0][0]
 ms = lambda c: (c - t0) / cps * 1e3
 
