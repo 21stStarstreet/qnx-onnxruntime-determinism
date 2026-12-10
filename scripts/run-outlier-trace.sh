@@ -3,7 +3,9 @@
 # thread at 60, same CPU; see docs/results-memlock.md) inside a QNX kernel trace.
 #
 # Each attempt runs the scenario for SECS seconds with tracelogger recording the whole measurement (wide events,
-# kernel calls filtered out with -F1, interrupts kept). If the demo reports a maximum lateness above THRESHOLD_US, the
+# kernel calls filtered out with -F1, interrupts kept). tracelogger runs in continuous mode (-c) with more kernel and
+# dynamic buffers (-k 32 -b 256): in its default iterations mode it stops after 32 buffers, and an earlier 17 s
+# attempt lost most of its events that way (CONTROL DROPPED in the trace). If the demo reports a maximum lateness above THRESHOLD_US, the
 # trace is decoded with traceprinter, analysed with tools/analyze_outlier_trace.py and kept in results/; otherwise it is
 # deleted and the next attempt starts. The rate seen so far is about one such run in six.
 #
@@ -28,7 +30,7 @@ for i in $(seq 1 "$ATTEMPTS"); do
   echo "== attempt $i of $ATTEMPTS ($stamp)"
   # tracelogger starts 1 s after the demo (ONNX Runtime is still loading the model) and runs past the end of the
   # measurement; the demo's output tells us whether this run had a late wake-up.
-  out="$("$q" ssh "cd /tmp/ort; rm -f outlier.kev; (sleep 1; tracelogger -w -F1 -s $TRACE_SECS -f /tmp/ort/outlier.kev) & \
+  out="$("$q" ssh "cd /tmp/ort; rm -f outlier.kev; (sleep 1; tracelogger -c -k 32 -b 256 -w -F1 -s $TRACE_SECS -f /tmp/ort/outlier.kev) & \
     LD_LIBRARY_PATH=/tmp/ort/lib ./rt_interference_demo infer=on policy=fifo infer_prio=50 crit_prio=60 \
     crit_cpu=0 infer_cpu=0 model=squeezenet1.1-7.onnx input=input.bin seconds=$SECS; wait" 2>&1 \
     | grep -v 'cpuid_info warning' || true)"
