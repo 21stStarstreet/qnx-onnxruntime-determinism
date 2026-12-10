@@ -143,7 +143,7 @@ process ([`docs/ort-unit-tests.md`](docs/ort-unit-tests.md)):
 | `onnxruntime_test_all` | 293 of 293 suites run, 290 fully passing; **4570 tests passed**, 7 failed (missing `en_US.UTF-8` locale in the test image), 2 suites stopped at an FP16 test |
 | `onnxruntime_shared_lib_test` (public C/C++ API) | **131 / 131 passed** |
 | `onnxruntime_global_thread_pools_test`, `_logging_apis_test`, `_customopregistration_test` | **28 / 28 passed** |
-| `onnxruntime_mlas_test` (compute kernels) | full run in progress; FP16 suites crash or fail, see below |
+| `onnxruntime_mlas_test` (compute kernels) | 98 of 98 suites run, all 85 non-FP16 suites fully passing; **18543 tests passed**; the 13 FP16-related suites fail or crash, see below |
 | `onnxruntime_ep_graph_test` | stops at start-up: explained by the port's shared protobuf library |
 
 What the tests revealed about the port, each traced to the source:
@@ -151,9 +151,12 @@ What the tests revealed about the port, each traced to the source:
 - **No ARM CPU feature detection on QNX** (reported upstream as [#370](https://github.com/qnx-ports/build-files/issues/370)). ONNX Runtime's `cpuid_info.cc` detects ARM features only on Linux,
   Windows and Apple, so on QNX FP16, dot-product, i8mm and bf16 kernels are never selected (safe on ARMv8.0 cores,
   but newer cores lose these accelerations).
-- **FP16 on a CPU without FP16 arithmetic.** The FP16 MLAS tests are enabled at compile time only and crash on the
-  emulated Cortex-A57; two FP16 operator tests crash too, so FP16 models can fail on such CPUs with this build. FP32
-  models are not affected.
+- **FP16, checked by changing only the CPU model.** On the emulated Cortex-A57 (no FP16 arithmetic) nine FP16 test
+  suites crash, including the operator tests `MatMulNBits` and `AttentionTest`. Started with QEMU's `-cpu max`, which
+  has FP16 arithmetic, all of them pass (`MatMulNBits` 9/9, `AttentionTest` 24/24). The suites that ask the library
+  whether FP16 is available are told "no" on both CPUs, which shows the missing feature detection in practice. So
+  FP16 models can crash on ARMv8.0 cores with this build, and FP16-capable cores never get the FP16 paths that check
+  first. FP32 models are not affected.
 - **Shared protobuf** (reported upstream as [#369](https://github.com/qnx-ports/build-files/issues/369)). The port builds protobuf as a shared library; a program that loads `libonnxruntime.so` and
   contains its own ONNX protobuf code stops with `File already exists in database`. Build steps and the problems we hit (CMake 3.28 requirement that the
 upstream README does not state, a make jobserver failure in the flatbuffers step, disk use) are in
