@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="11" failures="0" disabled="0" errors="0" time="1.593" timestamp="2026-12-10T06:06:12.507" name="AllTests">
+  <testsuite name="BFCArenaTest" tests="11" failures="0" disabled="0" skipped="0" errors="0" time="1.588" timestamp="2026-12-10T06:06:12.511">
+    <testcase name="NoDups" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/bfc_arena_test.cc" line="24" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:06:12.512" classname="BFCArenaTest" />
+    <testcase name="AllocationsAndDeallocations" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/bfc_arena_test.cc" line="53" status="run" result="completed" time="0.011" timestamp="2026-12-10T06:06:12.521" classname="BFCArenaTest" />
+    <testcase name="ExerciseCoalescing" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/bfc_arena_test.cc" line="109" status="run" result="completed" time="0.033" timestamp="2026-12-10T06:06:12.533" classname="BFCArenaTest" />
+    <testcase name="AllocateZeroBufSize" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/bfc_arena_test.cc" line="144" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:12.568" classname="BFCArenaTest" />
+    <testcase name="AllocatedVsRequested" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/bfc_arena_test.cc" line="150" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:06:12.568" classname="BFCArenaTest" />
+    <testcase name="TestCustomMemoryLimit" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/bfc_arena_test.cc" line="170" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:06:12.570" classname="BFCArenaTest" />
+    <testcase name="AllocationsAndDeallocationsWithGrowth" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/bfc_arena_test.cc" line="222" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:06:12.578" classname="BFCArenaTest" />
+    <testcase name="TestReserve" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/bfc_arena_test.cc" line="280" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:06:12.579" classname="BFCArenaTest" />
+    <testcase name="TestShrink" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/bfc_arena_test.cc" line="294" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:06:12.583" classname="BFCArenaTest" />
+    <testcase name="TestBackoffDoesntHang" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/bfc_arena_test.cc" line="318" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:06:12.589" classname="BFCArenaTest" />
+    <testcase name="TestExtendStrategy" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/bfc_arena_test.cc" line="420" status="run" result="completed" time="1.506" timestamp="2026-12-10T06:06:12.593" classname="BFCArenaTest" />
+  </testsuite>
+</testsuites>

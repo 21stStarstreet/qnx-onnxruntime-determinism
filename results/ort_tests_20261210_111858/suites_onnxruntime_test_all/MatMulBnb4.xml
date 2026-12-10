@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="17.739" timestamp="2026-12-10T06:31:18.403" name="AllTests">
+  <testsuite name="MatMulBnb4" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="17.735" timestamp="2026-12-10T06:31:18.407">
+    <testcase name="Float32" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/matmul_bnb4_test.cc" line="118" status="run" result="completed" time="17.733" timestamp="2026-12-10T06:31:18.407" classname="MatMulBnb4" />
+  </testsuite>
+</testsuites>

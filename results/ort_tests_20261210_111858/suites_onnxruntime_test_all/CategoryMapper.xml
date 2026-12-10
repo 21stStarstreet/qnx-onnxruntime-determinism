@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="2" failures="0" disabled="0" errors="0" time="0.197" timestamp="2026-12-10T06:34:59.487" name="AllTests">
+  <testsuite name="CategoryMapper" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.192" timestamp="2026-12-10T06:34:59.491">
+    <testcase name="StringToInt" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/category_mapper_test.cc" line="29" status="run" result="completed" time="0.185" timestamp="2026-12-10T06:34:59.492" classname="CategoryMapper" />
+    <testcase name="IntToString" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/ml/category_mapper_test.cc" line="38" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:34:59.678" classname="CategoryMapper" />
+  </testsuite>
+</testsuites>

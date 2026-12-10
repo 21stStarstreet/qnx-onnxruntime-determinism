@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="2" failures="0" disabled="0" errors="0" time="0.023" timestamp="2026-12-10T06:03:40.921" name="AllTests">
+  <testsuite name="GraphTransformerUtilsTests" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.019" timestamp="2026-12-10T06:03:40.924">
+    <testcase name="TestGenerateRewriterules" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/graph_transform_utils_test.cc" line="18" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:03:40.925" classname="GraphTransformerUtilsTests" />
+    <testcase name="TestGenerateGraphTransformers" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/graph_transform_utils_test.cc" line="32" status="run" result="completed" time="0.015" timestamp="2026-12-10T06:03:40.928" classname="GraphTransformerUtilsTests" />
+  </testsuite>
+</testsuites>

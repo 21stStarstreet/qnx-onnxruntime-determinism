@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="8" failures="0" disabled="0" errors="0" time="0.025" timestamp="2026-12-10T06:06:56.458" name="AllTests">
+  <testsuite name="KernelRegistryTests" tests="8" failures="0" disabled="0" skipped="0" errors="0" time="0.017" timestamp="2026-12-10T06:06:56.472">
+    <testcase name="simple" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/kernel_registry_test.cc" line="35" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:06:56.473" classname="KernelRegistryTests" />
+    <testcase name="dup_simple" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/kernel_registry_test.cc" line="42" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:06:56.476" classname="KernelRegistryTests" />
+    <testcase name="dup_simple2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/kernel_registry_test.cc" line="51" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:06:56.479" classname="KernelRegistryTests" />
+    <testcase name="one_op_name_in_two_domains" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/kernel_registry_test.cc" line="60" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:56.481" classname="KernelRegistryTests" />
+    <testcase name="two_versions" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/kernel_registry_test.cc" line="69" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:56.483" classname="KernelRegistryTests" />
+    <testcase name="two_versions2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/kernel_registry_test.cc" line="78" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:56.485" classname="KernelRegistryTests" />
+    <testcase name="two_versions3" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/kernel_registry_test.cc" line="87" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:56.486" classname="KernelRegistryTests" />
+    <testcase name="two_versions4" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/kernel_registry_test.cc" line="96" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:56.488" classname="KernelRegistryTests" />
+  </testsuite>
+</testsuites>

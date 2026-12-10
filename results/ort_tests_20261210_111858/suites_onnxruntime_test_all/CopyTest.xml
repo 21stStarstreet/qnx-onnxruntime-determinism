@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.012" timestamp="2026-12-10T06:06:17.221" name="AllTests">
+  <testsuite name="CopyTest" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.007" timestamp="2026-12-10T06:06:17.225">
+    <testcase name="Contiguous1D" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/copy_test.cc" line="23" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:06:17.225" classname="CopyTest" />
+    <testcase name="Contiguous3D" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/copy_test.cc" line="38" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:17.227" classname="CopyTest" />
+    <testcase name="Transpose4D" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/copy_test.cc" line="53" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:17.229" classname="CopyTest" />
+    <testcase name="Concat2D" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/copy_test.cc" line="83" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:17.230" classname="CopyTest" />
+    <testcase name="CoalesceTensorsTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/copy_test.cc" line="112" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:06:17.231" classname="CopyTest" />
+  </testsuite>
+</testsuites>

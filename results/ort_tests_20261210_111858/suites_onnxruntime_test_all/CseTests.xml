@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="7" failures="0" disabled="0" errors="0" time="0.212" timestamp="2026-12-10T06:03:15.584" name="AllTests">
+  <testsuite name="CseTests" tests="7" failures="0" disabled="0" skipped="0" errors="0" time="0.208" timestamp="2026-12-10T06:03:15.588">
+    <testcase name="SimpleTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/cse_test.cc" line="69" status="run" result="completed" time="0.029" timestamp="2026-12-10T06:03:15.588" classname="CseTests" />
+    <testcase name="GraphOutput" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/cse_test.cc" line="124" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:03:15.619" classname="CseTests" />
+    <testcase name="OptionalArgs" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/cse_test.cc" line="144" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:03:15.624" classname="CseTests" />
+    <testcase name="Random" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/cse_test.cc" line="169" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:03:15.631" classname="CseTests" />
+    <testcase name="Subgraph" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/cse_test.cc" line="196" status="run" result="completed" time="0.011" timestamp="2026-12-10T06:03:15.639" classname="CseTests" />
+    <testcase name="MergedValueAndGraphOutputAreOutputsOfSameNode" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/cse_test.cc" line="251" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:03:15.651" classname="CseTests" />
+    <testcase name="MergeConstants" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/cse_test.cc" line="273" status="run" result="completed" time="0.138" timestamp="2026-12-10T06:03:15.657" classname="CseTests" />
+  </testsuite>
+</testsuites>

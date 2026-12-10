@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="3" failures="0" disabled="0" errors="0" time="0.032" timestamp="2026-12-10T06:03:42.315" name="AllTests">
+  <testsuite name="OptimizerInitializerTest" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0.028" timestamp="2026-12-10T06:03:42.319">
+    <testcase name="LoadExternalData" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/initializer_test.cc" line="47" status="run" result="completed" time="0.02" timestamp="2026-12-10T06:03:42.319" classname="OptimizerInitializerTest" />
+    <testcase name="RawData" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/initializer_test.cc" line="175" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:03:42.340" classname="OptimizerInitializerTest" />
+    <testcase name="DataField" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/initializer_test.cc" line="259" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:03:42.344" classname="OptimizerInitializerTest" />
+  </testsuite>
+</testsuites>

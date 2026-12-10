@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="7" failures="0" disabled="0" errors="0" time="0.212" timestamp="2026-12-10T06:37:14.578" name="AllTests">
+  <testsuite name="Identity" tests="7" failures="0" disabled="0" skipped="0" errors="0" time="0.207" timestamp="2026-12-10T06:37:14.582">
+    <testcase name="FloatType" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/identity_op_test.cc" line="11" status="run" result="completed" time="0.176" timestamp="2026-12-10T06:37:14.582" classname="Identity" />
+    <testcase name="StringType" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/identity_op_test.cc" line="19" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:37:14.759" classname="Identity" />
+    <testcase name="SequenceType" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/identity_op_test.cc" line="27" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:37:14.765" classname="Identity" />
+    <testcase name="OptionalTensorType_NonNone" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/identity_op_test.cc" line="39" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:37:14.772" classname="Identity" />
+    <testcase name="OptionalTensorType_None" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/identity_op_test.cc" line="48" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:37:14.778" classname="Identity" />
+    <testcase name="OptionalTensorSequenceType_NonNone" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/identity_op_test.cc" line="56" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:37:14.781" classname="Identity" />
+    <testcase name="OptionalTensorSequenceType_None" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/identity_op_test.cc" line="68" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:37:14.786" classname="Identity" />
+  </testsuite>
+</testsuites>

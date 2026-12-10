@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.227" timestamp="2026-12-10T06:30:20.907" name="AllTests">
+  <testsuite name="BiasGeluTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.223" timestamp="2026-12-10T06:30:20.911">
+    <testcase name="Float" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/element_wise_ops_test.cc" line="103" status="run" result="completed" time="0.222" timestamp="2026-12-10T06:30:20.912" classname="BiasGeluTest" />
+  </testsuite>
+</testsuites>

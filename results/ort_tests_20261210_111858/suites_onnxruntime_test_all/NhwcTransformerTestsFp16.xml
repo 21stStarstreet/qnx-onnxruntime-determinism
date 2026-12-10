@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" disabled="0" errors="0" time="0.009" timestamp="2026-12-10T06:03:52.527" name="AllTests">
+  <testsuite name="NhwcTransformerTestsFp16" tests="4" failures="0" disabled="0" skipped="4" errors="0" time="0.005" timestamp="2026-12-10T06:03:52.531">
+    <testcase name="ConvFp16" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc" line="573" status="run" result="skipped" time="0.002" timestamp="2026-12-10T06:03:52.531" classname="NhwcTransformerTestsFp16">
+      <skipped message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc:568&#x0A;Skipping test because FP16 acceleration support was not detected.&#x0A;"><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc:568
+Skipping test because FP16 acceleration support was not detected.
+]]></skipped>
+    </testcase>
+    <testcase name="ConvMaxPoolFp16" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc" line="601" status="run" result="skipped" time="0." timestamp="2026-12-10T06:03:52.534" classname="NhwcTransformerTestsFp16">
+      <skipped message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc:568&#x0A;Skipping test because FP16 acceleration support was not detected.&#x0A;"><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc:568
+Skipping test because FP16 acceleration support was not detected.
+]]></skipped>
+    </testcase>
+    <testcase name="ConvGlobalAveragePoolFp16" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc" line="636" status="run" result="skipped" time="0." timestamp="2026-12-10T06:03:52.535" classname="NhwcTransformerTestsFp16">
+      <skipped message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc:568&#x0A;Skipping test because FP16 acceleration support was not detected.&#x0A;"><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc:568
+Skipping test because FP16 acceleration support was not detected.
+]]></skipped>
+    </testcase>
+    <testcase name="ConvAveragePoolFp16" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc" line="667" status="run" result="skipped" time="0." timestamp="2026-12-10T06:03:52.536" classname="NhwcTransformerTestsFp16">
+      <skipped message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc:568&#x0A;Skipping test because FP16 acceleration support was not detected.&#x0A;"><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/nhwc_transformer_test.cc:568
+Skipping test because FP16 acceleration support was not detected.
+]]></skipped>
+    </testcase>
+  </testsuite>
+</testsuites>

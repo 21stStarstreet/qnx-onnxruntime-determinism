@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="11" failures="0" disabled="1" errors="0" time="0.296" timestamp="2026-12-10T06:36:38.223" name="AllTests">
+  <testsuite name="RNNTest" tests="11" failures="0" disabled="1" skipped="0" errors="0" time="0.291" timestamp="2026-12-10T06:36:38.228">
+    <testcase name="RNN_bidirectional_bias_initial_zigged_batch" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/rnn/rnn_op_test.cc" line="44" status="run" result="completed" time="0.192" timestamp="2026-12-10T06:36:38.228" classname="RNNTest" />
+    <testcase name="RNN_bidirectional_zigged_batch" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/rnn/rnn_op_test.cc" line="127" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:36:38.421" classname="RNNTest" />
+    <testcase name="RNN_reverse_direction_zigged_batch" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/rnn/rnn_op_test.cc" line="204" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:36:38.429" classname="RNNTest" />
+    <testcase name="RNN_forward_direction_zigged_batch" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/rnn/rnn_op_test.cc" line="278" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:36:38.435" classname="RNNTest" />
+    <testcase name="RNN_bidirectional_0" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/rnn/rnn_op_test.cc" line="352" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:36:38.442" classname="RNNTest" />
+    <testcase name="RNN_bidirectional_1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/rnn/rnn_op_test.cc" line="414" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:36:38.450" classname="RNNTest" />
+    <testcase name="DISABLED_RNN_default_attributes_and_forward_direction" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/rnn/rnn_op_test.cc" line="472" status="notrun" result="suppressed" time="0." timestamp="1970-01-01T00:00:00.000" classname="RNNTest" />
+    <testcase name="RNN_reverse_direction" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/rnn/rnn_op_test.cc" line="582" status="run" result="completed" time="0.03" timestamp="2026-12-10T06:36:38.457" classname="RNNTest" />
+    <testcase name="RNN_invalid_sequence_lens" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/rnn/rnn_op_test.cc" line="692" status="run" result="completed" time="0.015" timestamp="2026-12-10T06:36:38.488" classname="RNNTest" />
+    <testcase name="RNN_bidirectional_with_sequence_lens" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/rnn/rnn_op_test.cc" line="762" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:36:38.504" classname="RNNTest" />
+    <testcase name="RNN_with_invalid_activation_load_failure" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/rnn/rnn_op_test.cc" line="851" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:36:38.511" classname="RNNTest" />
+  </testsuite>
+</testsuites>

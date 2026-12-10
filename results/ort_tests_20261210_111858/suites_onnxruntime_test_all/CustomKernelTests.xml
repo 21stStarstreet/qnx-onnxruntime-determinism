@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" disabled="0" errors="0" time="0.259" timestamp="2026-12-10T06:07:01.223" name="AllTests">
+  <testsuite name="CustomKernelTests" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.254" timestamp="2026-12-10T06:07:01.227">
+    <testcase name="CustomKernelWithBuiltInSchema" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/local_kernel_registry_test.cc" line="224" status="run" result="completed" time="0.212" timestamp="2026-12-10T06:07:01.227" classname="CustomKernelTests" />
+    <testcase name="CustomKernelWithCustomSchema" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/local_kernel_registry_test.cc" line="259" status="run" result="completed" time="0.014" timestamp="2026-12-10T06:07:01.440" classname="CustomKernelTests" />
+    <testcase name="CustomKernelWithOptionalOutput" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/local_kernel_registry_test.cc" line="290" status="run" result="completed" time="0.01" timestamp="2026-12-10T06:07:01.455" classname="CustomKernelTests" />
+    <testcase name="CustomOnnxKernelSchemaLookup" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/local_kernel_registry_test.cc" line="328" status="run" result="completed" time="0.015" timestamp="2026-12-10T06:07:01.466" classname="CustomKernelTests" />
+  </testsuite>
+</testsuites>

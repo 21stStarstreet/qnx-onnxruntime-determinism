@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="8" failures="0" disabled="0" errors="0" time="0.215" timestamp="2026-12-10T06:36:59.520" name="AllTests">
+  <testsuite name="EyeLikeOpTest" tests="8" failures="0" disabled="0" skipped="0" errors="0" time="0.211" timestamp="2026-12-10T06:36:59.523">
+    <testcase name="EyeLikeDefault" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/eyelike_op_test.cc" line="10" status="run" result="completed" time="0.179" timestamp="2026-12-10T06:36:59.524" classname="EyeLikeOpTest" />
+    <testcase name="EyeLike_DifferentDtype" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/eyelike_op_test.cc" line="17" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:36:59.705" classname="EyeLikeOpTest" />
+    <testcase name="EyeLike_K_EgdeCase_1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/eyelike_op_test.cc" line="25" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:36:59.711" classname="EyeLikeOpTest" />
+    <testcase name="EyeLike_K_EgdeCase_2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/eyelike_op_test.cc" line="34" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:36:59.715" classname="EyeLikeOpTest" />
+    <testcase name="EyeLike_UpperDiagonal" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/eyelike_op_test.cc" line="42" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:36:59.719" classname="EyeLikeOpTest" />
+    <testcase name="EyeLike_UpperrDiagonal2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/eyelike_op_test.cc" line="50" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:36:59.723" classname="EyeLikeOpTest" />
+    <testcase name="EyeLike_LowerDiagonal" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/eyelike_op_test.cc" line="58" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:36:59.727" classname="EyeLikeOpTest" />
+    <testcase name="EyeLike_LowerDiagonal2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/eyelike_op_test.cc" line="67" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:36:59.731" classname="EyeLikeOpTest" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="2" failures="0" disabled="0" errors="0" time="0.216" timestamp="2026-12-10T06:06:38.508" name="AllTests">
+  <testsuite name="ExecutionFrameTestInit" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.211" timestamp="2026-12-10T06:06:38.513">
+    <testcase name="InitializerAsOutput" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/execution_frame_test.cc" line="513" status="run" result="completed" time="0.198" timestamp="2026-12-10T06:06:38.513" classname="ExecutionFrameTestInit" />
+    <testcase name="SparseInitializerAsOutput" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/execution_frame_test.cc" line="563" status="run" result="completed" time="0.011" timestamp="2026-12-10T06:06:38.713" classname="ExecutionFrameTestInit" />
+  </testsuite>
+</testsuites>

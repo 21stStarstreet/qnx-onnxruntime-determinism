@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.245" timestamp="2026-12-10T06:33:55.130" name="AllTests">
+  <testsuite name="ActivationOpNoInfTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.241" timestamp="2026-12-10T06:33:55.135">
+    <testcase name="Softsign" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/activation/activation_op_test.cc" line="614" status="run" result="completed" time="0.24" timestamp="2026-12-10T06:33:55.135" classname="ActivationOpNoInfTest" />
+  </testsuite>
+</testsuites>

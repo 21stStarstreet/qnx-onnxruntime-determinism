@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.203" timestamp="2026-12-10T06:38:00.561" name="AllTests">
+  <testsuite name="SizeOpTest" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.198" timestamp="2026-12-10T06:38:00.566">
+    <testcase name="Float1000Test" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/size_test.cc" line="30" status="run" result="completed" time="0.181" timestamp="2026-12-10T06:38:00.566" classname="SizeOpTest" />
+    <testcase name="Float3x3Test" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/size_test.cc" line="35" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:38:00.749" classname="SizeOpTest" />
+    <testcase name="Float3x3x4Test" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/size_test.cc" line="40" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:38:00.753" classname="SizeOpTest" />
+    <testcase name="Int3x3Test" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/size_test.cc" line="45" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:38:00.757" classname="SizeOpTest" />
+    <testcase name="IntScalarTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/size_test.cc" line="50" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:38:00.761" classname="SizeOpTest" />
+  </testsuite>
+</testsuites>

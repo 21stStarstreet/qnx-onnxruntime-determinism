@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.266" timestamp="2026-12-10T06:38:28.692" name="AllTests">
+  <testsuite name="RegexFullMatch" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.262" timestamp="2026-12-10T06:38:28.696">
+    <testcase name="WebsiteMatch" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/regex_full_match_test.cc" line="14" status="run" result="completed" time="0.203" timestamp="2026-12-10T06:38:28.696" classname="RegexFullMatch" />
+    <testcase name="EmailMatch" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/regex_full_match_test.cc" line="18" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:38:28.900" classname="RegexFullMatch" />
+    <testcase name="MultibyteMatch" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/regex_full_match_test.cc" line="22" status="run" result="completed" time="0.03" timestamp="2026-12-10T06:38:28.909" classname="RegexFullMatch" />
+    <testcase name="InvalidPattern" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/regex_full_match_test.cc" line="82" status="run" result="completed" time="0.013" timestamp="2026-12-10T06:38:28.940" classname="RegexFullMatch" />
+    <testcase name="NonUtf8Pattern" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/text/regex_full_match_test.cc" line="100" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:38:28.954" classname="RegexFullMatch" />
+  </testsuite>
+</testsuites>

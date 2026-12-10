@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="10" failures="0" disabled="0" errors="0" time="4.719" timestamp="2026-12-10T06:31:51.606" name="AllTests">
+  <testsuite name="NhwcMaxPoolContribOpTest" tests="10" failures="0" disabled="0" skipped="0" errors="0" time="4.714" timestamp="2026-12-10T06:31:51.610">
+    <testcase name="MaxPool1D" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_maxpool_op_test.cc" line="169" status="run" result="completed" time="0.495" timestamp="2026-12-10T06:31:51.611" classname="NhwcMaxPoolContribOpTest" />
+    <testcase name="MaxPool2D" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_maxpool_op_test.cc" line="179" status="run" result="completed" time="0.445" timestamp="2026-12-10T06:31:52.107" classname="NhwcMaxPoolContribOpTest" />
+    <testcase name="MaxPool3D" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_maxpool_op_test.cc" line="189" status="run" result="completed" time="1.509" timestamp="2026-12-10T06:31:52.554" classname="NhwcMaxPoolContribOpTest" />
+    <testcase name="MaxPoolStrides" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_maxpool_op_test.cc" line="199" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:31:54.064" classname="NhwcMaxPoolContribOpTest" />
+    <testcase name="MaxPoolDilations" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_maxpool_op_test.cc" line="207" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:31:54.072" classname="NhwcMaxPoolContribOpTest" />
+    <testcase name="MaxPool1D_S8" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_maxpool_op_test.cc" line="215" status="run" result="completed" time="0.295" timestamp="2026-12-10T06:31:54.081" classname="NhwcMaxPoolContribOpTest" />
+    <testcase name="MaxPool2D_S8" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_maxpool_op_test.cc" line="225" status="run" result="completed" time="0.483" timestamp="2026-12-10T06:31:54.377" classname="NhwcMaxPoolContribOpTest" />
+    <testcase name="MaxPool3D_S8" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_maxpool_op_test.cc" line="235" status="run" result="completed" time="1.447" timestamp="2026-12-10T06:31:54.861" classname="NhwcMaxPoolContribOpTest" />
+    <testcase name="MaxPoolStrides_S8" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_maxpool_op_test.cc" line="245" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:31:56.309" classname="NhwcMaxPoolContribOpTest" />
+    <testcase name="MaxPoolDilations_S8" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_maxpool_op_test.cc" line="253" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:31:56.317" classname="NhwcMaxPoolContribOpTest" />
+  </testsuite>
+</testsuites>

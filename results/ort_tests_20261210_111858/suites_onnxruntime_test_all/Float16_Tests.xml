@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.226" timestamp="2026-12-10T06:06:44.226" name="AllTests">
+  <testsuite name="Float16_Tests" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.221" timestamp="2026-12-10T06:06:44.231">
+    <testcase name="Mul_16_Test" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/float_16_test.cc" line="133" status="run" result="completed" time="0.22" timestamp="2026-12-10T06:06:44.231" classname="Float16_Tests" />
+  </testsuite>
+</testsuites>

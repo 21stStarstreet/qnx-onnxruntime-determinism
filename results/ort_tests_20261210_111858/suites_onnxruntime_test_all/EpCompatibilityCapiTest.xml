@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="2" failures="0" disabled="0" errors="0" time="0.007" timestamp="2026-12-10T06:06:30.402" name="AllTests">
+  <testsuite name="EpCompatibilityCapiTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.002" timestamp="2026-12-10T06:06:30.407">
+    <testcase name="InvalidArguments" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/ep_compatibility_test.cc" line="451" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:06:30.407" classname="EpCompatibilityCapiTest" />
+    <testcase name="CpuEpReturnsNotApplicableIfNoValidation" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/ep_compatibility_test.cc" line="484" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:30.409" classname="EpCompatibilityCapiTest" />
+  </testsuite>
+</testsuites>

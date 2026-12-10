@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="6" failures="0" disabled="0" errors="0" time="0.262" timestamp="2026-12-10T06:29:30.797" name="AllTests">
+  <testsuite name="AttnLSTMTest" tests="6" failures="0" disabled="0" skipped="0" errors="0" time="0.258" timestamp="2026-12-10T06:29:30.801">
+    <testcase name="ForwardLstmWithBahdanauAMZeroAttention" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/attention_lstm_op_test.cc" line="319" status="run" result="completed" time="0.215" timestamp="2026-12-10T06:29:30.802" classname="AttnLSTMTest" />
+    <testcase name="ForwardLstmWithBahdanauAM" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/attention_lstm_op_test.cc" line="362" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:29:31.018" classname="AttnLSTMTest" />
+    <testcase name="ForwardLstmWithBahdanauAMShortenSeqLength" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/attention_lstm_op_test.cc" line="399" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:29:31.026" classname="AttnLSTMTest" />
+    <testcase name="ReverseLstmWithBahdanauAMShortenSeqLength" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/attention_lstm_op_test.cc" line="438" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:29:31.033" classname="AttnLSTMTest" />
+    <testcase name="BidirectionLstmWithBahdanauAMShortenSeqLength" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/attention_lstm_op_test.cc" line="477" status="run" result="completed" time="0.009" timestamp="2026-12-10T06:29:31.041" classname="AttnLSTMTest" />
+    <testcase name="BidirectionLstmWithBahdanauAM2BatchShortenSeqLen" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/attention_lstm_op_test.cc" line="531" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:29:31.051" classname="AttnLSTMTest" />
+  </testsuite>
+</testsuites>

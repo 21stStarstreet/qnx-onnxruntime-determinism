@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="7" failures="0" disabled="0" errors="0" time="0.036" timestamp="2026-12-10T06:02:35.451" name="AllTests">
+  <testsuite name="LoggingTests" tests="7" failures="0" disabled="0" skipped="0" errors="0" time="0.03" timestamp="2026-12-10T06:02:35.456">
+    <testcase name="TestCLogSink" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/sinks_test.cc" line="42" status="run" result="completed" time="0.013" timestamp="2026-12-10T06:02:35.456" classname="LoggingTests" />
+    <testcase name="TestCErrSink" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/sinks_test.cc" line="81" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:02:35.471" classname="LoggingTests" />
+    <testcase name="TestFileSink" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/sinks_test.cc" line="121" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:02:35.475" classname="LoggingTests" />
+    <testcase name="TestCompositeSinkBasic" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/sinks_test.cc" line="151" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:02:35.479" classname="LoggingTests" />
+    <testcase name="TestRemoveSink" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/sinks_test.cc" line="174" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:35.485" classname="LoggingTests" />
+    <testcase name="TestHasOnlyOneSink" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/sinks_test.cc" line="195" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:35.486" classname="LoggingTests" />
+    <testcase name="TestGetRemoveSingleSink" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/logging/sinks_test.cc" line="212" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:35.487" classname="LoggingTests" />
+  </testsuite>
+</testsuites>

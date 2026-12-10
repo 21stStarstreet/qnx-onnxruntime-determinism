@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="11" failures="0" disabled="0" errors="0" time="5.803" timestamp="2026-12-10T06:31:57.741" name="AllTests">
+  <testsuite name="NhwcFp16PoolOpTest" tests="11" failures="0" disabled="0" skipped="0" errors="0" time="5.798" timestamp="2026-12-10T06:31:57.745">
+    <testcase name="MaxPool1D" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_pool_in_op_test.cc" line="188" status="run" result="completed" time="0.254" timestamp="2026-12-10T06:31:57.746" classname="NhwcFp16PoolOpTest" />
+    <testcase name="MaxPool2D" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_pool_in_op_test.cc" line="198" status="run" result="completed" time="0.304" timestamp="2026-12-10T06:31:58.001" classname="NhwcFp16PoolOpTest" />
+    <testcase name="MaxPool3D" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_pool_in_op_test.cc" line="208" status="run" result="completed" time="2.449" timestamp="2026-12-10T06:31:58.306" classname="NhwcFp16PoolOpTest" />
+    <testcase name="MaxPoolStrides" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_pool_in_op_test.cc" line="218" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:32:00.756" classname="NhwcFp16PoolOpTest" />
+    <testcase name="MaxPoolDilations" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_pool_in_op_test.cc" line="226" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:32:00.760" classname="NhwcFp16PoolOpTest" />
+    <testcase name="AvgPool1D" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_pool_in_op_test.cc" line="234" status="run" result="completed" time="0.111" timestamp="2026-12-10T06:32:00.768" classname="NhwcFp16PoolOpTest" />
+    <testcase name="AvgPool2D" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_pool_in_op_test.cc" line="244" status="run" result="completed" time="0.319" timestamp="2026-12-10T06:32:00.880" classname="NhwcFp16PoolOpTest" />
+    <testcase name="AvgPool3D" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_pool_in_op_test.cc" line="254" status="run" result="completed" time="2.333" timestamp="2026-12-10T06:32:01.200" classname="NhwcFp16PoolOpTest" />
+    <testcase name="AvgPoolStrides" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_pool_in_op_test.cc" line="264" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:32:03.534" classname="NhwcFp16PoolOpTest" />
+    <testcase name="AvgPoolIncludePadPixel" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_pool_in_op_test.cc" line="283" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:32:03.538" classname="NhwcFp16PoolOpTest" />
+    <testcase name="GlobalAveragePool" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/nhwc_pool_in_op_test.cc" line="309" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:32:03.542" classname="NhwcFp16PoolOpTest" />
+  </testsuite>
+</testsuites>

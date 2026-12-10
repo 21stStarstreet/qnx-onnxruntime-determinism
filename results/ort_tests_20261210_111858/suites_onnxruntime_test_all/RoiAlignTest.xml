@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="10" failures="0" disabled="0" errors="0" time="0.243" timestamp="2026-12-10T06:36:13.446" name="AllTests">
+  <testsuite name="RoiAlignTest" tests="10" failures="0" disabled="0" skipped="0" errors="0" time="0.238" timestamp="2026-12-10T06:36:13.451">
+    <testcase name="AvgModePositive" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/object_detection/roialign_test.cc" line="12" status="run" result="completed" time="0.184" timestamp="2026-12-10T06:36:13.451" classname="RoiAlignTest" />
+    <testcase name="AvgModePositive_half_pixel" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/object_detection/roialign_test.cc" line="224" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:36:13.637" classname="RoiAlignTest" />
+    <testcase name="AvgModePositive_output_half_pixel" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/object_detection/roialign_test.cc" line="245" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:36:13.644" classname="RoiAlignTest" />
+    <testcase name="OnnxTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/object_detection/roialign_test.cc" line="471" status="run" result="completed" time="0.01" timestamp="2026-12-10T06:36:13.649" classname="RoiAlignTest" />
+    <testcase name="MaxModePositive" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/object_detection/roialign_test.cc" line="481" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:36:13.659" classname="RoiAlignTest" />
+    <testcase name="AvgModeNegativeInvalidMode" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/object_detection/roialign_test.cc" line="695" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:36:13.668" classname="RoiAlignTest" />
+    <testcase name="AvgModeNegativeSamplingRatio" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/object_detection/roialign_test.cc" line="723" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:36:13.677" classname="RoiAlignTest" />
+    <testcase name="AvgModeNegativeInvalidNumRoiDims" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/object_detection/roialign_test.cc" line="749" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:36:13.681" classname="RoiAlignTest" />
+    <testcase name="AvgModeNegativeInvalidSecondRoiDims" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/object_detection/roialign_test.cc" line="770" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:36:13.683" classname="RoiAlignTest" />
+    <testcase name="MismatchNumRois" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/object_detection/roialign_test.cc" line="795" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:36:13.688" classname="RoiAlignTest" />
+  </testsuite>
+</testsuites>

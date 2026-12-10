@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="3" failures="0" disabled="0" errors="0" time="0.066" timestamp="2026-12-10T06:05:50.636" name="AllTests">
+  <testsuite name="ResNet50FusionTests" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0.06" timestamp="2026-12-10T06:05:50.641">
+    <testcase name="FuseConvAddReluUnitTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/resnet50_fusion_test.cc" line="31" status="run" result="completed" time="0.037" timestamp="2026-12-10T06:05:50.641" classname="ResNet50FusionTests" />
+    <testcase name="FuseConvAddUnitTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/resnet50_fusion_test.cc" line="50" status="run" result="completed" time="0.011" timestamp="2026-12-10T06:05:50.680" classname="ResNet50FusionTests" />
+    <testcase name="FuseConvReluUnitTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/optimizer/resnet50_fusion_test.cc" line="67" status="run" result="completed" time="0.009" timestamp="2026-12-10T06:05:50.692" classname="ResNet50FusionTests" />
+  </testsuite>
+</testsuites>

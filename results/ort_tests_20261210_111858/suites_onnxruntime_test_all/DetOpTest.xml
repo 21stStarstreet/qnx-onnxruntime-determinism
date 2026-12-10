@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.207" timestamp="2026-12-10T06:34:28.038" name="AllTests">
+  <testsuite name="DetOpTest" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.202" timestamp="2026-12-10T06:34:28.043">
+    <testcase name="2d" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/det_op_test.cc" line="10" status="run" result="completed" time="0.181" timestamp="2026-12-10T06:34:28.043" classname="DetOpTest" />
+    <testcase name="2dWithBatchSize3" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/det_op_test.cc" line="17" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:34:28.226" classname="DetOpTest" />
+    <testcase name="2dWithMultipleBatchDims" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/det_op_test.cc" line="24" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:34:28.232" classname="DetOpTest" />
+    <testcase name="InputDimsLessThan2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/det_op_test.cc" line="33" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:34:28.237" classname="DetOpTest" />
+    <testcase name="InputDoesNotHaveSquareMatrix" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/det_op_test.cc" line="40" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:34:28.243" classname="DetOpTest" />
+  </testsuite>
+</testsuites>

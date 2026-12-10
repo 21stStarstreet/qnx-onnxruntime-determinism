@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.246" timestamp="2026-12-10T06:38:26.979" name="AllTests">
+  <testsuite name="WhereOpTest" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.241" timestamp="2026-12-10T06:38:26.983">
+    <testcase name="BasicNumeric" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/where_op_test.cc" line="99" status="run" result="completed" time="0.199" timestamp="2026-12-10T06:38:26.983" classname="WhereOpTest" />
+    <testcase name="BasicString" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/where_op_test.cc" line="104" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:38:27.183" classname="WhereOpTest" />
+    <testcase name="Broadcast" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/where_op_test.cc" line="118" status="run" result="completed" time="0.023" timestamp="2026-12-10T06:38:27.190" classname="WhereOpTest" />
+    <testcase name="BroadcastDimWithZero" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/where_op_test.cc" line="124" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:38:27.214" classname="WhereOpTest" />
+    <testcase name="BroadcastWithScalar" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/where_op_test.cc" line="137" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:38:27.220" classname="WhereOpTest" />
+  </testsuite>
+</testsuites>

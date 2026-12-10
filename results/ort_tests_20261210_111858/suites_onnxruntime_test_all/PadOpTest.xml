@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="9" failures="0" disabled="0" errors="0" time="0.251" timestamp="2026-12-10T06:37:26.934" name="AllTests">
+  <testsuite name="PadOpTest" tests="9" failures="0" disabled="0" skipped="0" errors="0" time="0.246" timestamp="2026-12-10T06:37:26.938">
+    <testcase name="BoolType" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/pad_test.cc" line="918" status="run" result="completed" time="0.188" timestamp="2026-12-10T06:37:26.938" classname="PadOpTest" />
+    <testcase name="ConstantPadAxes" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/pad_test.cc" line="928" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:37:27.128" classname="PadOpTest" />
+    <testcase name="ConstantPadAxesTest1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/pad_test.cc" line="949" status="run" result="completed" time="0.012" timestamp="2026-12-10T06:37:27.137" classname="PadOpTest" />
+    <testcase name="ConstantPadAxesTest2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/pad_test.cc" line="970" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:37:27.150" classname="PadOpTest" />
+    <testcase name="ConstantPadAxesTest3" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/pad_test.cc" line="994" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:37:27.157" classname="PadOpTest" />
+    <testcase name="ConstantPadAxesTest4" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/pad_test.cc" line="1014" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:37:27.162" classname="PadOpTest" />
+    <testcase name="ConstantPadAxesOutOfOrder" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/pad_test.cc" line="1032" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:37:27.168" classname="PadOpTest" />
+    <testcase name="ConstantPadAxesWithOneDimensionSpecified" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/pad_test.cc" line="1052" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:37:27.174" classname="PadOpTest" />
+    <testcase name="ConstantPadNegativeAxes" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/pad_test.cc" line="1072" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:37:27.179" classname="PadOpTest" />
+  </testsuite>
+</testsuites>

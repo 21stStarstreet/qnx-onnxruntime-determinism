@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="3.528" timestamp="2026-12-10T06:00:11.142" name="AllTests">
+  <testsuite name="QLinearGlobalAvgPoolS8" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="3.522" timestamp="2026-12-10T06:00:11.148">
+    <testcase name="ShortExecute" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/mlas/unittest/test_util.h" line="236" status="run" result="completed" time="3.521" timestamp="2026-12-10T06:00:11.149" classname="QLinearGlobalAvgPoolS8" />
+  </testsuite>
+</testsuites>

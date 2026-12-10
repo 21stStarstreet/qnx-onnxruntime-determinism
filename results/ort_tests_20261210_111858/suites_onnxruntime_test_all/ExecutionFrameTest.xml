@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" disabled="0" errors="0" time="0.195" timestamp="2026-12-10T06:06:34.959" name="AllTests">
+  <testsuite name="ExecutionFrameTest" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.191" timestamp="2026-12-10T06:06:34.963">
+    <testcase name="TensorAllocationTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/execution_frame_test.cc" line="43" status="run" result="completed" time="0.166" timestamp="2026-12-10T06:06:34.963" classname="ExecutionFrameTest" />
+    <testcase name="OutputShapeValidationTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/execution_frame_test.cc" line="122" status="run" result="completed" time="0.006" timestamp="2026-12-10T06:06:35.130" classname="ExecutionFrameTest" />
+    <testcase name="FeedInDataTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/execution_frame_test.cc" line="191" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:06:35.137" classname="ExecutionFrameTest" />
+    <testcase name="MemPatternTest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/execution_frame_test.cc" line="259" status="run" result="completed" time="0.012" timestamp="2026-12-10T06:06:35.142" classname="ExecutionFrameTest" />
+  </testsuite>
+</testsuites>

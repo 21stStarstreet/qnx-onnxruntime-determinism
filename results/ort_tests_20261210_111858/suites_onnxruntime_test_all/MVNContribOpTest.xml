@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.207" timestamp="2026-12-10T06:33:40.392" name="AllTests">
+  <testsuite name="MVNContribOpTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.202" timestamp="2026-12-10T06:33:40.397">
+    <testcase name="MeanVarianceNormalizationCPUTest_Version1_TO_8" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/tensor_op_test.cc" line="194" status="run" result="completed" time="0.201" timestamp="2026-12-10T06:33:40.397" classname="MVNContribOpTest" />
+  </testsuite>
+</testsuites>

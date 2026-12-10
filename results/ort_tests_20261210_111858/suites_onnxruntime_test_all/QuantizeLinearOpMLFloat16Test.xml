@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="2" failures="0" disabled="0" errors="0" time="0.258" timestamp="2026-12-10T06:37:32.163" name="AllTests">
+  <testsuite name="QuantizeLinearOpMLFloat16Test" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.253" timestamp="2026-12-10T06:37:32.168">
+    <testcase name="Uint8" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/quantize_linear_test.cc" line="393" status="run" result="completed" time="0.206" timestamp="2026-12-10T06:37:32.168" classname="QuantizeLinearOpMLFloat16Test" />
+    <testcase name="Float8" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/tensor/quantize_linear_test.cc" line="865" status="run" result="completed" time="0.046" timestamp="2026-12-10T06:37:32.375" classname="QuantizeLinearOpMLFloat16Test" />
+  </testsuite>
+</testsuites>

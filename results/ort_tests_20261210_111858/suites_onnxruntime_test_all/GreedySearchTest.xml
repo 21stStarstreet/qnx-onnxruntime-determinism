@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="2" failures="0" disabled="0" errors="0" time="0.007" timestamp="2026-12-10T06:30:38.199" name="AllTests">
+  <testsuite name="GreedySearchTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.003" timestamp="2026-12-10T06:30:38.203">
+    <testcase name="GptGreedySearchFp16_VocabPadded" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/greedy_search_test.cc" line="20" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:30:38.204" classname="GreedySearchTest" />
+    <testcase name="GptGreedySearchFp32" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/greedy_search_test.cc" line="102" status="run" result="completed" time="0." timestamp="2026-12-10T06:30:38.206" classname="GreedySearchTest" />
+  </testsuite>
+</testsuites>

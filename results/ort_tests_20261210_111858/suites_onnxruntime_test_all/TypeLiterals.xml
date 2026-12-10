@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.005" timestamp="2026-12-10T06:06:22.992" name="AllTests">
+  <testsuite name="TypeLiterals" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.001" timestamp="2026-12-10T06:06:22.996">
+    <testcase name="Tests" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/data_types_test.cc" line="1049" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:22.996" classname="TypeLiterals" />
+  </testsuite>
+</testsuites>

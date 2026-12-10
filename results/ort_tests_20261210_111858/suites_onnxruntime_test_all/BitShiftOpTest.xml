@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="10" failures="0" disabled="0" errors="0" time="0.245" timestamp="2026-12-10T06:34:33.521" name="AllTests">
+  <testsuite name="BitShiftOpTest" tests="10" failures="0" disabled="0" skipped="0" errors="0" time="0.236" timestamp="2026-12-10T06:34:33.531">
+    <testcase name="SimpleLeft" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/element_wise_ops_test.cc" line="4129" status="run" result="completed" time="0.192" timestamp="2026-12-10T06:34:33.531" classname="BitShiftOpTest" />
+    <testcase name="SimpleRight" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/element_wise_ops_test.cc" line="4138" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:34:33.724" classname="BitShiftOpTest" />
+    <testcase name="ScalarLeftX" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/element_wise_ops_test.cc" line="4147" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:34:33.729" classname="BitShiftOpTest" />
+    <testcase name="ScalarLeftY" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/element_wise_ops_test.cc" line="4156" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:34:33.733" classname="BitShiftOpTest" />
+    <testcase name="ScalarRightX" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/element_wise_ops_test.cc" line="4165" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:34:33.737" classname="BitShiftOpTest" />
+    <testcase name="ScalarRightY" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/element_wise_ops_test.cc" line="4174" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:34:33.742" classname="BitShiftOpTest" />
+    <testcase name="BroadcastYLeft" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/element_wise_ops_test.cc" line="4183" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:34:33.746" classname="BitShiftOpTest" />
+    <testcase name="BroadcastXRight" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/element_wise_ops_test.cc" line="4192" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:34:33.752" classname="BitShiftOpTest" />
+    <testcase name="BroadcastYLeft_Uint8" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/element_wise_ops_test.cc" line="4201" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:34:33.757" classname="BitShiftOpTest" />
+    <testcase name="BroadcastXRight_Uint8" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/math/element_wise_ops_test.cc" line="4210" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:34:33.763" classname="BitShiftOpTest" />
+  </testsuite>
+</testsuites>

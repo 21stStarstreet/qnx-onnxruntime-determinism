@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" disabled="0" errors="0" time="0.011" timestamp="2026-12-10T06:07:58.133" name="AllTests">
+  <testsuite name="TypeInfoTests" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.007" timestamp="2026-12-10T06:07:58.138">
+    <testcase name="TensorProto" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/type_info_test.cc" line="20" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:07:58.138" classname="TypeInfoTests" />
+    <testcase name="SequenceWithTensorElement" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/type_info_test.cc" line="30" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:07:58.141" classname="TypeInfoTests" />
+    <testcase name="OptionalWithTensorProto" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/type_info_test.cc" line="45" status="run" result="completed" time="0." timestamp="2026-12-10T06:07:58.143" classname="TypeInfoTests" />
+    <testcase name="MapWithTensorValue" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/type_info_test.cc" line="63" status="run" result="completed" time="0." timestamp="2026-12-10T06:07:58.144" classname="TypeInfoTests" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" disabled="0" errors="0" time="0.244" timestamp="2026-12-10T06:29:59.524" name="AllTests">
+  <testsuite name="CropAndResizeTest" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.239" timestamp="2026-12-10T06:29:59.529">
+    <testcase name="CropAndResize_1122" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/crop_and_resize_op_test.cc" line="12" status="run" result="completed" time="0.205" timestamp="2026-12-10T06:29:59.529" classname="CropAndResizeTest" />
+    <testcase name="CropAndResize_2122" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/crop_and_resize_op_test.cc" line="39" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:29:59.735" classname="CropAndResizeTest" />
+    <testcase name="CropAndResize_1222" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/crop_and_resize_op_test.cc" line="57" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:29:59.745" classname="CropAndResizeTest" />
+    <testcase name="CropAndResize_1133" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/crop_and_resize_op_test.cc" line="75" status="run" result="completed" time="0.014" timestamp="2026-12-10T06:29:59.754" classname="CropAndResizeTest" />
+  </testsuite>
+</testsuites>

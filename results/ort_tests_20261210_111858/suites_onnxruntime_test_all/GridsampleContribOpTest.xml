@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="8" failures="0" disabled="0" errors="0" time="0.239" timestamp="2026-12-10T06:30:39.713" name="AllTests">
+  <testsuite name="GridsampleContribOpTest" tests="8" failures="0" disabled="0" skipped="0" errors="0" time="0.234" timestamp="2026-12-10T06:30:39.718">
+    <testcase name="gridsample_default" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/gridsample_test.cc" line="11" status="run" result="completed" time="0.193" timestamp="2026-12-10T06:30:39.718" classname="GridsampleContribOpTest" />
+    <testcase name="gridsample_paddingmode_zeros" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/gridsample_test.cc" line="38" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:30:39.913" classname="GridsampleContribOpTest" />
+    <testcase name="gridsample_paddingmode_border" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/gridsample_test.cc" line="51" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:30:39.918" classname="GridsampleContribOpTest" />
+    <testcase name="gridsample_paddingmode_reflection" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/gridsample_test.cc" line="64" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:30:39.924" classname="GridsampleContribOpTest" />
+    <testcase name="gridsample_aligncorners_true" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/gridsample_test.cc" line="78" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:30:39.930" classname="GridsampleContribOpTest" />
+    <testcase name="gridsample_mode_bilinear" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/gridsample_test.cc" line="93" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:30:39.936" classname="GridsampleContribOpTest" />
+    <testcase name="gridsample_mode_nearest" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/gridsample_test.cc" line="106" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:30:39.941" classname="GridsampleContribOpTest" />
+    <testcase name="gridsample_mode_bicubic" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/gridsample_test.cc" line="119" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:30:39.946" classname="GridsampleContribOpTest" />
+  </testsuite>
+</testsuites>

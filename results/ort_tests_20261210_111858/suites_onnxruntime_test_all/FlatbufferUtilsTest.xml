@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.022" timestamp="2026-12-10T06:38:37.242" name="AllTests">
+  <testsuite name="FlatbufferUtilsTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.018" timestamp="2026-12-10T06:38:37.247">
+    <testcase name="ExternalWriteReadWithLoadInitializers" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/flatbuffers/flatbuffer_utils_test.cc" line="221" status="run" result="completed" time="0.017" timestamp="2026-12-10T06:38:37.247" classname="FlatbufferUtilsTest" />
+  </testsuite>
+</testsuites>

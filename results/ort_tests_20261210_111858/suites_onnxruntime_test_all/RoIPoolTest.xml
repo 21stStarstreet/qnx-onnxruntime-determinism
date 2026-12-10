@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.202" timestamp="2026-12-10T06:35:36.260" name="AllTests">
+  <testsuite name="RoIPoolTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.197" timestamp="2026-12-10T06:35:36.265">
+    <testcase name="MaxRoiPool" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/max_roi_pool_op_test.cc" line="11" status="run" result="completed" time="0.196" timestamp="2026-12-10T06:35:36.266" classname="RoIPoolTest" />
+  </testsuite>
+</testsuites>

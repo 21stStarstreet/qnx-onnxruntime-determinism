@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="9" failures="0" disabled="0" errors="0" time="0.328" timestamp="2026-12-10T06:32:34.248" name="AllTests">
+  <testsuite name="QLinearConcatU8" tests="9" failures="0" disabled="0" skipped="0" errors="0" time="0.324" timestamp="2026-12-10T06:32:34.252">
+    <testcase name="Input3_DynamicDynamicDynamic" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qlinear_concat_test.cc" line="107" status="run" result="completed" time="0.201" timestamp="2026-12-10T06:32:34.253" classname="QLinearConcatU8" />
+    <testcase name="Input3_ConstConstConst" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qlinear_concat_test.cc" line="111" status="run" result="completed" time="0.018" timestamp="2026-12-10T06:32:34.455" classname="QLinearConcatU8" />
+    <testcase name="Input3_MixedConstDynamic" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qlinear_concat_test.cc" line="115" status="run" result="completed" time="0.041" timestamp="2026-12-10T06:32:34.474" classname="QLinearConcatU8" />
+    <testcase name="ExpectFail_WrongScaleType_0" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qlinear_concat_test.cc" line="122" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:32:34.516" classname="QLinearConcatU8" />
+    <testcase name="ExpectFail_WrongScaleType_1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qlinear_concat_test.cc" line="126" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:32:34.521" classname="QLinearConcatU8" />
+    <testcase name="ExpectFail_WrongTensorType_0" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qlinear_concat_test.cc" line="130" status="run" result="completed" time="0.016" timestamp="2026-12-10T06:32:34.524" classname="QLinearConcatU8" />
+    <testcase name="ExpectFail_WrongTensorType_1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qlinear_concat_test.cc" line="134" status="run" result="completed" time="0.011" timestamp="2026-12-10T06:32:34.540" classname="QLinearConcatU8" />
+    <testcase name="ExpectFail_WrongZeroPointType_0" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qlinear_concat_test.cc" line="138" status="run" result="completed" time="0.011" timestamp="2026-12-10T06:32:34.552" classname="QLinearConcatU8" />
+    <testcase name="ExpectFail_WrongZeroPointType_1" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/qlinear_concat_test.cc" line="142" status="run" result="completed" time="0.011" timestamp="2026-12-10T06:32:34.564" classname="QLinearConcatU8" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.043" timestamp="2026-12-10T06:02:16.494" name="AllTests">
+  <testsuite name="Transpose_U32_SingleThread" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.036" timestamp="2026-12-10T06:02:16.502">
+    <testcase name="ShortExecute" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/mlas/unittest/test_util.h" line="236" status="run" result="completed" time="0.035" timestamp="2026-12-10T06:02:16.503" classname="Transpose_U32_SingleThread" />
+  </testsuite>
+</testsuites>

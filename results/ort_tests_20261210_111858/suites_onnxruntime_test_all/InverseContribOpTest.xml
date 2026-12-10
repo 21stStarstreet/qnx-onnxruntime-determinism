@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.229" timestamp="2026-12-10T06:30:42.800" name="AllTests">
+  <testsuite name="InverseContribOpTest" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.224" timestamp="2026-12-10T06:30:42.805">
+    <testcase name="two_by_two_float" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/inverse_test.cc" line="11" status="run" result="completed" time="0.194" timestamp="2026-12-10T06:30:42.805" classname="InverseContribOpTest" />
+    <testcase name="two_by_two_double" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/inverse_test.cc" line="18" status="run" result="completed" time="0.007" timestamp="2026-12-10T06:30:43.001" classname="InverseContribOpTest" />
+    <testcase name="two_by_two_float16" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/inverse_test.cc" line="25" status="run" result="completed" time="0.008" timestamp="2026-12-10T06:30:43.009" classname="InverseContribOpTest" />
+    <testcase name="four_by_four_float" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/inverse_test.cc" line="48" status="run" result="completed" time="0.005" timestamp="2026-12-10T06:30:43.018" classname="InverseContribOpTest" />
+    <testcase name="four_by_four_batches_float" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/inverse_test.cc" line="59" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:30:43.024" classname="InverseContribOpTest" />
+  </testsuite>
+</testsuites>

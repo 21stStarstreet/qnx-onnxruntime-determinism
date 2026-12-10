@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="7" failures="0" disabled="0" errors="0" time="0.012" timestamp="2026-12-10T06:02:37.017" name="AllTests">
+  <testsuite name="NarrowTest" tests="7" failures="0" disabled="0" skipped="0" errors="0" time="0.007" timestamp="2026-12-10T06:02:37.021">
+    <testcase name="Basic" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/narrow_test.cc" line="30" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:37.021" classname="NarrowTest" />
+    <testcase name="CharOutOfRange" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/narrow_test.cc" line="43" status="run" result="completed" time="0.002" timestamp="2026-12-10T06:02:37.023" classname="NarrowTest" />
+    <testcase name="MinusOneToUint32OutOfRange" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/narrow_test.cc" line="48" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:37.025" classname="NarrowTest" />
+    <testcase name="Int32MinToUint32OutOfRange" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/narrow_test.cc" line="52" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:37.026" classname="NarrowTest" />
+    <testcase name="UnsignedOutOfRange" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/narrow_test.cc" line="57" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:37.027" classname="NarrowTest" />
+    <testcase name="FloatLossyRoundTripConversion" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/narrow_test.cc" line="68" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:37.028" classname="NarrowTest" />
+    <testcase name="ComplexFloatLossyRoundTripConversion" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/narrow_test.cc" line="72" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:37.028" classname="NarrowTest" />
+  </testsuite>
+</testsuites>

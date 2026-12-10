@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.01" timestamp="2026-12-10T06:02:38.505" name="AllTests">
+  <testsuite name="TensorGenerator" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.005" timestamp="2026-12-10T06:02:38.509">
+    <testcase name="DiscreteFloat" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/random_generator_test.cc" line="11" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:02:38.510" classname="TensorGenerator" />
+    <testcase name="DiscreteInt" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/random_generator_test.cc" line="22" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:38.512" classname="TensorGenerator" />
+    <testcase name="CircularFloat" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/random_generator_test.cc" line="34" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:38.513" classname="TensorGenerator" />
+    <testcase name="CircularInt" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/random_generator_test.cc" line="48" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:38.513" classname="TensorGenerator" />
+    <testcase name="CircularBool" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/common/random_generator_test.cc" line="62" status="run" result="completed" time="0." timestamp="2026-12-10T06:02:38.514" classname="TensorGenerator" />
+  </testsuite>
+</testsuites>

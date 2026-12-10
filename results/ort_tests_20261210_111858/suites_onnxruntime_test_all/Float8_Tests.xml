@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.008" timestamp="2026-12-10T06:06:45.968" name="AllTests">
+  <testsuite name="Float8_Tests" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.004" timestamp="2026-12-10T06:06:45.972">
+    <testcase name="CastE4M3FN" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/float_8_test.cc" line="20" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:45.973" classname="Float8_Tests" />
+    <testcase name="NanE4M3FN" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/float_8_test.cc" line="45" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:45.974" classname="Float8_Tests" />
+    <testcase name="NanE4M3FNUZ" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/float_8_test.cc" line="60" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:45.975" classname="Float8_Tests" />
+    <testcase name="NanE5M2" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/float_8_test.cc" line="77" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:45.975" classname="Float8_Tests" />
+    <testcase name="NanE5M2FNUZ" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/float_8_test.cc" line="92" status="run" result="completed" time="0." timestamp="2026-12-10T06:06:45.976" classname="Float8_Tests" />
+  </testsuite>
+</testsuites>

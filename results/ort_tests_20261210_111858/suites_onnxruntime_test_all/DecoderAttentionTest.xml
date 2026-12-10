@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="7" failures="0" disabled="0" errors="0" time="0.01" timestamp="2026-12-10T06:30:04.308" name="AllTests">
+  <testsuite name="DecoderAttentionTest" tests="7" failures="0" disabled="0" skipped="0" errors="0" time="0.005" timestamp="2026-12-10T06:30:04.312">
+    <testcase name="SelfAttentionNoStateNoCache" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/decoder_attention_op_test.cc" line="113" status="run" result="completed" time="0." timestamp="2026-12-10T06:30:04.313" classname="DecoderAttentionTest" />
+    <testcase name="CrossAttentionNoStateNoCache" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/decoder_attention_op_test.cc" line="149" status="run" result="completed" time="0." timestamp="2026-12-10T06:30:04.314" classname="DecoderAttentionTest" />
+    <testcase name="SelfAttentionNoStateOutputCache" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/decoder_attention_op_test.cc" line="185" status="run" result="completed" time="0." timestamp="2026-12-10T06:30:04.315" classname="DecoderAttentionTest" />
+    <testcase name="CrossAttentionNoStateOutputCache" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/decoder_attention_op_test.cc" line="228" status="run" result="completed" time="0." timestamp="2026-12-10T06:30:04.316" classname="DecoderAttentionTest" />
+    <testcase name="SelfAttentionWithCache" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/decoder_attention_op_test.cc" line="271" status="run" result="completed" time="0." timestamp="2026-12-10T06:30:04.316" classname="DecoderAttentionTest" />
+    <testcase name="CrossAttentionWithCache" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/decoder_attention_op_test.cc" line="323" status="run" result="completed" time="0." timestamp="2026-12-10T06:30:04.317" classname="DecoderAttentionTest" />
+    <testcase name="SelfAttentionNoStateNoCachePaddingMask" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/decoder_attention_op_test.cc" line="373" status="run" result="completed" time="0." timestamp="2026-12-10T06:30:04.318" classname="DecoderAttentionTest" />
+  </testsuite>
+</testsuites>

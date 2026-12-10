@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0.067" timestamp="2026-12-10T06:07:32.031" name="AllTests">
+  <testsuite name="SparseTensorConversionTests" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.062" timestamp="2026-12-10T06:07:32.035">
+    <testcase name="TestConstantNodeConversion" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/sparse_kernels_test.cc" line="886" status="run" result="completed" time="0.029" timestamp="2026-12-10T06:07:32.036" classname="SparseTensorConversionTests" />
+    <testcase name="TestDenseToSparseConversion" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/sparse_kernels_test.cc" line="1173" status="run" result="completed" time="0.011" timestamp="2026-12-10T06:07:32.066" classname="SparseTensorConversionTests" />
+    <testcase name="CsrConversion" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/sparse_kernels_test.cc" line="1295" status="run" result="completed" time="0.009" timestamp="2026-12-10T06:07:32.079" classname="SparseTensorConversionTests" />
+    <testcase name="CooConversion" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/sparse_kernels_test.cc" line="1514" status="run" result="completed" time="0.004" timestamp="2026-12-10T06:07:32.089" classname="SparseTensorConversionTests" />
+    <testcase name="BlockSparse" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/sparse_kernels_test.cc" line="1745" status="run" result="completed" time="0.003" timestamp="2026-12-10T06:07:32.094" classname="SparseTensorConversionTests" />
+  </testsuite>
+</testsuites>

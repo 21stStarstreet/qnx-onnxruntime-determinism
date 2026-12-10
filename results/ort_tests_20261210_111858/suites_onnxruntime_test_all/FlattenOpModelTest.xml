@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.194" timestamp="2026-12-10T06:35:25.270" name="AllTests">
+  <testsuite name="FlattenOpModelTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.19" timestamp="2026-12-10T06:35:25.274">
+    <testcase name="Flatten_broadcast" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/cpu/nn/flatten_op_test.cc" line="79" status="run" result="completed" time="0.188" timestamp="2026-12-10T06:35:25.274" classname="FlattenOpModelTest" />
+  </testsuite>
+</testsuites>

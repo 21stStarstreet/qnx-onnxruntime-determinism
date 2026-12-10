@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="2" failures="0" disabled="0" errors="0" time="0.009" timestamp="2026-12-10T06:31:37.564" name="AllTests">
+  <testsuite name="MatMulFpQ4" tests="2" failures="0" disabled="0" skipped="2" errors="0" time="0.004" timestamp="2026-12-10T06:31:37.568">
+    <testcase name="MatMul2DSym" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/matmul_fpq4_test.cc" line="26" status="run" result="skipped" time="0.002" timestamp="2026-12-10T06:31:37.569" classname="MatMulFpQ4">
+      <skipped message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/matmul_fpq4_test.cc:34&#x0A;&#x0A;"><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/matmul_fpq4_test.cc:34
+
+]]></skipped>
+    </testcase>
+    <testcase name="MatMul2DBlkZp" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/matmul_fpq4_test.cc" line="82" status="run" result="skipped" time="0." timestamp="2026-12-10T06:31:37.572" classname="MatMulFpQ4">
+      <skipped message="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/matmul_fpq4_test.cc:90&#x0A;&#x0A;"><![CDATA[/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/contrib_ops/matmul_fpq4_test.cc:90
+
+]]></skipped>
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.032" timestamp="2026-12-10T06:00:23.382" name="AllTests">
+  <testsuite name="QuantizeLinearS16" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.026" timestamp="2026-12-10T06:00:23.388">
+    <testcase name="ShortExecute" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/mlas/unittest/test_util.h" line="236" status="run" result="completed" time="0.025" timestamp="2026-12-10T06:00:23.388" classname="QuantizeLinearS16" />
+  </testsuite>
+</testsuites>

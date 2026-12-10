@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.006" timestamp="2026-12-10T06:03:08.548" name="AllTests">
+  <testsuite name="OpUtilsTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.002" timestamp="2026-12-10T06:03:08.552">
+    <testcase name="TestPTYPE" file="/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/ir/utils_test.cc" line="17" status="run" result="completed" time="0.001" timestamp="2026-12-10T06:03:08.552" classname="OpUtilsTest" />
+  </testsuite>
+</testsuites>
