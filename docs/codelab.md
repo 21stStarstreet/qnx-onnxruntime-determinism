@@ -158,12 +158,59 @@ it again (replenishment), and how long the critical thread waited between READY 
 Try your own values: `BUDGETS="2 3 5" scripts/run-sporadic-sweep.sh 3`, a different `SECS`, or run
 `rt_interference_demo` by hand with `key=value` arguments (the list is at the top of the source file).
 
-## 8. What you learned, and what not to conclude
+## 8. Run ONNX Runtime's own unit tests on QNX
+
+The port's build directory also contains ONNX Runtime's unit test programs. Running them on QNX is a much broader
+check of the port than one model. Copy them to the guest (about 300 MB; the 512 MB `/data` from step 3 is enough):
+
+```bash
+scripts/run-ort-tests.sh deploy
+scripts/run-ort-tests.sh small       # public API, thread pools, logging, custom ops: a few minutes
+scripts/run-ort-tests.sh suites onnxruntime_test_all onnxruntime_mlas_test    # background, hours in emulation
+scripts/run-ort-tests.sh status      # progress; suites that crashed or failed are listed
+scripts/run-ort-tests.sh fetch       # copy logs and XML reports into results/
+```
+
+`suites` runs every test suite in its own process (`scripts/guest/run-suites.sh`), because some tests crash on an
+ARMv8.0 CPU and a crash would otherwise end the whole program. It also deletes the core file QNX's `dumper` writes for
+each crash; these core files are as large as the test program and filled `/data` in one of our runs.
+
+What to expect on the emulated Cortex-A57 (our results and their causes are in [`ort-unit-tests.md`](ort-unit-tests.md)):
+the API tests pass completely; FP16 tests crash with `Illegal instruction` because the CPU has no FP16 arithmetic;
+`StringNormalizer` tests fail because the image has no `en_US.UTF-8` locale; `onnxruntime_ep_graph_test` stops at
+start-up because the port uses a shared protobuf library.
+
+Two small checks that need no test data:
+
+```bash
+qcc -Vgcc_ntoaarch64le -o build/cpu_features_probe src/cpu_features_probe.c
+scripts/qnx-qemu.sh deploy build/cpu_features_probe
+scripts/qnx-qemu.sh ssh /tmp/ort/cpu_features_probe     # QNX 8.0 stops this with "Illegal instruction"
+```
+
+This shows that a user program on QNX 8.0 cannot read the AArch64 ID registers, one reason why ONNX Runtime cannot
+detect FP16 or dot-product support on QNX.
+
+## 9. Look for the cause of a late wake-up in the kernel trace
+
+With inference below the critical thread (scenario 3), we saw a single wake-up of 3.7 - 4.8 ms in about one run in
+six. To see what the CPU did at that moment, repeat the scenario under kernel tracing until such a run is caught:
+
+```bash
+scripts/run-outlier-trace.sh 10
+```
+
+It keeps the trace only for a run whose worst wake-up exceeds 2.5 ms and analyses it with
+`tools/analyze_outlier_trace.py`, which splits each late wake-up into "the timer made the thread READY late" and
+"the thread was READY but did not get the CPU", and lists every event on that CPU in the window.
+
+## 10. What you learned, and what not to conclude
 
 - A higher-priority inference thread on the same core can starve a lower-priority critical thread completely.
 - A sporadic budget bounds that delay to about the budget; under CPU contention a smaller budget also lowers the
   inference throughput, so the budget is a latency-versus-throughput setting.
 - Giving the critical thread the higher priority, or using a different core, kept it at baseline level in our runs.
+- ONNX Runtime's own tests largely pass on QNX 8.0, and the failures we saw each have a specific cause.
 - Do **not** conclude absolute latencies from these numbers (emulation), or anything about other models, other
   hardware, or QNX versus other operating systems; we did not measure those.
 
@@ -174,6 +221,7 @@ Try your own values: `BUDGETS="2 3 5" scripts/run-sporadic-sweep.sh 3`, a differ
 | `Host file 'startup-qemu-virt' not available` | install the `qemuvirt` and `virtio` packages (section 0) |
 | `Cannot find brctl` / `arp` / `dnsmasq` | install `bridge-utils net-tools dnsmasq` |
 | `mkqnximage --getip` finds no address | run `scripts/qnx-qemu.sh dhcp` after the guest has started |
+| `No space left on device` on the guest | core files in `/var/dumper` (from crashing tests) fill `/data`: `scripts/qnx-qemu.sh ssh "rm -f /var/dumper/*.core; df -k /data"` |
 | `ERROR: no result from the guest` | the guest is down or unreachable; check `scripts/qnx-qemu.sh ip` |
 | `CMake 3.28 or higher is required` | install CMake 3.30.5 with pip (section 2) |
 | `invalid --jobserver-auth string` | rerun the dependency step without `JLEVEL` |
