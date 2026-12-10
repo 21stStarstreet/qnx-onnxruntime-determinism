@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ConstantOfShape.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from ConstantOfShape
+[ RUN      ] ConstantOfShape.Float_Ones
+[       OK ] ConstantOfShape.Float_Ones (185 ms)
+[ RUN      ] ConstantOfShape.Int32_Zeros
+[       OK ] ConstantOfShape.Int32_Zeros (5 ms)
+[ RUN      ] ConstantOfShape.DefaultValue
+[       OK ] ConstantOfShape.DefaultValue (4 ms)
+[ RUN      ] ConstantOfShape.TypeTests
+[       OK ] ConstantOfShape.TypeTests (136 ms)
+[----------] 4 tests from ConstantOfShape (334 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (339 ms total)
+[  PASSED  ] 4 tests.

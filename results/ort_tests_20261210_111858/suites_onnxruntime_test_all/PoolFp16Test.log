@@ -1,0 +1,49 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = PoolFp16Test.*
+[==========] Running 13 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 13 tests from PoolFp16Test
+[ RUN      ] PoolFp16Test.MaxPool
+[0;93m2026-12-10 06:35:38.237990 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] PoolFp16Test.MaxPool (166 ms)
+[ RUN      ] PoolFp16Test.MaxPool_10_Dilation_1d
+[0;93m2026-12-10 06:35:38.244816 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] PoolFp16Test.MaxPool_10_Dilation_1d (2 ms)
+[ RUN      ] PoolFp16Test.MaxPool_DefaultDilations
+[0;93m2026-12-10 06:35:38.247853 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] PoolFp16Test.MaxPool_DefaultDilations (2 ms)
+[ RUN      ] PoolFp16Test.MaxPool_DilationPadding_1d
+[0;93m2026-12-10 06:35:38.250614 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] PoolFp16Test.MaxPool_DilationPadding_1d (2 ms)
+[ RUN      ] PoolFp16Test.MaxPool_Dilation_2d
+[0;93m2026-12-10 06:35:38.253638 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] PoolFp16Test.MaxPool_Dilation_2d (2 ms)
+[ RUN      ] PoolFp16Test.MaxPool_DilationPadding_2d
+[0;93m2026-12-10 06:35:38.255865 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] PoolFp16Test.MaxPool_DilationPadding_2d (1 ms)
+[ RUN      ] PoolFp16Test.MaxPool_Dilation_Ceil0_2d
+[0;93m2026-12-10 06:35:38.258163 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] PoolFp16Test.MaxPool_Dilation_Ceil0_2d (1 ms)
+[ RUN      ] PoolFp16Test.MaxPool_Dilation_Ceil1_2d
+[0;93m2026-12-10 06:35:38.260766 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] PoolFp16Test.MaxPool_Dilation_Ceil1_2d (2 ms)
+[ RUN      ] PoolFp16Test.AveragePool
+[0;93m2026-12-10 06:35:38.265694 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] PoolFp16Test.AveragePool (4 ms)
+[ RUN      ] PoolFp16Test.AveragePool_IncludePadPixel
+[0;93m2026-12-10 06:35:38.268798 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] PoolFp16Test.AveragePool_IncludePadPixel (2 ms)
+[ RUN      ] PoolFp16Test.AveragePool_DefaultStrides
+[0;93m2026-12-10 06:35:38.271657 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] PoolFp16Test.AveragePool_DefaultStrides (2 ms)
+[ RUN      ] PoolFp16Test.AveragePool_10_ceil1_2d
+[0;93m2026-12-10 06:35:38.274676 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] PoolFp16Test.AveragePool_10_ceil1_2d (2 ms)
+[ RUN      ] PoolFp16Test.GlobalAveragePool
+[0;93m2026-12-10 06:35:38.277642 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] PoolFp16Test.GlobalAveragePool (2 ms)
+[----------] 13 tests from PoolFp16Test (203 ms total)
+
+[----------] Global test environment tear-down
+[==========] 13 tests from 1 test suite ran. (208 ms total)
+[  PASSED  ] 13 tests.

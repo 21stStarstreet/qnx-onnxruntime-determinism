@@ -1,0 +1,72 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ConvTransposeTest.*
+[==========] Running 30 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 30 tests from ConvTransposeTest
+[ RUN      ] ConvTransposeTest.ConvTranspose_1D
+[       OK ] ConvTransposeTest.ConvTranspose_1D (207 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_Bias_2
+[       OK ] ConvTransposeTest.ConvTranspose_2D_Bias_2 (12 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_OutputShape_1
+[       OK ] ConvTransposeTest.ConvTranspose_2D_OutputShape_1 (11 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_1D_OutputShape_1_group_2_for_transpose_path
+[       OK ] ConvTransposeTest.ConvTranspose_1D_OutputShape_1_group_2_for_transpose_path (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_OutputShape_1_group_2_for_transpose_path
+[       OK ] ConvTransposeTest.ConvTranspose_2D_OutputShape_1_group_2_for_transpose_path (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_OutputShape_2
+[       OK ] ConvTransposeTest.ConvTranspose_2D_OutputShape_2 (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_OutputShapeWithBatchSize
+[       OK ] ConvTransposeTest.ConvTranspose_2D_OutputShapeWithBatchSize (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_InvalidKernelShape
+[1;31m2026-12-10 06:35:20.232610 [E:onnxruntime:ConvTranspose, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ConvTranspose node. Name:'node1' Status Message: kernel_shape num_dims is not compatible with W num_dims. kernel_shape: {1,1,1,5} W: {1,1,1,5}[m
+[1;31m2026-12-10 06:35:20.238307 [E:onnxruntime:ConvTranspose, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ConvTranspose node. Name:'node1' Status Message: kernel_shape num_dims is not compatible with W num_dims. kernel_shape: {1,1,1,5} W: {1,1,1,5}[m
+[       OK ] ConvTransposeTest.ConvTranspose_InvalidKernelShape (13 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_onnx
+[       OK ] ConvTransposeTest.ConvTranspose_onnx (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_onnx2
+[       OK ] ConvTransposeTest.ConvTranspose_onnx2 (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_onnx_group
+[       OK ] ConvTransposeTest.ConvTranspose_onnx_group (9 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_Dilation_1
+[       OK ] ConvTransposeTest.ConvTranspose_2D_Dilation_1 (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_Dilation_2
+[       OK ] ConvTransposeTest.ConvTranspose_2D_Dilation_2 (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_Dilation_3
+[       OK ] ConvTransposeTest.ConvTranspose_2D_Dilation_3 (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_Dilation_4
+[       OK ] ConvTransposeTest.ConvTranspose_2D_Dilation_4 (9 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_Dilation_AsymmetricPads_1
+[       OK ] ConvTransposeTest.ConvTranspose_2D_Dilation_AsymmetricPads_1 (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_Dilation_AsymmetricPads_2
+[       OK ] ConvTransposeTest.ConvTranspose_2D_Dilation_AsymmetricPads_2 (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_Dilation_AsymmetricPads_3
+[       OK ] ConvTransposeTest.ConvTranspose_2D_Dilation_AsymmetricPads_3 (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_Dilation_AsymmetricPads_4
+[       OK ] ConvTransposeTest.ConvTranspose_2D_Dilation_AsymmetricPads_4 (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_Dilation_Group_1
+[       OK ] ConvTransposeTest.ConvTranspose_2D_Dilation_Group_1 (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_DefaultStridesAndDilations
+[       OK ] ConvTransposeTest.ConvTranspose_DefaultStridesAndDilations (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_NonDefaultStridesAndDilations
+[       OK ] ConvTransposeTest.ConvTranspose_2D_NonDefaultStridesAndDilations (9 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_2D_NonDefaultStridesAndDilations_T
+[       OK ] ConvTransposeTest.ConvTranspose_2D_NonDefaultStridesAndDilations_T (9 ms)
+[ RUN      ] ConvTransposeTest.DimWithZero
+[       OK ] ConvTransposeTest.DimWithZero (7 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_3D
+[       OK ] ConvTransposeTest.ConvTranspose_3D (9 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_1D_AsymmetricPads
+[       OK ] ConvTransposeTest.ConvTranspose_1D_AsymmetricPads (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_1D_AutoPad_SameUpper
+[       OK ] ConvTransposeTest.ConvTranspose_1D_AutoPad_SameUpper (8 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_1D_AutoPad_SameLower
+[       OK ] ConvTransposeTest.ConvTranspose_1D_AutoPad_SameLower (9 ms)
+[ RUN      ] ConvTransposeTest.ConvTranspose_AutoPad_with_non_default_strides
+[       OK ] ConvTransposeTest.ConvTranspose_AutoPad_with_non_default_strides (8 ms)
+[ RUN      ] ConvTransposeTest.SharedPrepackedWeights
+[       OK ] ConvTransposeTest.SharedPrepackedWeights (41 ms)
+[----------] 30 tests from ConvTransposeTest (523 ms total)
+
+[----------] Global test environment tear-down
+[==========] 30 tests from 1 test suite ran. (529 ms total)
+[  PASSED  ] 30 tests.

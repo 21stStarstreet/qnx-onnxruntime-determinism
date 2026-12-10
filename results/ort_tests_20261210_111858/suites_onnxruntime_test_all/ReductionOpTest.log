@@ -1,0 +1,622 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ReductionOpTest.*
+[==========] Running 306 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 306 tests from ReductionOpTest
+[ RUN      ] ReductionOpTest.ReductionVariationTest
+[       OK ] ReductionOpTest.ReductionVariationTest (1646 ms)
+[ RUN      ] ReductionOpTest.ReduceL1_default_axes_keepdims
+[       OK ] ReductionOpTest.ReduceL1_default_axes_keepdims (5 ms)
+[ RUN      ] ReductionOpTest.ReduceL1_do_not_keep_dims
+[       OK ] ReductionOpTest.ReduceL1_do_not_keep_dims (5 ms)
+[ RUN      ] ReductionOpTest.ReduceL1_do_not_keep_dims_2
+[       OK ] ReductionOpTest.ReduceL1_do_not_keep_dims_2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceL1_keepdims
+[       OK ] ReductionOpTest.ReduceL1_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceL1
+[       OK ] ReductionOpTest.ReduceL1 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceL1_double
+[       OK ] ReductionOpTest.ReduceL1_double (6 ms)
+[ RUN      ] ReductionOpTest.ReduceL1_int32
+[       OK ] ReductionOpTest.ReduceL1_int32 (6 ms)
+[ RUN      ] ReductionOpTest.ReduceL1_int64
+[       OK ] ReductionOpTest.ReduceL1_int64 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceL10DTensor
+[       OK ] ReductionOpTest.ReduceL10DTensor (5 ms)
+[ RUN      ] ReductionOpTest.ReduceL2_default_axes_keepdims
+[       OK ] ReductionOpTest.ReduceL2_default_axes_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceL2_default_axes_do_not_keep_dims
+[       OK ] ReductionOpTest.ReduceL2_default_axes_do_not_keep_dims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceL2_do_not_keepdims
+[       OK ] ReductionOpTest.ReduceL2_do_not_keepdims (5 ms)
+[ RUN      ] ReductionOpTest.ReduceL2_do_not_keepdims_2
+[       OK ] ReductionOpTest.ReduceL2_do_not_keepdims_2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceL2_keepdims
+[       OK ] ReductionOpTest.ReduceL2_keepdims (5 ms)
+[ RUN      ] ReductionOpTest.ReduceL2
+[       OK ] ReductionOpTest.ReduceL2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceL2_double
+[       OK ] ReductionOpTest.ReduceL2_double (5 ms)
+[ RUN      ] ReductionOpTest.ReduceL2_int32
+[       OK ] ReductionOpTest.ReduceL2_int32 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceL2_int64
+[       OK ] ReductionOpTest.ReduceL2_int64 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceL20DTensor
+[       OK ] ReductionOpTest.ReduceL20DTensor (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSum
+[       OK ] ReductionOpTest.ReduceLogSum (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSum_double
+[       OK ] ReductionOpTest.ReduceLogSum_double (5 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSum_samesize
+[       OK ] ReductionOpTest.ReduceLogSum_samesize (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSum_do_not_keepdims_2
+[       OK ] ReductionOpTest.ReduceLogSum_do_not_keepdims_2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumAxes01
+[       OK ] ReductionOpTest.ReduceLogSumAxes01 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSum0DTensor
+[       OK ] ReductionOpTest.ReduceLogSum0DTensor (3 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_default_axes_keepdims
+[       OK ] ReductionOpTest.ReduceLogSumExp_default_axes_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_default_axes_keepdims_double
+[       OK ] ReductionOpTest.ReduceLogSumExp_default_axes_keepdims_double (5 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_default_axes_do_not_keep_dims
+[       OK ] ReductionOpTest.ReduceLogSumExp_default_axes_do_not_keep_dims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_default_axes_do_not_keep_dims_double
+[       OK ] ReductionOpTest.ReduceLogSumExp_default_axes_do_not_keep_dims_double (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_do_not_keepdims
+[       OK ] ReductionOpTest.ReduceLogSumExp_do_not_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_do_not_keepdims_double
+[       OK ] ReductionOpTest.ReduceLogSumExp_do_not_keepdims_double (5 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_do_not_keepdims_2
+[       OK ] ReductionOpTest.ReduceLogSumExp_do_not_keepdims_2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_do_not_keepdims_2_double
+[       OK ] ReductionOpTest.ReduceLogSumExp_do_not_keepdims_2_double (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_keepdims
+[       OK ] ReductionOpTest.ReduceLogSumExp_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_keepdims_double
+[       OK ] ReductionOpTest.ReduceLogSumExp_keepdims_double (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp
+[       OK ] ReductionOpTest.ReduceLogSumExp (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_double
+[       OK ] ReductionOpTest.ReduceLogSumExp_double (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_float_no_reduction
+[       OK ] ReductionOpTest.ReduceLogSumExp_float_no_reduction (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_float_no_reduction_keepdims
+[       OK ] ReductionOpTest.ReduceLogSumExp_float_no_reduction_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_int32
+[       OK ] ReductionOpTest.ReduceLogSumExp_int32 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp_int64
+[       OK ] ReductionOpTest.ReduceLogSumExp_int64 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp0DTensor
+[       OK ] ReductionOpTest.ReduceLogSumExp0DTensor (4 ms)
+[ RUN      ] ReductionOpTest.ReduceLogSumExp0DTensor_double
+[       OK ] ReductionOpTest.ReduceLogSumExp0DTensor_double (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_default_axes_keepdims
+[       OK ] ReductionOpTest.ReduceMax_default_axes_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_default_axes_do_not_keep_dims
+[       OK ] ReductionOpTest.ReduceMax_default_axes_do_not_keep_dims (4 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMax_0
+[       OK ] ReductionOpTest.test_bool_ReduceMax_0 (9 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMin_1
+[       OK ] ReductionOpTest.test_bool_ReduceMin_1 (6 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMax_2
+[       OK ] ReductionOpTest.test_bool_ReduceMax_2 (5 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMin_3
+[       OK ] ReductionOpTest.test_bool_ReduceMin_3 (7 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMax_4
+[       OK ] ReductionOpTest.test_bool_ReduceMax_4 (6 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMin_5
+[       OK ] ReductionOpTest.test_bool_ReduceMin_5 (5 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMax_6
+[       OK ] ReductionOpTest.test_bool_ReduceMax_6 (5 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMin_7
+[       OK ] ReductionOpTest.test_bool_ReduceMin_7 (5 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMax_8
+[       OK ] ReductionOpTest.test_bool_ReduceMax_8 (7 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMin_9
+[       OK ] ReductionOpTest.test_bool_ReduceMin_9 (6 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMax_10
+[       OK ] ReductionOpTest.test_bool_ReduceMax_10 (5 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMin_11
+[       OK ] ReductionOpTest.test_bool_ReduceMin_11 (5 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMax_12
+[       OK ] ReductionOpTest.test_bool_ReduceMax_12 (6 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMin_13
+[       OK ] ReductionOpTest.test_bool_ReduceMin_13 (6 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMax_14
+[       OK ] ReductionOpTest.test_bool_ReduceMax_14 (6 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMin_15
+[       OK ] ReductionOpTest.test_bool_ReduceMin_15 (6 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMax_16
+[       OK ] ReductionOpTest.test_bool_ReduceMax_16 (5 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMin_17
+[       OK ] ReductionOpTest.test_bool_ReduceMin_17 (5 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMax_18
+[       OK ] ReductionOpTest.test_bool_ReduceMax_18 (5 ms)
+[ RUN      ] ReductionOpTest.test_bool_ReduceMin_19
+[       OK ] ReductionOpTest.test_bool_ReduceMin_19 (6 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_do_not_keepdims
+[       OK ] ReductionOpTest.ReduceMax_do_not_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_do_not_keepdims_2
+[       OK ] ReductionOpTest.ReduceMax_do_not_keepdims_2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_keepdims
+[       OK ] ReductionOpTest.ReduceMax_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMax
+[       OK ] ReductionOpTest.ReduceMax (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMaxAxesInitializerOpset18
+[       OK ] ReductionOpTest.ReduceMaxAxesInitializerOpset18 (11 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_double
+[       OK ] ReductionOpTest.ReduceMax_double (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_int32
+[       OK ] ReductionOpTest.ReduceMax_int32 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_int64
+[       OK ] ReductionOpTest.ReduceMax_int64 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_int8
+[       OK ] ReductionOpTest.ReduceMax_int8 (6 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_uint8
+[       OK ] ReductionOpTest.ReduceMax_uint8 (6 ms)
+[ RUN      ] ReductionOpTest.ReduceMax0DTensor
+[       OK ] ReductionOpTest.ReduceMax0DTensor (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_default_axes_keepdims
+[       OK ] ReductionOpTest.ReduceMean_default_axes_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_default_axes_keepdims_double
+[       OK ] ReductionOpTest.ReduceMean_default_axes_keepdims_double (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_default_axes_do_not_keep_dims
+[       OK ] ReductionOpTest.ReduceMean_default_axes_do_not_keep_dims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_default_axes_do_not_keep_dims_double
+[       OK ] ReductionOpTest.ReduceMean_default_axes_do_not_keep_dims_double (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_do_not_keepdims
+[       OK ] ReductionOpTest.ReduceMean_do_not_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_do_not_keepdims_double
+[       OK ] ReductionOpTest.ReduceMean_do_not_keepdims_double (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_do_not_keepdims_2
+[       OK ] ReductionOpTest.ReduceMean_do_not_keepdims_2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_do_not_keepdims_2_double
+[       OK ] ReductionOpTest.ReduceMean_do_not_keepdims_2_double (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_keepdims
+[       OK ] ReductionOpTest.ReduceMean_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_keepdims_double
+[       OK ] ReductionOpTest.ReduceMean_keepdims_double (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean
+[       OK ] ReductionOpTest.ReduceMean (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMeanAxesInitializerOpset18
+[       OK ] ReductionOpTest.ReduceMeanAxesInitializerOpset18 (6 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_double
+[       OK ] ReductionOpTest.ReduceMean_double (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_int32
+[       OK ] ReductionOpTest.ReduceMean_int32 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_int64
+[       OK ] ReductionOpTest.ReduceMean_int64 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_axes_input
+[       OK ] ReductionOpTest.ReduceMean_axes_input (6 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_do_not_keepdims_axes_input_initializer
+[       OK ] ReductionOpTest.ReduceMean_do_not_keepdims_axes_input_initializer (6 ms)
+[ RUN      ] ReductionOpTest.ReduceMean0DTensor
+[       OK ] ReductionOpTest.ReduceMean0DTensor (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMean0DTensor_double
+[       OK ] ReductionOpTest.ReduceMean0DTensor_double (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_keepdims_results_in_noop
+[       OK ] ReductionOpTest.ReduceMean_keepdims_results_in_noop (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_keepdims_results_in_shape_change
+[       OK ] ReductionOpTest.ReduceMean_keepdims_results_in_shape_change (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_default_axes_keepdims
+[       OK ] ReductionOpTest.ReduceMin_default_axes_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_default_axes_do_not_keep_dims
+[       OK ] ReductionOpTest.ReduceMin_default_axes_do_not_keep_dims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_default_axes_do_not_keep_dims_2D
+[       OK ] ReductionOpTest.ReduceMin_default_axes_do_not_keep_dims_2D (3 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_do_not_keepdims
+[       OK ] ReductionOpTest.ReduceMin_do_not_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_do_not_keepdims_2
+[       OK ] ReductionOpTest.ReduceMin_do_not_keepdims_2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_keepdims
+[       OK ] ReductionOpTest.ReduceMin_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin
+[       OK ] ReductionOpTest.ReduceMin (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMinAxesInitializerOpset18
+[       OK ] ReductionOpTest.ReduceMinAxesInitializerOpset18 (6 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_double
+[       OK ] ReductionOpTest.ReduceMin_double (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_int32
+[       OK ] ReductionOpTest.ReduceMin_int32 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_int64
+[       OK ] ReductionOpTest.ReduceMin_int64 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_int8
+[       OK ] ReductionOpTest.ReduceMin_int8 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_uint8
+[       OK ] ReductionOpTest.ReduceMin_uint8 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMin0DTensor
+[       OK ] ReductionOpTest.ReduceMin0DTensor (3 ms)
+[ RUN      ] ReductionOpTest.ReduceSum
+[       OK ] ReductionOpTest.ReduceSum (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSumAxesInitializerOpset13
+[       OK ] ReductionOpTest.ReduceSumAxesInitializerOpset13 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_double
+[       OK ] ReductionOpTest.ReduceSum_double (5 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_axes01
+[       OK ] ReductionOpTest.ReduceSum_axes01 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_axes02
+[       OK ] ReductionOpTest.ReduceSum_axes02 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_int32
+[       OK ] ReductionOpTest.ReduceSum_int32 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_apex_reduction
+[       OK ] ReductionOpTest.ReduceSum_apex_reduction (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_apex_matrix_large
+[       OK ] ReductionOpTest.ReduceSum_apex_matrix_large (360 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_apex_bert
+[       OK ] ReductionOpTest.ReduceSum_apex_bert (45 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_batch_by_two
+[       OK ] ReductionOpTest.ReduceSum_batch_by_two (484 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_batch_by_seq_by_128
+[       OK ] ReductionOpTest.ReduceSum_batch_by_seq_by_128 (4248 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_bert_selected_batch_size
+[       OK ] ReductionOpTest.ReduceSum_bert_selected_batch_size (417 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_apex_more
+[       OK ] ReductionOpTest.ReduceSum_apex_more (855 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_int64
+[       OK ] ReductionOpTest.ReduceSum_int64 (6 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_default_axes_keepdims
+[       OK ] ReductionOpTest.ReduceSum_default_axes_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_default_axes_do_not_keep_dims
+[       OK ] ReductionOpTest.ReduceSum_default_axes_do_not_keep_dims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_do_not_keepdims
+[       OK ] ReductionOpTest.ReduceSum_do_not_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_do_not_keepdims_2
+[       OK ] ReductionOpTest.ReduceSum_do_not_keepdims_2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_keepdims
+[       OK ] ReductionOpTest.ReduceSum_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_int32_axes_input
+[       OK ] ReductionOpTest.ReduceSum_int32_axes_input (5 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_do_not_keepdims_axes_input_initializer
+[       OK ] ReductionOpTest.ReduceSum_do_not_keepdims_axes_input_initializer (5 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_do_not_keepdims_axes_input_not_initializer
+[       OK ] ReductionOpTest.ReduceSum_do_not_keepdims_axes_input_not_initializer (5 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_noop_axes_input_initializer_opset_13
+[       OK ] ReductionOpTest.ReduceSum_noop_axes_input_initializer_opset_13 (6 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_empty_axes_input_initializer_opset_13
+[       OK ] ReductionOpTest.ReduceSum_empty_axes_input_initializer_opset_13 (6 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_missing_axes_input_noop_opset_13
+[       OK ] ReductionOpTest.ReduceSum_missing_axes_input_noop_opset_13 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceSum0DTensor
+[       OK ] ReductionOpTest.ReduceSum0DTensor (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSumSquare
+[       OK ] ReductionOpTest.ReduceSumSquare (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSumSquare_double
+[       OK ] ReductionOpTest.ReduceSumSquare_double (5 ms)
+[ RUN      ] ReductionOpTest.ReduceSumSquare_int32
+[       OK ] ReductionOpTest.ReduceSumSquare_int32 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceSumSquare_int64
+[       OK ] ReductionOpTest.ReduceSumSquare_int64 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceSumSquare_default_axes_keepdims
+[       OK ] ReductionOpTest.ReduceSumSquare_default_axes_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSumSquare_default_axes_do_not_keep_dims
+[       OK ] ReductionOpTest.ReduceSumSquare_default_axes_do_not_keep_dims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSumSquare_do_not_keepdims
+[       OK ] ReductionOpTest.ReduceSumSquare_do_not_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSumSquare_do_not_keepdims_2
+[       OK ] ReductionOpTest.ReduceSumSquare_do_not_keepdims_2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSumSquare_keepdims
+[       OK ] ReductionOpTest.ReduceSumSquare_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSumSquare0DTensor
+[       OK ] ReductionOpTest.ReduceSumSquare0DTensor (3 ms)
+[ RUN      ] ReductionOpTest.ReduceProd_default_axes_keepdims
+[       OK ] ReductionOpTest.ReduceProd_default_axes_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceProd_default_axes_do_not_keep_dims
+[       OK ] ReductionOpTest.ReduceProd_default_axes_do_not_keep_dims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceProd_do_not_keepdims
+[       OK ] ReductionOpTest.ReduceProd_do_not_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceProd_do_not_keepdims_2
+[       OK ] ReductionOpTest.ReduceProd_do_not_keepdims_2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceProd_keepdims
+[       OK ] ReductionOpTest.ReduceProd_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceProd
+[       OK ] ReductionOpTest.ReduceProd (4 ms)
+[ RUN      ] ReductionOpTest.ReduceProd_double
+[       OK ] ReductionOpTest.ReduceProd_double (5 ms)
+[ RUN      ] ReductionOpTest.ReduceProdAxesInitializerOpset18
+[       OK ] ReductionOpTest.ReduceProdAxesInitializerOpset18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceProd_int32
+[       OK ] ReductionOpTest.ReduceProd_int32 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceProd_int64
+[       OK ] ReductionOpTest.ReduceProd_int64 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceProd0DTensor
+[       OK ] ReductionOpTest.ReduceProd0DTensor (4 ms)
+[ RUN      ] ReductionOpTest.ArgMax_Double_Type
+[       OK ] ReductionOpTest.ArgMax_Double_Type (5 ms)
+[ RUN      ] ReductionOpTest.ArgMax_do_not_keepdims
+[       OK ] ReductionOpTest.ArgMax_do_not_keepdims (5 ms)
+[ RUN      ] ReductionOpTest.ArgMax_do_not_keepdims_2
+[       OK ] ReductionOpTest.ArgMax_do_not_keepdims_2 (5 ms)
+[ RUN      ] ReductionOpTest.ArgMax_int64
+[       OK ] ReductionOpTest.ArgMax_int64 (6 ms)
+[ RUN      ] ReductionOpTest.ArgMax_int32
+[       OK ] ReductionOpTest.ArgMax_int32 (5 ms)
+[ RUN      ] ReductionOpTest.ArgMax_int32_last_index_nodups
+[       OK ] ReductionOpTest.ArgMax_int32_last_index_nodups (6 ms)
+[ RUN      ] ReductionOpTest.ArgMax_int32_last_index_dups
+[       OK ] ReductionOpTest.ArgMax_int32_last_index_dups (5 ms)
+[ RUN      ] ReductionOpTest.ArgMax_float_first_index_random
+[       OK ] ReductionOpTest.ArgMax_float_first_index_random (11 ms)
+[ RUN      ] ReductionOpTest.ArgMax_int32_neg_axis
+[       OK ] ReductionOpTest.ArgMax_int32_neg_axis (4 ms)
+[ RUN      ] ReductionOpTest.ArgMax_int8
+[       OK ] ReductionOpTest.ArgMax_int8 (5 ms)
+[ RUN      ] ReductionOpTest.ArgMax_uint8
+[       OK ] ReductionOpTest.ArgMax_uint8 (6 ms)
+[ RUN      ] ReductionOpTest.ArgMax2D
+[       OK ] ReductionOpTest.ArgMax2D (4 ms)
+[ RUN      ] ReductionOpTest.ArgMax2D_select_last
+[       OK ] ReductionOpTest.ArgMax2D_select_last (5 ms)
+[ RUN      ] ReductionOpTest.ArgMax2D_dim1
+[       OK ] ReductionOpTest.ArgMax2D_dim1 (5 ms)
+[ RUN      ] ReductionOpTest.ArgMin
+[       OK ] ReductionOpTest.ArgMin (4 ms)
+[ RUN      ] ReductionOpTest.ArgMin_Double_Type
+[       OK ] ReductionOpTest.ArgMin_Double_Type (6 ms)
+[ RUN      ] ReductionOpTest.ArgMin_Double_Precision
+[       OK ] ReductionOpTest.ArgMin_Double_Precision (5 ms)
+[ RUN      ] ReductionOpTest.ArgMin_do_not_keepdims
+[       OK ] ReductionOpTest.ArgMin_do_not_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ArgMin_do_not_keepdims_2
+[       OK ] ReductionOpTest.ArgMin_do_not_keepdims_2 (4 ms)
+[ RUN      ] ReductionOpTest.ArgMin_do_not_keepdims_2_select_last
+[       OK ] ReductionOpTest.ArgMin_do_not_keepdims_2_select_last (5 ms)
+[ RUN      ] ReductionOpTest.ArgMin_uint8
+[       OK ] ReductionOpTest.ArgMin_uint8 (6 ms)
+[ RUN      ] ReductionOpTest.ArgMin_int8
+[       OK ] ReductionOpTest.ArgMin_int8 (5 ms)
+[ RUN      ] ReductionOpTest.ArgMin_int64
+[       OK ] ReductionOpTest.ArgMin_int64 (6 ms)
+[ RUN      ] ReductionOpTest.ArgMin_int32
+[       OK ] ReductionOpTest.ArgMin_int32 (5 ms)
+[ RUN      ] ReductionOpTest.ArgMin_int32_select_last
+[       OK ] ReductionOpTest.ArgMin_int32_select_last (5 ms)
+[ RUN      ] ReductionOpTest.ArgMin_int32_neg_axis
+[       OK ] ReductionOpTest.ArgMin_int32_neg_axis (4 ms)
+[ RUN      ] ReductionOpTest.ArgMin_float_first_index_random
+[       OK ] ReductionOpTest.ArgMin_float_first_index_random (6 ms)
+[ RUN      ] ReductionOpTest.OptimizeShapeForFastReduce_ReduceDimWithZero1
+[       OK ] ReductionOpTest.OptimizeShapeForFastReduce_ReduceDimWithZero1 (0 ms)
+[ RUN      ] ReductionOpTest.OptimizeShapeForFastReduce_ReduceDimWithScalarInputAxesPresent
+[       OK ] ReductionOpTest.OptimizeShapeForFastReduce_ReduceDimWithScalarInputAxesPresent (0 ms)
+[ RUN      ] ReductionOpTest.OptimizeShapeForFastReduce_ReduceDimWithZero1b
+[       OK ] ReductionOpTest.OptimizeShapeForFastReduce_ReduceDimWithZero1b (0 ms)
+[ RUN      ] ReductionOpTest.ReduceDimWithZero1
+[       OK ] ReductionOpTest.ReduceDimWithZero1 (5 ms)
+[ RUN      ] ReductionOpTest.OptimizeShapeForFastReduce_ReduceDimWithZero2
+[       OK ] ReductionOpTest.OptimizeShapeForFastReduce_ReduceDimWithZero2 (0 ms)
+[ RUN      ] ReductionOpTest.ReduceDimWithZero2
+[       OK ] ReductionOpTest.ReduceDimWithZero2 (5 ms)
+[ RUN      ] ReductionOpTest.OptimizeShapeForFastReduce_ReduceDimWithZero3
+[       OK ] ReductionOpTest.OptimizeShapeForFastReduce_ReduceDimWithZero3 (0 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_ReduceDimWithZero3
+[       OK ] ReductionOpTest.ReduceSum_ReduceDimWithZero3 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceL1_noop_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceL1_noop_axes_input_initializer_opset_18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceL1_empty_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceL1_empty_axes_input_initializer_opset_18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceL2_noop_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceL2_noop_axes_input_initializer_opset_18 (6 ms)
+[ RUN      ] ReductionOpTest.ReduceL2_empty_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceL2_empty_axes_input_initializer_opset_18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_noop_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceMax_noop_axes_input_initializer_opset_18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_empty_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceMax_empty_axes_input_initializer_opset_18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_noop_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceMean_noop_axes_input_initializer_opset_18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_empty_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceMean_empty_axes_input_initializer_opset_18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_noop_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceMin_noop_axes_input_initializer_opset_18 (6 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_empty_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceMin_empty_axes_input_initializer_opset_18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceProd_noop_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceProd_noop_axes_input_initializer_opset_18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceProd_empty_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceProd_empty_axes_input_initializer_opset_18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_noop_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceSum_noop_axes_input_initializer_opset_18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_empty_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceSum_empty_axes_input_initializer_opset_18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceSumSquare_noop_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceSumSquare_noop_axes_input_initializer_opset_18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceSumSquare_empty_axes_input_initializer_opset_18
+[       OK ] ReductionOpTest.ReduceSumSquare_empty_axes_input_initializer_opset_18 (5 ms)
+[ RUN      ] ReductionOpTest.ReduceInfMax
+[       OK ] ReductionOpTest.ReduceInfMax (4 ms)
+[ RUN      ] ReductionOpTest.ReduceInfMax_double
+[       OK ] ReductionOpTest.ReduceInfMax_double (5 ms)
+[ RUN      ] ReductionOpTest.ReduceInfMin
+[       OK ] ReductionOpTest.ReduceInfMin (5 ms)
+[ RUN      ] ReductionOpTest.ReduceInfMin_double
+[       OK ] ReductionOpTest.ReduceInfMin_double (4 ms)
+[ RUN      ] ReductionOpTest.ReduceInfSum
+[       OK ] ReductionOpTest.ReduceInfSum (4 ms)
+[ RUN      ] ReductionOpTest.ReduceInfLogSum
+[       OK ] ReductionOpTest.ReduceInfLogSum (4 ms)
+[ RUN      ] ReductionOpTest.ReduceInfLogSumExp
+[       OK ] ReductionOpTest.ReduceInfLogSumExp (4 ms)
+[ RUN      ] ReductionOpTest.ReduceInfLogSumExp_double
+[       OK ] ReductionOpTest.ReduceInfLogSumExp_double (4 ms)
+[ RUN      ] ReductionOpTest.OptimizeShapeForFastReduce_R_K
+[       OK ] ReductionOpTest.OptimizeShapeForFastReduce_R_K (0 ms)
+[ RUN      ] ReductionOpTest.OptimizeShapeForFastReduce_R_empty
+[       OK ] ReductionOpTest.OptimizeShapeForFastReduce_R_empty (0 ms)
+[ RUN      ] ReductionOpTest.OptimizeShapeForFastReduce_K_empty
+[       OK ] ReductionOpTest.OptimizeShapeForFastReduce_K_empty (0 ms)
+[ RUN      ] ReductionOpTest.OptimizeShapeForFastReduce_KR
+[       OK ] ReductionOpTest.OptimizeShapeForFastReduce_KR (1 ms)
+[ RUN      ] ReductionOpTest.OptimizeShapeForFastReduce_KR_neg
+[       OK ] ReductionOpTest.OptimizeShapeForFastReduce_KR_neg (0 ms)
+[ RUN      ] ReductionOpTest.OptimizeShapeForFastReduce_RK
+[       OK ] ReductionOpTest.OptimizeShapeForFastReduce_RK (1 ms)
+[ RUN      ] ReductionOpTest.OptimizeShapeForFastReduce_KRK
+[       OK ] ReductionOpTest.OptimizeShapeForFastReduce_KRK (1 ms)
+[ RUN      ] ReductionOpTest.OptimizeShapeForFastReduce_RKR
+[       OK ] ReductionOpTest.OptimizeShapeForFastReduce_RKR (1 ms)
+[ RUN      ] ReductionOpTest.OptimizeShapeForFastReduce_NONE
+[       OK ] ReductionOpTest.OptimizeShapeForFastReduce_NONE (1 ms)
+[ RUN      ] ReductionOpTest.EigenMax
+[       OK ] ReductionOpTest.EigenMax (0 ms)
+[ RUN      ] ReductionOpTest.EigenSum
+[       OK ] ReductionOpTest.EigenSum (1 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_KR_parallel
+[       OK ] ReductionOpTest.ReduceMax_KR_parallel (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_KR
+[       OK ] ReductionOpTest.ReduceMax_KR (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_KR_keepdims
+[       OK ] ReductionOpTest.ReduceMax_KR_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_RK
+[       OK ] ReductionOpTest.ReduceMax_RK (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_RK_keepdims
+[       OK ] ReductionOpTest.ReduceMax_RK_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_RK_parallel
+[       OK ] ReductionOpTest.ReduceMax_RK_parallel (6 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_KRK
+[       OK ] ReductionOpTest.ReduceMax_KRK (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_KRK_keepdims
+[       OK ] ReductionOpTest.ReduceMax_KRK_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_RKR
+[       OK ] ReductionOpTest.ReduceMax_RKR (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_RKR_parallel
+[       OK ] ReductionOpTest.ReduceMax_RKR_parallel (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_RKR_keepdims
+[       OK ] ReductionOpTest.ReduceMax_RKR_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_RKRK
+[       OK ] ReductionOpTest.ReduceMax_RKRK (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMax_RKRK_keepdims
+[       OK ] ReductionOpTest.ReduceMax_RKRK_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_KR
+[       OK ] ReductionOpTest.ReduceMean_KR (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_KR_keepdims
+[       OK ] ReductionOpTest.ReduceMean_KR_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_RK
+[       OK ] ReductionOpTest.ReduceMean_RK (3 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_RK_keepdims
+[       OK ] ReductionOpTest.ReduceMean_RK_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_KRK
+[       OK ] ReductionOpTest.ReduceMean_KRK (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_KRK_keepdims
+[       OK ] ReductionOpTest.ReduceMean_KRK_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_RKR
+[       OK ] ReductionOpTest.ReduceMean_RKR (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_RKR_parallel
+[       OK ] ReductionOpTest.ReduceMean_RKR_parallel (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_RKR_keepdims
+[       OK ] ReductionOpTest.ReduceMean_RKR_keepdims (3 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_RKRK
+[       OK ] ReductionOpTest.ReduceMean_RKRK (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMean_RKRK_keepdims
+[       OK ] ReductionOpTest.ReduceMean_RKRK_keepdims (5 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_KR
+[       OK ] ReductionOpTest.ReduceMin_KR (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_KR_parallel
+[       OK ] ReductionOpTest.ReduceMin_KR_parallel (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_KR_keepdims
+[       OK ] ReductionOpTest.ReduceMin_KR_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_RK
+[       OK ] ReductionOpTest.ReduceMin_RK (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_RK_parallel
+[       OK ] ReductionOpTest.ReduceMin_RK_parallel (7 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_RK_keepdims
+[       OK ] ReductionOpTest.ReduceMin_RK_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_KRK
+[       OK ] ReductionOpTest.ReduceMin_KRK (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_KRK_keepdims
+[       OK ] ReductionOpTest.ReduceMin_KRK_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_RKR
+[       OK ] ReductionOpTest.ReduceMin_RKR (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_RKR_parallel
+[       OK ] ReductionOpTest.ReduceMin_RKR_parallel (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_RKR_keepdims
+[       OK ] ReductionOpTest.ReduceMin_RKR_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_RKRK
+[       OK ] ReductionOpTest.ReduceMin_RKRK (4 ms)
+[ RUN      ] ReductionOpTest.ReduceMin_RKRK_keepdims
+[       OK ] ReductionOpTest.ReduceMin_RKRK_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_KR
+[       OK ] ReductionOpTest.ReduceSum_KR (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_KR_parallel
+[       OK ] ReductionOpTest.ReduceSum_KR_parallel (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_KR_keepdims
+[       OK ] ReductionOpTest.ReduceSum_KR_keepdims (5 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_KR2
+[       OK ] ReductionOpTest.ReduceSum_KR2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_KR2_keepdims
+[       OK ] ReductionOpTest.ReduceSum_KR2_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_RK
+[       OK ] ReductionOpTest.ReduceSum_RK (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_RK_parallel
+[       OK ] ReductionOpTest.ReduceSum_RK_parallel (7 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_RK_keepdims
+[       OK ] ReductionOpTest.ReduceSum_RK_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_RK2
+[       OK ] ReductionOpTest.ReduceSum_RK2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_RK2_keepdims
+[       OK ] ReductionOpTest.ReduceSum_RK2_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_KRK
+[       OK ] ReductionOpTest.ReduceSum_KRK (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_KRK_parallel
+[       OK ] ReductionOpTest.ReduceSum_KRK_parallel (6 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_KRK_keepdims
+[       OK ] ReductionOpTest.ReduceSum_KRK_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_KRK2
+[       OK ] ReductionOpTest.ReduceSum_KRK2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_KRK2_keepdims
+[       OK ] ReductionOpTest.ReduceSum_KRK2_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_RKR
+[       OK ] ReductionOpTest.ReduceSum_RKR (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_RKR_parallel
+[       OK ] ReductionOpTest.ReduceSum_RKR_parallel (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_RKR_parallel_bigger
+[       OK ] ReductionOpTest.ReduceSum_RKR_parallel_bigger (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_RKR_keepdims
+[       OK ] ReductionOpTest.ReduceSum_RKR_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_RKR2
+[       OK ] ReductionOpTest.ReduceSum_RKR2 (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_RKR2_keepdims
+[       OK ] ReductionOpTest.ReduceSum_RKR2_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_RKRK
+[       OK ] ReductionOpTest.ReduceSum_RKRK (4 ms)
+[ RUN      ] ReductionOpTest.ReduceSum_RKRK_keepdims
+[       OK ] ReductionOpTest.ReduceSum_RKRK_keepdims (4 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceL1
+[       OK ] ReductionOpTest.empty_set_ReduceL1 (6 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceL1_13
+[       OK ] ReductionOpTest.empty_set_ReduceL1_13 (4 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceL2
+[       OK ] ReductionOpTest.empty_set_ReduceL2 (4 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceL2_13
+[       OK ] ReductionOpTest.empty_set_ReduceL2_13 (4 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceLogSum
+[       OK ] ReductionOpTest.empty_set_ReduceLogSum (4 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceLogSum_13
+[       OK ] ReductionOpTest.empty_set_ReduceLogSum_13 (4 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceLogSumExp
+[       OK ] ReductionOpTest.empty_set_ReduceLogSumExp (5 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceLogSumExp_13
+[       OK ] ReductionOpTest.empty_set_ReduceLogSumExp_13 (4 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceMin
+[       OK ] ReductionOpTest.empty_set_ReduceMin (5 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceMin_13
+[       OK ] ReductionOpTest.empty_set_ReduceMin_13 (4 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceProd
+[       OK ] ReductionOpTest.empty_set_ReduceProd (5 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceProd_13
+[       OK ] ReductionOpTest.empty_set_ReduceProd_13 (3 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceSum
+[       OK ] ReductionOpTest.empty_set_ReduceSum (3 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceSum_13
+[       OK ] ReductionOpTest.empty_set_ReduceSum_13 (3 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceSumSquare
+[       OK ] ReductionOpTest.empty_set_ReduceSumSquare (4 ms)
+[ RUN      ] ReductionOpTest.empty_set_ReduceSumSquare_13
+[       OK ] ReductionOpTest.empty_set_ReduceSumSquare_13 (3 ms)
+[ RUN      ] ReductionOpTest.MissingOptionalAxes
+[       OK ] ReductionOpTest.MissingOptionalAxes (6 ms)
+[----------] 306 tests from ReductionOpTest (9889 ms total)
+
+[----------] Global test environment tear-down
+[==========] 306 tests from 1 test suite ran. (9897 ms total)
+[  PASSED  ] 306 tests.

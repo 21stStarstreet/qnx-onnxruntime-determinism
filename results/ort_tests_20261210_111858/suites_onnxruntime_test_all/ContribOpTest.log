@@ -1,0 +1,207 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ContribOpTest.*
+[==========] Running 46 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 46 tests from ContribOpTest
+[ RUN      ] ContribOpTest.ConvTransposeWithDynamicPads
+[       OK ] ContribOpTest.ConvTransposeWithDynamicPads (201 ms)
+[ RUN      ] ContribOpTest.ExpandDims_0
+[       OK ] ContribOpTest.ExpandDims_0 (6 ms)
+[ RUN      ] ContribOpTest.ExpandDims_1
+[       OK ] ContribOpTest.ExpandDims_1 (4 ms)
+[ RUN      ] ContribOpTest.Rfft
+[       OK ] ContribOpTest.Rfft (0 ms)
+[ RUN      ] ContribOpTest.Irfft
+[       OK ] ContribOpTest.Irfft (0 ms)
+[ RUN      ] ContribOpTest.MaxPoolWithMask
+[       OK ] ContribOpTest.MaxPoolWithMask (8 ms)
+[ RUN      ] ContribOpTest.TokenizerCharLevel_LatinCharsNoMarkersC
+[       OK ] ContribOpTest.TokenizerCharLevel_LatinCharsNoMarkersC (8 ms)
+[ RUN      ] ContribOpTest.TokenizerCharLevel_LatinCharsWithMarkersC
+[       OK ] ContribOpTest.TokenizerCharLevel_LatinCharsWithMarkersC (4 ms)
+[ RUN      ] ContribOpTest.TokenizerCharLevel_LatinCharsNoMarkersNC
+[       OK ] ContribOpTest.TokenizerCharLevel_LatinCharsNoMarkersNC (4 ms)
+[ RUN      ] ContribOpTest.TokenizerCharLevel_LatinCharsWithMarkersNC
+[       OK ] ContribOpTest.TokenizerCharLevel_LatinCharsWithMarkersNC (4 ms)
+[ RUN      ] ContribOpTest.TokenizerCharLevel_CyrillicCharsWithMarkersC
+[       OK ] ContribOpTest.TokenizerCharLevel_CyrillicCharsWithMarkersC (4 ms)
+[ RUN      ] ContribOpTest.TokenizerCharLevel_MixedCharsWithMarkersC
+[       OK ] ContribOpTest.TokenizerCharLevel_MixedCharsWithMarkersC (3 ms)
+[ RUN      ] ContribOpTest.TokenizerCharLevel_EmptyOutputC
+[       OK ] ContribOpTest.TokenizerCharLevel_EmptyOutputC (2 ms)
+[ RUN      ] ContribOpTest.TokenizerCharLevel_EmptyOutputNC
+[       OK ] ContribOpTest.TokenizerCharLevel_EmptyOutputNC (3 ms)
+[ RUN      ] ContribOpTest.TokenizerWithSeparators_MixCharsWithMarkersC
+[       OK ] ContribOpTest.TokenizerWithSeparators_MixCharsWithMarkersC (16 ms)
+[ RUN      ] ContribOpTest.TokenizerWithSeparators_MixCharsWithMarkersCompleteMatchEmptyOutputC
+[       OK ] ContribOpTest.TokenizerWithSeparators_MixCharsWithMarkersCompleteMatchEmptyOutputC (5 ms)
+[ RUN      ] ContribOpTest.TokenizerWithSeparators_MixCharsWithMarkersStartMatchC
+[       OK ] ContribOpTest.TokenizerWithSeparators_MixCharsWithMarkersStartMatchC (5 ms)
+[ RUN      ] ContribOpTest.TokenizerWithSeparators_MixCharsWithMarkersEndMatchC
+[       OK ] ContribOpTest.TokenizerWithSeparators_MixCharsWithMarkersEndMatchC (4 ms)
+[ RUN      ] ContribOpTest.TokenizerWithSeparators_MixCharsWithMarkersEndMatchAtLeast4CharsC
+[       OK ] ContribOpTest.TokenizerWithSeparators_MixCharsWithMarkersEndMatchAtLeast4CharsC (4 ms)
+[ RUN      ] ContribOpTest.TokenizerWithSeparators_MixCharsWithMarkersEmptyInputEmptyOutputC
+[       OK ] ContribOpTest.TokenizerWithSeparators_MixCharsWithMarkersEmptyInputEmptyOutputC (3 ms)
+[ RUN      ] ContribOpTest.TokenizerWithSeparators_MixCharsWithMarkersEmptyInputEmptyOutputNC
+[       OK ] ContribOpTest.TokenizerWithSeparators_MixCharsWithMarkersEmptyInputEmptyOutputNC (3 ms)
+[ RUN      ] ContribOpTest.TokenizerWithSeparators_MixCharsNoMarkersSeparatorsOverlapShortFirstC
+[       OK ] ContribOpTest.TokenizerWithSeparators_MixCharsNoMarkersSeparatorsOverlapShortFirstC (5 ms)
+[ RUN      ] ContribOpTest.TokenizerWithSeparators_MixCharsNoMarkersSeparatorsOverlapLongFirstC
+[       OK ] ContribOpTest.TokenizerWithSeparators_MixCharsNoMarkersSeparatorsOverlapLongFirstC (5 ms)
+[ RUN      ] ContribOpTest.TokenizerWithSeparators_MixCharsNoMarkersSeparatorsOverlapLongFirstRepeatedShortC
+[       OK ] ContribOpTest.TokenizerWithSeparators_MixCharsNoMarkersSeparatorsOverlapLongFirstRepeatedShortC (4 ms)
+[ RUN      ] ContribOpTest.TokenizerWithSeparators_MixCharsNoMarkersSeparatorsOverlapingMatchC
+[       OK ] ContribOpTest.TokenizerWithSeparators_MixCharsNoMarkersSeparatorsOverlapingMatchC (4 ms)
+[ RUN      ] ContribOpTest.TokenizerWithSeparators_MixCharCommonPrefixC
+[       OK ] ContribOpTest.TokenizerWithSeparators_MixCharCommonPrefixC (5 ms)
+[ RUN      ] ContribOpTest.TokenizerExpression_RegEx
+[       OK ] ContribOpTest.TokenizerExpression_RegEx (6 ms)
+[ RUN      ] ContribOpTest.TokenizerExpression_RegRep
+[       OK ] ContribOpTest.TokenizerExpression_RegRep (5 ms)
+[ RUN      ] ContribOpTest.TokenizerExpression_Grouping
+[       OK ] ContribOpTest.TokenizerExpression_Grouping (4 ms)
+[ RUN      ] ContribOpTest.TokenizerExpression_RegDot
+[       OK ] ContribOpTest.TokenizerExpression_RegDot (4 ms)
+[ RUN      ] ContribOpTest.TokenizerExpression_RegChar
+[       OK ] ContribOpTest.TokenizerExpression_RegChar (4 ms)
+[ RUN      ] ContribOpTest.Tokenizer_EmptyInput
+[       OK ] ContribOpTest.Tokenizer_EmptyInput (7 ms)
+[ RUN      ] ContribOpTest.WordConvEmbedding
+[       OK ] ContribOpTest.WordConvEmbedding (7 ms)
+[ RUN      ] ContribOpTest.WordConvEmbedding_valid_attribute
+[       OK ] ContribOpTest.WordConvEmbedding_valid_attribute (5 ms)
+[ RUN      ] ContribOpTest.WordConvEmbedding_embedding_size_mismatch
+[1;31m2026-12-10 06:29:57.922460 [E:onnxruntime:WordConvEmbedding, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running WordConvEmbedding node. Name:'node1' Status Message: Conv filter size does not match embedding_size attribute. embedding_size attribute: 3 conv filter size: 2[m
+[       OK ] ContribOpTest.WordConvEmbedding_embedding_size_mismatch (8 ms)
+[ RUN      ] ContribOpTest.WordConvEmbedding_conv_window_size_mismatch
+[1;31m2026-12-10 06:29:57.928321 [E:onnxruntime:WordConvEmbedding, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running WordConvEmbedding node. Name:'node1' Status Message: Conv kernal size 1 does not match conv_window_size attribute . conv_window_size attribute: 1 conv kernal size 1: 2[m
+[       OK ] ContribOpTest.WordConvEmbedding_conv_window_size_mismatch (3 ms)
+[ RUN      ] ContribOpTest.WordConvEmbedding_char_embedding_size_mismatch
+[1;31m2026-12-10 06:29:57.932813 [E:onnxruntime:WordConvEmbedding, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running WordConvEmbedding node. Name:'node1' Status Message: Char embedding size does not match char_embedding_size attribute. char_embedding_size attribute: 2 Char embedding size: 1[m
+[       OK ] ContribOpTest.WordConvEmbedding_char_embedding_size_mismatch (4 ms)
+[ RUN      ] ContribOpTest.WordConvEmbedding_char_embedding_shape_conv_shape_not_match
+[1;31m2026-12-10 06:29:57.937318 [E:onnxruntime:WordConvEmbedding, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running WordConvEmbedding node. Name:'node1' Status Message: Char embedding size does not match conv kernal size 2. Char embedding size: -1 Conv kernal size 2 : 2[m
+[       OK ] ContribOpTest.WordConvEmbedding_char_embedding_shape_conv_shape_not_match (3 ms)
+[ RUN      ] ContribOpTest.StringNormalizerSensitiveNoCase
+[       OK ] ContribOpTest.StringNormalizerSensitiveNoCase (5 ms)
+[ RUN      ] ContribOpTest.StringNormalizerSensitiveFilterOutNoCase
+[1;31m2026-12-10 06:29:57.953133 [E:onnxruntime:StringNormalizer, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+[m
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342: Failure
+Expected equality of these values:
+  expect_result
+    Which is: 4-byte object <00-00 00-00>
+  ExpectResult::kExpectFailure
+    Which is: 4-byte object <01-00 00-00>
+Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+
+Google Test trace:
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider
+
+[  FAILED  ] ContribOpTest.StringNormalizerSensitiveFilterOutNoCase (11 ms)
+[ RUN      ] ContribOpTest.StringNormalizerSensitiveFilterOutLower
+[1;31m2026-12-10 06:29:57.961017 [E:onnxruntime:StringNormalizer, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+[m
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342: Failure
+Expected equality of these values:
+  expect_result
+    Which is: 4-byte object <00-00 00-00>
+  ExpectResult::kExpectFailure
+    Which is: 4-byte object <01-00 00-00>
+Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+
+Google Test trace:
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider
+
+[  FAILED  ] ContribOpTest.StringNormalizerSensitiveFilterOutLower (5 ms)
+[ RUN      ] ContribOpTest.StringNormalizerSensitiveFilterOutUpper
+[1;31m2026-12-10 06:29:57.966304 [E:onnxruntime:StringNormalizer, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+[m
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342: Failure
+Expected equality of these values:
+  expect_result
+    Which is: 4-byte object <00-00 00-00>
+  ExpectResult::kExpectFailure
+    Which is: 4-byte object <01-00 00-00>
+Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+
+Google Test trace:
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider
+
+[  FAILED  ] ContribOpTest.StringNormalizerSensitiveFilterOutUpper (5 ms)
+[ RUN      ] ContribOpTest.StringNormalizerSensitiveFilterOutUpperWithLocale
+[1;31m2026-12-10 06:29:57.972589 [E:onnxruntime:StringNormalizer, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+[m
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342: Failure
+Expected equality of these values:
+  expect_result
+    Which is: 4-byte object <00-00 00-00>
+  ExpectResult::kExpectFailure
+    Which is: 4-byte object <01-00 00-00>
+Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+
+Google Test trace:
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider
+
+[  FAILED  ] ContribOpTest.StringNormalizerSensitiveFilterOutUpperWithLocale (5 ms)
+[ RUN      ] ContribOpTest.StringNormalizerInsensitiveFilterOutUpperWithLocale
+[1;31m2026-12-10 06:29:57.979109 [E:onnxruntime:StringNormalizer, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+[m
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:317: Failure
+Expected equality of these values:
+  expect_result
+    Which is: 4-byte object <00-00 00-00>
+  ExpectResult::kExpectFailure
+    Which is: 4-byte object <01-00 00-00>
+Initialize failed but expected success: Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+
+Google Test trace:
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider
+
+[  FAILED  ] ContribOpTest.StringNormalizerInsensitiveFilterOutUpperWithLocale (6 ms)
+[ RUN      ] ContribOpTest.StringNormalizerSensitiveFilterOutUpperEmptyCase
+[1;31m2026-12-10 06:29:57.984803 [E:onnxruntime:StringNormalizer, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+[m
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342: Failure
+Expected equality of these values:
+  expect_result
+    Which is: 4-byte object <00-00 00-00>
+  ExpectResult::kExpectFailure
+    Which is: 4-byte object <01-00 00-00>
+Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+
+Google Test trace:
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider
+
+[  FAILED  ] ContribOpTest.StringNormalizerSensitiveFilterOutUpperEmptyCase (4 ms)
+[ RUN      ] ContribOpTest.StringNormalizerSensitiveFilterOutUpperSameOutput
+[1;31m2026-12-10 06:29:57.990566 [E:onnxruntime:StringNormalizer, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+[m
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:342: Failure
+Expected equality of these values:
+  expect_result
+    Which is: 4-byte object <00-00 00-00>
+  ExpectResult::kExpectFailure
+    Which is: 4-byte object <01-00 00-00>
+Run failed but expected success: Non-zero status code returned while running StringNormalizer node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/text/string_normalizer.cc:393 onnxruntime::string_normalizer::Locale::Locale(const std::__2::string&)::<lambda()> Failed to construct locale with name:en_US.UTF-8:can not set locale:Please, install necessary language-pack-XX and configure locales
+
+Google Test trace:
+/home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/providers/base_tester.cc:849: registered execution providers: CPUExecutionProvider
+
+[  FAILED  ] ContribOpTest.StringNormalizerSensitiveFilterOutUpperSameOutput (5 ms)
+[----------] 46 tests from ContribOpTest (472 ms total)
+
+[----------] Global test environment tear-down
+[==========] 46 tests from 1 test suite ran. (478 ms total)
+[  PASSED  ] 39 tests.
+[  FAILED  ] 7 tests, listed below:
+[  FAILED  ] ContribOpTest.StringNormalizerSensitiveFilterOutNoCase
+[  FAILED  ] ContribOpTest.StringNormalizerSensitiveFilterOutLower
+[  FAILED  ] ContribOpTest.StringNormalizerSensitiveFilterOutUpper
+[  FAILED  ] ContribOpTest.StringNormalizerSensitiveFilterOutUpperWithLocale
+[  FAILED  ] ContribOpTest.StringNormalizerInsensitiveFilterOutUpperWithLocale
+[  FAILED  ] ContribOpTest.StringNormalizerSensitiveFilterOutUpperEmptyCase
+[  FAILED  ] ContribOpTest.StringNormalizerSensitiveFilterOutUpperSameOutput
+
+ 7 FAILED TESTS

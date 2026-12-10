@@ -1,0 +1,44 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GatherElementsOpTest.*
+[==========] Running 15 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 15 tests from GatherElementsOpTest
+[ RUN      ] GatherElementsOpTest.int8_t
+[       OK ] GatherElementsOpTest.int8_t (376 ms)
+[ RUN      ] GatherElementsOpTest.int16_t
+[       OK ] GatherElementsOpTest.int16_t (67 ms)
+[ RUN      ] GatherElementsOpTest.int32_t
+[       OK ] GatherElementsOpTest.int32_t (63 ms)
+[ RUN      ] GatherElementsOpTest.int64_t
+[       OK ] GatherElementsOpTest.int64_t (62 ms)
+[ RUN      ] GatherElementsOpTest.uint8_t
+[       OK ] GatherElementsOpTest.uint8_t (63 ms)
+[ RUN      ] GatherElementsOpTest.uint16_t
+[       OK ] GatherElementsOpTest.uint16_t (65 ms)
+[ RUN      ] GatherElementsOpTest.uint32_t
+[       OK ] GatherElementsOpTest.uint32_t (64 ms)
+[ RUN      ] GatherElementsOpTest.uint64_t
+[       OK ] GatherElementsOpTest.uint64_t (67 ms)
+[ RUN      ] GatherElementsOpTest.float
+[       OK ] GatherElementsOpTest.float (67 ms)
+[ RUN      ] GatherElementsOpTest.double
+[       OK ] GatherElementsOpTest.double (61 ms)
+[ RUN      ] GatherElementsOpTest.MLFloat16
+[       OK ] GatherElementsOpTest.MLFloat16 (70 ms)
+[ RUN      ] GatherElementsOpTest.bool
+[       OK ] GatherElementsOpTest.bool (3 ms)
+[ RUN      ] GatherElementsOpTest.string
+[1;31m2026-12-10 06:37:08.702081 [E:onnxruntime:GatherElements, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running GatherElements node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/tensor/gather_elements.cc:150 void onnxruntime::core_impl(const Tensor*, const Tensor*, Tensor*, int64_t, concurrency::ThreadPool*) [with Tin = int; int64_t = long int] GatherElements op: Out of range value in index tensor
+[m
+[       OK ] GatherElementsOpTest.string (34 ms)
+[ RUN      ] GatherElementsOpTest.IndicesOutOfBounds
+[1;31m2026-12-10 06:37:08.723488 [E:onnxruntime:GatherElements, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running GatherElements node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/tensor/gather_elements.cc:150 void onnxruntime::core_impl(const Tensor*, const Tensor*, Tensor*, int64_t, concurrency::ThreadPool*) [with Tin = long int; int64_t = long int] GatherElements op: Out of range value in index tensor
+[m
+[       OK ] GatherElementsOpTest.IndicesOutOfBounds (4 ms)
+[ RUN      ] GatherElementsOpTest.BigIndices
+[       OK ] GatherElementsOpTest.BigIndices (5 ms)
+[----------] 15 tests from GatherElementsOpTest (1096 ms total)
+
+[----------] Global test environment tear-down
+[==========] 15 tests from 1 test suite ran. (1100 ms total)
+[  PASSED  ] 15 tests.

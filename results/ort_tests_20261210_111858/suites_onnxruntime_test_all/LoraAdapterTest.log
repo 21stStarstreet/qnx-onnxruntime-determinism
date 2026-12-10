@@ -1,0 +1,12 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = LoraAdapterTest.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoraAdapterTest
+[ RUN      ] LoraAdapterTest.Load
+[       OK ] LoraAdapterTest.Load (10 ms)
+[----------] 1 test from LoraAdapterTest (11 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (15 ms total)
+[  PASSED  ] 1 test.

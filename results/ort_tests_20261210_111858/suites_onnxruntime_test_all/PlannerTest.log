@@ -1,0 +1,38 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = PlannerTest.*
+[==========] Running 12 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 12 tests from PlannerTest
+[ RUN      ] PlannerTest.ChainTest
+[       OK ] PlannerTest.ChainTest (163 ms)
+[ RUN      ] PlannerTest.InputOutputTest
+[       OK ] PlannerTest.InputOutputTest (3 ms)
+[ RUN      ] PlannerTest.InPlaceTest
+[       OK ] PlannerTest.InPlaceTest (2 ms)
+[ RUN      ] PlannerTest.ExternalOutputsTest
+[       OK ] PlannerTest.ExternalOutputsTest (1 ms)
+[ RUN      ] PlannerTest.ExternalOutputsNoReuseTest
+[       OK ] PlannerTest.ExternalOutputsNoReuseTest (1 ms)
+[ RUN      ] PlannerTest.InPlaceSizeMismatchTest
+[       OK ] PlannerTest.InPlaceSizeMismatchTest (1 ms)
+[ RUN      ] PlannerTest.PlanOutputTest
+[       OK ] PlannerTest.PlanOutputTest (2 ms)
+[ RUN      ] PlannerTest.ParaPlanCreation
+[       OK ] PlannerTest.ParaPlanCreation (89 ms)
+[ RUN      ] PlannerTest.TestMultiStreamConfig
+[       OK ] PlannerTest.TestMultiStreamConfig (9 ms)
+[ RUN      ] PlannerTest.TestMultiStreamSaveConfig
+[       OK ] PlannerTest.TestMultiStreamSaveConfig (32 ms)
+[ RUN      ] PlannerTest.TestMultiStreamMissingNodeConfig
+[1;31m2026-12-10 06:06:06.283152 [E:onnxruntime:, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/framework/allocation_planner.cc:2566 virtual onnxruntime::common::Status onnxruntime::DeviceBasedPartitioner::PartitionGraph(const onnxruntime::GraphViewer&, const onnxruntime::ExecutionProviders&, std::__2::vector<absl::lts_20250512::InlinedVector<long unsigned int, 6, std::__2::allocator<long unsigned int> > >&, onnxruntime::ExecutionOrder) iter != node_stream_map.end() was false. Failed to find node "model_41/lambda_9/add" in node-stream map
+[m
+[       OK ] PlannerTest.TestMultiStreamMissingNodeConfig (23 ms)
+[ RUN      ] PlannerTest.TestMultiStreamMismatchDevice
+[1;31m2026-12-10 06:06:06.303356 [E:onnxruntime:, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/framework/allocation_planner.cc:2597 void onnxruntime::DeviceBasedPartitioner::Initialize() node_names_by_stream_.size() == device_types_.size() was false. Number of streams does not equal to number of device types!
+[m
+[       OK ] PlannerTest.TestMultiStreamMismatchDevice (17 ms)
+[----------] 12 tests from PlannerTest (357 ms total)
+
+[----------] Global test environment tear-down
+[==========] 12 tests from 1 test suite ran. (361 ms total)
+[  PASSED  ] 12 tests.

@@ -1,0 +1,28 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = BeamSearchTest.*
+[==========] Running 9 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 9 tests from BeamSearchTest
+[ RUN      ] BeamSearchTest.GptBeamSearchFp32
+[       OK ] BeamSearchTest.GptBeamSearchFp32 (544 ms)
+[ RUN      ] BeamSearchTest.GptBeamSearchFp32_DisableFastTopK
+[       OK ] BeamSearchTest.GptBeamSearchFp32_DisableFastTopK (246 ms)
+[ RUN      ] BeamSearchTest.GptBeamSearchFp16
+[       OK ] BeamSearchTest.GptBeamSearchFp16 (0 ms)
+[ RUN      ] BeamSearchTest.GptBeamSearchWithInitDecoderFp16
+[       OK ] BeamSearchTest.GptBeamSearchWithInitDecoderFp16 (0 ms)
+[ RUN      ] BeamSearchTest.GptBeamSearchFp16_VocabPadded
+[       OK ] BeamSearchTest.GptBeamSearchFp16_VocabPadded (0 ms)
+[ RUN      ] BeamSearchTest.DummyT5
+[       OK ] BeamSearchTest.DummyT5 (80 ms)
+[ RUN      ] BeamSearchTest.DummyT5WithOuterScopeInitializers
+[       OK ] BeamSearchTest.DummyT5WithOuterScopeInitializers (42 ms)
+[ RUN      ] BeamSearchTest.DummyT5WithSequenceInputIds
+[       OK ] BeamSearchTest.DummyT5WithSequenceInputIds (40 ms)
+[ RUN      ] BeamSearchTest.DummyT5PointerGenerator
+[       OK ] BeamSearchTest.DummyT5PointerGenerator (43 ms)
+[----------] 9 tests from BeamSearchTest (1005 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 1 test suite ran. (1010 ms total)
+[  PASSED  ] 9 tests.

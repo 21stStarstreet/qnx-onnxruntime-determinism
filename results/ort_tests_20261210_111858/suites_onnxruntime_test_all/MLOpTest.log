@@ -1,0 +1,162 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = MLOpTest.*
+[==========] Running 73 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 73 tests from MLOpTest
+[ RUN      ] MLOpTest.SampleOpFloat
+[       OK ] MLOpTest.SampleOpFloat (184 ms)
+[ RUN      ] MLOpTest.BinarizerOp
+[       OK ] MLOpTest.BinarizerOp (7 ms)
+[ RUN      ] MLOpTest.DictVectorizerStringInput
+[       OK ] MLOpTest.DictVectorizerStringInput (8 ms)
+[ RUN      ] MLOpTest.DictVectorizerInt64Input
+[       OK ] MLOpTest.DictVectorizerInt64Input (7 ms)
+[ RUN      ] MLOpTest.ImputerOpFloat
+[       OK ] MLOpTest.ImputerOpFloat (6 ms)
+[ RUN      ] MLOpTest.ImputerOpInts
+[       OK ] MLOpTest.ImputerOpInts (5 ms)
+[ RUN      ] MLOpTest.LinearClassifierMulticlass
+[       OK ] MLOpTest.LinearClassifierMulticlass (9 ms)
+[ RUN      ] MLOpTest.LinearClassifierMulticlassProb
+[       OK ] MLOpTest.LinearClassifierMulticlassProb (4 ms)
+[ RUN      ] MLOpTest.LinearClassifierMulticlassProbSigmoid
+[       OK ] MLOpTest.LinearClassifierMulticlassProbSigmoid (5 ms)
+[ RUN      ] MLOpTest.LinearClassifierBinary
+[       OK ] MLOpTest.LinearClassifierBinary (4 ms)
+[ RUN      ] MLOpTest.LinearClassifierBinaryWithLabels
+[       OK ] MLOpTest.LinearClassifierBinaryWithLabels (5 ms)
+[ RUN      ] MLOpTest.LinearClassifierMulticlassInt64Input
+[       OK ] MLOpTest.LinearClassifierMulticlassInt64Input (4 ms)
+[ RUN      ] MLOpTest.LinearClassifierMulticlassInt32Input
+[       OK ] MLOpTest.LinearClassifierMulticlassInt32Input (5 ms)
+[ RUN      ] MLOpTest.LinearClassifierMulticlassDoubleInput
+[       OK ] MLOpTest.LinearClassifierMulticlassDoubleInput (5 ms)
+[ RUN      ] MLOpTest.ScalerOp
+[       OK ] MLOpTest.ScalerOp (26 ms)
+[ RUN      ] MLOpTest.ScalerOpScaleOffsetSize1
+[       OK ] MLOpTest.ScalerOpScaleOffsetSize1 (4 ms)
+[ RUN      ] MLOpTest.ScalerOpScaleOffsetSize1BigInput
+[       OK ] MLOpTest.ScalerOpScaleOffsetSize1BigInput (7 ms)
+[ RUN      ] MLOpTest.SVMClassifierMulticlassSVC
+[       OK ] MLOpTest.SVMClassifierMulticlassSVC (8 ms)
+[ RUN      ] MLOpTest.SVMClassifierMulticlassLinearSVC
+[       OK ] MLOpTest.SVMClassifierMulticlassLinearSVC (5 ms)
+[ RUN      ] MLOpTest.SVMClassifierSVCProbabilities
+[       OK ] MLOpTest.SVMClassifierSVCProbabilities (7 ms)
+[ RUN      ] MLOpTest.SVMClassifierSVC
+[       OK ] MLOpTest.SVMClassifierSVC (4 ms)
+[ RUN      ] MLOpTest.SVMClassifierSVCDouble
+[       OK ] MLOpTest.SVMClassifierSVCDouble (5 ms)
+[ RUN      ] MLOpTest.SVMClassifierLinear
+[       OK ] MLOpTest.SVMClassifierLinear (4 ms)
+[ RUN      ] MLOpTest.SVMRegressorSVC
+[       OK ] MLOpTest.SVMRegressorSVC (5 ms)
+[ RUN      ] MLOpTest.SVMRegressorNuSVC
+[       OK ] MLOpTest.SVMRegressorNuSVC (4 ms)
+[ RUN      ] MLOpTest.SVMRegressorNuSVCPolyKernel
+[       OK ] MLOpTest.SVMRegressorNuSVCPolyKernel (4 ms)
+[ RUN      ] MLOpTest.SVMRegressorLinear
+[       OK ] MLOpTest.SVMRegressorLinear (4 ms)
+[ RUN      ] MLOpTest.TreeEnsembleClassifier
+[       OK ] MLOpTest.TreeEnsembleClassifier (18 ms)
+[ RUN      ] MLOpTest.TreeEnsembleClassifier_as_tensor
+[       OK ] MLOpTest.TreeEnsembleClassifier_as_tensor (13 ms)
+[ RUN      ] MLOpTest.TreeEnsembleClassifier_N1
+[       OK ] MLOpTest.TreeEnsembleClassifier_N1 (6 ms)
+[ RUN      ] MLOpTest.TreeEnsembleClassifierFailShape
+[1;31m2026-12-10 06:33:30.965091 [E:onnxruntime:TreeEnsembleClassifier, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running TreeEnsembleClassifier node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/ml/tree_ensemble_common.h:562 void onnxruntime::ml::detail::TreeEnsembleCommon<InputType, ThresholdType, OutputType>::ComputeAgg(onnxruntime::concurrency::ThreadPool*, const onnxruntime::Tensor*, onnxruntime::Tensor*, onnxruntime::Tensor*, const AGG&) const [with AGG = onnxruntime::ml::detail::TreeAggregatorClassifier<float, float, float>; InputType = float; ThresholdType = float; OutputType = float] One path in the graph requests feature 2 but input tensor has 2 features.
+[m
+[       OK ] MLOpTest.TreeEnsembleClassifierFailShape (14 ms)
+[ RUN      ] MLOpTest.TreeEnsembleClassifierLabels
+[       OK ] MLOpTest.TreeEnsembleClassifierLabels (7 ms)
+[ RUN      ] MLOpTest.TreeEnsembleClassifierBinary
+[       OK ] MLOpTest.TreeEnsembleClassifierBinary (6 ms)
+[ RUN      ] MLOpTest.TreeEnsembleClassifierBinaryProbabilities
+[       OK ] MLOpTest.TreeEnsembleClassifierBinaryProbabilities (5 ms)
+[ RUN      ] MLOpTest.TreeEnsembleFloat
+[       OK ] MLOpTest.TreeEnsembleFloat (16 ms)
+[ RUN      ] MLOpTest.TreeEnsembleDouble
+[       OK ] MLOpTest.TreeEnsembleDouble (15 ms)
+[ RUN      ] MLOpTest.TreeEnsembleSetMembership
+[       OK ] MLOpTest.TreeEnsembleSetMembership (13 ms)
+[ RUN      ] MLOpTest.TreeEnsembleLeafOnly
+[       OK ] MLOpTest.TreeEnsembleLeafOnly (5 ms)
+[ RUN      ] MLOpTest.TreeEnsembleBigSet
+[       OK ] MLOpTest.TreeEnsembleBigSet (6 ms)
+[ RUN      ] MLOpTest.TreeEnsembleIssue25400
+[       OK ] MLOpTest.TreeEnsembleIssue25400 (14 ms)
+[ RUN      ] MLOpTest.TreeRegressorMultiTargetBatchTreeA2
+[       OK ] MLOpTest.TreeRegressorMultiTargetBatchTreeA2 (10 ms)
+[ RUN      ] MLOpTest.TreeRegressorMultiTargetBatchTreeA2_as_tensor
+[       OK ] MLOpTest.TreeRegressorMultiTargetBatchTreeA2_as_tensor (7 ms)
+[ RUN      ] MLOpTest.TreeRegressorMultiTargetBatchTreeB2
+[       OK ] MLOpTest.TreeRegressorMultiTargetBatchTreeB2 (33 ms)
+[ RUN      ] MLOpTest.TreeRegressorMultiTargetBatchTreeC2
+[       OK ] MLOpTest.TreeRegressorMultiTargetBatchTreeC2 (79 ms)
+[ RUN      ] MLOpTest.TreeRegressorMultiTargetBatchTreeD2
+[       OK ] MLOpTest.TreeRegressorMultiTargetBatchTreeD2 (35 ms)
+[ RUN      ] MLOpTest.TreeRegressorMultiTargetBatchTreeE2
+[       OK ] MLOpTest.TreeRegressorMultiTargetBatchTreeE2 (10 ms)
+[ RUN      ] MLOpTest.TreeRegressorMultiTargetAverage
+[       OK ] MLOpTest.TreeRegressorMultiTargetAverage (19 ms)
+[ RUN      ] MLOpTest.TreeRegressorMultiTargetMin
+[       OK ] MLOpTest.TreeRegressorMultiTargetMin (23 ms)
+[ RUN      ] MLOpTest.TreeRegressorMultiTargetMax
+[       OK ] MLOpTest.TreeRegressorMultiTargetMax (18 ms)
+[ RUN      ] MLOpTest.TreeRegressorMultiTargetMaxDouble
+[       OK ] MLOpTest.TreeRegressorMultiTargetMaxDouble (21 ms)
+[ RUN      ] MLOpTest.TreeRegressorSingleTargetSum
+[       OK ] MLOpTest.TreeRegressorSingleTargetSum (24 ms)
+[ RUN      ] MLOpTest.TreeRegressorSingleTargetSum_as_tensor
+[       OK ] MLOpTest.TreeRegressorSingleTargetSum_as_tensor (11 ms)
+[ RUN      ] MLOpTest.TreeRegressorSingleTargetSumBatch
+[       OK ] MLOpTest.TreeRegressorSingleTargetSumBatch (47 ms)
+[ RUN      ] MLOpTest.TreeRegressorSingleTargetBatchTreeA
+[       OK ] MLOpTest.TreeRegressorSingleTargetBatchTreeA (9 ms)
+[ RUN      ] MLOpTest.TreeRegressorSingleTargetBatchTreeB
+[       OK ] MLOpTest.TreeRegressorSingleTargetBatchTreeB (13 ms)
+[ RUN      ] MLOpTest.TreeRegressorSingleTargetBatchTreeC
+[       OK ] MLOpTest.TreeRegressorSingleTargetBatchTreeC (8 ms)
+[ RUN      ] MLOpTest.TreeRegressorSingleTargetBatchTreeD
+[       OK ] MLOpTest.TreeRegressorSingleTargetBatchTreeD (50 ms)
+[ RUN      ] MLOpTest.TreeRegressorSingleTargetBatchTreeE
+[       OK ] MLOpTest.TreeRegressorSingleTargetBatchTreeE (10 ms)
+[ RUN      ] MLOpTest.TreeRegressorSingleTargetAverage
+[       OK ] MLOpTest.TreeRegressorSingleTargetAverage (18 ms)
+[ RUN      ] MLOpTest.TreeRegressorSingleTargetMin
+[       OK ] MLOpTest.TreeRegressorSingleTargetMin (18 ms)
+[ RUN      ] MLOpTest.TreeRegressorSingleTargetMax
+[       OK ] MLOpTest.TreeRegressorSingleTargetMax (18 ms)
+[ RUN      ] MLOpTest.TreeRegressorSingleTargetSum_as_tensor_precision
+[       OK ] MLOpTest.TreeRegressorSingleTargetSum_as_tensor_precision (6 ms)
+[ RUN      ] MLOpTest.TreeRegressorCategoricals
+[       OK ] MLOpTest.TreeRegressorCategoricals (5 ms)
+[ RUN      ] MLOpTest.TreeRegressorCategoricalsFolding
+[       OK ] MLOpTest.TreeRegressorCategoricalsFolding (5 ms)
+[ RUN      ] MLOpTest.TreeRegressorTrueNodeBeforeNode
+[       OK ] MLOpTest.TreeRegressorTrueNodeBeforeNode (6 ms)
+[ RUN      ] MLOpTest.TreeRegressorBranchEq
+[       OK ] MLOpTest.TreeRegressorBranchEq (5 ms)
+[ RUN      ] MLOpTest.ZipMapOpStringFloat
+[       OK ] MLOpTest.ZipMapOpStringFloat (5 ms)
+[ RUN      ] MLOpTest.ZipMapOpInt64Float
+[       OK ] MLOpTest.ZipMapOpInt64Float (4 ms)
+[ RUN      ] MLOpTest.ZipMapOpInt64Float1D
+[       OK ] MLOpTest.ZipMapOpInt64Float1D (2 ms)
+[ RUN      ] MLOpTest.ZipMapOpStringFloatStrideMoreThanNumLabels
+[1;31m2026-12-10 06:33:31.624278 [E:onnxruntime:ZipMap, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ZipMap node. Name:'node1' Status Message: Input features_per_batch[6] != number of classlabels[3][m
+[       OK ] MLOpTest.ZipMapOpStringFloatStrideMoreThanNumLabels (3 ms)
+[ RUN      ] MLOpTest.ZipMapOpStringFloatStrideLessThanNumLabels
+[1;31m2026-12-10 06:33:31.627791 [E:onnxruntime:ZipMap, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ZipMap node. Name:'node1' Status Message: Input features_per_batch[2] != number of classlabels[3][m
+[       OK ] MLOpTest.ZipMapOpStringFloatStrideLessThanNumLabels (2 ms)
+[ RUN      ] MLOpTest.ZipMapOpInt64FloatStrideMoreThanNumLabels
+[1;31m2026-12-10 06:33:31.631469 [E:onnxruntime:ZipMap, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ZipMap node. Name:'node1' Status Message: Input features_per_batch[6] != number of classlabels[3][m
+[       OK ] MLOpTest.ZipMapOpInt64FloatStrideMoreThanNumLabels (2 ms)
+[ RUN      ] MLOpTest.ZipMapOpInt64FloatStrideLessThanNumLabels
+[1;31m2026-12-10 06:33:31.634974 [E:onnxruntime:ZipMap, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ZipMap node. Name:'node1' Status Message: Input features_per_batch[2] != number of classlabels[3][m
+[       OK ] MLOpTest.ZipMapOpInt64FloatStrideLessThanNumLabels (3 ms)
+[----------] 73 tests from MLOpTest (1099 ms total)
+
+[----------] Global test environment tear-down
+[==========] 73 tests from 1 test suite ran. (1104 ms total)
+[  PASSED  ] 73 tests.

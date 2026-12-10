@@ -1,0 +1,24 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ArrayFeatureExtractorTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from ArrayFeatureExtractorTest
+[ RUN      ] ArrayFeatureExtractorTest.Basic
+[       OK ] ArrayFeatureExtractorTest.Basic (182 ms)
+[ RUN      ] ArrayFeatureExtractorTest.HigherDimensionalX
+[       OK ] ArrayFeatureExtractorTest.HigherDimensionalX (5 ms)
+[ RUN      ] ArrayFeatureExtractorTest.OneDimensionalX
+[       OK ] ArrayFeatureExtractorTest.OneDimensionalX (3 ms)
+[ RUN      ] ArrayFeatureExtractorTest.InvalidInputEmptyX
+[1;31m2026-12-10 06:34:56.336912 [E:onnxruntime:ArrayFeatureExtractor, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ArrayFeatureExtractor node. Name:'node1' Status Message: Invalid Y argument: index is out of range: Y[0] (1) >=0[m
+[       OK ] ArrayFeatureExtractorTest.InvalidInputEmptyX (7 ms)
+[ RUN      ] ArrayFeatureExtractorTest.InvalidInputEmptyY
+[1;31m2026-12-10 06:34:56.341688 [E:onnxruntime:ArrayFeatureExtractor, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ArrayFeatureExtractor node. Name:'node1' Status Message: Invalid Y argument: num_indices = 0[m
+[       OK ] ArrayFeatureExtractorTest.InvalidInputEmptyY (2 ms)
+[ RUN      ] ArrayFeatureExtractorTest.InvalidInputOutOfBoundsY
+[       OK ] ArrayFeatureExtractorTest.InvalidInputOutOfBoundsY (3 ms)
+[----------] 6 tests from ArrayFeatureExtractorTest (209 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (214 ms total)
+[  PASSED  ] 6 tests.

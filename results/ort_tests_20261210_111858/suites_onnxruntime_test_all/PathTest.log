@@ -1,0 +1,24 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = PathTest.*
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from PathTest
+[ RUN      ] PathTest.simple
+[       OK ] PathTest.simple (0 ms)
+[ RUN      ] PathTest.trailing_slash
+[       OK ] PathTest.trailing_slash (0 ms)
+[ RUN      ] PathTest.trailing_slash2
+[       OK ] PathTest.trailing_slash2 (0 ms)
+[ RUN      ] PathTest.root
+[       OK ] PathTest.root (0 ms)
+[ RUN      ] PathTest.single
+[       OK ] PathTest.single (0 ms)
+[ RUN      ] PathTest.dot
+[       OK ] PathTest.dot (0 ms)
+[ RUN      ] PathTest.dot_dot
+[       OK ] PathTest.dot_dot (0 ms)
+[----------] 7 tests from PathTest (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (10 ms total)
+[  PASSED  ] 7 tests.

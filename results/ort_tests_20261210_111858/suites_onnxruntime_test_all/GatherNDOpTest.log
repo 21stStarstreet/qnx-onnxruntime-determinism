@@ -1,0 +1,56 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GatherNDOpTest.*
+[==========] Running 23 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 23 tests from GatherNDOpTest
+[ RUN      ] GatherNDOpTest.string
+[       OK ] GatherNDOpTest.string (264 ms)
+[ RUN      ] GatherNDOpTest.int64_t
+[       OK ] GatherNDOpTest.int64_t (52 ms)
+[ RUN      ] GatherNDOpTest.float
+[       OK ] GatherNDOpTest.float (17 ms)
+[ RUN      ] GatherNDOpTest.double
+[       OK ] GatherNDOpTest.double (18 ms)
+[ RUN      ] GatherNDOpTest.int8_t
+[       OK ] GatherNDOpTest.int8_t (10 ms)
+[ RUN      ] GatherNDOpTest.int16_t
+[       OK ] GatherNDOpTest.int16_t (9 ms)
+[ RUN      ] GatherNDOpTest.uint32_t
+[       OK ] GatherNDOpTest.uint32_t (17 ms)
+[ RUN      ] GatherNDOpTest.bool
+[       OK ] GatherNDOpTest.bool (11 ms)
+[ RUN      ] GatherNDOpTest.ContribOpInt32Indices
+[       OK ] GatherNDOpTest.ContribOpInt32Indices (4 ms)
+[ RUN      ] GatherNDOpTest.GatherND_slice_float_default_batch_dims
+[       OK ] GatherNDOpTest.GatherND_slice_float_default_batch_dims (3 ms)
+[ RUN      ] GatherNDOpTest.GatherND_slice_float_batch_dims_zero
+[       OK ] GatherNDOpTest.GatherND_slice_float_batch_dims_zero (3 ms)
+[ RUN      ] GatherNDOpTest.GatherND_slice_float_batch_dims_one_1
+[       OK ] GatherNDOpTest.GatherND_slice_float_batch_dims_one_1 (3 ms)
+[ RUN      ] GatherNDOpTest.GatherND_slice_float_batch_dims_one_2
+[       OK ] GatherNDOpTest.GatherND_slice_float_batch_dims_one_2 (3 ms)
+[ RUN      ] GatherNDOpTest.GatherND_slice_float_batch_dims_one_3
+[       OK ] GatherNDOpTest.GatherND_slice_float_batch_dims_one_3 (3 ms)
+[ RUN      ] GatherNDOpTest.GatherND_slice_float_batch_dims_two
+[       OK ] GatherNDOpTest.GatherND_slice_float_batch_dims_two (3 ms)
+[ RUN      ] GatherNDOpTest.GatherND_negative_slice_float_batch_dims_one
+[       OK ] GatherNDOpTest.GatherND_negative_slice_float_batch_dims_one (3 ms)
+[ RUN      ] GatherNDOpTest.GatherND_negative_slice_float_batch_dims_two
+[       OK ] GatherNDOpTest.GatherND_negative_slice_float_batch_dims_two (3 ms)
+[ RUN      ] GatherNDOpTest.GatherND_slice_double_batch_dims_one_1
+[       OK ] GatherNDOpTest.GatherND_slice_double_batch_dims_one_1 (3 ms)
+[ RUN      ] GatherNDOpTest.GatherND_slice_double_default_batch_dims
+[       OK ] GatherNDOpTest.GatherND_slice_double_default_batch_dims (3 ms)
+[ RUN      ] GatherNDOpTest.GatherND_slice_double_batch_dims_one_2
+[       OK ] GatherNDOpTest.GatherND_slice_double_batch_dims_one_2 (3 ms)
+[ RUN      ] GatherNDOpTest.GatherND_slice_half
+[       OK ] GatherNDOpTest.GatherND_slice_half (5 ms)
+[ RUN      ] GatherNDOpTest.GatherND_batch_dims_of_2
+[       OK ] GatherNDOpTest.GatherND_batch_dims_of_2 (3 ms)
+[ RUN      ] GatherNDOpTest.GatherND_slice_int64_t
+[       OK ] GatherNDOpTest.GatherND_slice_int64_t (3 ms)
+[----------] 23 tests from GatherNDOpTest (471 ms total)
+
+[----------] Global test environment tear-down
+[==========] 23 tests from 1 test suite ran. (476 ms total)
+[  PASSED  ] 23 tests.

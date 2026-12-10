@@ -1,0 +1,20 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = Float8_Tests.*
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from Float8_Tests
+[ RUN      ] Float8_Tests.CastE4M3FN
+[       OK ] Float8_Tests.CastE4M3FN (0 ms)
+[ RUN      ] Float8_Tests.NanE4M3FN
+[       OK ] Float8_Tests.NanE4M3FN (0 ms)
+[ RUN      ] Float8_Tests.NanE4M3FNUZ
+[       OK ] Float8_Tests.NanE4M3FNUZ (0 ms)
+[ RUN      ] Float8_Tests.NanE5M2
+[       OK ] Float8_Tests.NanE5M2 (0 ms)
+[ RUN      ] Float8_Tests.NanE5M2FNUZ
+[       OK ] Float8_Tests.NanE5M2FNUZ (0 ms)
+[----------] 5 tests from Float8_Tests (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (8 ms total)
+[  PASSED  ] 5 tests.

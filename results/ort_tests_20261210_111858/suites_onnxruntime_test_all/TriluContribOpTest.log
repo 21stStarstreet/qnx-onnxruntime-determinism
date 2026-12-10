@@ -1,0 +1,42 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TriluContribOpTest.*
+[==========] Running 16 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 16 tests from TriluContribOpTest
+[ RUN      ] TriluContribOpTest.two_by_two_float_upper
+[       OK ] TriluContribOpTest.two_by_two_float_upper (184 ms)
+[ RUN      ] TriluContribOpTest.two_by_two_float_lower
+[       OK ] TriluContribOpTest.two_by_two_float_lower (4 ms)
+[ RUN      ] TriluContribOpTest.two_by_two_double_upper
+[       OK ] TriluContribOpTest.two_by_two_double_upper (6 ms)
+[ RUN      ] TriluContribOpTest.two_by_two_double_lower
+[       OK ] TriluContribOpTest.two_by_two_double_lower (3 ms)
+[ RUN      ] TriluContribOpTest.two_by_two_long_upper
+[       OK ] TriluContribOpTest.two_by_two_long_upper (3 ms)
+[ RUN      ] TriluContribOpTest.two_by_two_long_lower
+[       OK ] TriluContribOpTest.two_by_two_long_lower (4 ms)
+[ RUN      ] TriluContribOpTest.three_dim_float_upper
+[       OK ] TriluContribOpTest.three_dim_float_upper (4 ms)
+[ RUN      ] TriluContribOpTest.three_dim_float_lower
+[       OK ] TriluContribOpTest.three_dim_float_lower (3 ms)
+[ RUN      ] TriluContribOpTest.neg_k_float_upper
+[       OK ] TriluContribOpTest.neg_k_float_upper (4 ms)
+[ RUN      ] TriluContribOpTest.neg_k_float_lower
+[       OK ] TriluContribOpTest.neg_k_float_lower (3 ms)
+[ RUN      ] TriluContribOpTest.small_k_float_upper
+[       OK ] TriluContribOpTest.small_k_float_upper (4 ms)
+[ RUN      ] TriluContribOpTest.small_k_float_lower
+[       OK ] TriluContribOpTest.small_k_float_lower (5 ms)
+[ RUN      ] TriluContribOpTest.zero_dim_upper
+[       OK ] TriluContribOpTest.zero_dim_upper (2 ms)
+[ RUN      ] TriluContribOpTest.zero_dim_lower
+[       OK ] TriluContribOpTest.zero_dim_lower (3 ms)
+[ RUN      ] TriluContribOpTest.zero_dim_2_upper
+[       OK ] TriluContribOpTest.zero_dim_2_upper (2 ms)
+[ RUN      ] TriluContribOpTest.zero_dim_2_lower
+[       OK ] TriluContribOpTest.zero_dim_2_lower (2 ms)
+[----------] 16 tests from TriluContribOpTest (254 ms total)
+
+[----------] Global test environment tear-down
+[==========] 16 tests from 1 test suite ran. (259 ms total)
+[  PASSED  ] 16 tests.

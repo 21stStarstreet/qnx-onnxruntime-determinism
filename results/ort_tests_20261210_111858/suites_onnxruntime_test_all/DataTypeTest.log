@@ -1,0 +1,68 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = DataTypeTest.*
+[==========] Running 29 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 29 tests from DataTypeTest
+[ RUN      ] DataTypeTest.OpaqueRegistrationTest
+[       OK ] DataTypeTest.OpaqueRegistrationTest (1 ms)
+[ RUN      ] DataTypeTest.MapStringStringTest
+[       OK ] DataTypeTest.MapStringStringTest (0 ms)
+[ RUN      ] DataTypeTest.MapStringInt64Test
+[       OK ] DataTypeTest.MapStringInt64Test (0 ms)
+[ RUN      ] DataTypeTest.MapStringFloatTest
+[       OK ] DataTypeTest.MapStringFloatTest (0 ms)
+[ RUN      ] DataTypeTest.MapStringDoubleTest
+[       OK ] DataTypeTest.MapStringDoubleTest (0 ms)
+[ RUN      ] DataTypeTest.MapInt64StringTest
+[       OK ] DataTypeTest.MapInt64StringTest (0 ms)
+[ RUN      ] DataTypeTest.MapInt64DoubleTest
+[       OK ] DataTypeTest.MapInt64DoubleTest (0 ms)
+[ RUN      ] DataTypeTest.RecursiveMapTest
+[       OK ] DataTypeTest.RecursiveMapTest (0 ms)
+[ RUN      ] DataTypeTest.RecursiveVectorTest
+[       OK ] DataTypeTest.RecursiveVectorTest (0 ms)
+[ RUN      ] DataTypeTest.VectorMapStringToFloatTest
+[       OK ] DataTypeTest.VectorMapStringToFloatTest (0 ms)
+[ RUN      ] DataTypeTest.VectorMapInt64ToFloatTest
+[       OK ] DataTypeTest.VectorMapInt64ToFloatTest (0 ms)
+[ RUN      ] DataTypeTest.MlFloat16ConvertFloatToMLFloat16
+[       OK ] DataTypeTest.MlFloat16ConvertFloatToMLFloat16 (0 ms)
+[ RUN      ] DataTypeTest.MLFloat16Zeros
+[       OK ] DataTypeTest.MLFloat16Zeros (0 ms)
+[ RUN      ] DataTypeTest.MLFloat16Comparision
+[       OK ] DataTypeTest.MLFloat16Comparision (0 ms)
+[ RUN      ] DataTypeTest.MLFloat16TestNAN
+[       OK ] DataTypeTest.MLFloat16TestNAN (0 ms)
+[ RUN      ] DataTypeTest.MLFloat16NaNComparision
+[       OK ] DataTypeTest.MLFloat16NaNComparision (0 ms)
+[ RUN      ] DataTypeTest.MLFloat16Infinity
+[       OK ] DataTypeTest.MLFloat16Infinity (0 ms)
+[ RUN      ] DataTypeTest.MLFloat16NormalSubnormal
+[       OK ] DataTypeTest.MLFloat16NormalSubnormal (0 ms)
+[ RUN      ] DataTypeTest.BFloat16ConvertFloatToBFloat16
+[       OK ] DataTypeTest.BFloat16ConvertFloatToBFloat16 (0 ms)
+[ RUN      ] DataTypeTest.BFloat16Zeros
+[       OK ] DataTypeTest.BFloat16Zeros (0 ms)
+[ RUN      ] DataTypeTest.BFloat16Comparision
+[       OK ] DataTypeTest.BFloat16Comparision (0 ms)
+[ RUN      ] DataTypeTest.BFloat16TestNAN
+[       OK ] DataTypeTest.BFloat16TestNAN (0 ms)
+[ RUN      ] DataTypeTest.BFloat16NaNComparision
+[       OK ] DataTypeTest.BFloat16NaNComparision (0 ms)
+[ RUN      ] DataTypeTest.BFloat16Infinity
+[       OK ] DataTypeTest.BFloat16Infinity (0 ms)
+[ RUN      ] DataTypeTest.BFloat16NormalSubnormal
+[       OK ] DataTypeTest.BFloat16NormalSubnormal (0 ms)
+[ RUN      ] DataTypeTest.Float8TestNAN
+[       OK ] DataTypeTest.Float8TestNAN (0 ms)
+[ RUN      ] DataTypeTest.Float8TestInf
+[       OK ] DataTypeTest.Float8TestInf (0 ms)
+[ RUN      ] DataTypeTest.Float8TestLimits
+[       OK ] DataTypeTest.Float8TestLimits (0 ms)
+[ RUN      ] DataTypeTest.DataUtilsTest
+[       OK ] DataTypeTest.DataUtilsTest (2 ms)
+[----------] 29 tests from DataTypeTest (24 ms total)
+
+[----------] Global test environment tear-down
+[==========] 29 tests from 1 test suite ran. (38 ms total)
+[  PASSED  ] 29 tests.

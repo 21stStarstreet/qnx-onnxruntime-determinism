@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = DynamicQuantLSTMTest.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from DynamicQuantLSTMTest
+[ RUN      ] DynamicQuantLSTMTest.SmallSize
+[       OK ] DynamicQuantLSTMTest.SmallSize (532 ms)
+[ RUN      ] DynamicQuantLSTMTest.LargeSize
+[       OK ] DynamicQuantLSTMTest.LargeSize (4366 ms)
+[ RUN      ] DynamicQuantLSTMTest.SharedPrepackedWeights
+[       OK ] DynamicQuantLSTMTest.SharedPrepackedWeights (56 ms)
+[----------] 3 tests from DynamicQuantLSTMTest (4958 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (4963 ms total)
+[  PASSED  ] 3 tests.

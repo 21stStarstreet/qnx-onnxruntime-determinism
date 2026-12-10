@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = InstanceNormalizationOpTest.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from InstanceNormalizationOpTest
+[ RUN      ] InstanceNormalizationOpTest.InstanceNormBatch2
+[       OK ] InstanceNormalizationOpTest.InstanceNormBatch2 (224 ms)
+[ RUN      ] InstanceNormalizationOpTest.InstanceNorm_2
+[       OK ] InstanceNormalizationOpTest.InstanceNorm_2 (5 ms)
+[ RUN      ] InstanceNormalizationOpTest.InstanceNormNCHW
+[       OK ] InstanceNormalizationOpTest.InstanceNormNCHW (4 ms)
+[----------] 3 tests from InstanceNormalizationOpTest (237 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (242 ms total)
+[  PASSED  ] 3 tests.

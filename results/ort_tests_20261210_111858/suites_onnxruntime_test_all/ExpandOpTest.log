@@ -1,0 +1,44 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ExpandOpTest.*
+[==========] Running 17 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 17 tests from ExpandOpTest
+[ RUN      ] ExpandOpTest.Expand_3x3
+[       OK ] ExpandOpTest.Expand_3x3 (183 ms)
+[ RUN      ] ExpandOpTest.Expand_3x1
+[       OK ] ExpandOpTest.Expand_3x1 (3 ms)
+[ RUN      ] ExpandOpTest.Expand_1x3
+[       OK ] ExpandOpTest.Expand_1x3 (3 ms)
+[ RUN      ] ExpandOpTest.Expand_3x3_int32
+[       OK ] ExpandOpTest.Expand_3x3_int32 (5 ms)
+[ RUN      ] ExpandOpTest.Expand_3x1_int32
+[       OK ] ExpandOpTest.Expand_3x1_int32 (5 ms)
+[ RUN      ] ExpandOpTest.Expand_1x3_int32
+[       OK ] ExpandOpTest.Expand_1x3_int32 (4 ms)
+[ RUN      ] ExpandOpTest.Expand_3x3_int64
+[       OK ] ExpandOpTest.Expand_3x3_int64 (6 ms)
+[ RUN      ] ExpandOpTest.Expand_3x1_int64
+[       OK ] ExpandOpTest.Expand_3x1_int64 (4 ms)
+[ RUN      ] ExpandOpTest.Expand_1x3_int64
+[       OK ] ExpandOpTest.Expand_1x3_int64 (4 ms)
+[ RUN      ] ExpandOpTest.Expand_3x1x3x1_int64
+[       OK ] ExpandOpTest.Expand_3x1x3x1_int64 (3 ms)
+[ RUN      ] ExpandOpTest.Expand_3x3_float16
+[       OK ] ExpandOpTest.Expand_3x3_float16 (5 ms)
+[ RUN      ] ExpandOpTest.Expand_3x1_float16
+[       OK ] ExpandOpTest.Expand_3x1_float16 (4 ms)
+[ RUN      ] ExpandOpTest.Expand_1x3_float16
+[       OK ] ExpandOpTest.Expand_1x3_float16 (5 ms)
+[ RUN      ] ExpandOpTest.Expand_2x2x1x2x1_float
+[       OK ] ExpandOpTest.Expand_2x2x1x2x1_float (3 ms)
+[ RUN      ] ExpandOpTest.Expand_3x1x8_float
+[       OK ] ExpandOpTest.Expand_3x1x8_float (3 ms)
+[ RUN      ] ExpandOpTest.Expand_scalar_float
+[       OK ] ExpandOpTest.Expand_scalar_float (3 ms)
+[ RUN      ] ExpandOpTest.Expand_scalar_int32
+[       OK ] ExpandOpTest.Expand_scalar_int32 (3 ms)
+[----------] 17 tests from ExpandOpTest (265 ms total)
+
+[----------] Global test environment tear-down
+[==========] 17 tests from 1 test suite ran. (270 ms total)
+[  PASSED  ] 17 tests.

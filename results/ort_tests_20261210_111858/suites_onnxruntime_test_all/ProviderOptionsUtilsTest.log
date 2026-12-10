@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ProviderOptionsUtilsTest.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from ProviderOptionsUtilsTest
+[ RUN      ] ProviderOptionsUtilsTest.ProviderOptionsParser
+[       OK ] ProviderOptionsUtilsTest.ProviderOptionsParser (5 ms)
+[ RUN      ] ProviderOptionsUtilsTest.EnumToName
+[       OK ] ProviderOptionsUtilsTest.EnumToName (0 ms)
+[ RUN      ] ProviderOptionsUtilsTest.NameToEnum
+[       OK ] ProviderOptionsUtilsTest.NameToEnum (0 ms)
+[----------] 3 tests from ProviderOptionsUtilsTest (8 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (13 ms total)
+[  PASSED  ] 3 tests.

@@ -1,0 +1,26 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = KernelRegistryTests.*
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from KernelRegistryTests
+[ RUN      ] KernelRegistryTests.simple
+[       OK ] KernelRegistryTests.simple (1 ms)
+[ RUN      ] KernelRegistryTests.dup_simple
+[       OK ] KernelRegistryTests.dup_simple (1 ms)
+[ RUN      ] KernelRegistryTests.dup_simple2
+[       OK ] KernelRegistryTests.dup_simple2 (1 ms)
+[ RUN      ] KernelRegistryTests.one_op_name_in_two_domains
+[       OK ] KernelRegistryTests.one_op_name_in_two_domains (0 ms)
+[ RUN      ] KernelRegistryTests.two_versions
+[       OK ] KernelRegistryTests.two_versions (0 ms)
+[ RUN      ] KernelRegistryTests.two_versions2
+[       OK ] KernelRegistryTests.two_versions2 (0 ms)
+[ RUN      ] KernelRegistryTests.two_versions3
+[       OK ] KernelRegistryTests.two_versions3 (0 ms)
+[ RUN      ] KernelRegistryTests.two_versions4
+[       OK ] KernelRegistryTests.two_versions4 (0 ms)
+[----------] 8 tests from KernelRegistryTests (17 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (25 ms total)
+[  PASSED  ] 8 tests.

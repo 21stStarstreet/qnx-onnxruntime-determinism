@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TransposeIsMovingSingleAxis.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from TransposeIsMovingSingleAxis
+[ RUN      ] TransposeIsMovingSingleAxis.test1
+[       OK ] TransposeIsMovingSingleAxis.test1 (1 ms)
+[ RUN      ] TransposeIsMovingSingleAxis.test2
+[       OK ] TransposeIsMovingSingleAxis.test2 (0 ms)
+[ RUN      ] TransposeIsMovingSingleAxis.test3
+[       OK ] TransposeIsMovingSingleAxis.test3 (0 ms)
+[ RUN      ] TransposeIsMovingSingleAxis.test4
+[       OK ] TransposeIsMovingSingleAxis.test4 (0 ms)
+[----------] 4 tests from TransposeIsMovingSingleAxis (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (8 ms total)
+[  PASSED  ] 4 tests.

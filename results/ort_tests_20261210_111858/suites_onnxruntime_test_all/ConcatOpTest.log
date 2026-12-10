@@ -1,0 +1,44 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ConcatOpTest.*
+[==========] Running 17 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 17 tests from ConcatOpTest
+[ RUN      ] ConcatOpTest.Concat1D_string
+[       OK ] ConcatOpTest.Concat1D_string (181 ms)
+[ RUN      ] ConcatOpTest.Concat1D_int32
+[       OK ] ConcatOpTest.Concat1D_int32 (6 ms)
+[ RUN      ] ConcatOpTest.Concat1D_int32_negative_axis
+[       OK ] ConcatOpTest.Concat1D_int32_negative_axis (4 ms)
+[ RUN      ] ConcatOpTest.Concat1D_1
+[       OK ] ConcatOpTest.Concat1D_1 (4 ms)
+[ RUN      ] ConcatOpTest.Concat1D_2
+[       OK ] ConcatOpTest.Concat1D_2 (5 ms)
+[ RUN      ] ConcatOpTest.Concat2D_3
+[       OK ] ConcatOpTest.Concat2D_3 (2 ms)
+[ RUN      ] ConcatOpTest.Concat2D_4
+[       OK ] ConcatOpTest.Concat2D_4 (4 ms)
+[ RUN      ] ConcatOpTest.Concat2D_5
+[       OK ] ConcatOpTest.Concat2D_5 (5 ms)
+[ RUN      ] ConcatOpTest.Concat3D_1
+[       OK ] ConcatOpTest.Concat3D_1 (4 ms)
+[ RUN      ] ConcatOpTest.Concat3D_1_negative_axis
+[       OK ] ConcatOpTest.Concat3D_1_negative_axis (4 ms)
+[ RUN      ] ConcatOpTest.Concat3D_2
+[       OK ] ConcatOpTest.Concat3D_2 (3 ms)
+[ RUN      ] ConcatOpTest.Concat3D_3
+[       OK ] ConcatOpTest.Concat3D_3 (3 ms)
+[ RUN      ] ConcatOpTest.Concat3D_4
+[       OK ] ConcatOpTest.Concat3D_4 (3 ms)
+[ RUN      ] ConcatOpTest.Concat3D_5
+[       OK ] ConcatOpTest.Concat3D_5 (3 ms)
+[ RUN      ] ConcatOpTest.Concat4D_1
+[       OK ] ConcatOpTest.Concat4D_1 (4 ms)
+[ RUN      ] ConcatOpTest.Concat4D_1_negative_axis
+[       OK ] ConcatOpTest.Concat4D_1_negative_axis (4 ms)
+[ RUN      ] ConcatOpTest.Concat4D_2
+[       OK ] ConcatOpTest.Concat4D_2 (3 ms)
+[----------] 17 tests from ConcatOpTest (260 ms total)
+
+[----------] Global test environment tear-down
+[==========] 17 tests from 1 test suite ran. (264 ms total)
+[  PASSED  ] 17 tests.

@@ -1,0 +1,45 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = Conv2d_SingleThread.*
+[==========] Running 88 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 88 tests from Conv2d_SingleThread
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (1 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (5 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H1/W1/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (1 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G16/Cpg1/Fpg1/H1/W1/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH2/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH2/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (0 ms)
+[ RUN      ] Conv2d_SingleThread.B1/G1/Cpg16/Fpg32/H2/W2/KH1/KW2/Pad0,0,0,0/Dilation1,1/Stride1,1

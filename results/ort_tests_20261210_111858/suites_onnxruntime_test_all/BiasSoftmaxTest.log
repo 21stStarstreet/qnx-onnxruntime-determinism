@@ -1,0 +1,34 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = BiasSoftmaxTest.*
+[==========] Running 12 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 12 tests from BiasSoftmaxTest
+[ RUN      ] BiasSoftmaxTest.InnerBroadcast
+[       OK ] BiasSoftmaxTest.InnerBroadcast (4 ms)
+[ RUN      ] BiasSoftmaxTest.InnerBroadcastNegativeAxis
+[       OK ] BiasSoftmaxTest.InnerBroadcastNegativeAxis (2 ms)
+[ RUN      ] BiasSoftmaxTest.InnerBroadcastEmptyBiasBatch
+[       OK ] BiasSoftmaxTest.InnerBroadcastEmptyBiasBatch (2 ms)
+[ RUN      ] BiasSoftmaxTest.InnerBroadcastFullBiasBatch
+[       OK ] BiasSoftmaxTest.InnerBroadcastFullBiasBatch (2 ms)
+[ RUN      ] BiasSoftmaxTest.OuterBroadcast
+[       OK ] BiasSoftmaxTest.OuterBroadcast (2 ms)
+[ RUN      ] BiasSoftmaxTest.OuterBroadcastNegativeAxis
+[       OK ] BiasSoftmaxTest.OuterBroadcastNegativeAxis (2 ms)
+[ RUN      ] BiasSoftmaxTest.OuterBroadcastEmptyBiasBatch
+[       OK ] BiasSoftmaxTest.OuterBroadcastEmptyBiasBatch (2 ms)
+[ RUN      ] BiasSoftmaxTest.OuterBroadcastFullBiasBatch
+[       OK ] BiasSoftmaxTest.OuterBroadcastFullBiasBatch (2 ms)
+[ RUN      ] BiasSoftmaxTest.InnerBroadcastMediumBatch
+[       OK ] BiasSoftmaxTest.InnerBroadcastMediumBatch (1726 ms)
+[ RUN      ] BiasSoftmaxTest.OuterBroadcastMediumBatch
+[       OK ] BiasSoftmaxTest.OuterBroadcastMediumBatch (1651 ms)
+[ RUN      ] BiasSoftmaxTest.InnerBroadcastLargeBatch
+[       OK ] BiasSoftmaxTest.InnerBroadcastLargeBatch (13 ms)
+[ RUN      ] BiasSoftmaxTest.OuterBroadcastLargeBatch
+[       OK ] BiasSoftmaxTest.OuterBroadcastLargeBatch (10 ms)
+[----------] 12 tests from BiasSoftmaxTest (3432 ms total)
+
+[----------] Global test environment tear-down
+[==========] 12 tests from 1 test suite ran. (3437 ms total)
+[  PASSED  ] 12 tests.

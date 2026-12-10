@@ -1,0 +1,15 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ParallelExecutor.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ParallelExecutor
+[ RUN      ] ParallelExecutor.TestStatusPropagation
+[1;31m2026-12-10 06:07:10.128723 [E:onnxruntime:TestOp, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running TestOp node. Name:'node1' Status Message: Action was 1[m
+[1;31m2026-12-10 06:07:10.137736 [E:onnxruntime:TestOp, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running TestOp node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/parallel_executor_test.cc:59 virtual onnxruntime::common::Status onnxruntime::test::TestOp::OpKernelImpl::Compute(onnxruntime::OpKernelContext*) const Throwing as action was 2
+[m
+[       OK ] ParallelExecutor.TestStatusPropagation (203 ms)
+[----------] 1 test from ParallelExecutor (204 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (209 ms total)
+[  PASSED  ] 1 test.

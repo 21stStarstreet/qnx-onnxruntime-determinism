@@ -1,0 +1,99 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = Pool3dMax_Threaded.*
+[==========] Running 42 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 42 tests from Pool3dMax_Threaded
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_1x1x1/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_1x1x1/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1 (1 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_1x1x1/Kernel3x3x3/Pad0,0,0,0,0,0/Stride2,2,2
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_1x1x1/Kernel3x3x3/Pad0,0,0,0,0,0/Stride2,2,2 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_1x1x1/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_1x1x1/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_1x1x1/Kernel3x3x3/Pad1,1,1,1,1,1/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_1x1x1/Kernel3x3x3/Pad1,1,1,1,1,1/Stride1,1,1 (4 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_1x1x1/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_1x1x1/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_1x1x1/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_1x1x1/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_1x1x1/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_1x1x1/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_2x2x2/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_2x2x2/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_2x2x2/Kernel3x3x3/Pad0,0,0,0,0,0/Stride2,2,2
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_2x2x2/Kernel3x3x3/Pad0,0,0,0,0,0/Stride2,2,2 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_2x2x2/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_2x2x2/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_2x2x2/Kernel3x3x3/Pad1,1,1,1,1,1/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_2x2x2/Kernel3x3x3/Pad1,1,1,1,1,1/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_2x2x2/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_2x2x2/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_2x2x2/Kernel1x2x1/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_2x2x2/Kernel1x2x1/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_2x2x2/Kernel1x1x2/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_2x2x2/Kernel1x1x2/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_4x4x4/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_4x4x4/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_4x4x4/Kernel3x3x3/Pad0,0,0,0,0,0/Stride2,2,2
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_4x4x4/Kernel3x3x3/Pad0,0,0,0,0,0/Stride2,2,2 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_4x4x4/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_4x4x4/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_4x4x4/Kernel3x3x3/Pad1,1,1,1,1,1/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_4x4x4/Kernel3x3x3/Pad1,1,1,1,1,1/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_4x4x4/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_4x4x4/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_4x4x4/Kernel1x4x1/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_4x4x4/Kernel1x4x1/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_4x4x4/Kernel1x1x4/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_4x4x4/Kernel1x1x4/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_8x8x8/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_8x8x8/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1 (1 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_8x8x8/Kernel3x3x3/Pad0,0,0,0,0,0/Stride2,2,2
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_8x8x8/Kernel3x3x3/Pad0,0,0,0,0,0/Stride2,2,2 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_8x8x8/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_8x8x8/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1 (1 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_8x8x8/Kernel3x3x3/Pad1,1,1,1,1,1/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_8x8x8/Kernel3x3x3/Pad1,1,1,1,1,1/Stride1,1,1 (2 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_8x8x8/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_8x8x8/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_8x8x8/Kernel1x8x1/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_8x8x8/Kernel1x8x1/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_8x8x8/Kernel1x1x8/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_8x8x8/Kernel1x1x8/Pad0,0,0,0,0,0/Stride1,1,1 (0 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_16x16x16/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_16x16x16/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1 (17 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_16x16x16/Kernel3x3x3/Pad0,0,0,0,0,0/Stride2,2,2
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_16x16x16/Kernel3x3x3/Pad0,0,0,0,0,0/Stride2,2,2 (4 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_16x16x16/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_16x16x16/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1 (15 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_16x16x16/Kernel3x3x3/Pad1,1,1,1,1,1/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_16x16x16/Kernel3x3x3/Pad1,1,1,1,1,1/Stride1,1,1 (31 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_16x16x16/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_16x16x16/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1 (7 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_16x16x16/Kernel1x16x1/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_16x16x16/Kernel1x16x1/Pad0,0,0,0,0,0/Stride1,1,1 (2 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_16x16x16/Kernel1x1x16/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_16x16x16/Kernel1x1x16/Pad0,0,0,0,0,0/Stride1,1,1 (4 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_32x32x32/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_32x32x32/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1 (156 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_32x32x32/Kernel3x3x3/Pad0,0,0,0,0,0/Stride2,2,2
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_32x32x32/Kernel3x3x3/Pad0,0,0,0,0,0/Stride2,2,2 (33 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_32x32x32/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_32x32x32/Kernel3x3x3/Pad0,0,0,0,0,0/Stride1,1,1 (153 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_32x32x32/Kernel3x3x3/Pad1,1,1,1,1,1/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_32x32x32/Kernel3x3x3/Pad1,1,1,1,1,1/Stride1,1,1 (172 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_32x32x32/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_32x32x32/Kernel1x1x1/Pad0,0,0,0,0,0/Stride1,1,1 (49 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_32x32x32/Kernel1x32x1/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_32x32x32/Kernel1x32x1/Pad0,0,0,0,0,0/Stride1,1,1 (20 ms)
+[ RUN      ] Pool3dMax_Threaded.B1/C16/Input_32x32x32/Kernel1x1x32/Pad0,0,0,0,0,0/Stride1,1,1
+[       OK ] Pool3dMax_Threaded.B1/C16/Input_32x32x32/Kernel1x1x32/Pad0,0,0,0,0,0/Stride1,1,1 (38 ms)
+[----------] 42 tests from Pool3dMax_Threaded (740 ms total)
+
+[----------] Global test environment tear-down
+[==========] 42 tests from 1 test suite ran. (748 ms total)
+[  PASSED  ] 42 tests.

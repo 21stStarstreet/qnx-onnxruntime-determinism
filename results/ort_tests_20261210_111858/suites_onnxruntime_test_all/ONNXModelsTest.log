@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ONNXModelsTest.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from ONNXModelsTest
+[ RUN      ] ONNXModelsTest.non_existing_model
+[       OK ] ONNXModelsTest.non_existing_model (1 ms)
+[ RUN      ] ONNXModelsTest.future_opset
+[       OK ] ONNXModelsTest.future_opset (10 ms)
+[ RUN      ] ONNXModelsTest.TestIRv4NonInputInitializers
+[       OK ] ONNXModelsTest.TestIRv4NonInputInitializers (20 ms)
+[ RUN      ] ONNXModelsTest.TestModelsWithAnOpContainingAFunctionBody
+[       OK ] ONNXModelsTest.TestModelsWithAnOpContainingAFunctionBody (12 ms)
+[----------] 4 tests from ONNXModelsTest (48 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (53 ms total)
+[  PASSED  ] 4 tests.

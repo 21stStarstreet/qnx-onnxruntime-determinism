@@ -1,0 +1,40 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GraphRuntimeOptimizationTest.*
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from GraphRuntimeOptimizationTest
+[ RUN      ] GraphRuntimeOptimizationTest.SaveRuntimeOptimizationToOrtFormat
+[       OK ] GraphRuntimeOptimizationTest.SaveRuntimeOptimizationToOrtFormat (36 ms)
+[ RUN      ] GraphRuntimeOptimizationTest.QDQConv
+[       OK ] GraphRuntimeOptimizationTest.QDQConv (274 ms)
+[ RUN      ] GraphRuntimeOptimizationTest.ConvActivation
+[       OK ] GraphRuntimeOptimizationTest.ConvActivation (38 ms)
+[ RUN      ] GraphRuntimeOptimizationTest.FuseMatMulNBitsAndAdd
+[       OK ] GraphRuntimeOptimizationTest.FuseMatMulNBitsAndAdd (32 ms)
+[ RUN      ] GraphRuntimeOptimizationTest.TestNhwcTransformer
+[       OK ] GraphRuntimeOptimizationTest.TestNhwcTransformer (25 ms)
+[ RUN      ] GraphRuntimeOptimizationTest.TestNhwcTransformerDirectlyUpdatesQLinearConv
+[       OK ] GraphRuntimeOptimizationTest.TestNhwcTransformerDirectlyUpdatesQLinearConv (12 ms)
+[ RUN      ] GraphRuntimeOptimizationTest.TestFreeDimensionOverride
+[       OK ] GraphRuntimeOptimizationTest.TestFreeDimensionOverride (21 ms)
+[ RUN      ] GraphRuntimeOptimizationTest.TestOnlyApplyMinimalBuildOptimizations
+[0;93m2026-12-10 06:06:04.300682 [W:onnxruntime:, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '447'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:06:04.303376 [W:onnxruntime:, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '443'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:06:04.304158 [W:onnxruntime:, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '449'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:06:04.304672 [W:onnxruntime:, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '448'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:06:04.305490 [W:onnxruntime:, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '446'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:06:04.306124 [W:onnxruntime:, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '444'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:06:04.306496 [W:onnxruntime:, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '445'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:06:04.340032 [W:onnxruntime:, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '447'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:06:04.340506 [W:onnxruntime:, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '443'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:06:04.340846 [W:onnxruntime:, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '449'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:06:04.341184 [W:onnxruntime:, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '448'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:06:04.341465 [W:onnxruntime:, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '446'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:06:04.341789 [W:onnxruntime:, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '444'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-10 06:06:04.342073 [W:onnxruntime:, graph.cc:4885 CleanUnusedInitializersAndNodeArgs] Removing initializer '445'. It is not used by any node and should be removed from the model.[m
+[       OK ] GraphRuntimeOptimizationTest.TestOnlyApplyMinimalBuildOptimizations (92 ms)
+[----------] 8 tests from GraphRuntimeOptimizationTest (541 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (546 ms total)
+[  PASSED  ] 8 tests.

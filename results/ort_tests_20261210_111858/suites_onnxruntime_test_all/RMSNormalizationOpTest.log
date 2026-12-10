@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = RMSNormalizationOpTest.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from RMSNormalizationOpTest
+[ RUN      ] RMSNormalizationOpTest.RMSNorm
+[       OK ] RMSNormalizationOpTest.RMSNorm (301 ms)
+[ RUN      ] RMSNormalizationOpTest.RMSNorm_float16
+[       OK ] RMSNormalizationOpTest.RMSNorm_float16 (16 ms)
+[ RUN      ] RMSNormalizationOpTest.RMSNorm_Scale
+[       OK ] RMSNormalizationOpTest.RMSNorm_Scale (6 ms)
+[ RUN      ] RMSNormalizationOpTest.RMSNorm_Scale_Float16
+[       OK ] RMSNormalizationOpTest.RMSNorm_Scale_Float16 (3 ms)
+[----------] 4 tests from RMSNormalizationOpTest (337 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (341 ms total)
+[  PASSED  ] 4 tests.

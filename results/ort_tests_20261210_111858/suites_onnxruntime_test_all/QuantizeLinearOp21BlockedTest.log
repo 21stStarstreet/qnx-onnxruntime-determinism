@@ -1,0 +1,106 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = QuantizeLinearOp21BlockedTest.*
+[==========] Running 48 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 48 tests from QuantizeLinearOp21BlockedTest
+[ RUN      ] QuantizeLinearOp21BlockedTest.NagativeBlockSize_Int
+[       OK ] QuantizeLinearOp21BlockedTest.NagativeBlockSize_Int (298 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.NagativeBlockSize_Int_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.NagativeBlockSize_Int_Cuda (13 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.NagativeBlockSize_Float8
+[       OK ] QuantizeLinearOp21BlockedTest.NagativeBlockSize_Float8 (36 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.IncompatibleBlockSizeWithX_Int
+[       OK ] QuantizeLinearOp21BlockedTest.IncompatibleBlockSizeWithX_Int (94 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.IncompatibleBlockSizeWithX_Int_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.IncompatibleBlockSizeWithX_Int_Cuda (20 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.IncompatibleBlockSizeWithX_Float8
+[       OK ] QuantizeLinearOp21BlockedTest.IncompatibleBlockSizeWithX_Float8 (47 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.ScaleShapeUnmatchZeroPoint_Int
+[       OK ] QuantizeLinearOp21BlockedTest.ScaleShapeUnmatchZeroPoint_Int (67 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.ScaleShapeUnmatchZeroPoint_Int_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.ScaleShapeUnmatchZeroPoint_Int_Cuda (20 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.ScaleShapeUnmatchZeroPoint_Float8
+[       OK ] QuantizeLinearOp21BlockedTest.ScaleShapeUnmatchZeroPoint_Float8 (46 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt4_NoZeroPoint_FirstAxis
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt4_NoZeroPoint_FirstAxis (25 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt4_NoZeroPoint_FirstAxis_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt4_NoZeroPoint_FirstAxis_Cuda (20 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt_NoZeroPoint_FirstAxis
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt_NoZeroPoint_FirstAxis (44 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt4_UseZeroPoint_FirstAxis
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt4_UseZeroPoint_FirstAxis (20 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt4_UseZeroPoint_FirstAxis_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt4_UseZeroPoint_FirstAxis_Cuda (19 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt_UseZeroPoint_FirstAxis
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt_UseZeroPoint_FirstAxis (40 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt4_NoZeroPoint_MiddleAxis
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt4_NoZeroPoint_MiddleAxis (21 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt4_NoZeroPoint_MiddleAxis_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt4_NoZeroPoint_MiddleAxis_Cuda (21 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt_NoZeroPoint_MiddleAxis
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt_NoZeroPoint_MiddleAxis (40 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt4_UseZeroPoint_MiddleAxis
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt4_UseZeroPoint_MiddleAxis (20 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt4_UseZeroPoint_MiddleAxis_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt4_UseZeroPoint_MiddleAxis_Cuda (19 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt_UseZeroPoint_MiddleAxis
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt_UseZeroPoint_MiddleAxis (40 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt4_NoZeroPoint_LastAxis
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt4_NoZeroPoint_LastAxis (21 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt4_NoZeroPoint_LastAxis_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt4_NoZeroPoint_LastAxis_Cuda (19 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt_NoZeroPoint_LastAxis
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt_NoZeroPoint_LastAxis (41 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt4_UseZeroPoint_LastAxis
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt4_UseZeroPoint_LastAxis (19 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt4_UseZeroPoint_LastAxis_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt4_UseZeroPoint_LastAxis_Cuda (18 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.SignedInt_UseZeroPoint_LastAxis
+[       OK ] QuantizeLinearOp21BlockedTest.SignedInt_UseZeroPoint_LastAxis (41 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt4_NoZeroPoint_FirstAxis
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt4_NoZeroPoint_FirstAxis (25 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt4_NoZeroPoint_FirstAxis_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt4_NoZeroPoint_FirstAxis_Cuda (21 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt_NoZeroPoint_FirstAxis
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt_NoZeroPoint_FirstAxis (51 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt4_UseZeroPoint_FirstAxis
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt4_UseZeroPoint_FirstAxis (22 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt4_UseZeroPoint_FirstAxis_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt4_UseZeroPoint_FirstAxis_Cuda (21 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt_UseZeroPoint_FirstAxis
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt_UseZeroPoint_FirstAxis (38 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt4_NoZeroPoint_MiddleAxis
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt4_NoZeroPoint_MiddleAxis (21 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt4_NoZeroPoint_MiddleAxis_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt4_NoZeroPoint_MiddleAxis_Cuda (21 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt_NoZeroPoint_MiddleAxis
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt_NoZeroPoint_MiddleAxis (36 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt4_UseZeroPoint_MiddleAxis
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt4_UseZeroPoint_MiddleAxis (18 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt4_UseZeroPoint_MiddleAxis_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt4_UseZeroPoint_MiddleAxis_Cuda (19 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt_UseZeroPoint_MiddleAxis
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt_UseZeroPoint_MiddleAxis (37 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt4_NoZeroPoint_LastAxis
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt4_NoZeroPoint_LastAxis (22 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt4_NoZeroPoint_LastAxis_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt4_NoZeroPoint_LastAxis_Cuda (18 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt_NoZeroPoint_LastAxis
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt_NoZeroPoint_LastAxis (36 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt4_UseZeroPoint_LastAxis
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt4_UseZeroPoint_LastAxis (17 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt4_UseZeroPoint_LastAxis_Cuda
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt4_UseZeroPoint_LastAxis_Cuda (17 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.UnsignedInt_UseZeroPoint_LastAxis
+[       OK ] QuantizeLinearOp21BlockedTest.UnsignedInt_UseZeroPoint_LastAxis (34 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.Float8_NoZeroPoint_FirstAxis
+[       OK ] QuantizeLinearOp21BlockedTest.Float8_NoZeroPoint_FirstAxis (96 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.Float8_NoZeroPoint_MiddleAxis
+[       OK ] QuantizeLinearOp21BlockedTest.Float8_NoZeroPoint_MiddleAxis (85 ms)
+[ RUN      ] QuantizeLinearOp21BlockedTest.Float8_NoZeroPoint_LastAxis
+[       OK ] QuantizeLinearOp21BlockedTest.Float8_NoZeroPoint_LastAxis (85 ms)
+[----------] 48 tests from QuantizeLinearOp21BlockedTest (1931 ms total)
+
+[----------] Global test environment tear-down
+[==========] 48 tests from 1 test suite ran. (1936 ms total)
+[  PASSED  ] 48 tests.

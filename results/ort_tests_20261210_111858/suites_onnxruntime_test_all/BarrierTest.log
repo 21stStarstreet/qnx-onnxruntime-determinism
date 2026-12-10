@@ -1,0 +1,22 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = BarrierTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from BarrierTest
+[ RUN      ] BarrierTest.TestBarrier_0Workers_Spin
+[       OK ] BarrierTest.TestBarrier_0Workers_Spin (2 ms)
+[ RUN      ] BarrierTest.TestBarrier_0Workers_Block
+[       OK ] BarrierTest.TestBarrier_0Workers_Block (0 ms)
+[ RUN      ] BarrierTest.TestBarrier_1Worker_Spin
+[       OK ] BarrierTest.TestBarrier_1Worker_Spin (47 ms)
+[ RUN      ] BarrierTest.TestBarrier_1Worker_Block
+[       OK ] BarrierTest.TestBarrier_1Worker_Block (15 ms)
+[ RUN      ] BarrierTest.TestBarrier_4Workers_Spin
+[       OK ] BarrierTest.TestBarrier_4Workers_Spin (144 ms)
+[ RUN      ] BarrierTest.TestBarrier_4Workers_Block
+[       OK ] BarrierTest.TestBarrier_4Workers_Block (114 ms)
+[----------] 6 tests from BarrierTest (330 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (335 ms total)
+[  PASSED  ] 6 tests.

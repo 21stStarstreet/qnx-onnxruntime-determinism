@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ExecutionFrameTest.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from ExecutionFrameTest
+[ RUN      ] ExecutionFrameTest.TensorAllocationTest
+[       OK ] ExecutionFrameTest.TensorAllocationTest (166 ms)
+[ RUN      ] ExecutionFrameTest.OutputShapeValidationTest
+[       OK ] ExecutionFrameTest.OutputShapeValidationTest (6 ms)
+[ RUN      ] ExecutionFrameTest.FeedInDataTest
+[       OK ] ExecutionFrameTest.FeedInDataTest (4 ms)
+[ RUN      ] ExecutionFrameTest.MemPatternTest
+[       OK ] ExecutionFrameTest.MemPatternTest (12 ms)
+[----------] 4 tests from ExecutionFrameTest (191 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (195 ms total)
+[  PASSED  ] 4 tests.

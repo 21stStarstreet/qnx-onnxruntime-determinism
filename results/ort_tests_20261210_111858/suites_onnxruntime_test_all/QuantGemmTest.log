@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = QuantGemmTest.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from QuantGemmTest
+[ RUN      ] QuantGemmTest.Scalar
+[       OK ] QuantGemmTest.Scalar (932 ms)
+[ RUN      ] QuantGemmTest.GEMV
+[       OK ] QuantGemmTest.GEMV (4686 ms)
+[ RUN      ] QuantGemmTest.GEMM
+[       OK ] QuantGemmTest.GEMM (994 ms)
+[----------] 3 tests from QuantGemmTest (6616 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (6621 ms total)
+[  PASSED  ] 3 tests.

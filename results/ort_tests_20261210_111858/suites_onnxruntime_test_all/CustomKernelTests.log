@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = CustomKernelTests.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from CustomKernelTests
+[ RUN      ] CustomKernelTests.CustomKernelWithBuiltInSchema
+[       OK ] CustomKernelTests.CustomKernelWithBuiltInSchema (212 ms)
+[ RUN      ] CustomKernelTests.CustomKernelWithCustomSchema
+[       OK ] CustomKernelTests.CustomKernelWithCustomSchema (14 ms)
+[ RUN      ] CustomKernelTests.CustomKernelWithOptionalOutput
+[       OK ] CustomKernelTests.CustomKernelWithOptionalOutput (10 ms)
+[ RUN      ] CustomKernelTests.CustomOnnxKernelSchemaLookup
+[       OK ] CustomKernelTests.CustomOnnxKernelSchemaLookup (15 ms)
+[----------] 4 tests from CustomKernelTests (254 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (259 ms total)
+[  PASSED  ] 4 tests.

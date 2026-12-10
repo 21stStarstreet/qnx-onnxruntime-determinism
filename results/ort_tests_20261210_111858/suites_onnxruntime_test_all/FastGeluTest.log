@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = FastGeluTest.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from FastGeluTest
+[ RUN      ] FastGeluTest.FastGeluWithNullInput
+[       OK ] FastGeluTest.FastGeluWithNullInput (183 ms)
+[ RUN      ] FastGeluTest.FastGeluWithBiasFloat32
+[       OK ] FastGeluTest.FastGeluWithBiasFloat32 (7 ms)
+[ RUN      ] FastGeluTest.FastGeluWithoutBiasFloat32
+[       OK ] FastGeluTest.FastGeluWithoutBiasFloat32 (4 ms)
+[----------] 3 tests from FastGeluTest (197 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (202 ms total)
+[  PASSED  ] 3 tests.

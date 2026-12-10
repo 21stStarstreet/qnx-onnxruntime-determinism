@@ -1,0 +1,32 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = UnsqueezeOpTest.*
+[==========] Running 11 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 11 tests from UnsqueezeOpTest
+[ RUN      ] UnsqueezeOpTest.Unsqueeze_1
+[       OK ] UnsqueezeOpTest.Unsqueeze_1 (183 ms)
+[ RUN      ] UnsqueezeOpTest.Unsqueeze_1_int32
+[       OK ] UnsqueezeOpTest.Unsqueeze_1_int32 (4 ms)
+[ RUN      ] UnsqueezeOpTest.Unsqueeze_2
+[       OK ] UnsqueezeOpTest.Unsqueeze_2 (3 ms)
+[ RUN      ] UnsqueezeOpTest.Unsqueeze_3
+[       OK ] UnsqueezeOpTest.Unsqueeze_3 (3 ms)
+[ RUN      ] UnsqueezeOpTest.Unsqueeze_scalar
+[       OK ] UnsqueezeOpTest.Unsqueeze_scalar (28 ms)
+[ RUN      ] UnsqueezeOpTest.Unsqueeze_scalar_2
+[       OK ] UnsqueezeOpTest.Unsqueeze_scalar_2 (11 ms)
+[ RUN      ] UnsqueezeOpTest.Unsqueeze_Duplicate
+[       OK ] UnsqueezeOpTest.Unsqueeze_Duplicate (6 ms)
+[ RUN      ] UnsqueezeOpTest.Unsqueeze_OutOfRange
+[       OK ] UnsqueezeOpTest.Unsqueeze_OutOfRange (2 ms)
+[ RUN      ] UnsqueezeOpTest.UnsqueezeNegAxis_3
+[       OK ] UnsqueezeOpTest.UnsqueezeNegAxis_3 (11 ms)
+[ RUN      ] UnsqueezeOpTest.Unsqueeze_1_int32_axes_input
+[       OK ] UnsqueezeOpTest.Unsqueeze_1_int32_axes_input (8 ms)
+[ RUN      ] UnsqueezeOpTest.Unsqueeze_3_axes_input
+[       OK ] UnsqueezeOpTest.Unsqueeze_3_axes_input (7 ms)
+[----------] 11 tests from UnsqueezeOpTest (277 ms total)
+
+[----------] Global test environment tear-down
+[==========] 11 tests from 1 test suite ran. (281 ms total)
+[  PASSED  ] 11 tests.

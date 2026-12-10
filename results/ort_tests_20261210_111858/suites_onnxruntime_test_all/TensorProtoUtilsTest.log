@@ -1,0 +1,22 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TensorProtoUtilsTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from TensorProtoUtilsTest
+[ RUN      ] TensorProtoUtilsTest.ParseExternalDataInfoOffsetAndLength
+[       OK ] TensorProtoUtilsTest.ParseExternalDataInfoOffsetAndLength (4 ms)
+[ RUN      ] TensorProtoUtilsTest.SetExternalDataInformation
+[       OK ] TensorProtoUtilsTest.SetExternalDataInformation (3 ms)
+[ RUN      ] TensorProtoUtilsTest.UnpackTensor
+[       OK ] TensorProtoUtilsTest.UnpackTensor (1 ms)
+[ RUN      ] TensorProtoUtilsTest.UnpackTensorWithExternalData
+[       OK ] TensorProtoUtilsTest.UnpackTensorWithExternalData (22 ms)
+[ RUN      ] TensorProtoUtilsTest.ConstantTensorProto
+[       OK ] TensorProtoUtilsTest.ConstantTensorProto (2 ms)
+[ RUN      ] TensorProtoUtilsTest.ConstantTensorProtoWithExternalData
+[       OK ] TensorProtoUtilsTest.ConstantTensorProtoWithExternalData (5 ms)
+[----------] 6 tests from TensorProtoUtilsTest (43 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (48 ms total)
+[  PASSED  ] 6 tests.

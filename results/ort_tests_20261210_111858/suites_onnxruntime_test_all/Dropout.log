@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = Dropout.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from Dropout
+[ RUN      ] Dropout.Opset7
+[       OK ] Dropout.Opset7 (182 ms)
+[ RUN      ] Dropout.Opset10
+[       OK ] Dropout.Opset10 (5 ms)
+[ RUN      ] Dropout.WithOptionalOutputOpset10
+[       OK ] Dropout.WithOptionalOutputOpset10 (6 ms)
+[ RUN      ] Dropout.WithOptionalOutputOpset7
+[       OK ] Dropout.WithOptionalOutputOpset7 (3 ms)
+[----------] 4 tests from Dropout (200 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (205 ms total)
+[  PASSED  ] 4 tests.

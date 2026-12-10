@@ -1,0 +1,50 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = NonMaxSuppressionOpTest.*
+[==========] Running 19 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 19 tests from NonMaxSuppressionOpTest
+[ RUN      ] NonMaxSuppressionOpTest.WithIOUThreshold
+[       OK ] NonMaxSuppressionOpTest.WithIOUThreshold (186 ms)
+[ RUN      ] NonMaxSuppressionOpTest.CenterPointBoxFormat
+[       OK ] NonMaxSuppressionOpTest.CenterPointBoxFormat (4 ms)
+[ RUN      ] NonMaxSuppressionOpTest.TwoClasses
+[       OK ] NonMaxSuppressionOpTest.TwoClasses (3 ms)
+[ RUN      ] NonMaxSuppressionOpTest.TwoBatches_OneClass
+[       OK ] NonMaxSuppressionOpTest.TwoBatches_OneClass (4 ms)
+[ RUN      ] NonMaxSuppressionOpTest.TwoBatches_TwoClasses
+[       OK ] NonMaxSuppressionOpTest.TwoBatches_TwoClasses (3 ms)
+[ RUN      ] NonMaxSuppressionOpTest.WithScoreThreshold
+[       OK ] NonMaxSuppressionOpTest.WithScoreThreshold (4 ms)
+[ RUN      ] NonMaxSuppressionOpTest.WithoutScoreThreshold
+[       OK ] NonMaxSuppressionOpTest.WithoutScoreThreshold (4 ms)
+[ RUN      ] NonMaxSuppressionOpTest.WithScoreThresholdZeroScores
+[       OK ] NonMaxSuppressionOpTest.WithScoreThresholdZeroScores (3 ms)
+[ RUN      ] NonMaxSuppressionOpTest.FlippedCoordinates
+[       OK ] NonMaxSuppressionOpTest.FlippedCoordinates (3 ms)
+[ RUN      ] NonMaxSuppressionOpTest.SelectTwo
+[       OK ] NonMaxSuppressionOpTest.SelectTwo (3 ms)
+[ RUN      ] NonMaxSuppressionOpTest.SelectThirty
+[       OK ] NonMaxSuppressionOpTest.SelectThirty (3 ms)
+[ RUN      ] NonMaxSuppressionOpTest.SelectSingleBox
+[       OK ] NonMaxSuppressionOpTest.SelectSingleBox (3 ms)
+[ RUN      ] NonMaxSuppressionOpTest.SelectFromIdenticalBoxes
+[       OK ] NonMaxSuppressionOpTest.SelectFromIdenticalBoxes (3 ms)
+[ RUN      ] NonMaxSuppressionOpTest.InconsistentBoxAndScoreShapes
+[1;31m2026-12-10 06:36:11.950744 [E:onnxruntime:NonMaxSuppression, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running NonMaxSuppression node. Name:'node1' Status Message: non_max_suppression.cc:91 PrepareCompute boxes and scores should have same spatial_dimension.[m
+[       OK ] NonMaxSuppressionOpTest.InconsistentBoxAndScoreShapes (8 ms)
+[ RUN      ] NonMaxSuppressionOpTest.InvalidIOUThreshold
+[1;31m2026-12-10 06:36:11.957425 [E:onnxruntime:NonMaxSuppression, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running NonMaxSuppression node. Name:'node1' Status Message: non_max_suppression.cc:111 GetThresholdsFromInputs iou_threshold must be in range [0, 1].[m
+[       OK ] NonMaxSuppressionOpTest.InvalidIOUThreshold (3 ms)
+[ RUN      ] NonMaxSuppressionOpTest.EmptyInput
+[       OK ] NonMaxSuppressionOpTest.EmptyInput (2 ms)
+[ RUN      ] NonMaxSuppressionOpTest.ZeroMaxOutputPerClass
+[       OK ] NonMaxSuppressionOpTest.ZeroMaxOutputPerClass (2 ms)
+[ RUN      ] NonMaxSuppressionOpTest.BigIntMaxOutputBoxesPerClass
+[       OK ] NonMaxSuppressionOpTest.BigIntMaxOutputBoxesPerClass (4 ms)
+[ RUN      ] NonMaxSuppressionOpTest.WithIOUThresholdOpset11
+[       OK ] NonMaxSuppressionOpTest.WithIOUThresholdOpset11 (4 ms)
+[----------] 19 tests from NonMaxSuppressionOpTest (271 ms total)
+
+[----------] Global test environment tear-down
+[==========] 19 tests from 1 test suite ran. (275 ms total)
+[  PASSED  ] 19 tests.

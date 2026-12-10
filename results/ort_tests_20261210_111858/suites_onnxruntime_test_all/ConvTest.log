@@ -1,0 +1,60 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ConvTest.*
+[==========] Running 25 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 25 tests from ConvTest
+[ RUN      ] ConvTest.Conv1D_1
+[       OK ] ConvTest.Conv1D_1 (197 ms)
+[ RUN      ] ConvTest.Conv1D_1_DefaultStridesAndDilations
+[       OK ] ConvTest.Conv1D_1_DefaultStridesAndDilations (8 ms)
+[ RUN      ] ConvTest.Conv1D_2
+[       OK ] ConvTest.Conv1D_2 (9 ms)
+[ RUN      ] ConvTest.Conv1D_Bias
+[       OK ] ConvTest.Conv1D_Bias (9 ms)
+[ RUN      ] ConvTest.Conv2D_1
+[       OK ] ConvTest.Conv2D_1 (9 ms)
+[ RUN      ] ConvTest.Conv1D_Invalid_Input_Shape
+[       OK ] ConvTest.Conv1D_Invalid_Input_Shape (5 ms)
+[ RUN      ] ConvTest.Conv2D_Invalid_Input_Shape
+[       OK ] ConvTest.Conv2D_Invalid_Input_Shape (1 ms)
+[ RUN      ] ConvTest.Conv2D_2
+[       OK ] ConvTest.Conv2D_2 (8 ms)
+[ RUN      ] ConvTest.Conv2D_3
+[       OK ] ConvTest.Conv2D_3 (8 ms)
+[ RUN      ] ConvTest.Conv2D_Bias_1
+[       OK ] ConvTest.Conv2D_Bias_1 (8 ms)
+[ RUN      ] ConvTest.Conv2D_Bias_2
+[       OK ] ConvTest.Conv2D_Bias_2 (10 ms)
+[ RUN      ] ConvTest.Conv2D_AutoPad1
+[       OK ] ConvTest.Conv2D_AutoPad1 (9 ms)
+[ RUN      ] ConvTest.Conv2D_AutoPad2
+[       OK ] ConvTest.Conv2D_AutoPad2 (8 ms)
+[ RUN      ] ConvTest.Conv3D_1
+[       OK ] ConvTest.Conv3D_1 (4 ms)
+[ RUN      ] ConvTest.Conv3D_2
+[       OK ] ConvTest.Conv3D_2 (4 ms)
+[ RUN      ] ConvTest.Conv3D_Bias
+[       OK ] ConvTest.Conv3D_Bias (4 ms)
+[ RUN      ] ConvTest.Conv2D_group
+[       OK ] ConvTest.Conv2D_group (9 ms)
+[ RUN      ] ConvTest.Depthwise2D_Bias_Group1_Issue18992
+[       OK ] ConvTest.Depthwise2D_Bias_Group1_Issue18992 (8 ms)
+[ RUN      ] ConvTest.Depthwise2D_Bias_Group1_Issue18992_Packed
+[       OK ] ConvTest.Depthwise2D_Bias_Group1_Issue18992_Packed (8 ms)
+[ RUN      ] ConvTest.Depthwise2D_Bias_Group1_Issue18992_Packed4
+[       OK ] ConvTest.Depthwise2D_Bias_Group1_Issue18992_Packed4 (9 ms)
+[ RUN      ] ConvTest.Depthwise2D_Bias_Group2
+[       OK ] ConvTest.Depthwise2D_Bias_Group2 (8 ms)
+[ RUN      ] ConvTest.Depthwise2D_Bias_Group15
+[       OK ] ConvTest.Depthwise2D_Bias_Group15 (8 ms)
+[ RUN      ] ConvTest.ConvDimWithZero
+[       OK ] ConvTest.ConvDimWithZero (3 ms)
+[ RUN      ] ConvTest.Conv1D_asymmetric_padding
+[       OK ] ConvTest.Conv1D_asymmetric_padding (8 ms)
+[ RUN      ] ConvTest.Conv_AutoPad_with_non_default_strides
+[       OK ] ConvTest.Conv_AutoPad_with_non_default_strides (8 ms)
+[----------] 25 tests from ConvTest (399 ms total)
+
+[----------] Global test environment tear-down
+[==========] 25 tests from 1 test suite ran. (403 ms total)
+[  PASSED  ] 25 tests.

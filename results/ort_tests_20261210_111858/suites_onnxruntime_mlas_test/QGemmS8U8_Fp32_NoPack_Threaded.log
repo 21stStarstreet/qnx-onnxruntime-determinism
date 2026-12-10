@@ -1,0 +1,253 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = QGemmS8U8_Fp32_NoPack_Threaded.*
+[==========] Running 119 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 119 tests from QGemmS8U8_Fp32_NoPack_Threaded
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN1xK1/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN1xK1/offa34/offb46 (5 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M2xN2xK2/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M2xN2xK2/offa34/offb46 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M3xN3xK3/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M3xN3xK3/offa34/offb46 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M4xN4xK4/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M4xN4xK4/offa34/offb46 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M5xN5xK5/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M5xN5xK5/offa34/offb46 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M6xN6xK6/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M6xN6xK6/offa34/offb46 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M7xN7xK7/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M7xN7xK7/offa34/offb46 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M8xN8xK8/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M8xN8xK8/offa34/offb46 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M9xN9xK9/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M9xN9xK9/offa34/offb46 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M10xN10xK10/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M10xN10xK10/offa34/offb46 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M11xN11xK11/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M11xN11xK11/offa34/offb46 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M12xN12xK12/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M12xN12xK12/offa34/offb46 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M13xN13xK13/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M13xN13xK13/offa34/offb46 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M14xN14xK14/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M14xN14xK14/offa34/offb46 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M15xN15xK15/offa34/offb46
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M15xN15xK15/offa34/offb46 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M16xN16xK16/offa15/offb191
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M16xN16xK16/offa15/offb191 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M32xN32xK32/offa15/offb191
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M32xN32xK32/offa15/offb191 (1 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M64xN64xK64/offa15/offb191
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M64xN64xK64/offa15/offb191 (7 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M128xN128xK128/offa15/offb191
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M128xN128xK128/offa15/offb191 (41 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M256xN256xK256/offa15/offb191
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M256xN256xK256/offa15/offb191 (322 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M256xN256xK256/offa223/offb73
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M256xN256xK256/offa223/offb73 (320 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M288xN288xK288/offa223/offb73
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M288xN288xK288/offa223/offb73 (464 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN1xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN1xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN2xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN2xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN3xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN3xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN4xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN4xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN5xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN5xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN6xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN6xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN7xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN7xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN8xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN8xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN9xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN9xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN10xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN10xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN11xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN11xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN12xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN12xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN13xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN13xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN14xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN14xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN15xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN15xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN16xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN16xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN17xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN17xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN18xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN18xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN19xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN19xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN20xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN20xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN21xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN21xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN22xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN22xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN23xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN23xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN24xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN24xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN25xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN25xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN26xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN26xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN27xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN27xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN28xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN28xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN29xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN29xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN30xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN30xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN31xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN31xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN32xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN32xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN33xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN33xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN34xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN34xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN35xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN35xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN36xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN36xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN37xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN37xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN38xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN38xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN39xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN39xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN40xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN40xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN41xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN41xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN42xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN42xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN43xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN43xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN44xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN44xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN45xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN45xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN46xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN46xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN47xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN47xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN48xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN48xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN49xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN49xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN50xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN50xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN51xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN51xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN52xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN52xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN53xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN53xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN54xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN54xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN55xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN55xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN56xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN56xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN57xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN57xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN58xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN58xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN59xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN59xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN60xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN60xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN61xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN61xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN62xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN62xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN63xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN63xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN64xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN64xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN65xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN65xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN66xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN66xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN67xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN67xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN68xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN68xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN69xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN69xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN70xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN70xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN71xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN71xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN72xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN72xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN73xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN73xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN74xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN74xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN75xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN75xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN76xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN76xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN77xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN77xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN78xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN78xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN79xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN79xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN80xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN80xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN81xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN81xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN82xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN82xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN83xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN83xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN84xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN84xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN85xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN85xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN86xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN86xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN87xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN87xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN88xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN88xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN89xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN89xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN90xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN90xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN91xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN91xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN92xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN92xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN93xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN93xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN94xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN94xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN95xK32/offa0/offb0
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1xN95xK32/offa0/offb0 (0 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M43xN503xK401/offa183/offb223
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M43xN503xK401/offa183/offb223 (109 ms)
+[ RUN      ] QGemmS8U8_Fp32_NoPack_Threaded.M1024xN1024xK256/offa13/offb15
+[       OK ] QGemmS8U8_Fp32_NoPack_Threaded.M1024xN1024xK256/offa13/offb15 (2338 ms)
+[----------] 119 tests from QGemmS8U8_Fp32_NoPack_Threaded (3686 ms total)
+
+[----------] Global test environment tear-down
+[==========] 119 tests from 1 test suite ran. (3695 ms total)
+[  PASSED  ] 119 tests.

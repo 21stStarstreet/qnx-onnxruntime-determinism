@@ -1,0 +1,12 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TypeLiterals.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TypeLiterals
+[ RUN      ] TypeLiterals.Tests
+[       OK ] TypeLiterals.Tests (0 ms)
+[----------] 1 test from TypeLiterals (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.

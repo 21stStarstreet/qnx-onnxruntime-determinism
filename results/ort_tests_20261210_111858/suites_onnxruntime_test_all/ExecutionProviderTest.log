@@ -1,0 +1,22 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ExecutionProviderTest.*
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from ExecutionProviderTest
+[ RUN      ] ExecutionProviderTest.MetadefIdGeneratorUsingModelPath
+[       OK ] ExecutionProviderTest.MetadefIdGeneratorUsingModelPath (48 ms)
+[ RUN      ] ExecutionProviderTest.MetadefIdGeneratorUsingModelHashing
+[       OK ] ExecutionProviderTest.MetadefIdGeneratorUsingModelHashing (13 ms)
+[ RUN      ] ExecutionProviderTest.FunctionTest
+[       OK ] ExecutionProviderTest.FunctionTest (238 ms)
+[ RUN      ] ExecutionProviderTest.ShapeInferenceForFusedFunctionTest
+[       OK ] ExecutionProviderTest.ShapeInferenceForFusedFunctionTest (8 ms)
+[ RUN      ] ExecutionProviderTest.OpKernelInfoCanReadConfigOptions
+[1;31m2026-12-10 06:06:41.734282 [E:onnxruntime:ExecutionProviderTest.OpKernelInfoCanReadConfigOptions, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/test/framework/inference_session_test.cc:90 onnxruntime::FuseAdd::FuseAdd(const onnxruntime::OpKernelInfo&) Test exception in ctor
+[m
+[       OK ] ExecutionProviderTest.OpKernelInfoCanReadConfigOptions (16 ms)
+[----------] 5 tests from ExecutionProviderTest (328 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (332 ms total)
+[  PASSED  ] 5 tests.

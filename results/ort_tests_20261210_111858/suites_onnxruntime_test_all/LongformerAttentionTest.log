@@ -1,0 +1,30 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = LongformerAttentionTest.*
+[==========] Running 10 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 10 tests from LongformerAttentionTest
+[ RUN      ] LongformerAttentionTest.LongformerAttention_Format0_NoGlobal
+[       OK ] LongformerAttentionTest.LongformerAttention_Format0_NoGlobal (1 ms)
+[ RUN      ] LongformerAttentionTest.LongformerAttention_Format0_GlobalStart
+[       OK ] LongformerAttentionTest.LongformerAttention_Format0_GlobalStart (0 ms)
+[ RUN      ] LongformerAttentionTest.LongformerAttention_Format0_UseCompactMemory
+[       OK ] LongformerAttentionTest.LongformerAttention_Format0_UseCompactMemory (1 ms)
+[ RUN      ] LongformerAttentionTest.LongformerAttention_Format0_Float16
+[       OK ] LongformerAttentionTest.LongformerAttention_Format0_Float16 (0 ms)
+[ RUN      ] LongformerAttentionTest.LongformerAttention_Format0_FullWindow
+[       OK ] LongformerAttentionTest.LongformerAttention_Format0_FullWindow (0 ms)
+[ RUN      ] LongformerAttentionTest.LongformerAttention_Format1_NoGlobal
+[       OK ] LongformerAttentionTest.LongformerAttention_Format1_NoGlobal (0 ms)
+[ RUN      ] LongformerAttentionTest.LongformerAttention_Format1_GlobalStart
+[       OK ] LongformerAttentionTest.LongformerAttention_Format1_GlobalStart (0 ms)
+[ RUN      ] LongformerAttentionTest.LongformerAttention_Format1_NoCompactMemory
+[       OK ] LongformerAttentionTest.LongformerAttention_Format1_NoCompactMemory (0 ms)
+[ RUN      ] LongformerAttentionTest.LongformerAttention_Format1_Float16
+[       OK ] LongformerAttentionTest.LongformerAttention_Format1_Float16 (0 ms)
+[ RUN      ] LongformerAttentionTest.LongformerAttention_Format1_FullWindow
+[       OK ] LongformerAttentionTest.LongformerAttention_Format1_FullWindow (0 ms)
+[----------] 10 tests from LongformerAttentionTest (10 ms total)
+
+[----------] Global test environment tear-down
+[==========] 10 tests from 1 test suite ran. (14 ms total)
+[  PASSED  ] 10 tests.

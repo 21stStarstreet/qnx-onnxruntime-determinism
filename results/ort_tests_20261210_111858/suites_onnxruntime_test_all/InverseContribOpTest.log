@@ -1,0 +1,20 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = InverseContribOpTest.*
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from InverseContribOpTest
+[ RUN      ] InverseContribOpTest.two_by_two_float
+[       OK ] InverseContribOpTest.two_by_two_float (194 ms)
+[ RUN      ] InverseContribOpTest.two_by_two_double
+[       OK ] InverseContribOpTest.two_by_two_double (7 ms)
+[ RUN      ] InverseContribOpTest.two_by_two_float16
+[       OK ] InverseContribOpTest.two_by_two_float16 (8 ms)
+[ RUN      ] InverseContribOpTest.four_by_four_float
+[       OK ] InverseContribOpTest.four_by_four_float (5 ms)
+[ RUN      ] InverseContribOpTest.four_by_four_batches_float
+[       OK ] InverseContribOpTest.four_by_four_batches_float (4 ms)
+[----------] 5 tests from InverseContribOpTest (224 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (229 ms total)
+[  PASSED  ] 5 tests.

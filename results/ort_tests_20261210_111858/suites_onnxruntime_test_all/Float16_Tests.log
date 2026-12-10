@@ -1,0 +1,13 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = Float16_Tests.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Float16_Tests
+[ RUN      ] Float16_Tests.Mul_16_Test
+Run returned status: 
+[       OK ] Float16_Tests.Mul_16_Test (220 ms)
+[----------] 1 test from Float16_Tests (221 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (226 ms total)
+[  PASSED  ] 1 test.

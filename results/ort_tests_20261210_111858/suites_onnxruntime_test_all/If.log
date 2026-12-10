@@ -1,0 +1,32 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = If.*
+[==========] Running 11 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 11 tests from If
+[ RUN      ] If.ShapeInMainGraph_NoShapeInSubgraph_True
+[       OK ] If.ShapeInMainGraph_NoShapeInSubgraph_True (231 ms)
+[ RUN      ] If.ShapeInMainGraph_NoShapeInSubgraph_False
+[       OK ] If.ShapeInMainGraph_NoShapeInSubgraph_False (9 ms)
+[ RUN      ] If.NoShapeInMainGraph_ShapeInSubgraph_True
+[       OK ] If.NoShapeInMainGraph_ShapeInSubgraph_True (8 ms)
+[ RUN      ] If.NoShapeInMainGraph_ShapeInSubgraph_False
+[       OK ] If.NoShapeInMainGraph_ShapeInSubgraph_False (8 ms)
+[ RUN      ] If.SymbolicShapeInMainGraph_NoShapeInSubgraph_True
+[       OK ] If.SymbolicShapeInMainGraph_NoShapeInSubgraph_True (10 ms)
+[ RUN      ] If.SymbolicShapeInMainGraph_NoShapeInSubgraph_False
+[       OK ] If.SymbolicShapeInMainGraph_NoShapeInSubgraph_False (9 ms)
+[ RUN      ] If.Opset11ThenAndElseBranchesProduceDifferentOutputShapes
+[       OK ] If.Opset11ThenAndElseBranchesProduceDifferentOutputShapes (11 ms)
+[ RUN      ] If.ConditionalBranchesOnlyContainConstantNodes_ThenBranchExecution
+[       OK ] If.ConditionalBranchesOnlyContainConstantNodes_ThenBranchExecution (12 ms)
+[ RUN      ] If.ConditionalBranchesOnlyContainConstantNodes_ElseBranchExecution
+[       OK ] If.ConditionalBranchesOnlyContainConstantNodes_ElseBranchExecution (6 ms)
+[ RUN      ] If.TestIfWithSequencesAsOutput
+[       OK ] If.TestIfWithSequencesAsOutput (8 ms)
+[ RUN      ] If.TestIfWithOptionalTypeTensorAsOutput
+[       OK ] If.TestIfWithOptionalTypeTensorAsOutput (41 ms)
+[----------] 11 tests from If (367 ms total)
+
+[----------] Global test environment tear-down
+[==========] 11 tests from 1 test suite ran. (373 ms total)
+[  PASSED  ] 11 tests.

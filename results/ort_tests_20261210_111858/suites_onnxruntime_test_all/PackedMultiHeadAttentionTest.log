@@ -1,0 +1,34 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = PackedMultiHeadAttentionTest.*
+[==========] Running 12 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 12 tests from PackedMultiHeadAttentionTest
+[ RUN      ] PackedMultiHeadAttentionTest.PackedQKV_NoPadding_NoBias_trt
+[       OK ] PackedMultiHeadAttentionTest.PackedQKV_NoPadding_NoBias_trt (339 ms)
+[ RUN      ] PackedMultiHeadAttentionTest.PackedQKV_NoPadding_NoBias_cutlass
+[       OK ] PackedMultiHeadAttentionTest.PackedQKV_NoPadding_NoBias_cutlass (0 ms)
+[ RUN      ] PackedMultiHeadAttentionTest.PackedQKV_NoPadding_NoBias_unfused
+[       OK ] PackedMultiHeadAttentionTest.PackedQKV_NoPadding_NoBias_unfused (0 ms)
+[ RUN      ] PackedMultiHeadAttentionTest.Q_K_V_NoPadding_NoBias_trt
+[       OK ] PackedMultiHeadAttentionTest.Q_K_V_NoPadding_NoBias_trt (0 ms)
+[ RUN      ] PackedMultiHeadAttentionTest.Q_K_V_NoPadding_Bias_AttnBias_cutlass
+[       OK ] PackedMultiHeadAttentionTest.Q_K_V_NoPadding_Bias_AttnBias_cutlass (0 ms)
+[ RUN      ] PackedMultiHeadAttentionTest.Q_K_V_NoPadding_Bias_AttnBias_unfused
+[       OK ] PackedMultiHeadAttentionTest.Q_K_V_NoPadding_Bias_AttnBias_unfused (0 ms)
+[ RUN      ] PackedMultiHeadAttentionTest.PackedQKV_Padding_NoBias_trt
+[       OK ] PackedMultiHeadAttentionTest.PackedQKV_Padding_NoBias_trt (0 ms)
+[ RUN      ] PackedMultiHeadAttentionTest.PackedQKV_Padding_NoBias_cutlass
+[       OK ] PackedMultiHeadAttentionTest.PackedQKV_Padding_NoBias_cutlass (0 ms)
+[ RUN      ] PackedMultiHeadAttentionTest.PackedQKV_Padding_NoBias_unfused
+[       OK ] PackedMultiHeadAttentionTest.PackedQKV_Padding_NoBias_unfused (0 ms)
+[ RUN      ] PackedMultiHeadAttentionTest.PackedQKV_Padding_NoBias_AttnBias
+[       OK ] PackedMultiHeadAttentionTest.PackedQKV_Padding_NoBias_AttnBias (0 ms)
+[ RUN      ] PackedMultiHeadAttentionTest.PackedQKV_Padding_NoBias_BroadcastAttnBias_cutlass
+[       OK ] PackedMultiHeadAttentionTest.PackedQKV_Padding_NoBias_BroadcastAttnBias_cutlass (0 ms)
+[ RUN      ] PackedMultiHeadAttentionTest.PackedQKV_Padding_NoBias_BroadcastAttnBias_unfused
+[       OK ] PackedMultiHeadAttentionTest.PackedQKV_Padding_NoBias_BroadcastAttnBias_unfused (0 ms)
+[----------] 12 tests from PackedMultiHeadAttentionTest (349 ms total)
+
+[----------] Global test environment tear-down
+[==========] 12 tests from 1 test suite ran. (353 ms total)
+[  PASSED  ] 12 tests.

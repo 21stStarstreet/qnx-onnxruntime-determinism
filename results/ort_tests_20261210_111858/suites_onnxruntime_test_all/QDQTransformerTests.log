@@ -1,0 +1,258 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = QDQTransformerTests.*
+[==========] Running 124 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 124 tests from QDQTransformerTests
+[ RUN      ] QDQTransformerTests.DQMatMulNotConvertedToMatMulNBits_NonConstDQ
+[       OK ] QDQTransformerTests.DQMatMulNotConvertedToMatMulNBits_NonConstDQ (473 ms)
+[ RUN      ] QDQTransformerTests.DQMatMulNotConvertedToMatMulNBits_NonConstDQ_Cuda
+[       OK ] QDQTransformerTests.DQMatMulNotConvertedToMatMulNBits_NonConstDQ_Cuda (244 ms)
+[ RUN      ] QDQTransformerTests.DQMatMulNotConvertedToMatMulNBits_FirstDQInput
+[       OK ] QDQTransformerTests.DQMatMulNotConvertedToMatMulNBits_FirstDQInput (225 ms)
+[ RUN      ] QDQTransformerTests.DQMatMulNotConvertedToMatMulNBits_FirstDQInput_Cuda
+[       OK ] QDQTransformerTests.DQMatMulNotConvertedToMatMulNBits_FirstDQInput_Cuda (230 ms)
+[ RUN      ] QDQTransformerTests.DQMatMulNotConvertedToMatMulNBits_TypeMismatch
+[       OK ] QDQTransformerTests.DQMatMulNotConvertedToMatMulNBits_TypeMismatch (131 ms)
+[ RUN      ] QDQTransformerTests.DQMatMulNotConvertedToMatMulNBits_ShapeMismatch
+[       OK ] QDQTransformerTests.DQMatMulNotConvertedToMatMulNBits_ShapeMismatch (236 ms)
+[ RUN      ] QDQTransformerTests.DQMatMulNotConvertedToMatMulNBits_ShapeMismatch_Cuda
+[       OK ] QDQTransformerTests.DQMatMulNotConvertedToMatMulNBits_ShapeMismatch_Cuda (233 ms)
+[ RUN      ] QDQTransformerTests.DQMatMulConvertedToMatMulNBits
+[       OK ] QDQTransformerTests.DQMatMulConvertedToMatMulNBits (175 ms)
+[ RUN      ] QDQTransformerTests.DQMatMulConvertedToMatMulNBits_Cuda
+[       OK ] QDQTransformerTests.DQMatMulConvertedToMatMulNBits_Cuda (156 ms)
+[ RUN      ] QDQTransformerTests.Conv_U8X8U8
+[       OK ] QDQTransformerTests.Conv_U8X8U8 (5419 ms)
+[ RUN      ] QDQTransformerTests.Conv_U8X8U8_Bias_Not_i32
+[       OK ] QDQTransformerTests.Conv_U8X8U8_Bias_Not_i32 (7372 ms)
+[ RUN      ] QDQTransformerTests.Conv_U8X8S8
+[       OK ] QDQTransformerTests.Conv_U8X8S8 (7403 ms)
+[ RUN      ] QDQTransformerTests.Conv_S8X8U8
+[       OK ] QDQTransformerTests.Conv_S8X8U8 (7395 ms)
+[ RUN      ] QDQTransformerTests.Conv_S8X8S8
+[       OK ] QDQTransformerTests.Conv_S8X8S8 (6295 ms)
+[ RUN      ] QDQTransformerTests.ConvMaxPoolReshape_UInt8
+[       OK ] QDQTransformerTests.ConvMaxPoolReshape_UInt8 (2097 ms)
+[ RUN      ] QDQTransformerTests.ConvMaxPoolReshape_Int8
+[       OK ] QDQTransformerTests.ConvMaxPoolReshape_Int8 (612 ms)
+[ RUN      ] QDQTransformerTests.DQ_S8_to_U8
+[       OK ] QDQTransformerTests.DQ_S8_to_U8 (113 ms)
+[ RUN      ] QDQTransformerTests.AveragePool_S8S8
+[       OK ] QDQTransformerTests.AveragePool_S8S8 (209 ms)
+[ RUN      ] QDQTransformerTests.AveragePool_U8U8
+[       OK ] QDQTransformerTests.AveragePool_U8U8 (200 ms)
+[ RUN      ] QDQTransformerTests.AveragePool_S8U8
+[       OK ] QDQTransformerTests.AveragePool_S8U8 (201 ms)
+[ RUN      ] QDQTransformerTests.AveragePool_U8S8
+[       OK ] QDQTransformerTests.AveragePool_U8S8 (199 ms)
+[ RUN      ] QDQTransformerTests.GlobalAveragePool_S8S8
+[       OK ] QDQTransformerTests.GlobalAveragePool_S8S8 (207 ms)
+[ RUN      ] QDQTransformerTests.GlobalAveragePool_U8U8
+[       OK ] QDQTransformerTests.GlobalAveragePool_U8U8 (196 ms)
+[ RUN      ] QDQTransformerTests.GlobalAveragePool_S8U8
+[       OK ] QDQTransformerTests.GlobalAveragePool_S8U8 (192 ms)
+[ RUN      ] QDQTransformerTests.GlobalAveragePool_U8S8
+[       OK ] QDQTransformerTests.GlobalAveragePool_U8S8 (190 ms)
+[ RUN      ] QDQTransformerTests.Add
+[       OK ] QDQTransformerTests.Add (664 ms)
+[ RUN      ] QDQTransformerTests.Add_Have_Different_Types
+[       OK ] QDQTransformerTests.Add_Have_Different_Types (2023 ms)
+[ RUN      ] QDQTransformerTests.Mul
+[       OK ] QDQTransformerTests.Mul (661 ms)
+[ RUN      ] QDQTransformerTests.Mul_Have_Different_Types
+[       OK ] QDQTransformerTests.Mul_Have_Different_Types (2043 ms)
+[ RUN      ] QDQTransformerTests.MatMul_U8U8U8
+[       OK ] QDQTransformerTests.MatMul_U8U8U8 (703 ms)
+[ RUN      ] QDQTransformerTests.MatMul_U8S8S8
+[       OK ] QDQTransformerTests.MatMul_U8S8S8 (689 ms)
+[ RUN      ] QDQTransformerTests.MatMul_U8U8S8
+[       OK ] QDQTransformerTests.MatMul_U8U8S8 (674 ms)
+[ RUN      ] QDQTransformerTests.MatMul_U8S8U8
+[       OK ] QDQTransformerTests.MatMul_U8S8U8 (668 ms)
+[ RUN      ] QDQTransformerTests.MatMul_S8S8S8
+[       OK ] QDQTransformerTests.MatMul_S8S8S8 (683 ms)
+[ RUN      ] QDQTransformerTests.MatMul_S8U8U8
+[       OK ] QDQTransformerTests.MatMul_S8U8U8 (682 ms)
+[ RUN      ] QDQTransformerTests.MatMul_S8U8S8
+[       OK ] QDQTransformerTests.MatMul_S8U8S8 (667 ms)
+[ RUN      ] QDQTransformerTests.MatMul_S8S8U8
+[       OK ] QDQTransformerTests.MatMul_S8S8U8 (673 ms)
+[ RUN      ] QDQTransformerTests.Gemm_U8U8U8
+[       OK ] QDQTransformerTests.Gemm_U8U8U8 (3093 ms)
+[ RUN      ] QDQTransformerTests.Gemm_U8S8S8
+[       OK ] QDQTransformerTests.Gemm_U8S8S8 (3164 ms)
+[ RUN      ] QDQTransformerTests.Gemm_U8U8S8
+[       OK ] QDQTransformerTests.Gemm_U8U8S8 (3103 ms)
+[ RUN      ] QDQTransformerTests.Gemm_U8S8U8
+[       OK ] QDQTransformerTests.Gemm_U8S8U8 (3147 ms)
+[ RUN      ] QDQTransformerTests.Gemm_S8S8S8
+[       OK ] QDQTransformerTests.Gemm_S8S8S8 (3315 ms)
+[ RUN      ] QDQTransformerTests.Gemm_S8U8U8
+[       OK ] QDQTransformerTests.Gemm_S8U8U8 (3063 ms)
+[ RUN      ] QDQTransformerTests.Gemm_S8U8S8
+[       OK ] QDQTransformerTests.Gemm_S8U8S8 (3070 ms)
+[ RUN      ] QDQTransformerTests.Gemm_S8S8U8
+[       OK ] QDQTransformerTests.Gemm_S8S8U8 (3146 ms)
+[ RUN      ] QDQTransformerTests.Gather
+[       OK ] QDQTransformerTests.Gather (71 ms)
+[ RUN      ] QDQTransformerTests.ReshapeDropQDQ
+[       OK ] QDQTransformerTests.ReshapeDropQDQ (97 ms)
+[ RUN      ] QDQTransformerTests.MaxpoolDontDropQDQForNegativeScale
+[       OK ] QDQTransformerTests.MaxpoolDontDropQDQForNegativeScale (67 ms)
+[ RUN      ] QDQTransformerTests.SqueezeDropQDQ
+[       OK ] QDQTransformerTests.SqueezeDropQDQ (97 ms)
+[ RUN      ] QDQTransformerTests.UnsqueezeDropQDQ
+[       OK ] QDQTransformerTests.UnsqueezeDropQDQ (94 ms)
+[ RUN      ] QDQTransformerTests.FlattenDropQDQ
+[       OK ] QDQTransformerTests.FlattenDropQDQ (276 ms)
+[ RUN      ] QDQTransformerTests.ExpandDropQDQ
+[       OK ] QDQTransformerTests.ExpandDropQDQ (104 ms)
+[ RUN      ] QDQTransformerTests.TileDropQDQ
+[       OK ] QDQTransformerTests.TileDropQDQ (95 ms)
+[ RUN      ] QDQTransformerTests.SliceDropQDQ
+[       OK ] QDQTransformerTests.SliceDropQDQ (108 ms)
+[ RUN      ] QDQTransformerTests.GatherElementsDropQDQ
+[       OK ] QDQTransformerTests.GatherElementsDropQDQ (105 ms)
+[ RUN      ] QDQTransformerTests.ReduceExtremumDropQDQ
+[       OK ] QDQTransformerTests.ReduceExtremumDropQDQ (134 ms)
+[ RUN      ] QDQTransformerTests.DoubleQDQ
+[       OK ] QDQTransformerTests.DoubleQDQ (3764 ms)
+[ RUN      ] QDQTransformerTests.DoubleQDQPairsRemover_Bug_RejectDifferentScaleTypes
+[       OK ] QDQTransformerTests.DoubleQDQPairsRemover_Bug_RejectDifferentScaleTypes (28 ms)
+[ RUN      ] QDQTransformerTests.DoubleQDQ_Without_Last_Node_Being_Output
+[       OK ] QDQTransformerTests.DoubleQDQ_Without_Last_Node_Being_Output (283 ms)
+[ RUN      ] QDQTransformerTests.DoubleQDQPairsRemover_DuplicateLastDQs
+[       OK ] QDQTransformerTests.DoubleQDQPairsRemover_DuplicateLastDQs (1062 ms)
+[ RUN      ] QDQTransformerTests.Split
+[       OK ] QDQTransformerTests.Split (645 ms)
+[ RUN      ] QDQTransformerTests.Split_without_IdenticalChildrenConsolidation
+[       OK ] QDQTransformerTests.Split_without_IdenticalChildrenConsolidation (167 ms)
+[ RUN      ] QDQTransformerTests.Split_with_IdenticalChildrenConsolidation
+[       OK ] QDQTransformerTests.Split_with_IdenticalChildrenConsolidation (167 ms)
+[ RUN      ] QDQTransformerTests.Where
+[       OK ] QDQTransformerTests.Where (40 ms)
+[ RUN      ] QDQTransformerTests.Transpose
+[       OK ] QDQTransformerTests.Transpose (157 ms)
+[ RUN      ] QDQTransformerTests.Transpose_No_Fusion
+[       OK ] QDQTransformerTests.Transpose_No_Fusion (119 ms)
+[ RUN      ] QDQTransformerTests.Resize
+[       OK ] QDQTransformerTests.Resize (39 ms)
+[ RUN      ] QDQTransformerTests.Resize_No_Fusion
+[       OK ] QDQTransformerTests.Resize_No_Fusion (80 ms)
+[ RUN      ] QDQTransformerTests.ResizeReshapeSqueezeUnsqueeze
+[       OK ] QDQTransformerTests.ResizeReshapeSqueezeUnsqueeze (147 ms)
+[ RUN      ] QDQTransformerTests.ArgMax
+[       OK ] QDQTransformerTests.ArgMax (284 ms)
+[ RUN      ] QDQTransformerTests.QLinearMatMul
+[       OK ] QDQTransformerTests.QLinearMatMul (102 ms)
+[ RUN      ] QDQTransformerTests.MatMul_No_Fusion
+[       OK ] QDQTransformerTests.MatMul_No_Fusion (93 ms)
+[ RUN      ] QDQTransformerTests.MatMul_1st_Input_Int8
+[       OK ] QDQTransformerTests.MatMul_1st_Input_Int8 (100 ms)
+[ RUN      ] QDQTransformerTests.MatMulIntegerToFloat
+[       OK ] QDQTransformerTests.MatMulIntegerToFloat (158 ms)
+[ RUN      ] QDQTransformerTests.ConvRelu
+[       OK ] QDQTransformerTests.ConvRelu (784 ms)
+[ RUN      ] QDQTransformerTests.ConvAveragePoolReshape_UInt8
+[       OK ] QDQTransformerTests.ConvAveragePoolReshape_UInt8 (789 ms)
+[ RUN      ] QDQTransformerTests.ConvAveragePoolReshape_Int8
+[       OK ] QDQTransformerTests.ConvAveragePoolReshape_Int8 (749 ms)
+[ RUN      ] QDQTransformerTests.ConvAveragePoolReshape_Int8_Fail
+[       OK ] QDQTransformerTests.ConvAveragePoolReshape_Int8_Fail (973 ms)
+[ RUN      ] QDQTransformerTests.LeakyRelu_S8S8
+[       OK ] QDQTransformerTests.LeakyRelu_S8S8 (269 ms)
+[ RUN      ] QDQTransformerTests.LeakyRelu_U8U8
+[       OK ] QDQTransformerTests.LeakyRelu_U8U8 (256 ms)
+[ RUN      ] QDQTransformerTests.LeakyRelu_S8U8
+[       OK ] QDQTransformerTests.LeakyRelu_S8U8 (268 ms)
+[ RUN      ] QDQTransformerTests.LeakyRelu_U8S8
+[       OK ] QDQTransformerTests.LeakyRelu_U8S8 (266 ms)
+[ RUN      ] QDQTransformerTests.Sigmoid_S8S8
+[       OK ] QDQTransformerTests.Sigmoid_S8S8 (287 ms)
+[ RUN      ] QDQTransformerTests.Sigmoid_U8U8
+[       OK ] QDQTransformerTests.Sigmoid_U8U8 (269 ms)
+[ RUN      ] QDQTransformerTests.Sigmoid_S8U8
+[       OK ] QDQTransformerTests.Sigmoid_S8U8 (300 ms)
+[ RUN      ] QDQTransformerTests.Sigmoid_U8S8
+[       OK ] QDQTransformerTests.Sigmoid_U8S8 (297 ms)
+[ RUN      ] QDQTransformerTests.ConvTranspose_QBackward
+[       OK ] QDQTransformerTests.ConvTranspose_QBackward (71 ms)
+[ RUN      ] QDQTransformerTests.QBackward_MutilpleSteps
+[       OK ] QDQTransformerTests.QBackward_MutilpleSteps (188 ms)
+[ RUN      ] QDQTransformerTests.ConvTranspose_DQForward
+[       OK ] QDQTransformerTests.ConvTranspose_DQForward (202 ms)
+[ RUN      ] QDQTransformerTests.DQForward_MutilpleSteps
+[       OK ] QDQTransformerTests.DQForward_MutilpleSteps (189 ms)
+[ RUN      ] QDQTransformerTests.Clip
+[       OK ] QDQTransformerTests.Clip (16339 ms)
+[ RUN      ] QDQTransformerTests.ReluQuantFusion_Level2Only
+[       OK ] QDQTransformerTests.ReluQuantFusion_Level2Only (65 ms)
+[ RUN      ] QDQTransformerTests.Concat
+[       OK ] QDQTransformerTests.Concat (635 ms)
+[ RUN      ] QDQTransformerTests.Softmax_S8S8
+[       OK ] QDQTransformerTests.Softmax_S8S8 (170 ms)
+[ RUN      ] QDQTransformerTests.Softmax_U8U8
+[       OK ] QDQTransformerTests.Softmax_U8U8 (166 ms)
+[ RUN      ] QDQTransformerTests.QDQPropagation_QBackward
+[       OK ] QDQTransformerTests.QDQPropagation_QBackward (89 ms)
+[ RUN      ] QDQTransformerTests.QDQPropagation_QBackward_NoZP_OutputDtypeAttribute
+[       OK ] QDQTransformerTests.QDQPropagation_QBackward_NoZP_OutputDtypeAttribute (60 ms)
+[ RUN      ] QDQTransformerTests.QDQPropagation_DQForward
+[       OK ] QDQTransformerTests.QDQPropagation_DQForward (282 ms)
+[ RUN      ] QDQTransformerTests.QDQPropagation_StopAtOtherQDQ
+[       OK ] QDQTransformerTests.QDQPropagation_StopAtOtherQDQ (116 ms)
+[ RUN      ] QDQTransformerTests.QDQPropagation_Q_No_Parent
+[       OK ] QDQTransformerTests.QDQPropagation_Q_No_Parent (26 ms)
+[ RUN      ] QDQTransformerTests.QDQPropagation_DQ_No_Children
+[       OK ] QDQTransformerTests.QDQPropagation_DQ_No_Children (23 ms)
+[ RUN      ] QDQTransformerTests.QDQPropagation_Per_Layer_No_Propagation
+[       OK ] QDQTransformerTests.QDQPropagation_Per_Layer_No_Propagation (208 ms)
+[ RUN      ] QDQTransformerTests.QDQPropagation_DQ_Q
+[       OK ] QDQTransformerTests.QDQPropagation_DQ_Q (23 ms)
+[ RUN      ] QDQTransformerTests.QDQPropagation_DQForward_SliceMultipleConsumers
+[       OK ] QDQTransformerTests.QDQPropagation_DQForward_SliceMultipleConsumers (44 ms)
+[ RUN      ] QDQTransformerTests.QDQ_Selector_Test
+[       OK ] QDQTransformerTests.QDQ_Selector_Test (18 ms)
+[ RUN      ] QDQTransformerTests.QDQ_Selector_Test_Conv_Relu
+[       OK ] QDQTransformerTests.QDQ_Selector_Test_Conv_Relu (14 ms)
+[ RUN      ] QDQTransformerTests.QDQ_Selector_Test_Add_Clip
+[       OK ] QDQTransformerTests.QDQ_Selector_Test_Add_Clip (8 ms)
+[ RUN      ] QDQTransformerTests.QDQPropagation_GH11605_Opset12_19
+[       OK ] QDQTransformerTests.QDQPropagation_GH11605_Opset12_19 (39 ms)
+[ RUN      ] QDQTransformerTests.QDQPropagation_GH11605_Opset13
+[       OK ] QDQTransformerTests.QDQPropagation_GH11605_Opset13 (64 ms)
+[ RUN      ] QDQTransformerTests.QDQFinalCleanupTransformer_BasicQDQCleanup
+[       OK ] QDQTransformerTests.QDQFinalCleanupTransformer_BasicQDQCleanup (560 ms)
+[ RUN      ] QDQTransformerTests.QDQFinalCleanupTransformer_BasicQDQsCleanup
+[       OK ] QDQTransformerTests.QDQFinalCleanupTransformer_BasicQDQsCleanup (839 ms)
+[ RUN      ] QDQTransformerTests.QDQFinalCleanupTransformer_BasicDQQCleanUp
+[       OK ] QDQTransformerTests.QDQFinalCleanupTransformer_BasicDQQCleanUp (169 ms)
+[ RUN      ] QDQTransformerTests.QDQFinalCleanupTransformer_BasicDQQsCleanup
+[       OK ] QDQTransformerTests.QDQFinalCleanupTransformer_BasicDQQsCleanup (700 ms)
+[ RUN      ] QDQTransformerTests.QDQFinalCleanupTransformer_GraphInputToOutput
+[       OK ] QDQTransformerTests.QDQFinalCleanupTransformer_GraphInputToOutput (140 ms)
+[ RUN      ] QDQTransformerTests.QDQSoftmaxWithDQProducingGraphOutput
+[       OK ] QDQTransformerTests.QDQSoftmaxWithDQProducingGraphOutput (120 ms)
+[ RUN      ] QDQTransformerTests.DropDQSelectorWithDQProducingGraphOutput
+[       OK ] QDQTransformerTests.DropDQSelectorWithDQProducingGraphOutput (217 ms)
+[ RUN      ] QDQTransformerTests.WeightBiasQuantization_Conv_Bias
+[       OK ] QDQTransformerTests.WeightBiasQuantization_Conv_Bias (506 ms)
+[ RUN      ] QDQTransformerTests.WeightBiasQuantization_Conv_Weight_Bias
+[       OK ] QDQTransformerTests.WeightBiasQuantization_Conv_Weight_Bias (170 ms)
+[ RUN      ] QDQTransformerTests.WeightBiasQuantization_ConvWithReLU
+[       OK ] QDQTransformerTests.WeightBiasQuantization_ConvWithReLU (33 ms)
+[ RUN      ] QDQTransformerTests.WeightBiasQuantization_SkipIfOutputNotQuantized
+[       OK ] QDQTransformerTests.WeightBiasQuantization_SkipIfOutputNotQuantized (63 ms)
+[ RUN      ] QDQTransformerTests.WeightBiasQuantization_ConvTranspose_Weight
+[       OK ] QDQTransformerTests.WeightBiasQuantization_ConvTranspose_Weight (87 ms)
+[ RUN      ] QDQTransformerTests.WeightBiasQuantization_Gemm_Bias
+[       OK ] QDQTransformerTests.WeightBiasQuantization_Gemm_Bias (104 ms)
+[ RUN      ] QDQTransformerTests.WeightBiasQuantization_Gemm_Weight
+[       OK ] QDQTransformerTests.WeightBiasQuantization_Gemm_Weight (86 ms)
+[ RUN      ] QDQTransformerTests.WeightBiasQuantization_Gemm_Weight_Bias
+[       OK ] QDQTransformerTests.WeightBiasQuantization_Gemm_Weight_Bias (104 ms)
+[----------] 124 tests from QDQTransformerTests (113615 ms total)
+
+[----------] Global test environment tear-down
+[==========] 124 tests from 1 test suite ran. (113620 ms total)
+[  PASSED  ] 124 tests.

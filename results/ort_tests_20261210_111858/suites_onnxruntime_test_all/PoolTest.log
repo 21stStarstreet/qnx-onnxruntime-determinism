@@ -1,0 +1,83 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = PoolTest.*
+[==========] Running 36 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 36 tests from PoolTest
+[ RUN      ] PoolTest.MaxPool_DilationPadding_3d
+[0;93m2026-12-10 06:35:39.935690 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] PoolTest.MaxPool_DilationPadding_3d (159 ms)
+[ RUN      ] PoolTest.MaxPool
+[       OK ] PoolTest.MaxPool (43 ms)
+[ RUN      ] PoolTest.MaxPool_8_With_Index
+[       OK ] PoolTest.MaxPool_8_With_Index (19 ms)
+[ RUN      ] PoolTest.MaxPool1D_case1
+[       OK ] PoolTest.MaxPool1D_case1 (5 ms)
+[ RUN      ] PoolTest.MaxPool1D_case2
+[       OK ] PoolTest.MaxPool1D_case2 (5 ms)
+[ RUN      ] PoolTest.MaxPool1D_case3
+[       OK ] PoolTest.MaxPool1D_case3 (4 ms)
+[ RUN      ] PoolTest.MaxPool1D_8_With_Index
+[       OK ] PoolTest.MaxPool1D_8_With_Index (11 ms)
+[ RUN      ] PoolTest.MaxPool1D_12_With_Index_8bits
+[       OK ] PoolTest.MaxPool1D_12_With_Index_8bits (26 ms)
+[ RUN      ] PoolTest.MaxPool2D_uint8
+[       OK ] PoolTest.MaxPool2D_uint8 (6 ms)
+[ RUN      ] PoolTest.MaxPool_10_Dilation_1d
+[       OK ] PoolTest.MaxPool_10_Dilation_1d (5 ms)
+[ RUN      ] PoolTest.MaxPool_DefaultDilations
+[       OK ] PoolTest.MaxPool_DefaultDilations (5 ms)
+[ RUN      ] PoolTest.MaxPool_DefaultDilations_int8
+[       OK ] PoolTest.MaxPool_DefaultDilations_int8 (5 ms)
+[ RUN      ] PoolTest.MaxPool_DefaultDilations_uint8
+[       OK ] PoolTest.MaxPool_DefaultDilations_uint8 (5 ms)
+[ RUN      ] PoolTest.MaxPool_10_DilationPadding_1d
+[       OK ] PoolTest.MaxPool_10_DilationPadding_1d (5 ms)
+[ RUN      ] PoolTest.MaxPool_10_Dilation_2d
+[       OK ] PoolTest.MaxPool_10_Dilation_2d (6 ms)
+[ RUN      ] PoolTest.MaxPool_10_Dilation_2d_int8
+[       OK ] PoolTest.MaxPool_10_Dilation_2d_int8 (5 ms)
+[ RUN      ] PoolTest.MaxPool_10_DilationPadding_2d
+[       OK ] PoolTest.MaxPool_10_DilationPadding_2d (5 ms)
+[ RUN      ] PoolTest.MaxPool_10_Dilation_Ceil0_2d
+[       OK ] PoolTest.MaxPool_10_Dilation_Ceil0_2d (5 ms)
+[ RUN      ] PoolTest.MaxPool_12_Dilation_Ceil0_2d_int8
+[       OK ] PoolTest.MaxPool_12_Dilation_Ceil0_2d_int8 (5 ms)
+[ RUN      ] PoolTest.MaxPool_10_Dilation_Ceil1_2d
+[       OK ] PoolTest.MaxPool_10_Dilation_Ceil1_2d (5 ms)
+[ RUN      ] PoolTest.MaxPool_10_DilationPadding_3d
+[       OK ] PoolTest.MaxPool_10_DilationPadding_3d (5 ms)
+[ RUN      ] PoolTest.AveragePool
+[       OK ] PoolTest.AveragePool (5 ms)
+[ RUN      ] PoolTest.AveragePool_IncludePadPixel
+[       OK ] PoolTest.AveragePool_IncludePadPixel (5 ms)
+[ RUN      ] PoolTest.AveragePool_DefaultStrides
+[       OK ] PoolTest.AveragePool_DefaultStrides (4 ms)
+[ RUN      ] PoolTest.AveragePool_10_ceil1_2d
+[       OK ] PoolTest.AveragePool_10_ceil1_2d (5 ms)
+[ RUN      ] PoolTest.AveragePool_19_dilation_2d
+[       OK ] PoolTest.AveragePool_19_dilation_2d (6 ms)
+[ RUN      ] PoolTest.AveragePool_19_ceil_count_include_pad_1d
+[       OK ] PoolTest.AveragePool_19_ceil_count_include_pad_1d (4 ms)
+[ RUN      ] PoolTest.GlobalAveragePool
+[       OK ] PoolTest.GlobalAveragePool (4 ms)
+[ RUN      ] PoolTest.GlobalAveragePool_Large_128
+[       OK ] PoolTest.GlobalAveragePool_Large_128 (4 ms)
+[ RUN      ] PoolTest.GlobalAveragePool_Large_256
+[       OK ] PoolTest.GlobalAveragePool_Large_256 (5 ms)
+[ RUN      ] PoolTest.LpPool
+[       OK ] PoolTest.LpPool (5 ms)
+[ RUN      ] PoolTest.LpPool1d
+[       OK ] PoolTest.LpPool1d (18 ms)
+[ RUN      ] PoolTest.LpPool2d
+[       OK ] PoolTest.LpPool2d (19 ms)
+[ RUN      ] PoolTest.LpPoolCeilMode
+[       OK ] PoolTest.LpPoolCeilMode (5 ms)
+[ RUN      ] PoolTest.GlobalLpPool
+[       OK ] PoolTest.GlobalLpPool (5 ms)
+[ RUN      ] PoolTest.MaxPoolDimWithZeroForN
+[       OK ] PoolTest.MaxPoolDimWithZeroForN (4 ms)
+[----------] 36 tests from PoolTest (480 ms total)
+
+[----------] Global test environment tear-down
+[==========] 36 tests from 1 test suite ran. (485 ms total)
+[  PASSED  ] 36 tests.

@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ResNet50FusionTests.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from ResNet50FusionTests
+[ RUN      ] ResNet50FusionTests.FuseConvAddReluUnitTest
+[       OK ] ResNet50FusionTests.FuseConvAddReluUnitTest (37 ms)
+[ RUN      ] ResNet50FusionTests.FuseConvAddUnitTest
+[       OK ] ResNet50FusionTests.FuseConvAddUnitTest (11 ms)
+[ RUN      ] ResNet50FusionTests.FuseConvReluUnitTest
+[       OK ] ResNet50FusionTests.FuseConvReluUnitTest (9 ms)
+[----------] 3 tests from ResNet50FusionTests (60 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (66 ms total)
+[  PASSED  ] 3 tests.

@@ -1,0 +1,19 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = NeonFp16Cast.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from NeonFp16Cast
+[ RUN      ] NeonFp16Cast.ShortExecute
+[       OK ] NeonFp16Cast.ShortExecute (13 ms)
+[ RUN      ] NeonFp16Cast.ShortExecute
+[       OK ] NeonFp16Cast.ShortExecute (6 ms)
+[----------] 2 tests from NeonFp16Cast (21 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (28 ms total)
+[  PASSED  ] 2 tests.

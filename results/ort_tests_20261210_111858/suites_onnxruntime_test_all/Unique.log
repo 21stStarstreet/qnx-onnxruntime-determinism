@@ -1,0 +1,40 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = Unique.*
+[==========] Running 15 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 15 tests from Unique
+[ RUN      ] Unique.Flatten_Unsorted
+[       OK ] Unique.Flatten_Unsorted (184 ms)
+[ RUN      ] Unique.Flatten_Unsorted_Double
+[       OK ] Unique.Flatten_Unsorted_Double (5 ms)
+[ RUN      ] Unique.Flatten_Unsorted_MatchOnnxTest
+[       OK ] Unique.Flatten_Unsorted_MatchOnnxTest (4 ms)
+[ RUN      ] Unique.Flatten_Sorted
+[       OK ] Unique.Flatten_Sorted (5 ms)
+[ RUN      ] Unique.Flatten_Sorted_String
+[       OK ] Unique.Flatten_Sorted_String (5 ms)
+[ RUN      ] Unique.NoOptionalOutput
+[       OK ] Unique.NoOptionalOutput (4 ms)
+[ RUN      ] Unique.Axis0_Unsorted
+[       OK ] Unique.Axis0_Unsorted (5 ms)
+[ RUN      ] Unique.Axis0_Sorted
+[       OK ] Unique.Axis0_Sorted (4 ms)
+[ RUN      ] Unique.Axis0_Unsorted_String
+[       OK ] Unique.Axis0_Unsorted_String (5 ms)
+[ RUN      ] Unique.Axis1_Unsorted
+[       OK ] Unique.Axis1_Unsorted (5 ms)
+[ RUN      ] Unique.Axis1_Sorted
+[       OK ] Unique.Axis1_Sorted (6 ms)
+[ RUN      ] Unique.Axis2_Unsorted
+[       OK ] Unique.Axis2_Unsorted (4 ms)
+[ RUN      ] Unique.Axis2_Sorted
+[       OK ] Unique.Axis2_Sorted (3 ms)
+[ RUN      ] Unique.InvalidAxis
+[       OK ] Unique.InvalidAxis (4 ms)
+[ RUN      ] Unique.EmptyInput
+[       OK ] Unique.EmptyInput (3 ms)
+[----------] 15 tests from Unique (261 ms total)
+
+[----------] Global test environment tear-down
+[==========] 15 tests from 1 test suite ran. (265 ms total)
+[  PASSED  ] 15 tests.

@@ -1,0 +1,48 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = LabelEncoder.*
+[==========] Running 19 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 19 tests from LabelEncoder
+[ RUN      ] LabelEncoder.StringToInt
+[       OK ] LabelEncoder.StringToInt (236 ms)
+[ RUN      ] LabelEncoder.IntToString
+[       OK ] LabelEncoder.IntToString (4 ms)
+[ RUN      ] LabelEncoder.StringToIntOpset2
+[       OK ] LabelEncoder.StringToIntOpset2 (7 ms)
+[ RUN      ] LabelEncoder.IntToStringOpset2
+[       OK ] LabelEncoder.IntToStringOpset2 (5 ms)
+[ RUN      ] LabelEncoder.FloatToStringOpset2
+[       OK ] LabelEncoder.FloatToStringOpset2 (6 ms)
+[ RUN      ] LabelEncoder.StringToFloatOpset2
+[       OK ] LabelEncoder.StringToFloatOpset2 (5 ms)
+[ RUN      ] LabelEncoder.FloatToInt64Opset2
+[       OK ] LabelEncoder.FloatToInt64Opset2 (4 ms)
+[ RUN      ] LabelEncoder.Int64ToFloatOpset2
+[       OK ] LabelEncoder.Int64ToFloatOpset2 (4 ms)
+[ RUN      ] LabelEncoder.Int64ToInt64Opset2
+[       OK ] LabelEncoder.Int64ToInt64Opset2 (4 ms)
+[ RUN      ] LabelEncoder.StringToStringOpset2
+[       OK ] LabelEncoder.StringToStringOpset2 (4 ms)
+[ RUN      ] LabelEncoder.FloatToFloatOpset2
+[       OK ] LabelEncoder.FloatToFloatOpset2 (4 ms)
+[ RUN      ] LabelEncoder.Int64toInt64Opset4
+[       OK ] LabelEncoder.Int64toInt64Opset4 (7 ms)
+[ RUN      ] LabelEncoder.StringtoInt16Opset4
+[       OK ] LabelEncoder.StringtoInt16Opset4 (7 ms)
+[ RUN      ] LabelEncoder.Int64toStringOpset4
+[       OK ] LabelEncoder.Int64toStringOpset4 (6 ms)
+[ RUN      ] LabelEncoder.StringToFloatOpset4
+[       OK ] LabelEncoder.StringToFloatOpset4 (5 ms)
+[ RUN      ] LabelEncoder.StringToDoubleOpset4
+[       OK ] LabelEncoder.StringToDoubleOpset4 (7 ms)
+[ RUN      ] LabelEncoder.TensorBasedAttributesOpset4
+[       OK ] LabelEncoder.TensorBasedAttributesOpset4 (5 ms)
+[ RUN      ] LabelEncoder.NaNsMappedTogetherOpset4
+[       OK ] LabelEncoder.NaNsMappedTogetherOpset4 (4 ms)
+[ RUN      ] LabelEncoder.DoubleNaNsMappedTogetherOpset4
+[       OK ] LabelEncoder.DoubleNaNsMappedTogetherOpset4 (6 ms)
+[----------] 19 tests from LabelEncoder (353 ms total)
+
+[----------] Global test environment tear-down
+[==========] 19 tests from 1 test suite ran. (357 ms total)
+[  PASSED  ] 19 tests.

@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = RandomTest.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from RandomTest
+[ RUN      ] RandomTest.RandomSeedTest
+[       OK ] RandomTest.RandomSeedTest (0 ms)
+[ RUN      ] RandomTest.RandomGeneratorTest
+[       OK ] RandomTest.RandomGeneratorTest (0 ms)
+[ RUN      ] RandomTest.PhiloxGeneratorTest
+[       OK ] RandomTest.PhiloxGeneratorTest (0 ms)
+[----------] 3 tests from RandomTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (7 ms total)
+[  PASSED  ] 3 tests.

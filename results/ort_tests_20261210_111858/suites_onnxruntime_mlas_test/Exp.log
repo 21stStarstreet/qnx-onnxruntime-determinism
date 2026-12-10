@@ -1,0 +1,24 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = Exp.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Exp
+[ RUN      ] Exp.ShortExecute
+unknown file: Failure
+C++ exception with description "Exp_Fp16 is not supported." thrown in the test body.
+
+[  FAILED  ] Exp.ShortExecute (9 ms)
+[----------] 1 test from Exp (11 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (19 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Exp.ShortExecute
+
+ 1 FAILED TEST

@@ -1,0 +1,30 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = BitShiftOpTest.*
+[==========] Running 10 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 10 tests from BitShiftOpTest
+[ RUN      ] BitShiftOpTest.SimpleLeft
+[       OK ] BitShiftOpTest.SimpleLeft (192 ms)
+[ RUN      ] BitShiftOpTest.SimpleRight
+[       OK ] BitShiftOpTest.SimpleRight (4 ms)
+[ RUN      ] BitShiftOpTest.ScalarLeftX
+[       OK ] BitShiftOpTest.ScalarLeftX (3 ms)
+[ RUN      ] BitShiftOpTest.ScalarLeftY
+[       OK ] BitShiftOpTest.ScalarLeftY (3 ms)
+[ RUN      ] BitShiftOpTest.ScalarRightX
+[       OK ] BitShiftOpTest.ScalarRightX (3 ms)
+[ RUN      ] BitShiftOpTest.ScalarRightY
+[       OK ] BitShiftOpTest.ScalarRightY (3 ms)
+[ RUN      ] BitShiftOpTest.BroadcastYLeft
+[       OK ] BitShiftOpTest.BroadcastYLeft (5 ms)
+[ RUN      ] BitShiftOpTest.BroadcastXRight
+[       OK ] BitShiftOpTest.BroadcastXRight (4 ms)
+[ RUN      ] BitShiftOpTest.BroadcastYLeft_Uint8
+[       OK ] BitShiftOpTest.BroadcastYLeft_Uint8 (4 ms)
+[ RUN      ] BitShiftOpTest.BroadcastXRight_Uint8
+[       OK ] BitShiftOpTest.BroadcastXRight_Uint8 (3 ms)
+[----------] 10 tests from BitShiftOpTest (236 ms total)
+
+[----------] Global test environment tear-down
+[==========] 10 tests from 1 test suite ran. (245 ms total)
+[  PASSED  ] 10 tests.

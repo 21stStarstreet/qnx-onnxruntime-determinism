@@ -1,0 +1,28 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = QLinearLookupTableBasedOperatorTests.*
+[==========] Running 9 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 9 tests from QLinearLookupTableBasedOperatorTests
+[ RUN      ] QLinearLookupTableBasedOperatorTests.QLinearLeakyRelu_Int8
+[       OK ] QLinearLookupTableBasedOperatorTests.QLinearLeakyRelu_Int8 (188 ms)
+[ RUN      ] QLinearLookupTableBasedOperatorTests.QLinearLeakyRelu_UInt8
+[       OK ] QLinearLookupTableBasedOperatorTests.QLinearLeakyRelu_UInt8 (6 ms)
+[ RUN      ] QLinearLookupTableBasedOperatorTests.QLinearSigmoid_Int8
+[       OK ] QLinearLookupTableBasedOperatorTests.QLinearSigmoid_Int8 (6 ms)
+[ RUN      ] QLinearLookupTableBasedOperatorTests.QLinearSigmoid_UInt8
+[       OK ] QLinearLookupTableBasedOperatorTests.QLinearSigmoid_UInt8 (5 ms)
+[ RUN      ] QLinearLookupTableBasedOperatorTests.QLinearSigmoid_UInt8_0_Y_ZP
+[       OK ] QLinearLookupTableBasedOperatorTests.QLinearSigmoid_UInt8_0_Y_ZP (15 ms)
+[ RUN      ] QLinearLookupTableBasedOperatorTests.QLinearSoftmax_UInt8_v12
+[       OK ] QLinearLookupTableBasedOperatorTests.QLinearSoftmax_UInt8_v12 (11 ms)
+[ RUN      ] QLinearLookupTableBasedOperatorTests.QLinearSoftmax_UInt8_v13
+[       OK ] QLinearLookupTableBasedOperatorTests.QLinearSoftmax_UInt8_v13 (10 ms)
+[ RUN      ] QLinearLookupTableBasedOperatorTests.QLinearSoftmax_Int8_v13
+[       OK ] QLinearLookupTableBasedOperatorTests.QLinearSoftmax_Int8_v13 (9 ms)
+[ RUN      ] QLinearLookupTableBasedOperatorTests.QLinearSoftmax_Int8_v12
+[       OK ] QLinearLookupTableBasedOperatorTests.QLinearSoftmax_Int8_v12 (8 ms)
+[----------] 9 tests from QLinearLookupTableBasedOperatorTests (266 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 1 test suite ran. (271 ms total)
+[  PASSED  ] 9 tests.

@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = FunctionVerification.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from FunctionVerification
+[ RUN      ] FunctionVerification.TestModelLocalFunctions
+[       OK ] FunctionVerification.TestModelLocalFunctions (27 ms)
+[ RUN      ] FunctionVerification.TestModelLocalFunctionsWithMultipleOutputs
+[       OK ] FunctionVerification.TestModelLocalFunctionsWithMultipleOutputs (3 ms)
+[ RUN      ] FunctionVerification.TestNestedModelLocalFunctions
+[       OK ] FunctionVerification.TestNestedModelLocalFunctions (4 ms)
+[ RUN      ] FunctionVerification.TestNestedModelLocalFunctionsWithMultipleReferences
+[       OK ] FunctionVerification.TestNestedModelLocalFunctionsWithMultipleReferences (5 ms)
+[----------] 4 tests from FunctionVerification (42 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (46 ms total)
+[  PASSED  ] 4 tests.

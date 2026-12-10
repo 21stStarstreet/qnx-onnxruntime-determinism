@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = PluginExecutionProviderTest.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from PluginExecutionProviderTest
+[ RUN      ] PluginExecutionProviderTest.GetPreferredLayout
+[       OK ] PluginExecutionProviderTest.GetPreferredLayout (6 ms)
+[ RUN      ] PluginExecutionProviderTest.ShouldConvertDataLayoutForOp
+[       OK ] PluginExecutionProviderTest.ShouldConvertDataLayoutForOp (0 ms)
+[ RUN      ] PluginExecutionProviderTest.InferOrtDeviceFromDeviceMemoryInfo
+[       OK ] PluginExecutionProviderTest.InferOrtDeviceFromDeviceMemoryInfo (1 ms)
+[ RUN      ] PluginExecutionProviderTest.GetCapability_ClaimNodesAssignedToOtherEP
+[       OK ] PluginExecutionProviderTest.GetCapability_ClaimNodesAssignedToOtherEP (80 ms)
+[----------] 4 tests from PluginExecutionProviderTest (91 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (96 ms total)
+[  PASSED  ] 4 tests.

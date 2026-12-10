@@ -1,0 +1,90 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GatherBlockQuantizedOpTest.*
+[==========] Running 16 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 16 tests from GatherBlockQuantizedOpTest
+[ RUN      ] GatherBlockQuantizedOpTest.UnsupportedTypes
+[       OK ] GatherBlockQuantizedOpTest.UnsupportedTypes (216 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.UnsupportedUInt8DataType
+[       OK ] GatherBlockQuantizedOpTest.UnsupportedUInt8DataType (9 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.InvalidBlockSize
+[1;31m2026-12-10 06:30:34.145342 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:51 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<false>; Tind = int] block_size_ >= 16 && ((block_size_ - 1) & block_size_) == 0 was false. 'block_size' must be a power of 2 and not less than 16.
+[m
+[1;31m2026-12-10 06:30:34.155464 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:51 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<false>; Tind = int] block_size_ >= 16 && ((block_size_ - 1) & block_size_) == 0 was false. 'block_size' must be a power of 2 and not less than 16.
+[m
+[1;31m2026-12-10 06:30:34.162361 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:51 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<true>; Tind = int] block_size_ >= 16 && ((block_size_ - 1) & block_size_) == 0 was false. 'block_size' must be a power of 2 and not less than 16.
+[m
+[1;31m2026-12-10 06:30:34.167445 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:51 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<true>; Tind = int] block_size_ >= 16 && ((block_size_ - 1) & block_size_) == 0 was false. 'block_size' must be a power of 2 and not less than 16.
+[m
+[1;31m2026-12-10 06:30:34.172794 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:51 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = unsigned char; Tind = int] block_size_ >= 16 && ((block_size_ - 1) & block_size_) == 0 was false. 'block_size' must be a power of 2 and not less than 16.
+[m
+[1;31m2026-12-10 06:30:34.177495 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:51 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = unsigned char; Tind = int] block_size_ >= 16 && ((block_size_ - 1) & block_size_) == 0 was false. 'block_size' must be a power of 2 and not less than 16.
+[m
+[       OK ] GatherBlockQuantizedOpTest.InvalidBlockSize (48 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.InvalidGatherAxis
+[       OK ] GatherBlockQuantizedOpTest.InvalidGatherAxis (6 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.InvalidQuantizeAxis
+[       OK ] GatherBlockQuantizedOpTest.InvalidQuantizeAxis (5 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.NotSupportedBits
+[1;31m2026-12-10 06:30:34.196834 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:56 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<false>; Tind = int] bits_ == 4 || bits_ == 8 was false. GatherBlockQuantized only support bits==4 or 8
+[m
+[1;31m2026-12-10 06:30:34.201456 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:56 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<false>; Tind = int] bits_ == 4 || bits_ == 8 was false. GatherBlockQuantized only support bits==4 or 8
+[m
+[1;31m2026-12-10 06:30:34.206437 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:56 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<false>; Tind = int] bits_ == 4 || bits_ == 8 was false. GatherBlockQuantized only support bits==4 or 8
+[m
+[1;31m2026-12-10 06:30:34.211127 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:56 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<false>; Tind = int] bits_ == 4 || bits_ == 8 was false. GatherBlockQuantized only support bits==4 or 8
+[m
+[1;31m2026-12-10 06:30:34.217264 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:56 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<false>; Tind = int] bits_ == 4 || bits_ == 8 was false. GatherBlockQuantized only support bits==4 or 8
+[m
+[1;31m2026-12-10 06:30:34.226097 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:56 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<false>; Tind = int] bits_ == 4 || bits_ == 8 was false. GatherBlockQuantized only support bits==4 or 8
+[m
+[1;31m2026-12-10 06:30:34.231793 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:56 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<false>; Tind = int] bits_ == 4 || bits_ == 8 was false. GatherBlockQuantized only support bits==4 or 8
+[m
+[1;31m2026-12-10 06:30:34.236684 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:56 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<false>; Tind = int] bits_ == 4 || bits_ == 8 was false. GatherBlockQuantized only support bits==4 or 8
+[m
+[1;31m2026-12-10 06:30:34.242657 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:56 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<false>; Tind = int] bits_ == 4 || bits_ == 8 was false. GatherBlockQuantized only support bits==4 or 8
+[m
+[1;31m2026-12-10 06:30:34.247423 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:56 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<false>; Tind = int] bits_ == 4 || bits_ == 8 was false. GatherBlockQuantized only support bits==4 or 8
+[m
+[1;31m2026-12-10 06:30:34.252212 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:56 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<false>; Tind = int] bits_ == 4 || bits_ == 8 was false. GatherBlockQuantized only support bits==4 or 8
+[m
+[1;31m2026-12-10 06:30:34.257102 [E:onnxruntime:GatherBlockQuantized, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:56 onnxruntime::contrib::GatherBlockQuantized<T1, Tind>::GatherBlockQuantized(const onnxruntime::OpKernelInfo&) [with T1 = onnxruntime::Int4x2Base<false>; Tind = int] bits_ == 4 || bits_ == 8 was false. GatherBlockQuantized only support bits==4 or 8
+[m
+[       OK ] GatherBlockQuantizedOpTest.NotSupportedBits (65 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.ShapeMismatch
+[       OK ] GatherBlockQuantizedOpTest.ShapeMismatch (6 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.InvalidIndices
+[1;31m2026-12-10 06:30:34.276874 [E:onnxruntime:GatherBlockQuantized, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running GatherBlockQuantized node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:203 onnxruntime::contrib::GatherBlockQuantized<onnxruntime::Int4x2Base<false>, int>::CopyDataAndDequantize<float>(const onnxruntime::Int4x2Base<false>*, const int*, const float*, const onnxruntime::Int4x2Base<false>*, float*, int64_t, int64_t, int64_t, int64_t, int64_t, int64_t, onnxruntime::concurrency::ThreadPool*) const::<lambda(int64_t, std::__2::unordered_map<long int, long int>&)> indices_val >= -gather_axis_dim && indices_val < gather_axis_dim was false. indices element out of data bounds, idx=2 must be within the inclusive range [-2,1]
+[m
+[1;31m2026-12-10 06:30:34.284613 [E:onnxruntime:GatherBlockQuantized, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running GatherBlockQuantized node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:203 onnxruntime::contrib::GatherBlockQuantized<onnxruntime::Int4x2Base<false>, int>::CopyDataAndDequantize<float>(const onnxruntime::Int4x2Base<false>*, const int*, const float*, const onnxruntime::Int4x2Base<false>*, float*, int64_t, int64_t, int64_t, int64_t, int64_t, int64_t, onnxruntime::concurrency::ThreadPool*) const::<lambda(int64_t, std::__2::unordered_map<long int, long int>&)> indices_val >= -gather_axis_dim && indices_val < gather_axis_dim was false. indices element out of data bounds, idx=2 must be within the inclusive range [-2,1]
+[m
+[1;31m2026-12-10 06:30:34.291329 [E:onnxruntime:GatherBlockQuantized, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running GatherBlockQuantized node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:203 onnxruntime::contrib::GatherBlockQuantized<onnxruntime::Int4x2Base<true>, int>::CopyDataAndDequantize<float>(const onnxruntime::Int4x2Base<true>*, const int*, const float*, const onnxruntime::Int4x2Base<true>*, float*, int64_t, int64_t, int64_t, int64_t, int64_t, int64_t, onnxruntime::concurrency::ThreadPool*) const::<lambda(int64_t, std::__2::unordered_map<long int, long int>&)> indices_val >= -gather_axis_dim && indices_val < gather_axis_dim was false. indices element out of data bounds, idx=2 must be within the inclusive range [-2,1]
+[m
+[1;31m2026-12-10 06:30:34.297398 [E:onnxruntime:GatherBlockQuantized, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running GatherBlockQuantized node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:203 onnxruntime::contrib::GatherBlockQuantized<onnxruntime::Int4x2Base<true>, int>::CopyDataAndDequantize<float>(const onnxruntime::Int4x2Base<true>*, const int*, const float*, const onnxruntime::Int4x2Base<true>*, float*, int64_t, int64_t, int64_t, int64_t, int64_t, int64_t, onnxruntime::concurrency::ThreadPool*) const::<lambda(int64_t, std::__2::unordered_map<long int, long int>&)> indices_val >= -gather_axis_dim && indices_val < gather_axis_dim was false. indices element out of data bounds, idx=2 must be within the inclusive range [-2,1]
+[m
+[1;31m2026-12-10 06:30:34.303832 [E:onnxruntime:GatherBlockQuantized, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running GatherBlockQuantized node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:203 onnxruntime::contrib::GatherBlockQuantized<unsigned char, int>::CopyDataAndDequantize<float>(const unsigned char*, const int*, const float*, const unsigned char*, float*, int64_t, int64_t, int64_t, int64_t, int64_t, int64_t, onnxruntime::concurrency::ThreadPool*) const::<lambda(int64_t, std::__2::unordered_map<long int, long int>&)> indices_val >= -gather_axis_dim && indices_val < gather_axis_dim was false. indices element out of data bounds, idx=2 must be within the inclusive range [-2,1]
+[m
+[1;31m2026-12-10 06:30:34.309367 [E:onnxruntime:GatherBlockQuantized, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running GatherBlockQuantized node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/contrib_ops/cpu/quantization/gather_block_quantized.cc:203 onnxruntime::contrib::GatherBlockQuantized<unsigned char, int>::CopyDataAndDequantize<float>(const unsigned char*, const int*, const float*, const unsigned char*, float*, int64_t, int64_t, int64_t, int64_t, int64_t, int64_t, onnxruntime::concurrency::ThreadPool*) const::<lambda(int64_t, std::__2::unordered_map<long int, long int>&)> indices_val >= -gather_axis_dim && indices_val < gather_axis_dim was false. indices element out of data bounds, idx=2 must be within the inclusive range [-2,1]
+[m
+[       OK ] GatherBlockQuantizedOpTest.InvalidIndices (45 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.GatherAxis0WithZeroPoints
+[       OK ] GatherBlockQuantizedOpTest.GatherAxis0WithZeroPoints (167 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.GatherAxis0WithZeroPoints_4Bits
+[       OK ] GatherBlockQuantizedOpTest.GatherAxis0WithZeroPoints_4Bits (37 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.GatherAxis0WithZeroPoints_8Bits
+[       OK ] GatherBlockQuantizedOpTest.GatherAxis0WithZeroPoints_8Bits (34 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.GatherAxis0NoZeroPoints
+[       OK ] GatherBlockQuantizedOpTest.GatherAxis0NoZeroPoints (75 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.GatherAxis0NoZeroPoints_4Bits
+[       OK ] GatherBlockQuantizedOpTest.GatherAxis0NoZeroPoints_4Bits (71 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.GatherAxis0NoZeroPoints_8Bits
+[       OK ] GatherBlockQuantizedOpTest.GatherAxis0NoZeroPoints_8Bits (31 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.GatherAxis1
+[       OK ] GatherBlockQuantizedOpTest.GatherAxis1 (143 ms)
+[ RUN      ] GatherBlockQuantizedOpTest.GatherAxis2
+[       OK ] GatherBlockQuantizedOpTest.GatherAxis2 (154 ms)
+[----------] 16 tests from GatherBlockQuantizedOpTest (1131 ms total)
+
+[----------] Global test environment tear-down
+[==========] 16 tests from 1 test suite ran. (1136 ms total)
+[  PASSED  ] 16 tests.

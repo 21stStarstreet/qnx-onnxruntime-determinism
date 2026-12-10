@@ -1,0 +1,42 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = Scatter.*
+[==========] Running 14 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 14 tests from Scatter
+[ RUN      ] Scatter.int8_t
+[       OK ] Scatter.int8_t (317 ms)
+[ RUN      ] Scatter.int16_t
+[       OK ] Scatter.int16_t (129 ms)
+[ RUN      ] Scatter.int32_t
+[       OK ] Scatter.int32_t (126 ms)
+[ RUN      ] Scatter.int64_t
+[       OK ] Scatter.int64_t (127 ms)
+[ RUN      ] Scatter.uint8_t
+[       OK ] Scatter.uint8_t (125 ms)
+[ RUN      ] Scatter.uint16_t
+[       OK ] Scatter.uint16_t (127 ms)
+[ RUN      ] Scatter.uint32_t
+[       OK ] Scatter.uint32_t (129 ms)
+[ RUN      ] Scatter.uint64_t
+[       OK ] Scatter.uint64_t (132 ms)
+[ RUN      ] Scatter.float
+[       OK ] Scatter.float (124 ms)
+[ RUN      ] Scatter.double
+[       OK ] Scatter.double (123 ms)
+[ RUN      ] Scatter.MLFloat16
+[       OK ] Scatter.MLFloat16 (125 ms)
+[ RUN      ] Scatter.IndicesUpdatesDontMatch
+[1;31m2026-12-10 06:37:53.390503 [E:onnxruntime:Scatter, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Scatter node. Name:'node1' Status Message: Indices vs updates dimensions differs at position=1 3 vs 2[m
+[1;31m2026-12-10 06:37:53.395790 [E:onnxruntime:ScatterElements, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ScatterElements node. Name:'node1' Status Message: Indices vs updates dimensions differs at position=1 3 vs 2[m
+[       OK ] Scatter.IndicesUpdatesDontMatch (11 ms)
+[ RUN      ] Scatter.InvalidIndex
+[1;31m2026-12-10 06:37:53.400286 [E:onnxruntime:Scatter, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Scatter node. Name:'node1' Status Message: indices element out of data bounds, idx=4 must be within the inclusive range [-4,3][m
+[1;31m2026-12-10 06:37:53.403048 [E:onnxruntime:ScatterElements, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running ScatterElements node. Name:'node1' Status Message: indices element out of data bounds, idx=4 must be within the inclusive range [-4,3][m
+[       OK ] Scatter.InvalidIndex (6 ms)
+[ RUN      ] Scatter.BoolInputWithAxis
+[       OK ] Scatter.BoolInputWithAxis (8 ms)
+[----------] 14 tests from Scatter (1624 ms total)
+
+[----------] Global test environment tear-down
+[==========] 14 tests from 1 test suite ran. (1629 ms total)
+[  PASSED  ] 14 tests.

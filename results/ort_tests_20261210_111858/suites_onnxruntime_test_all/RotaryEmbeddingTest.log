@@ -1,0 +1,28 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = RotaryEmbeddingTest.*
+[==========] Running 9 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 9 tests from RotaryEmbeddingTest
+[ RUN      ] RotaryEmbeddingTest.RotaryEmbedding_Interleaved_SmallData_LlamaMSFT
+[       OK ] RotaryEmbeddingTest.RotaryEmbedding_Interleaved_SmallData_LlamaMSFT (201 ms)
+[ RUN      ] RotaryEmbeddingTest.RotaryEmbedding_Interleaved_SmallData_LlamaMSFT_4D_Input
+[       OK ] RotaryEmbeddingTest.RotaryEmbedding_Interleaved_SmallData_LlamaMSFT_4D_Input (10 ms)
+[ RUN      ] RotaryEmbeddingTest.RotaryEmbedding_Interleaved_LargeData_LlamaMSFT
+[       OK ] RotaryEmbeddingTest.RotaryEmbedding_Interleaved_LargeData_LlamaMSFT (8 ms)
+[ RUN      ] RotaryEmbeddingTest.RotaryEmbedding_NotInterleaved_LargeData_LlamaMSFT
+[       OK ] RotaryEmbeddingTest.RotaryEmbedding_NotInterleaved_LargeData_LlamaMSFT (8 ms)
+[ RUN      ] RotaryEmbeddingTest.RotaryEmbedding_NotInterleaved_LargeData_LlamaMSFT_4D_Input
+[       OK ] RotaryEmbeddingTest.RotaryEmbedding_NotInterleaved_LargeData_LlamaMSFT_4D_Input (8 ms)
+[ RUN      ] RotaryEmbeddingTest.RotaryEmbedding_NotInterleaved_SmallData_LlamaMSFT
+[       OK ] RotaryEmbeddingTest.RotaryEmbedding_NotInterleaved_SmallData_LlamaMSFT (8 ms)
+[ RUN      ] RotaryEmbeddingTest.RotaryEmbedding_CustomRotaryDim_SmallData_Phi
+[       OK ] RotaryEmbeddingTest.RotaryEmbedding_CustomRotaryDim_SmallData_Phi (8 ms)
+[ RUN      ] RotaryEmbeddingTest.RotaryEmbedding_NotInterleaved_NoPosIds_SmallData_LlamaMSFT
+[       OK ] RotaryEmbeddingTest.RotaryEmbedding_NotInterleaved_NoPosIds_SmallData_LlamaMSFT (8 ms)
+[ RUN      ] RotaryEmbeddingTest.RotaryEmbedding_Interleaved_NoPosIds_SmallData_LlamaMSFT
+[       OK ] RotaryEmbeddingTest.RotaryEmbedding_Interleaved_NoPosIds_SmallData_LlamaMSFT (8 ms)
+[----------] 9 tests from RotaryEmbeddingTest (277 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 1 test suite ran. (282 ms total)
+[  PASSED  ] 9 tests.

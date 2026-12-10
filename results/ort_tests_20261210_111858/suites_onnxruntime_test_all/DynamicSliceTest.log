@@ -1,0 +1,32 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = DynamicSliceTest.*
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from DynamicSliceTest
+[ RUN      ] DynamicSliceTest.dynamic_slice_varied_types
+[0;93m2026-12-10 06:30:09.672845 [W:onnxruntime:DynamicSlice, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[0;93m2026-12-10 06:30:09.712847 [W:onnxruntime:DynamicSlice, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[0;93m2026-12-10 06:30:09.720451 [W:onnxruntime:DynamicSlice, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[0;93m2026-12-10 06:30:09.725895 [W:onnxruntime:DynamicSlice, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[0;93m2026-12-10 06:30:09.731439 [W:onnxruntime:DynamicSlice, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] DynamicSliceTest.dynamic_slice_varied_types (221 ms)
+[ RUN      ] DynamicSliceTest.dynamic_slice_with_axes
+[0;93m2026-12-10 06:30:09.741708 [W:onnxruntime:DynamicSlice, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[0;93m2026-12-10 06:30:09.746573 [W:onnxruntime:DynamicSlice, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] DynamicSliceTest.dynamic_slice_with_axes (11 ms)
+[ RUN      ] DynamicSliceTest.dynamic_slice_with_negative_axes
+[0;93m2026-12-10 06:30:09.753675 [W:onnxruntime:DynamicSlice, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[0;93m2026-12-10 06:30:09.758455 [W:onnxruntime:DynamicSlice, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] DynamicSliceTest.dynamic_slice_with_negative_axes (11 ms)
+[ RUN      ] DynamicSliceTest.dynamic_slice_ends_out_of_bounds
+[0;93m2026-12-10 06:30:09.765290 [W:onnxruntime:DynamicSlice, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] DynamicSliceTest.dynamic_slice_ends_out_of_bounds (5 ms)
+[ RUN      ] DynamicSliceTest.dynamic_slice_full_axes
+[0;93m2026-12-10 06:30:09.771176 [W:onnxruntime:DynamicSlice, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[0;93m2026-12-10 06:30:09.775896 [W:onnxruntime:DynamicSlice, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 1 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] DynamicSliceTest.dynamic_slice_full_axes (10 ms)
+[----------] 5 tests from DynamicSliceTest (263 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (268 ms total)
+[  PASSED  ] 5 tests.

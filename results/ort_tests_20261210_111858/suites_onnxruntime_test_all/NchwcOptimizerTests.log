@@ -1,0 +1,72 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = NchwcOptimizerTests.*
+[==========] Running 31 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 31 tests from NchwcOptimizerTests
+[ RUN      ] NchwcOptimizerTests.ConvNchw
+[       OK ] NchwcOptimizerTests.ConvNchw (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvNchwc
+[       OK ] NchwcOptimizerTests.ConvNchwc (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvNchwcGrouped
+[       OK ] NchwcOptimizerTests.ConvNchwcGrouped (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvDepthwise
+[       OK ] NchwcOptimizerTests.ConvDepthwise (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvPointwise
+[       OK ] NchwcOptimizerTests.ConvPointwise (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvMaxPool
+[       OK ] NchwcOptimizerTests.ConvMaxPool (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvMaxPoolDilations
+[       OK ] NchwcOptimizerTests.ConvMaxPoolDilations (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvAveragePool
+[       OK ] NchwcOptimizerTests.ConvAveragePool (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvGlobalPool
+[       OK ] NchwcOptimizerTests.ConvGlobalPool (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvAddFusion
+[       OK ] NchwcOptimizerTests.ConvAddFusion (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvNoBiasAddFusion
+[       OK ] NchwcOptimizerTests.ConvNoBiasAddFusion (0 ms)
+[ RUN      ] NchwcOptimizerTests.FusedConvAddFusion
+[       OK ] NchwcOptimizerTests.FusedConvAddFusion (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvBinary
+[       OK ] NchwcOptimizerTests.ConvBinary (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvBinaryBroadcast
+[       OK ] NchwcOptimizerTests.ConvBinaryBroadcast (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvConcat
+[       OK ] NchwcOptimizerTests.ConvConcat (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvReuseWeightsOIHWBiBo
+[       OK ] NchwcOptimizerTests.ConvReuseWeightsOIHWBiBo (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvReuseWeightsOIHWBo
+[       OK ] NchwcOptimizerTests.ConvReuseWeightsOIHWBo (0 ms)
+[ RUN      ] NchwcOptimizerTests.ShapeInferencing
+[       OK ] NchwcOptimizerTests.ShapeInferencing (0 ms)
+[ RUN      ] NchwcOptimizerTests.ShapeInferencing2
+[       OK ] NchwcOptimizerTests.ShapeInferencing2 (0 ms)
+[ RUN      ] NchwcOptimizerTests.MixedOutputUsage
+[       OK ] NchwcOptimizerTests.MixedOutputUsage (0 ms)
+[ RUN      ] NchwcOptimizerTests.TensorAlignment
+[       OK ] NchwcOptimizerTests.TensorAlignment (0 ms)
+[ RUN      ] NchwcOptimizerTests.IntermediatesAsGraphOutputs
+[       OK ] NchwcOptimizerTests.IntermediatesAsGraphOutputs (0 ms)
+[ RUN      ] NchwcOptimizerTests.BatchNormalization
+[       OK ] NchwcOptimizerTests.BatchNormalization (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvReorderInputNhwc
+[       OK ] NchwcOptimizerTests.ConvReorderInputNhwc (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvReorderOutputNhwc
+[       OK ] NchwcOptimizerTests.ConvReorderOutputNhwc (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvReorderOutputBoth
+[       OK ] NchwcOptimizerTests.ConvReorderOutputBoth (0 ms)
+[ RUN      ] NchwcOptimizerTests.ConvReorderOutputCnhw
+[       OK ] NchwcOptimizerTests.ConvReorderOutputCnhw (0 ms)
+[ RUN      ] NchwcOptimizerTests.UpsampleNearest
+[       OK ] NchwcOptimizerTests.UpsampleNearest (0 ms)
+[ RUN      ] NchwcOptimizerTests.UpsampleLinear
+[       OK ] NchwcOptimizerTests.UpsampleLinear (0 ms)
+[ RUN      ] NchwcOptimizerTests.Activation
+[       OK ] NchwcOptimizerTests.Activation (0 ms)
+[ RUN      ] NchwcOptimizerTests.MaxPoolTypeCheck
+[       OK ] NchwcOptimizerTests.MaxPoolTypeCheck (0 ms)
+[----------] 31 tests from NchwcOptimizerTests (19 ms total)
+
+[----------] Global test environment tear-down
+[==========] 31 tests from 1 test suite ran. (24 ms total)
+[  PASSED  ] 31 tests.

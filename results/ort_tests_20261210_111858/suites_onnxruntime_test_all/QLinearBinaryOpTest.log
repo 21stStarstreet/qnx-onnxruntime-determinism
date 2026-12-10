@@ -1,0 +1,58 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = QLinearBinaryOpTest.*
+[==========] Running 24 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 24 tests from QLinearBinaryOpTest
+[ RUN      ] QLinearBinaryOpTest.AddU8VectorVectorFull
+[       OK ] QLinearBinaryOpTest.AddU8VectorVectorFull (207 ms)
+[ RUN      ] QLinearBinaryOpTest.AddU8VectorVectorBroadcast
+[       OK ] QLinearBinaryOpTest.AddU8VectorVectorBroadcast (14 ms)
+[ RUN      ] QLinearBinaryOpTest.AddU8ScalarVectorFull
+[       OK ] QLinearBinaryOpTest.AddU8ScalarVectorFull (13 ms)
+[ RUN      ] QLinearBinaryOpTest.AddU8ScalarVectorBroadcast
+[       OK ] QLinearBinaryOpTest.AddU8ScalarVectorBroadcast (14 ms)
+[ RUN      ] QLinearBinaryOpTest.AddU8VectorScalarFull
+[       OK ] QLinearBinaryOpTest.AddU8VectorScalarFull (13 ms)
+[ RUN      ] QLinearBinaryOpTest.AddU8VectorScalarBroadcast
+[       OK ] QLinearBinaryOpTest.AddU8VectorScalarBroadcast (15 ms)
+[ RUN      ] QLinearBinaryOpTest.AddS8VectorVectorFull
+[       OK ] QLinearBinaryOpTest.AddS8VectorVectorFull (17 ms)
+[ RUN      ] QLinearBinaryOpTest.AddS8VectorVectorBroadcast
+[       OK ] QLinearBinaryOpTest.AddS8VectorVectorBroadcast (14 ms)
+[ RUN      ] QLinearBinaryOpTest.AddS8ScalarVectorFull
+[       OK ] QLinearBinaryOpTest.AddS8ScalarVectorFull (16 ms)
+[ RUN      ] QLinearBinaryOpTest.AddS8ScalarVectorBroadcast
+[       OK ] QLinearBinaryOpTest.AddS8ScalarVectorBroadcast (13 ms)
+[ RUN      ] QLinearBinaryOpTest.AddS8VectorScalarFull
+[       OK ] QLinearBinaryOpTest.AddS8VectorScalarFull (13 ms)
+[ RUN      ] QLinearBinaryOpTest.AddS8VectorScalarBroadcast
+[       OK ] QLinearBinaryOpTest.AddS8VectorScalarBroadcast (14 ms)
+[ RUN      ] QLinearBinaryOpTest.MulU8VectorVectorFull
+[       OK ] QLinearBinaryOpTest.MulU8VectorVectorFull (12 ms)
+[ RUN      ] QLinearBinaryOpTest.MulU8VectorVectorBroadcast
+[       OK ] QLinearBinaryOpTest.MulU8VectorVectorBroadcast (13 ms)
+[ RUN      ] QLinearBinaryOpTest.MulU8ScalarVectorFull
+[       OK ] QLinearBinaryOpTest.MulU8ScalarVectorFull (12 ms)
+[ RUN      ] QLinearBinaryOpTest.MulU8ScalarVectorBroadcast
+[       OK ] QLinearBinaryOpTest.MulU8ScalarVectorBroadcast (13 ms)
+[ RUN      ] QLinearBinaryOpTest.MulU8VectorScalarFull
+[       OK ] QLinearBinaryOpTest.MulU8VectorScalarFull (13 ms)
+[ RUN      ] QLinearBinaryOpTest.MulU8VectorScalarBroadcast
+[       OK ] QLinearBinaryOpTest.MulU8VectorScalarBroadcast (13 ms)
+[ RUN      ] QLinearBinaryOpTest.MulS8VectorVectorFull
+[       OK ] QLinearBinaryOpTest.MulS8VectorVectorFull (15 ms)
+[ RUN      ] QLinearBinaryOpTest.MulS8VectorVectorBroadcast
+[       OK ] QLinearBinaryOpTest.MulS8VectorVectorBroadcast (14 ms)
+[ RUN      ] QLinearBinaryOpTest.MulS8ScalarVectorFull
+[       OK ] QLinearBinaryOpTest.MulS8ScalarVectorFull (14 ms)
+[ RUN      ] QLinearBinaryOpTest.MulS8ScalarVectorBroadcast
+[       OK ] QLinearBinaryOpTest.MulS8ScalarVectorBroadcast (15 ms)
+[ RUN      ] QLinearBinaryOpTest.MulS8VectorScalarFull
+[       OK ] QLinearBinaryOpTest.MulS8VectorScalarFull (15 ms)
+[ RUN      ] QLinearBinaryOpTest.MulS8VectorScalarBroadcast
+[       OK ] QLinearBinaryOpTest.MulS8VectorScalarBroadcast (14 ms)
+[----------] 24 tests from QLinearBinaryOpTest (556 ms total)
+
+[----------] Global test environment tear-down
+[==========] 24 tests from 1 test suite ran. (562 ms total)
+[  PASSED  ] 24 tests.

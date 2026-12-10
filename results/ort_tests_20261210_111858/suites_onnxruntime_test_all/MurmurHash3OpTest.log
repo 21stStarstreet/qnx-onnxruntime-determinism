@@ -1,0 +1,44 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = MurmurHash3OpTest.*
+[==========] Running 17 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 17 tests from MurmurHash3OpTest
+[ RUN      ] MurmurHash3OpTest.UnsupportedInputType
+[       OK ] MurmurHash3OpTest.UnsupportedInputType (15 ms)
+[ RUN      ] MurmurHash3OpTest.DefaultSeed
+[       OK ] MurmurHash3OpTest.DefaultSeed (166 ms)
+[ RUN      ] MurmurHash3OpTest.ZeroSeed
+[       OK ] MurmurHash3OpTest.ZeroSeed (4 ms)
+[ RUN      ] MurmurHash3OpTest.ZeroSeedUIntResult
+[       OK ] MurmurHash3OpTest.ZeroSeedUIntResult (3 ms)
+[ RUN      ] MurmurHash3OpTest.ZeroSeedUIntResult2
+[       OK ] MurmurHash3OpTest.ZeroSeedUIntResult2 (3 ms)
+[ RUN      ] MurmurHash3OpTest.ZeroSeedUIntResult3
+[       OK ] MurmurHash3OpTest.ZeroSeedUIntResult3 (5 ms)
+[ RUN      ] MurmurHash3OpTest.ZeroSeedFloatResult
+[       OK ] MurmurHash3OpTest.ZeroSeedFloatResult (4 ms)
+[ RUN      ] MurmurHash3OpTest.ZeroSeedDoubleResult
+[       OK ] MurmurHash3OpTest.ZeroSeedDoubleResult (4 ms)
+[ RUN      ] MurmurHash3OpTest.MoreDataInt
+[       OK ] MurmurHash3OpTest.MoreDataInt (3 ms)
+[ RUN      ] MurmurHash3OpTest.MoreDataFloat
+[       OK ] MurmurHash3OpTest.MoreDataFloat (3 ms)
+[ RUN      ] MurmurHash3OpTest.NonZeroSeed
+[       OK ] MurmurHash3OpTest.NonZeroSeed (3 ms)
+[ RUN      ] MurmurHash3OpTest.NonZeroSeedUIntResult
+[       OK ] MurmurHash3OpTest.NonZeroSeedUIntResult (3 ms)
+[ RUN      ] MurmurHash3OpTest.StringKeyIntResult
+[       OK ] MurmurHash3OpTest.StringKeyIntResult (3 ms)
+[ RUN      ] MurmurHash3OpTest.StringKeyUIntResult
+[       OK ] MurmurHash3OpTest.StringKeyUIntResult (3 ms)
+[ RUN      ] MurmurHash3OpTest.MultipleStringsKeyUIntResult
+[       OK ] MurmurHash3OpTest.MultipleStringsKeyUIntResult (3 ms)
+[ RUN      ] MurmurHash3OpTest.StringKeyIntWithSeed42
+[       OK ] MurmurHash3OpTest.StringKeyIntWithSeed42 (3 ms)
+[ RUN      ] MurmurHash3OpTest.StringKeyUIntWithSeed42
+[       OK ] MurmurHash3OpTest.StringKeyUIntWithSeed42 (3 ms)
+[----------] 17 tests from MurmurHash3OpTest (247 ms total)
+
+[----------] Global test environment tear-down
+[==========] 17 tests from 1 test suite ran. (252 ms total)
+[  PASSED  ] 17 tests.

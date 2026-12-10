@@ -1,0 +1,34 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = RangeTest.*
+[==========] Running 12 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 12 tests from RangeTest
+[ RUN      ] RangeTest.Int32_DeltaDefault
+[       OK ] RangeTest.Int32_DeltaDefault (189 ms)
+[ RUN      ] RangeTest.Int64_DeltaDefault
+[       OK ] RangeTest.Int64_DeltaDefault (9 ms)
+[ RUN      ] RangeTest.Float_DeltaDefault
+[       OK ] RangeTest.Float_DeltaDefault (8 ms)
+[ RUN      ] RangeTest.Double_DeltaDefault
+[       OK ] RangeTest.Double_DeltaDefault (8 ms)
+[ RUN      ] RangeTest.Int32_Delta_NonDefault
+[       OK ] RangeTest.Int32_Delta_NonDefault (7 ms)
+[ RUN      ] RangeTest.Int64_Delta_NonDefault_0
+[       OK ] RangeTest.Int64_Delta_NonDefault_0 (8 ms)
+[ RUN      ] RangeTest.Int64_Delta_NonDefault_1
+[       OK ] RangeTest.Int64_Delta_NonDefault_1 (7 ms)
+[ RUN      ] RangeTest.Int32_NegativeDelta_0
+[       OK ] RangeTest.Int32_NegativeDelta_0 (6 ms)
+[ RUN      ] RangeTest.Int32_NegativeDelta_1
+[       OK ] RangeTest.Int32_NegativeDelta_1 (4 ms)
+[ RUN      ] RangeTest.Float_NegativeDelta_0
+[       OK ] RangeTest.Float_NegativeDelta_0 (6 ms)
+[ RUN      ] RangeTest.Float_SameStartAndLimit
+[       OK ] RangeTest.Float_SameStartAndLimit (5 ms)
+[ RUN      ] RangeTest.AlmostSameStartAndLimitHighDelta
+[       OK ] RangeTest.AlmostSameStartAndLimitHighDelta (7 ms)
+[----------] 12 tests from RangeTest (278 ms total)
+
+[----------] Global test environment tear-down
+[==========] 12 tests from 1 test suite ran. (283 ms total)
+[  PASSED  ] 12 tests.

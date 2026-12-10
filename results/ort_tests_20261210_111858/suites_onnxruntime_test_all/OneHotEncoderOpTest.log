@@ -1,0 +1,25 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = OneHotEncoderOpTest.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from OneHotEncoderOpTest
+[ RUN      ] OneHotEncoderOpTest.IntegerWithInt64
+[1;31m2026-12-10 06:35:09.542875 [E:onnxruntime:OneHotEncoder, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running OneHotEncoder node. Name:'node1' Status Message: Unknown Category and zeros = 0.[m
+[1;31m2026-12-10 06:35:09.553006 [E:onnxruntime:OneHotEncoder, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running OneHotEncoder node. Name:'node1' Status Message: Unknown Category and zeros = 0.[m
+[1;31m2026-12-10 06:35:09.560971 [E:onnxruntime:OneHotEncoder, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running OneHotEncoder node. Name:'node1' Status Message: Unknown Category and zeros = 0.[m
+[       OK ] OneHotEncoderOpTest.IntegerWithInt64 (222 ms)
+[ RUN      ] OneHotEncoderOpTest.IntegerWithDouble
+[1;31m2026-12-10 06:35:09.573858 [E:onnxruntime:OneHotEncoder, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running OneHotEncoder node. Name:'node1' Status Message: Unknown Category and zeros = 0.[m
+[1;31m2026-12-10 06:35:09.581670 [E:onnxruntime:OneHotEncoder, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running OneHotEncoder node. Name:'node1' Status Message: Unknown Category and zeros = 0.[m
+[1;31m2026-12-10 06:35:09.589205 [E:onnxruntime:OneHotEncoder, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running OneHotEncoder node. Name:'node1' Status Message: Unknown Category and zeros = 0.[m
+[       OK ] OneHotEncoderOpTest.IntegerWithDouble (26 ms)
+[ RUN      ] OneHotEncoderOpTest.String
+[1;31m2026-12-10 06:35:09.600624 [E:onnxruntime:OneHotEncoder, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running OneHotEncoder node. Name:'node1' Status Message: Unknown Category and zeros = 0.[m
+[1;31m2026-12-10 06:35:09.609093 [E:onnxruntime:OneHotEncoder, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running OneHotEncoder node. Name:'node1' Status Message: Unknown Category and zeros = 0.[m
+[1;31m2026-12-10 06:35:09.616552 [E:onnxruntime:OneHotEncoder, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running OneHotEncoder node. Name:'node1' Status Message: Unknown Category and zeros = 0.[m
+[       OK ] OneHotEncoderOpTest.String (27 ms)
+[----------] 3 tests from OneHotEncoderOpTest (278 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (283 ms total)
+[  PASSED  ] 3 tests.

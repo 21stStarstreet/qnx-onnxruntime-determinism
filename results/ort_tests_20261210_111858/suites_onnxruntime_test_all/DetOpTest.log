@@ -1,0 +1,20 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = DetOpTest.*
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from DetOpTest
+[ RUN      ] DetOpTest.2d
+[       OK ] DetOpTest.2d (181 ms)
+[ RUN      ] DetOpTest.2dWithBatchSize3
+[       OK ] DetOpTest.2dWithBatchSize3 (5 ms)
+[ RUN      ] DetOpTest.2dWithMultipleBatchDims
+[       OK ] DetOpTest.2dWithMultipleBatchDims (4 ms)
+[ RUN      ] DetOpTest.InputDimsLessThan2
+[       OK ] DetOpTest.InputDimsLessThan2 (4 ms)
+[ RUN      ] DetOpTest.InputDoesNotHaveSquareMatrix
+[       OK ] DetOpTest.InputDoesNotHaveSquareMatrix (1 ms)
+[----------] 5 tests from DetOpTest (202 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (207 ms total)
+[  PASSED  ] 5 tests.

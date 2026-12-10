@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TypeInfoTests.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from TypeInfoTests
+[ RUN      ] TypeInfoTests.TensorProto
+[       OK ] TypeInfoTests.TensorProto (1 ms)
+[ RUN      ] TypeInfoTests.SequenceWithTensorElement
+[       OK ] TypeInfoTests.SequenceWithTensorElement (1 ms)
+[ RUN      ] TypeInfoTests.OptionalWithTensorProto
+[       OK ] TypeInfoTests.OptionalWithTensorProto (0 ms)
+[ RUN      ] TypeInfoTests.MapWithTensorValue
+[       OK ] TypeInfoTests.MapWithTensorValue (0 ms)
+[----------] 4 tests from TypeInfoTests (7 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (11 ms total)
+[  PASSED  ] 4 tests.

@@ -1,0 +1,32 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = LogSoftmaxOperator.*
+[==========] Running 11 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 11 tests from LogSoftmaxOperator
+[ RUN      ] LogSoftmaxOperator.Simple
+[       OK ] LogSoftmaxOperator.Simple (183 ms)
+[ RUN      ] LogSoftmaxOperator.LargeNumber
+[       OK ] LogSoftmaxOperator.LargeNumber (4 ms)
+[ RUN      ] LogSoftmaxOperator.ThreeDimsAxis0
+[       OK ] LogSoftmaxOperator.ThreeDimsAxis0 (4 ms)
+[ RUN      ] LogSoftmaxOperator.ThreeDimsAxis1
+[       OK ] LogSoftmaxOperator.ThreeDimsAxis1 (3 ms)
+[ RUN      ] LogSoftmaxOperator.ThreeDimsAxis1_opset13
+[       OK ] LogSoftmaxOperator.ThreeDimsAxis1_opset13 (6 ms)
+[ RUN      ] LogSoftmaxOperator.ThreeDimsAxis2
+[       OK ] LogSoftmaxOperator.ThreeDimsAxis2 (3 ms)
+[ RUN      ] LogSoftmaxOperator.ThreeDimsAxis2_opset13
+[       OK ] LogSoftmaxOperator.ThreeDimsAxis2_opset13 (3 ms)
+[ RUN      ] LogSoftmaxOperator.ThreeDimsDefaultAxis_opset13
+[       OK ] LogSoftmaxOperator.ThreeDimsDefaultAxis_opset13 (3 ms)
+[ RUN      ] LogSoftmaxOperator.ThreeDimsNegativeAxis
+[       OK ] LogSoftmaxOperator.ThreeDimsNegativeAxis (4 ms)
+[ RUN      ] LogSoftmaxOperator.InvalidAxis
+[       OK ] LogSoftmaxOperator.InvalidAxis (4 ms)
+[ RUN      ] LogSoftmaxOperator.2DInputReduceOnAxis1WithLargeDim
+[       OK ] LogSoftmaxOperator.2DInputReduceOnAxis1WithLargeDim (4 ms)
+[----------] 11 tests from LogSoftmaxOperator (234 ms total)
+
+[----------] Global test environment tear-down
+[==========] 11 tests from 1 test suite ran. (239 ms total)
+[  PASSED  ] 11 tests.

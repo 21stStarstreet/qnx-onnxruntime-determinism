@@ -1,0 +1,24 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = AllocatorTest.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from AllocatorTest
+[ RUN      ] AllocatorTest.CPUAllocatorTest
+[       OK ] AllocatorTest.CPUAllocatorTest (4 ms)
+[ RUN      ] AllocatorTest.MakeUniquePtrTest
+[       OK ] AllocatorTest.MakeUniquePtrTest (0 ms)
+[ RUN      ] AllocatorTest.TestOverflowChecks
+[1;31m2026-12-10 06:06:07.747623 [E:onnxruntime:Default, allocator.cc:87 operator()] /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/common/safeint.h:17 static void SafeIntExceptionHandler<onnxruntime::OnnxRuntimeException>::SafeIntOnOverflow() Integer overflow
+ nmemb=4611686018427387904 size=4 alignment=0[m
+[1;31m2026-12-10 06:06:07.749491 [E:onnxruntime:Default, allocator.cc:87 operator()] /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/common/safeint.h:17 static void SafeIntExceptionHandler<onnxruntime::OnnxRuntimeException>::SafeIntOnOverflow() Integer overflow
+ nmemb=4611686018427387903 size=4 alignment=256[m
+[1;31m2026-12-10 06:06:07.750103 [E:onnxruntime:Default, allocator.cc:87 operator()] /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/common/safeint.h:17 static void SafeIntExceptionHandler<onnxruntime::OnnxRuntimeException>::SafeIntOnOverflow() Integer overflow
+ nmemb=9 size=2305843009213693951 alignment=0[m
+[1;31m2026-12-10 06:06:07.750655 [E:onnxruntime:Default, allocator.cc:87 operator()] /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/common/safeint.h:17 static void SafeIntExceptionHandler<onnxruntime::OnnxRuntimeException>::SafeIntOnOverflow() Integer overflow
+ nmemb=8 size=2305843009213693951 alignment=256[m
+[       OK ] AllocatorTest.TestOverflowChecks (8 ms)
+[----------] 3 tests from AllocatorTest (15 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (19 ms total)
+[  PASSED  ] 3 tests.

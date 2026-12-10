@@ -1,0 +1,12 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ActivationOpNoInfTest.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ActivationOpNoInfTest
+[ RUN      ] ActivationOpNoInfTest.Softsign
+[       OK ] ActivationOpNoInfTest.Softsign (240 ms)
+[----------] 1 test from ActivationOpNoInfTest (241 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (245 ms total)
+[  PASSED  ] 1 test.

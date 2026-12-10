@@ -1,0 +1,26 @@
+[       OK ] Conv2d_Threaded.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (1277 ms)
+[ RUN      ] Conv2d_Threaded.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_Threaded.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (294 ms)
+[ RUN      ] Conv2d_Threaded.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1
+[       OK ] Conv2d_Threaded.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation2,2/Stride1,1 (1233 ms)
+[ RUN      ] Conv2d_Threaded.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_Threaded.B1/G1/Cpg16/Fpg32/H128/W128/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (1281 ms)
+[ RUN      ] Conv2d_Threaded.B1/G1/Cpg16/Fpg32/H128/W128/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_Threaded.B1/G1/Cpg16/Fpg32/H128/W128/KH1/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (164 ms)
+[ RUN      ] Conv2d_Threaded.B1/G1/Cpg16/Fpg32/H128/W128/KH128/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_Threaded.B1/G1/Cpg16/Fpg32/H128/W128/KH128/KW1/Pad0,0,0,0/Dilation1,1/Stride1,1 (137 ms)
+[ RUN      ] Conv2d_Threaded.B1/G1/Cpg16/Fpg32/H128/W128/KH1/KW128/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_Threaded.B1/G1/Cpg16/Fpg32/H128/W128/KH1/KW128/Pad0,0,0,0/Dilation1,1/Stride1,1 (167 ms)
+[ RUN      ] Conv2d_Threaded.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1
+[       OK ] Conv2d_Threaded.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride1,1 (91 ms)
+[ RUN      ] Conv2d_Threaded.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2
+[       OK ] Conv2d_Threaded.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad0,0,0,0/Dilation1,1/Stride2,2 (32 ms)
+[ RUN      ] Conv2d_Threaded.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1
+[       OK ] Conv2d_Threaded.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride1,1 (87 ms)
+[ RUN      ] Conv2d_Threaded.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2
+[       OK ] Conv2d_Threaded.B1/G16/Cpg1/Fpg1/H128/W128/KH3/KW3/Pad1,1,1,1/Dilation1,1/Stride2,2 (24 ms)
+[----------] 88 tests from Conv2d_Threaded (6342 ms total)
+
+[----------] Global test environment tear-down
+[==========] 88 tests from 1 test suite ran. (6353 ms total)
+[  PASSED  ] 88 tests.

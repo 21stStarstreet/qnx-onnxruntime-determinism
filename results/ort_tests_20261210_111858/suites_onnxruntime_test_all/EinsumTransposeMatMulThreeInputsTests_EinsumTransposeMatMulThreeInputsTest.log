@@ -1,0 +1,586 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.*
+[==========] Running 288 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 288 tests from EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/0
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/0 (193 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/1
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/1 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/2
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/2 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/3
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/3 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/4
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/4 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/5
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/5 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/6
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/6 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/7
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/7 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/8
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/8 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/9
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/9 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/10
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/10 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/11
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/11 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/12
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/12 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/13
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/13 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/14
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/14 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/15
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/15 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/16
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/16 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/17
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/17 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/18
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/18 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/19
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/19 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/20
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/20 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/21
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/21 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/22
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/22 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/23
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/23 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/24
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/24 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/25
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/25 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/26
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/26 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/27
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/27 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/28
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/28 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/29
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/29 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/30
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/30 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/31
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/31 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/32
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/32 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/33
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/33 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/34
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/34 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/35
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/35 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/36
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/36 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/37
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/37 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/38
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/38 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/39
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/39 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/40
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/40 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/41
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/41 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/42
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/42 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/43
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/43 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/44
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/44 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/45
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/45 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/46
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/46 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/47
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/47 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/48
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/48 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/49
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/49 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/50
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/50 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/51
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/51 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/52
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/52 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/53
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/53 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/54
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/54 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/55
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/55 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/56
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/56 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/57
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/57 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/58
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/58 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/59
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/59 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/60
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/60 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/61
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/61 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/62
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/62 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/63
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/63 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/64
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/64 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/65
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/65 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/66
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/66 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/67
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/67 (5 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/68
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/68 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/69
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/69 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/70
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/70 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/71
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/71 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/72
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/72 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/73
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/73 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/74
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/74 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/75
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/75 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/76
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/76 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/77
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/77 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/78
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/78 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/79
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/79 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/80
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/80 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/81
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/81 (5 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/82
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/82 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/83
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/83 (5 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/84
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/84 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/85
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/85 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/86
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/86 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/87
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/87 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/88
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/88 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/89
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/89 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/90
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/90 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/91
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/91 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/92
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/92 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/93
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/93 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/94
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/94 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/95
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/95 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/96
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/96 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/97
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/97 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/98
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/98 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/99
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/99 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/100
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/100 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/101
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/101 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/102
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/102 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/103
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/103 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/104
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/104 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/105
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/105 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/106
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/106 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/107
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/107 (5 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/108
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/108 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/109
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/109 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/110
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/110 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/111
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/111 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/112
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/112 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/113
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/113 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/114
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/114 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/115
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/115 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/116
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/116 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/117
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/117 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/118
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/118 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/119
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/119 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/120
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/120 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/121
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/121 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/122
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/122 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/123
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/123 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/124
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/124 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/125
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/125 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/126
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/126 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/127
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/127 (5 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/128
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/128 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/129
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/129 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/130
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/130 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/131
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/131 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/132
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/132 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/133
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/133 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/134
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/134 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/135
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/135 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/136
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/136 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/137
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/137 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/138
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/138 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/139
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/139 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/140
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/140 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/141
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/141 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/142
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/142 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/143
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/143 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/144
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/144 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/145
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/145 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/146
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/146 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/147
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/147 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/148
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/148 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/149
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/149 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/150
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/150 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/151
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/151 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/152
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/152 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/153
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/153 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/154
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/154 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/155
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/155 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/156
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/156 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/157
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/157 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/158
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/158 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/159
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/159 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/160
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/160 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/161
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/161 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/162
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/162 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/163
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/163 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/164
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/164 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/165
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/165 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/166
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/166 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/167
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/167 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/168
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/168 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/169
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/169 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/170
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/170 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/171
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/171 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/172
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/172 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/173
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/173 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/174
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/174 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/175
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/175 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/176
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/176 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/177
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/177 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/178
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/178 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/179
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/179 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/180
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/180 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/181
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/181 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/182
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/182 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/183
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/183 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/184
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/184 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/185
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/185 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/186
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/186 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/187
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/187 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/188
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/188 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/189
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/189 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/190
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/190 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/191
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/191 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/192
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/192 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/193
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/193 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/194
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/194 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/195
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/195 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/196
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/196 (5 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/197
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/197 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/198
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/198 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/199
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/199 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/200
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/200 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/201
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/201 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/202
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/202 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/203
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/203 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/204
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/204 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/205
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/205 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/206
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/206 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/207
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/207 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/208
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/208 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/209
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/209 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/210
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/210 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/211
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/211 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/212
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/212 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/213
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/213 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/214
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/214 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/215
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/215 (5 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/216
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/216 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/217
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/217 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/218
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/218 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/219
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/219 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/220
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/220 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/221
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/221 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/222
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/222 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/223
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/223 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/224
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/224 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/225
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/225 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/226
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/226 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/227
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/227 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/228
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/228 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/229
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/229 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/230
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/230 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/231
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/231 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/232
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/232 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/233
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/233 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/234
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/234 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/235
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/235 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/236
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/236 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/237
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/237 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/238
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/238 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/239
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/239 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/240
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/240 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/241
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/241 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/242
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/242 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/243
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/243 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/244
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/244 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/245
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/245 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/246
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/246 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/247
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/247 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/248
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/248 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/249
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/249 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/250
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/250 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/251
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/251 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/252
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/252 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/253
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/253 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/254
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/254 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/255
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/255 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/256
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/256 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/257
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/257 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/258
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/258 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/259
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/259 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/260
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/260 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/261
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/261 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/262
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/262 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/263
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/263 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/264
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/264 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/265
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/265 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/266
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/266 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/267
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/267 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/268
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/268 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/269
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/269 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/270
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/270 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/271
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/271 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/272
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/272 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/273
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/273 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/274
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/274 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/275
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/275 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/276
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/276 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/277
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/277 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/278
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/278 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/279
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/279 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/280
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/280 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/281
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/281 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/282
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/282 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/283
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/283 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/284
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/284 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/285
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/285 (3 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/286
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/286 (4 ms)
+[ RUN      ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/287
+[       OK ] EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest.EinsumTransposeMatMulThreeInputsTestSuite/287 (4 ms)
+[----------] 288 tests from EinsumTransposeMatMulThreeInputsTests/EinsumTransposeMatMulThreeInputsTest (1530 ms total)
+
+[----------] Global test environment tear-down
+[==========] 288 tests from 1 test suite ran. (1536 ms total)
+[  PASSED  ] 288 tests.

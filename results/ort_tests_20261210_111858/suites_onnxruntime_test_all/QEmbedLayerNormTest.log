@@ -1,0 +1,22 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = QEmbedLayerNormTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from QEmbedLayerNormTest
+[ RUN      ] QEmbedLayerNormTest.EmbedLayerNormBatch1
+[       OK ] QEmbedLayerNormTest.EmbedLayerNormBatch1 (217 ms)
+[ RUN      ] QEmbedLayerNormTest.EmbedLayerNormBatch1_Float16
+[       OK ] QEmbedLayerNormTest.EmbedLayerNormBatch1_Float16 (15 ms)
+[ RUN      ] QEmbedLayerNormTest.EmbedLayerNormBatch2
+[       OK ] QEmbedLayerNormTest.EmbedLayerNormBatch2 (15 ms)
+[ RUN      ] QEmbedLayerNormTest.EmbedLayerNormBatch2_NoMask
+[       OK ] QEmbedLayerNormTest.EmbedLayerNormBatch2_NoMask (14 ms)
+[ RUN      ] QEmbedLayerNormTest.EmbedLayerNormLargeBatchSmallHiddenSize
+[       OK ] QEmbedLayerNormTest.EmbedLayerNormLargeBatchSmallHiddenSize (14 ms)
+[ RUN      ] QEmbedLayerNormTest.EmbedLayerNormBatch_Distill
+[       OK ] QEmbedLayerNormTest.EmbedLayerNormBatch_Distill (14 ms)
+[----------] 6 tests from QEmbedLayerNormTest (297 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (301 ms total)
+[  PASSED  ] 6 tests.

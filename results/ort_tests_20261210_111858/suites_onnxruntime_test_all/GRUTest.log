@@ -1,0 +1,68 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GRUTest.*
+[==========] Running 29 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 29 tests from GRUTest
+[ RUN      ] GRUTest.ForwardDefaultActivationsSimpleWeightsNoBiasTwoRows
+[       OK ] GRUTest.ForwardDefaultActivationsSimpleWeightsNoBiasTwoRows (212 ms)
+[ RUN      ] GRUTest.ReverseDefaultActivationsSimpleWeightsNoBiasTwoRows
+[       OK ] GRUTest.ReverseDefaultActivationsSimpleWeightsNoBiasTwoRows (10 ms)
+[ RUN      ] GRUTest.BidirectionalDefaultActivationsSimpleWeightsNoBias
+[       OK ] GRUTest.BidirectionalDefaultActivationsSimpleWeightsNoBias (12 ms)
+[ RUN      ] GRUTest.BidirectionalDefaultActivationsSimpleWeightsNoBiasLinearBeforeReset
+[       OK ] GRUTest.BidirectionalDefaultActivationsSimpleWeightsNoBiasLinearBeforeReset (10 ms)
+[ RUN      ] GRUTest.ForwardDefaultActivationsSimpleWeightsWithBiasBatchParallel
+[       OK ] GRUTest.ForwardDefaultActivationsSimpleWeightsWithBiasBatchParallel (7 ms)
+[ RUN      ] GRUTest.ForwardDefaultActivationsSimpleWeightsWithBiasBatchParallelLinearBeforeReset
+[       OK ] GRUTest.ForwardDefaultActivationsSimpleWeightsWithBiasBatchParallelLinearBeforeReset (5 ms)
+[ RUN      ] GRUTest.ReverseDefaultActivationsSimpleWeightsWithBiasBatchParallelLinearBeforeReset
+[       OK ] GRUTest.ReverseDefaultActivationsSimpleWeightsWithBiasBatchParallelLinearBeforeReset (5 ms)
+[ RUN      ] GRUTest.ForwardDefaultActivationsSimpleWeightsWithBiasLinearBeforeReset
+[       OK ] GRUTest.ForwardDefaultActivationsSimpleWeightsWithBiasLinearBeforeReset (5 ms)
+[ RUN      ] GRUTest.ReverseDefaultActivationsSimpleWeightsWithBiasLinearBeforeReset
+[       OK ] GRUTest.ReverseDefaultActivationsSimpleWeightsWithBiasLinearBeforeReset (5 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpForwardBasic
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpForwardBasic (13 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpBackwardBasic
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpBackwardBasic (10 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpBidirectionalBasic
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpBidirectionalBasic (11 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpForwardActivation
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpForwardActivation (10 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpForwardInitialHiddenState
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpForwardInitialHiddenState (10 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpForwardBatch
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpForwardBatch (10 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpForwardBatchLinearBeforeReset
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpForwardBatchLinearBeforeReset (11 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpGrowBatchSequenceLength
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpGrowBatchSequenceLength (19 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpGrowBatchSequenceLengthLinearBeforeReset
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpGrowBatchSequenceLengthLinearBeforeReset (20 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpSequenceLengthWithBidirectionalLinearBeforeResetB1
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpSequenceLengthWithBidirectionalLinearBeforeResetB1 (10 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpSequenceLengthWithBidirectionalLinearBeforeResetB2
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpSequenceLengthWithBidirectionalLinearBeforeResetB2 (10 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpSequenceLengthWithBidirectionalLinearBeforeReset
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpSequenceLengthWithBidirectionalLinearBeforeReset (10 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpShorterSeqInMiddle
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpShorterSeqInMiddle (11 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpZeroSeqInMiddle
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpZeroSeqInMiddle (11 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpSequenceLengthWithPartialZero
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpSequenceLengthWithPartialZero (10 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpSequenceLengthShorterThanInputSequenceLength
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpSequenceLengthShorterThanInputSequenceLength (10 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpSequenceLengthAllZeros
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpSequenceLengthAllZeros (9 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUOpSingleBatchMultipleHiddenThreads
+[       OK ] GRUTest.ONNXRuntime_TestGRUOpSingleBatchMultipleHiddenThreads (13 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUPositiveActivationClipping
+[       OK ] GRUTest.ONNXRuntime_TestGRUPositiveActivationClipping (11 ms)
+[ RUN      ] GRUTest.ONNXRuntime_TestGRUPositiveActivationAlphaBeta
+[       OK ] GRUTest.ONNXRuntime_TestGRUPositiveActivationAlphaBeta (13 ms)
+[----------] 29 tests from GRUTest (537 ms total)
+
+[----------] Global test environment tear-down
+[==========] 29 tests from 1 test suite ran. (542 ms total)
+[  PASSED  ] 29 tests.

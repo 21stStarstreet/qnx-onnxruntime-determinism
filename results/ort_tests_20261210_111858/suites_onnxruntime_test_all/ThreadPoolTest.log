@@ -1,0 +1,152 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ThreadPoolTest.*
+[==========] Running 71 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 71 tests from ThreadPoolTest
+[ RUN      ] ThreadPoolTest.TestParallelFor_0_Thread_NoTask
+[       OK ] ThreadPoolTest.TestParallelFor_0_Thread_NoTask (0 ms)
+[ RUN      ] ThreadPoolTest.TestParallelFor_0_Thread_50_Task
+[       OK ] ThreadPoolTest.TestParallelFor_0_Thread_50_Task (0 ms)
+[ RUN      ] ThreadPoolTest.TestParallelFor_2_Thread_NoTask
+[       OK ] ThreadPoolTest.TestParallelFor_2_Thread_NoTask (3 ms)
+[ RUN      ] ThreadPoolTest.TestParallelFor_2_Thread_50_Task
+[       OK ] ThreadPoolTest.TestParallelFor_2_Thread_50_Task (2 ms)
+[ RUN      ] ThreadPoolTest.TestParallelFor_1_Thread_50_Task
+[       OK ] ThreadPoolTest.TestParallelFor_1_Thread_50_Task (0 ms)
+[ RUN      ] ThreadPoolTest.TestBatchParallelFor_0_Thread_50_Task_10_Batch
+[       OK ] ThreadPoolTest.TestBatchParallelFor_0_Thread_50_Task_10_Batch (0 ms)
+[ RUN      ] ThreadPoolTest.TestBatchParallelFor_2_Thread_50_Task_10_Batch
+[       OK ] ThreadPoolTest.TestBatchParallelFor_2_Thread_50_Task_10_Batch (1 ms)
+[ RUN      ] ThreadPoolTest.TestBatchParallelFor_2_Thread_50_Task_0_Batch
+[       OK ] ThreadPoolTest.TestBatchParallelFor_2_Thread_50_Task_0_Batch (0 ms)
+[ RUN      ] ThreadPoolTest.TestBatchParallelFor_2_Thread_50_Task_1_Batch
+[       OK ] ThreadPoolTest.TestBatchParallelFor_2_Thread_50_Task_1_Batch (1 ms)
+[ RUN      ] ThreadPoolTest.TestBatchParallelFor_2_Thread_50_Task_100_Batch
+[       OK ] ThreadPoolTest.TestBatchParallelFor_2_Thread_50_Task_100_Batch (1 ms)
+[ RUN      ] ThreadPoolTest.TestBatchParallelFor_2_Thread_81_Task_20_Batch
+[       OK ] ThreadPoolTest.TestBatchParallelFor_2_Thread_81_Task_20_Batch (1 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_0Thread_1Conc_0Tasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_0Thread_1Conc_0Tasks (0 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_1Conc_0Tasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_1Conc_0Tasks (0 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_1Conc_1Tasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_1Conc_1Tasks (0 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_1Conc_8Tasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_1Conc_8Tasks (0 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_1Conc_1MTasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_1Conc_1MTasks (1180 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_4Conc_0Tasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_4Conc_0Tasks (0 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_4Conc_1Tasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_4Conc_1Tasks (0 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_4Conc_8Tasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_4Conc_8Tasks (0 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_4Conc_1MTasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_1Thread_4Conc_1MTasks (4730 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_1Conc_0Tasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_1Conc_0Tasks (32 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_1Conc_1Tasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_1Conc_1Tasks (31 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_1Conc_8Tasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_1Conc_8Tasks (37 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_1Conc_1MTasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_1Conc_1MTasks (192141 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_0Tasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_0Tasks (69 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_0Tasks_dynamic_block_base_1
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_0Tasks_dynamic_block_base_1 (70 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_0Tasks_dynamic_block_base_4
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_0Tasks_dynamic_block_base_4 (62 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_0Tasks_dynamic_block_base_16
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_0Tasks_dynamic_block_base_16 (73 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_0Tasks_dynamic_block_base_128
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_0Tasks_dynamic_block_base_128 (57 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1Tasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1Tasks (59 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1Tasks_dynamic_block_base_1
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1Tasks_dynamic_block_base_1 (55 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1Tasks_dynamic_block_base_4
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1Tasks_dynamic_block_base_4 (66 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1Tasks_dynamic_block_base_16
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1Tasks_dynamic_block_base_16 (74 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1Tasks_dynamic_block_base_128
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1Tasks_dynamic_block_base_128 (72 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_8Tasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_8Tasks (71 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_8Tasks_dynamic_block_base_1
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_8Tasks_dynamic_block_base_1 (71 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_8Tasks_dynamic_block_base_4
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_8Tasks_dynamic_block_base_4 (67 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_8Tasks_dynamic_block_base_16
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_8Tasks_dynamic_block_base_16 (66 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_8Tasks_dynamic_block_base_128
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_8Tasks_dynamic_block_base_128 (64 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1MTasks
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1MTasks (179462 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1MTasks_dynamic_block_base_1
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1MTasks_dynamic_block_base_1 (78401 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1MTasks_dynamic_block_base_4
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1MTasks_dynamic_block_base_4 (76798 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1MTasks_dynamic_block_base_16
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1MTasks_dynamic_block_base_16 (179412 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1MTasks_dynamic_block_base_16_hybrid
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1MTasks_dynamic_block_base_16_hybrid (175277 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1MTasks_dynamic_block_base_128
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1MTasks_dynamic_block_base_128 (159924 ms)
+[ RUN      ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1MTasks_dynamic_block_base_128_hybrid
+[       OK ] ThreadPoolTest.TestConcurrentParallelFor_4Thread_4Conc_1MTasks_dynamic_block_base_128_hybrid (191926 ms)
+[ RUN      ] ThreadPoolTest.TestBurstScheduling_0Tasks
+[       OK ] ThreadPoolTest.TestBurstScheduling_0Tasks (9 ms)
+[ RUN      ] ThreadPoolTest.TestBurstScheduling_1Task
+[       OK ] ThreadPoolTest.TestBurstScheduling_1Task (7 ms)
+[ RUN      ] ThreadPoolTest.TestBurstScheduling_16Tasks
+[       OK ] ThreadPoolTest.TestBurstScheduling_16Tasks (10 ms)
+[ RUN      ] ThreadPoolTest.TestBurstScheduling_65536Task
+[       OK ] ThreadPoolTest.TestBurstScheduling_65536Task (233 ms)
+[ RUN      ] ThreadPoolTest.TestPoolCreation_1Iter
+[       OK ] ThreadPoolTest.TestPoolCreation_1Iter (6 ms)
+[ RUN      ] ThreadPoolTest.TestPoolCreation_10Iter
+[       OK ] ThreadPoolTest.TestPoolCreation_10Iter (83 ms)
+[ RUN      ] ThreadPoolTest.TestPoolCreation_100Iter
+[       OK ] ThreadPoolTest.TestPoolCreation_100Iter (649 ms)
+[ RUN      ] ThreadPoolTest.TestMultiLoopSections_0Thread_0Loop
+[       OK ] ThreadPoolTest.TestMultiLoopSections_0Thread_0Loop (0 ms)
+[ RUN      ] ThreadPoolTest.TestMultiLoopSections_0Thread_1Loop
+[       OK ] ThreadPoolTest.TestMultiLoopSections_0Thread_1Loop (1 ms)
+[ RUN      ] ThreadPoolTest.TestMultiLoopSections_0Thread_100Loop
+[       OK ] ThreadPoolTest.TestMultiLoopSections_0Thread_100Loop (101 ms)
+[ RUN      ] ThreadPoolTest.TestMultiLoopSections_1Thread_0Loop
+[       OK ] ThreadPoolTest.TestMultiLoopSections_1Thread_0Loop (0 ms)
+[ RUN      ] ThreadPoolTest.TestMultiLoopSections_1Thread_1Loop
+[       OK ] ThreadPoolTest.TestMultiLoopSections_1Thread_1Loop (1 ms)
+[ RUN      ] ThreadPoolTest.TestMultiLoopSections_1Thread_2Loop
+[       OK ] ThreadPoolTest.TestMultiLoopSections_1Thread_2Loop (2 ms)
+[ RUN      ] ThreadPoolTest.TestMultiLoopSections_2Thread_0Loop
+[       OK ] ThreadPoolTest.TestMultiLoopSections_2Thread_0Loop (5 ms)
+[ RUN      ] ThreadPoolTest.TestMultiLoopSections_2Thread_1Loop
+[       OK ] ThreadPoolTest.TestMultiLoopSections_2Thread_1Loop (84 ms)
+[ RUN      ] ThreadPoolTest.TestMultiLoopSections_2Thread_2Loop
+[       OK ] ThreadPoolTest.TestMultiLoopSections_2Thread_2Loop (204 ms)
+[ RUN      ] ThreadPoolTest.TestMultiLoopSections_2Thread_100Loop
+[       OK ] ThreadPoolTest.TestMultiLoopSections_2Thread_100Loop (10362 ms)
+[ RUN      ] ThreadPoolTest.TestMultiLoopSections_4Thread_1Loop
+[       OK ] ThreadPoolTest.TestMultiLoopSections_4Thread_1Loop (233 ms)
+[ RUN      ] ThreadPoolTest.TestMultiLoopSections_4Thread_10Loop
+[       OK ] ThreadPoolTest.TestMultiLoopSections_4Thread_10Loop (2324 ms)
+[ RUN      ] ThreadPoolTest.TestMultiLoopSections_4Thread_100Loop
+[       OK ] ThreadPoolTest.TestMultiLoopSections_4Thread_100Loop (22035 ms)
+[ RUN      ] ThreadPoolTest.TestStagedMultiLoopSections_4Thread_1Loop
+[       OK ] ThreadPoolTest.TestStagedMultiLoopSections_4Thread_1Loop (37 ms)
+[ RUN      ] ThreadPoolTest.TestStagedMultiLoopSections_4Thread_10Loop
+[       OK ] ThreadPoolTest.TestStagedMultiLoopSections_4Thread_10Loop (41 ms)
+[ RUN      ] ThreadPoolTest.TestStagedMultiLoopSections_4Thread_100Loop
+[       OK ] ThreadPoolTest.TestStagedMultiLoopSections_4Thread_100Loop (35 ms)
+[ RUN      ] ThreadPoolTest.TestAffinityStringMisshaped
+[       OK ] ThreadPoolTest.TestAffinityStringMisshaped (10 ms)
+[ RUN      ] ThreadPoolTest.TestAffinityStringWellShaped
+[       OK ] ThreadPoolTest.TestAffinityStringWellShaped (0 ms)
+[----------] 71 tests from ThreadPoolTest (1276909 ms total)
+
+[----------] Global test environment tear-down
+[==========] 71 tests from 1 test suite ran. (1276914 ms total)
+[  PASSED  ] 71 tests.

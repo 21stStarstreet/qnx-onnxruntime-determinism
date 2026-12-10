@@ -1,0 +1,16 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = KernelTypeStrResolverUtilsTest.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from KernelTypeStrResolverUtilsTest
+[ RUN      ] KernelTypeStrResolverUtilsTest.VerifyLayoutTransformationRequiredOpsResolver
+[       OK ] KernelTypeStrResolverUtilsTest.VerifyLayoutTransformationRequiredOpsResolver (6 ms)
+[ DISABLED ] KernelTypeStrResolverUtilsTest.DISABLED_PrintExpectedLayoutTransformationRequiredOpsResolverByteArray
+[----------] 1 test from KernelTypeStrResolverUtilsTest (7 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (11 ms total)
+[  PASSED  ] 1 test.
+
+  YOU HAVE 1 DISABLED TEST
+

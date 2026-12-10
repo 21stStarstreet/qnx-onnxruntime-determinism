@@ -1,0 +1,28 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = GemmOpTest.*
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from GemmOpTest
+[ RUN      ] GemmOpTest.GemmNoTrans_f16
+[0;93m2026-12-10 06:34:36.093797 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:34:36.100513 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[0;93m2026-12-10 06:34:36.102364 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] GemmOpTest.GemmNoTrans_f16 (174 ms)
+[ RUN      ] GemmOpTest.GemmTransB_f16
+[0;93m2026-12-10 06:34:36.105982 [W:onnxruntime:Default, base_tester.cc:838 ExecuteModelForEps] registered execution providers CPUExecutionProvider  were unable to run the model.[m
+[       OK ] GemmOpTest.GemmTransB_f16 (2 ms)
+[ RUN      ] GemmOpTest.SharedPrepackedWeights
+[       OK ] GemmOpTest.SharedPrepackedWeights (83 ms)
+[ RUN      ] GemmOpTest.GemmOptimizePacked
+[       OK ] GemmOpTest.GemmOptimizePacked (683 ms)
+[ RUN      ] GemmOpTest.GemmOptimizePackedTransA
+[       OK ] GemmOpTest.GemmOptimizePackedTransA (952 ms)
+[ RUN      ] GemmOpTest.GemmOptimizePackedTransB
+[       OK ] GemmOpTest.GemmOptimizePackedTransB (889 ms)
+[ RUN      ] GemmOpTest.GemmOptimizePackedTransAB
+[       OK ] GemmOpTest.GemmOptimizePackedTransAB (998 ms)
+[----------] 7 tests from GemmOpTest (3791 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (3797 ms total)
+[  PASSED  ] 7 tests.

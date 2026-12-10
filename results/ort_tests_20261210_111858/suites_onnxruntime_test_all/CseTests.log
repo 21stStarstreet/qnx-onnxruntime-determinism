@@ -1,0 +1,24 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = CseTests.*
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from CseTests
+[ RUN      ] CseTests.SimpleTest
+[       OK ] CseTests.SimpleTest (29 ms)
+[ RUN      ] CseTests.GraphOutput
+[       OK ] CseTests.GraphOutput (4 ms)
+[ RUN      ] CseTests.OptionalArgs
+[       OK ] CseTests.OptionalArgs (6 ms)
+[ RUN      ] CseTests.Random
+[       OK ] CseTests.Random (7 ms)
+[ RUN      ] CseTests.Subgraph
+[       OK ] CseTests.Subgraph (11 ms)
+[ RUN      ] CseTests.MergedValueAndGraphOutputAreOutputsOfSameNode
+[       OK ] CseTests.MergedValueAndGraphOutputAreOutputsOfSameNode (5 ms)
+[ RUN      ] CseTests.MergeConstants
+[       OK ] CseTests.MergeConstants (138 ms)
+[----------] 7 tests from CseTests (208 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (212 ms total)
+[  PASSED  ] 7 tests.

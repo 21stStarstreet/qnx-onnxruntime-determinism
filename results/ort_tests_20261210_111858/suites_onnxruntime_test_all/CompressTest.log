@@ -1,0 +1,32 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = CompressTest.*
+[==========] Running 11 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 11 tests from CompressTest
+[ RUN      ] CompressTest.Compress0
+[       OK ] CompressTest.Compress0 (181 ms)
+[ RUN      ] CompressTest.Compress1
+[       OK ] CompressTest.Compress1 (3 ms)
+[ RUN      ] CompressTest.Compress_3dims
+[       OK ] CompressTest.Compress_3dims (3 ms)
+[ RUN      ] CompressTest.Compress_condition_all_false
+[       OK ] CompressTest.Compress_condition_all_false (2 ms)
+[ RUN      ] CompressTest.Compress_3dims_has_extra_condition
+[       OK ] CompressTest.Compress_3dims_has_extra_condition (4 ms)
+[ RUN      ] CompressTest.Compress_3dims_has_extra_input
+[       OK ] CompressTest.Compress_3dims_has_extra_input (3 ms)
+[ RUN      ] CompressTest.Compress_default_axis
+[       OK ] CompressTest.Compress_default_axis (3 ms)
+[ RUN      ] CompressTest.Compress_default_axis_issue_9247_cumulative_sum_overflow
+[       OK ] CompressTest.Compress_default_axis_issue_9247_cumulative_sum_overflow (3 ms)
+[ RUN      ] CompressTest.Compress0_string
+[       OK ] CompressTest.Compress0_string (4 ms)
+[ RUN      ] CompressTest.Compress_default_axis_string
+[       OK ] CompressTest.Compress_default_axis_string (3 ms)
+[ RUN      ] CompressTest.Compress_3dims_neg_axis
+[       OK ] CompressTest.Compress_3dims_neg_axis (5 ms)
+[----------] 11 tests from CompressTest (228 ms total)
+
+[----------] Global test environment tear-down
+[==========] 11 tests from 1 test suite ran. (233 ms total)
+[  PASSED  ] 11 tests.

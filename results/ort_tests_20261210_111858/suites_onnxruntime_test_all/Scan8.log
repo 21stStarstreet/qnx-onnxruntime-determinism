@@ -1,0 +1,42 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = Scan8.*
+[==========] Running 14 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 14 tests from Scan8
+[ RUN      ] Scan8.ShortSequenceOneInBatchOneLoopStateVar_NoShapeInMainGraph_TypeAndShapeInSubgraph
+[       OK ] Scan8.ShortSequenceOneInBatchOneLoopStateVar_NoShapeInMainGraph_TypeAndShapeInSubgraph (229 ms)
+[ RUN      ] Scan8.ShortSequenceOneInBatchOneLoopStateVar_ShapeInMainGraph_NoTypeAndShapeInSubgraph
+[       OK ] Scan8.ShortSequenceOneInBatchOneLoopStateVar_ShapeInMainGraph_NoTypeAndShapeInSubgraph (13 ms)
+[ RUN      ] Scan8.ShortSequenceOneInBatchOneLoopStateVar_NoShapeInMainGraph_NoTypeAndShapeInSubgraph
+[       OK ] Scan8.ShortSequenceOneInBatchOneLoopStateVar_NoShapeInMainGraph_NoTypeAndShapeInSubgraph (11 ms)
+[ RUN      ] Scan8.OnnxScalarLoopState
+[       OK ] Scan8.OnnxScalarLoopState (11 ms)
+[ RUN      ] Scan8.OuterScopeAccess_NoShapeInMainGraph_TypeAndShapeInSubgraph
+[       OK ] Scan8.OuterScopeAccess_NoShapeInMainGraph_TypeAndShapeInSubgraph (16 ms)
+[ RUN      ] Scan8.OuterScopeAccess_ShapeInMainGraph_NoTypeAndShapeInSubgraph
+[       OK ] Scan8.OuterScopeAccess_ShapeInMainGraph_NoTypeAndShapeInSubgraph (12 ms)
+[ RUN      ] Scan8.OuterScopeAccess_NoShapeInMainGraph_NoTypeAndShapeInSubgraph
+[       OK ] Scan8.OuterScopeAccess_NoShapeInMainGraph_NoTypeAndShapeInSubgraph (12 ms)
+[ RUN      ] Scan8.ShortSequenceTwoInBatchOneLoopStateVar
+[       OK ] Scan8.ShortSequenceTwoInBatchOneLoopStateVar (13 ms)
+[ RUN      ] Scan8.MixedSequenceLens
+[       OK ] Scan8.MixedSequenceLens (14 ms)
+[ RUN      ] Scan8.MixedSequenceLensReverse
+[       OK ] Scan8.MixedSequenceLensReverse (14 ms)
+[ RUN      ] Scan8.ShortSequenceTwoInBatchOneLoopStateVarReverseFirstInput
+[       OK ] Scan8.ShortSequenceTwoInBatchOneLoopStateVarReverseFirstInput (13 ms)
+[ RUN      ] Scan8.InvalidInput
+[1;31m2026-12-10 06:34:04.220207 [E:onnxruntime:Scan, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/controlflow/scan_utils.cc:72 void onnxruntime::scan::detail::ReadDirections(const onnxruntime::OpKernelInfo&, const std::__2::string&, onnxruntime::TensorShapeVector&, size_t) valid was false. Invalid values in 'directions'. 0 == forward. 1 == reverse.
+[m
+[1;31m2026-12-10 06:34:04.233666 [E:onnxruntime:Scan, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/controlflow/scan_utils.cc:65 void onnxruntime::scan::detail::ReadDirections(const onnxruntime::OpKernelInfo&, const std::__2::string&, onnxruntime::TensorShapeVector&, size_t) directions.size() == num_entries was false. Number of entries in 'directions' was 3 but expected 2
+[m
+[       OK ] Scan8.InvalidInput (31 ms)
+[ RUN      ] Scan8.MixedTypeInputs
+[       OK ] Scan8.MixedTypeInputs (16 ms)
+[ RUN      ] Scan8.UnknownDimInSubgraphOutput
+[       OK ] Scan8.UnknownDimInSubgraphOutput (11 ms)
+[----------] 14 tests from Scan8 (431 ms total)
+
+[----------] Global test environment tear-down
+[==========] 14 tests from 1 test suite ran. (435 ms total)
+[  PASSED  ] 14 tests.

@@ -1,0 +1,678 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = MathOpTest.*
+[==========] Running 329 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 329 tests from MathOpTest
+[ RUN      ] MathOpTest.AffineDefaultAttributes
+[       OK ] MathOpTest.AffineDefaultAttributes (187 ms)
+[ RUN      ] MathOpTest.Affine
+[       OK ] MathOpTest.Affine (4 ms)
+[ RUN      ] MathOpTest.Scale
+[       OK ] MathOpTest.Scale (4 ms)
+[ RUN      ] MathOpTest.Scale_Default
+[       OK ] MathOpTest.Scale_Default (4 ms)
+[ RUN      ] MathOpTest.Clip_6
+[0;93m2026-12-10 06:30:16.636488 [W:onnxruntime:Clip, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 6 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] MathOpTest.Clip_6 (10 ms)
+[ RUN      ] MathOpTest.Clip_Default
+[       OK ] MathOpTest.Clip_Default (4 ms)
+[ RUN      ] MathOpTest.Clip_Default_int8
+[       OK ] MathOpTest.Clip_Default_int8 (6 ms)
+[ RUN      ] MathOpTest.Clip_Default_uint8
+[       OK ] MathOpTest.Clip_Default_uint8 (5 ms)
+[ RUN      ] MathOpTest.Clip_Default_int64
+[       OK ] MathOpTest.Clip_Default_int64 (4 ms)
+[ RUN      ] MathOpTest.Clip_Default_uint64
+[       OK ] MathOpTest.Clip_Default_uint64 (4 ms)
+[ RUN      ] MathOpTest.Clip_MLFloat16
+[       OK ] MathOpTest.Clip_MLFloat16 (17 ms)
+[ RUN      ] MathOpTest.Clip_MLFloat16_NoMin_NoMax
+[       OK ] MathOpTest.Clip_MLFloat16_NoMin_NoMax (4 ms)
+[ RUN      ] MathOpTest.Clip_MLFloat16_NoMax
+[       OK ] MathOpTest.Clip_MLFloat16_NoMax (4 ms)
+[ RUN      ] MathOpTest.Clip_MLFloat16_NoMin
+[       OK ] MathOpTest.Clip_MLFloat16_NoMin (4 ms)
+[ RUN      ] MathOpTest.Clip_int32
+[       OK ] MathOpTest.Clip_int32 (5 ms)
+[ RUN      ] MathOpTest.Clip_uint32
+[       OK ] MathOpTest.Clip_uint32 (5 ms)
+[ RUN      ] MathOpTest.Clip
+[       OK ] MathOpTest.Clip (8 ms)
+[ RUN      ] MathOpTest.Clip_Relu6
+[       OK ] MathOpTest.Clip_Relu6 (8 ms)
+[ RUN      ] MathOpTest.Clip_Relu
+[       OK ] MathOpTest.Clip_Relu (8 ms)
+[ RUN      ] MathOpTest.Clip_Relu1
+[       OK ] MathOpTest.Clip_Relu1 (8 ms)
+[ RUN      ] MathOpTest.ClipDimWithZero
+[       OK ] MathOpTest.ClipDimWithZero (5 ms)
+[ RUN      ] MathOpTest.DimWithZeroHandling
+[       OK ] MathOpTest.DimWithZeroHandling (18 ms)
+[ RUN      ] MathOpTest.Add_int8
+[       OK ] MathOpTest.Add_int8 (5 ms)
+[ RUN      ] MathOpTest.Add_int16
+[       OK ] MathOpTest.Add_int16 (5 ms)
+[ RUN      ] MathOpTest.Add_int32
+[       OK ] MathOpTest.Add_int32 (5 ms)
+[ RUN      ] MathOpTest.Add_int64
+[       OK ] MathOpTest.Add_int64 (4 ms)
+[ RUN      ] MathOpTest.Add_uint8
+[       OK ] MathOpTest.Add_uint8 (4 ms)
+[ RUN      ] MathOpTest.Add_uint16
+[       OK ] MathOpTest.Add_uint16 (5 ms)
+[ RUN      ] MathOpTest.Add_uint32
+[       OK ] MathOpTest.Add_uint32 (4 ms)
+[ RUN      ] MathOpTest.Add_uint64
+[       OK ] MathOpTest.Add_uint64 (4 ms)
+[ RUN      ] MathOpTest.Add_float
+[       OK ] MathOpTest.Add_float (4 ms)
+[ RUN      ] MathOpTest.Add_double
+[       OK ] MathOpTest.Add_double (5 ms)
+[ RUN      ] MathOpTest.Add_Broadcast_Axis
+[       OK ] MathOpTest.Add_Broadcast_Axis (4 ms)
+[ RUN      ] MathOpTest.Add_Broadcast_MultidirectionalAB
+[       OK ] MathOpTest.Add_Broadcast_MultidirectionalAB (5 ms)
+[ RUN      ] MathOpTest.Add_Broadcast_MultidirectionalBA
+[       OK ] MathOpTest.Add_Broadcast_MultidirectionalBA (3 ms)
+[ RUN      ] MathOpTest.Add_Broadcast_0x0
+[       OK ] MathOpTest.Add_Broadcast_0x0 (3 ms)
+[ RUN      ] MathOpTest.Add_Broadcast_0x1
+[       OK ] MathOpTest.Add_Broadcast_0x1 (7 ms)
+[ RUN      ] MathOpTest.Add_Broadcast_1x0
+[       OK ] MathOpTest.Add_Broadcast_1x0 (7 ms)
+[ RUN      ] MathOpTest.Add_Broadcast_1x1
+[       OK ] MathOpTest.Add_Broadcast_1x1 (4 ms)
+[ RUN      ] MathOpTest.Add_Broadcast_3x2_3x1
+[       OK ] MathOpTest.Add_Broadcast_3x2_3x1 (3 ms)
+[ RUN      ] MathOpTest.Add_Broadcast_2x2x2_1x2x2
+[       OK ] MathOpTest.Add_Broadcast_2x2x2_1x2x2 (4 ms)
+[ RUN      ] MathOpTest.Add_Broadcast_2x1x4_1x3x1
+[       OK ] MathOpTest.Add_Broadcast_2x1x4_1x3x1 (4 ms)
+[ RUN      ] MathOpTest.Add_Broadcast_2x1x1_3x4
+[       OK ] MathOpTest.Add_Broadcast_2x1x1_3x4 (4 ms)
+[ RUN      ] MathOpTest.Add_Invalid_Broadcast
+[1;31m2026-12-10 06:30:16.901572 [E:onnxruntime:Add, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Add node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/math/element_wise_ops.h:560 void onnxruntime::BroadcastIterator::Append(ptrdiff_t, ptrdiff_t) axis == 1 || axis == largest was false. Attempting to broadcast an axis by a dimension other than 1. 2 by 3
+[m
+[1;31m2026-12-10 06:30:16.905827 [E:onnxruntime:Add, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Add node. Name:'node1' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/math/element_wise_ops.h:560 void onnxruntime::BroadcastIterator::Append(ptrdiff_t, ptrdiff_t) axis == 1 || axis == largest was false. Attempting to broadcast an axis by a dimension other than 1. 2 by 3
+[m
+[       OK ] MathOpTest.Add_Invalid_Broadcast (11 ms)
+[ RUN      ] MathOpTest.Sub_int8
+[       OK ] MathOpTest.Sub_int8 (4 ms)
+[ RUN      ] MathOpTest.Sub_int16
+[       OK ] MathOpTest.Sub_int16 (5 ms)
+[ RUN      ] MathOpTest.Sub_int32
+[       OK ] MathOpTest.Sub_int32 (4 ms)
+[ RUN      ] MathOpTest.Sub_int64
+[       OK ] MathOpTest.Sub_int64 (4 ms)
+[ RUN      ] MathOpTest.Sub_uint8
+[       OK ] MathOpTest.Sub_uint8 (4 ms)
+[ RUN      ] MathOpTest.Sub_uint16
+[       OK ] MathOpTest.Sub_uint16 (6 ms)
+[ RUN      ] MathOpTest.Sub_uint32
+[       OK ] MathOpTest.Sub_uint32 (5 ms)
+[ RUN      ] MathOpTest.Sub_uint64
+[       OK ] MathOpTest.Sub_uint64 (5 ms)
+[ RUN      ] MathOpTest.Sub_float
+[       OK ] MathOpTest.Sub_float (4 ms)
+[ RUN      ] MathOpTest.Sub_double
+[       OK ] MathOpTest.Sub_double (4 ms)
+[ RUN      ] MathOpTest.Sub_Broadcast_Scalar
+[       OK ] MathOpTest.Sub_Broadcast_Scalar (8 ms)
+[ RUN      ] MathOpTest.Mul_int8
+[       OK ] MathOpTest.Mul_int8 (5 ms)
+[ RUN      ] MathOpTest.Mul_int16
+[       OK ] MathOpTest.Mul_int16 (4 ms)
+[ RUN      ] MathOpTest.Mul_int32
+[       OK ] MathOpTest.Mul_int32 (4 ms)
+[ RUN      ] MathOpTest.Mul_int64
+[       OK ] MathOpTest.Mul_int64 (4 ms)
+[ RUN      ] MathOpTest.Mul_uint8
+[       OK ] MathOpTest.Mul_uint8 (5 ms)
+[ RUN      ] MathOpTest.Mul_uint16
+[       OK ] MathOpTest.Mul_uint16 (5 ms)
+[ RUN      ] MathOpTest.Mul_uint32
+[       OK ] MathOpTest.Mul_uint32 (4 ms)
+[ RUN      ] MathOpTest.Mul_uint64
+[       OK ] MathOpTest.Mul_uint64 (4 ms)
+[ RUN      ] MathOpTest.Mul_float
+[       OK ] MathOpTest.Mul_float (3 ms)
+[ RUN      ] MathOpTest.Mul_double
+[       OK ] MathOpTest.Mul_double (5 ms)
+[ RUN      ] MathOpTest.Div_int8
+[       OK ] MathOpTest.Div_int8 (4 ms)
+[ RUN      ] MathOpTest.Div_int16
+[       OK ] MathOpTest.Div_int16 (5 ms)
+[ RUN      ] MathOpTest.Div_int32
+[       OK ] MathOpTest.Div_int32 (4 ms)
+[ RUN      ] MathOpTest.Div_int64
+[       OK ] MathOpTest.Div_int64 (4 ms)
+[ RUN      ] MathOpTest.Div_uint8
+[       OK ] MathOpTest.Div_uint8 (4 ms)
+[ RUN      ] MathOpTest.Div_uint16
+[       OK ] MathOpTest.Div_uint16 (5 ms)
+[ RUN      ] MathOpTest.Div_uint32
+[       OK ] MathOpTest.Div_uint32 (4 ms)
+[ RUN      ] MathOpTest.Div_uint64
+[       OK ] MathOpTest.Div_uint64 (4 ms)
+[ RUN      ] MathOpTest.Div_float
+[       OK ] MathOpTest.Div_float (4 ms)
+[ RUN      ] MathOpTest.Div_double
+[       OK ] MathOpTest.Div_double (4 ms)
+[ RUN      ] MathOpTest.Abs
+[       OK ] MathOpTest.Abs (4 ms)
+[ RUN      ] MathOpTest.Abs_int8
+[       OK ] MathOpTest.Abs_int8 (5 ms)
+[ RUN      ] MathOpTest.Abs_int32
+[       OK ] MathOpTest.Abs_int32 (4 ms)
+[ RUN      ] MathOpTest.Neg_float
+[       OK ] MathOpTest.Neg_float (3 ms)
+[ RUN      ] MathOpTest.Neg_double
+[       OK ] MathOpTest.Neg_double (4 ms)
+[ RUN      ] MathOpTest.Neg_int8
+[       OK ] MathOpTest.Neg_int8 (4 ms)
+[ RUN      ] MathOpTest.Neg_int16
+[       OK ] MathOpTest.Neg_int16 (3 ms)
+[ RUN      ] MathOpTest.Neg_int32
+[       OK ] MathOpTest.Neg_int32 (4 ms)
+[ RUN      ] MathOpTest.Neg_int64
+[       OK ] MathOpTest.Neg_int64 (4 ms)
+[ RUN      ] MathOpTest.Floor
+[       OK ] MathOpTest.Floor (4 ms)
+[ RUN      ] MathOpTest.Floor_double
+[       OK ] MathOpTest.Floor_double (4 ms)
+[ RUN      ] MathOpTest.Ceil
+[       OK ] MathOpTest.Ceil (3 ms)
+[ RUN      ] MathOpTest.Ceil_double
+[       OK ] MathOpTest.Ceil_double (4 ms)
+[ RUN      ] MathOpTest.Reciprocal
+[       OK ] MathOpTest.Reciprocal (4 ms)
+[ RUN      ] MathOpTest.Reciprocal_double
+[       OK ] MathOpTest.Reciprocal_double (5 ms)
+[ RUN      ] MathOpTest.Sqrt_Float
+[       OK ] MathOpTest.Sqrt_Float (4 ms)
+[ RUN      ] MathOpTest.Sqrt_Double
+[       OK ] MathOpTest.Sqrt_Double (4 ms)
+[ RUN      ] MathOpTest.Pow_Float
+[       OK ] MathOpTest.Pow_Float (4 ms)
+[ RUN      ] MathOpTest.Pow_Double
+[       OK ] MathOpTest.Pow_Double (4 ms)
+[ RUN      ] MathOpTest.Pow_Broadcast_Scalar0
+[       OK ] MathOpTest.Pow_Broadcast_Scalar0 (4 ms)
+[ RUN      ] MathOpTest.Pow_Broadcast_Scalar1
+[       OK ] MathOpTest.Pow_Broadcast_Scalar1 (4 ms)
+[ RUN      ] MathOpTest.Pow_Float_12
+[       OK ] MathOpTest.Pow_Float_12 (4 ms)
+[ RUN      ] MathOpTest.Pow_Float_15
+[       OK ] MathOpTest.Pow_Float_15 (5 ms)
+[ RUN      ] MathOpTest.Pow_Double_12
+[       OK ] MathOpTest.Pow_Double_12 (4 ms)
+[ RUN      ] MathOpTest.Pow_Broadcast_Scalar0_12
+[       OK ] MathOpTest.Pow_Broadcast_Scalar0_12 (4 ms)
+[ RUN      ] MathOpTest.Pow_Broadcast_Scalar1_12
+[       OK ] MathOpTest.Pow_Broadcast_Scalar1_12 (3 ms)
+[ RUN      ] MathOpTest.Pow_Broadcast_Scalar1_float_int32_12
+[       OK ] MathOpTest.Pow_Broadcast_Scalar1_float_int32_12 (3 ms)
+[ RUN      ] MathOpTest.Pow_float_int64
+[       OK ] MathOpTest.Pow_float_int64 (4 ms)
+[ RUN      ] MathOpTest.Pow_int64_float
+[       OK ] MathOpTest.Pow_int64_float (4 ms)
+[ RUN      ] MathOpTest.Pow_float_int32
+[       OK ] MathOpTest.Pow_float_int32 (4 ms)
+[ RUN      ] MathOpTest.Pow_int32_float
+[       OK ] MathOpTest.Pow_int32_float (4 ms)
+[ RUN      ] MathOpTest.Pow_int64_double
+[       OK ] MathOpTest.Pow_int64_double (4 ms)
+[ RUN      ] MathOpTest.Pow_double_int64
+[       OK ] MathOpTest.Pow_double_int64 (4 ms)
+[ RUN      ] MathOpTest.Pow_float16_float16
+[       OK ] MathOpTest.Pow_float16_float16 (0 ms)
+[ RUN      ] MathOpTest.Exp_float
+[       OK ] MathOpTest.Exp_float (4 ms)
+[ RUN      ] MathOpTest.Exp_double
+[       OK ] MathOpTest.Exp_double (4 ms)
+[ RUN      ] MathOpTest.Log
+[       OK ] MathOpTest.Log (4 ms)
+[ RUN      ] MathOpTest.Log_double
+[       OK ] MathOpTest.Log_double (5 ms)
+[ RUN      ] MathOpTest.Sum_6
+[0;93m2026-12-10 06:30:17.273331 [W:onnxruntime:Sum, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 6 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] MathOpTest.Sum_6 (5 ms)
+[ RUN      ] MathOpTest.Sum_6_double
+[0;93m2026-12-10 06:30:17.279349 [W:onnxruntime:Sum, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 6 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] MathOpTest.Sum_6_double (5 ms)
+[ RUN      ] MathOpTest.Sum_8_Test1
+[       OK ] MathOpTest.Sum_8_Test1 (5 ms)
+[ RUN      ] MathOpTest.Sum_8_Test1_double
+[       OK ] MathOpTest.Sum_8_Test1_double (4 ms)
+[ RUN      ] MathOpTest.Sum_8_Test2
+[       OK ] MathOpTest.Sum_8_Test2 (4 ms)
+[ RUN      ] MathOpTest.Sum_8_Test2_double
+[       OK ] MathOpTest.Sum_8_Test2_double (4 ms)
+[ RUN      ] MathOpTest.SumMultipleInputsNoBroadcasting
+[       OK ] MathOpTest.SumMultipleInputsNoBroadcasting (52 ms)
+[ RUN      ] MathOpTest.SumMultipleInputsNoBroadcasting_double
+[       OK ] MathOpTest.SumMultipleInputsNoBroadcasting_double (37 ms)
+[ RUN      ] MathOpTest.Min_6
+[0;93m2026-12-10 06:30:17.398044 [W:onnxruntime:Min, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 6 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] MathOpTest.Min_6 (5 ms)
+[ RUN      ] MathOpTest.Min_8
+[       OK ] MathOpTest.Min_8 (4 ms)
+[ RUN      ] MathOpTest.Min_12_Float
+[       OK ] MathOpTest.Min_12_Float (5 ms)
+[ RUN      ] MathOpTest.Min_12_Float_2_Input
+[       OK ] MathOpTest.Min_12_Float_2_Input (4 ms)
+[ RUN      ] MathOpTest.Min_12_Float_Nan
+[       OK ] MathOpTest.Min_12_Float_Nan (3 ms)
+[ RUN      ] MathOpTest.Min_12_Float_Nan_with_scalar
+[       OK ] MathOpTest.Min_12_Float_Nan_with_scalar (3 ms)
+[ RUN      ] MathOpTest.Min_12_Float_with_scalar_Nan
+[       OK ] MathOpTest.Min_12_Float_with_scalar_Nan (3 ms)
+[ RUN      ] MathOpTest.Min_12_Double
+[       OK ] MathOpTest.Min_12_Double (4 ms)
+[ RUN      ] MathOpTest.Min_12_Double_Nan
+[       OK ] MathOpTest.Min_12_Double_Nan (4 ms)
+[ RUN      ] MathOpTest.Min_12_Double_Nan_with_scalar
+[       OK ] MathOpTest.Min_12_Double_Nan_with_scalar (3 ms)
+[ RUN      ] MathOpTest.Min_12_Double_with_scalar_Nan
+[       OK ] MathOpTest.Min_12_Double_with_scalar_Nan (3 ms)
+[ RUN      ] MathOpTest.Min_12_Int32
+[       OK ] MathOpTest.Min_12_Int32 (5 ms)
+[ RUN      ] MathOpTest.Min_12_Int64
+[       OK ] MathOpTest.Min_12_Int64 (4 ms)
+[ RUN      ] MathOpTest.Min_12_UInt32
+[       OK ] MathOpTest.Min_12_UInt32 (4 ms)
+[ RUN      ] MathOpTest.Min_12_UInt64
+[       OK ] MathOpTest.Min_12_UInt64 (4 ms)
+[ RUN      ] MathOpTest.Min_12_MLFloat16
+[       OK ] MathOpTest.Min_12_MLFloat16 (5 ms)
+[ RUN      ] MathOpTest.Min_12_MLFloat16_Scalar0
+[       OK ] MathOpTest.Min_12_MLFloat16_Scalar0 (5 ms)
+[ RUN      ] MathOpTest.Min_12_MLFloat16_Scalar1
+[       OK ] MathOpTest.Min_12_MLFloat16_Scalar1 (4 ms)
+[ RUN      ] MathOpTest.Min_13_Float16_MatrixVector
+[       OK ] MathOpTest.Min_13_Float16_MatrixVector (5 ms)
+[ RUN      ] MathOpTest.Min_13_Float16_VectorMatrix
+[       OK ] MathOpTest.Min_13_Float16_VectorMatrix (4 ms)
+[ RUN      ] MathOpTest.Min_13_Float16_Nan
+[       OK ] MathOpTest.Min_13_Float16_Nan (3 ms)
+[ RUN      ] MathOpTest.Min_13_Float16_Nan_with_scalar
+[       OK ] MathOpTest.Min_13_Float16_Nan_with_scalar (4 ms)
+[ RUN      ] MathOpTest.Min_13_Float16_with_scalar_Nan
+[       OK ] MathOpTest.Min_13_Float16_with_scalar_Nan (3 ms)
+[ RUN      ] MathOpTest.Max_6
+[0;93m2026-12-10 06:30:17.516167 [W:onnxruntime:Max, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 6 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] MathOpTest.Max_6 (5 ms)
+[ RUN      ] MathOpTest.Max_8_Float
+[       OK ] MathOpTest.Max_8_Float (5 ms)
+[ RUN      ] MathOpTest.Max_8_Double
+[       OK ] MathOpTest.Max_8_Double (4 ms)
+[ RUN      ] MathOpTest.Max_8_2inputbroadcast
+[       OK ] MathOpTest.Max_8_2inputbroadcast (4 ms)
+[ RUN      ] MathOpTest.Max_12_Float
+[       OK ] MathOpTest.Max_12_Float (4 ms)
+[ RUN      ] MathOpTest.Max_12_Float_Nan
+[       OK ] MathOpTest.Max_12_Float_Nan (3 ms)
+[ RUN      ] MathOpTest.Max_12_Float_Nan_with_scalar
+[       OK ] MathOpTest.Max_12_Float_Nan_with_scalar (3 ms)
+[ RUN      ] MathOpTest.Max_12_Float_with_scalar_Nan
+[       OK ] MathOpTest.Max_12_Float_with_scalar_Nan (4 ms)
+[ RUN      ] MathOpTest.Max_12_Double
+[       OK ] MathOpTest.Max_12_Double (4 ms)
+[ RUN      ] MathOpTest.Max_12_Double_Nan
+[       OK ] MathOpTest.Max_12_Double_Nan (3 ms)
+[ RUN      ] MathOpTest.Max_12_Double_Nan_with_scalar
+[       OK ] MathOpTest.Max_12_Double_Nan_with_scalar (4 ms)
+[ RUN      ] MathOpTest.Max_12_Double_with_scalar_Nan
+[       OK ] MathOpTest.Max_12_Double_with_scalar_Nan (4 ms)
+[ RUN      ] MathOpTest.Max_12_Int32
+[       OK ] MathOpTest.Max_12_Int32 (5 ms)
+[ RUN      ] MathOpTest.Max_12_Int64
+[       OK ] MathOpTest.Max_12_Int64 (4 ms)
+[ RUN      ] MathOpTest.Max_12_UInt32
+[       OK ] MathOpTest.Max_12_UInt32 (4 ms)
+[ RUN      ] MathOpTest.Max_12_UInt64
+[       OK ] MathOpTest.Max_12_UInt64 (4 ms)
+[ RUN      ] MathOpTest.Max_12_MLFloat16
+[       OK ] MathOpTest.Max_12_MLFloat16 (4 ms)
+[ RUN      ] MathOpTest.Max_12_MLFloat16_Scalar0
+[       OK ] MathOpTest.Max_12_MLFloat16_Scalar0 (4 ms)
+[ RUN      ] MathOpTest.Max_12_MLFloat16_Scalar1
+[       OK ] MathOpTest.Max_12_MLFloat16_Scalar1 (4 ms)
+[ RUN      ] MathOpTest.Max_12_MLFloat16_Scalar2
+[       OK ] MathOpTest.Max_12_MLFloat16_Scalar2 (4 ms)
+[ RUN      ] MathOpTest.Max_13_Float16_MatrixVector
+[       OK ] MathOpTest.Max_13_Float16_MatrixVector (4 ms)
+[ RUN      ] MathOpTest.Max_13_Float16_VectorMatrix
+[       OK ] MathOpTest.Max_13_Float16_VectorMatrix (3 ms)
+[ RUN      ] MathOpTest.Max_13_Float16_Nan
+[       OK ] MathOpTest.Max_13_Float16_Nan (4 ms)
+[ RUN      ] MathOpTest.Max_13_Float16_Nan_with_scalar
+[       OK ] MathOpTest.Max_13_Float16_Nan_with_scalar (3 ms)
+[ RUN      ] MathOpTest.Max_13_Float16_with_scalar_Nan
+[       OK ] MathOpTest.Max_13_Float16_with_scalar_Nan (4 ms)
+[ RUN      ] MathOpTest.Not
+[       OK ] MathOpTest.Not (4 ms)
+[ RUN      ] MathOpTest.And
+[       OK ] MathOpTest.And (4 ms)
+[ RUN      ] MathOpTest.Or
+[       OK ] MathOpTest.Or (4 ms)
+[ RUN      ] MathOpTest.Xor
+[       OK ] MathOpTest.Xor (4 ms)
+[ RUN      ] MathOpTest.Xor_Issue8880
+[       OK ] MathOpTest.Xor_Issue8880 (4 ms)
+[ RUN      ] MathOpTest.Xor_bcast3v2d
+[       OK ] MathOpTest.Xor_bcast3v2d (3 ms)
+[ RUN      ] MathOpTest.Less
+[       OK ] MathOpTest.Less (4 ms)
+[ RUN      ] MathOpTest.Less_Scalar0
+[       OK ] MathOpTest.Less_Scalar0 (3 ms)
+[ RUN      ] MathOpTest.Less_Scalar1
+[       OK ] MathOpTest.Less_Scalar1 (4 ms)
+[ RUN      ] MathOpTest.Less_int8_Scalar1
+[       OK ] MathOpTest.Less_int8_Scalar1 (4 ms)
+[ RUN      ] MathOpTest.Less_int16_Scalar1
+[       OK ] MathOpTest.Less_int16_Scalar1 (5 ms)
+[ RUN      ] MathOpTest.Less_int64_Scalar1
+[       OK ] MathOpTest.Less_int64_Scalar1 (4 ms)
+[ RUN      ] MathOpTest.Less_uint8_Scalar1
+[       OK ] MathOpTest.Less_uint8_Scalar1 (4 ms)
+[ RUN      ] MathOpTest.Less_uint16_Scalar1
+[       OK ] MathOpTest.Less_uint16_Scalar1 (4 ms)
+[ RUN      ] MathOpTest.Less_uint32_Scalar1
+[       OK ] MathOpTest.Less_uint32_Scalar1 (5 ms)
+[ RUN      ] MathOpTest.Less_uint64_Scalar1
+[       OK ] MathOpTest.Less_uint64_Scalar1 (5 ms)
+[ RUN      ] MathOpTest.Less_broadcastAB
+[       OK ] MathOpTest.Less_broadcastAB (5 ms)
+[ RUN      ] MathOpTest.Less_broadcastBA
+[       OK ] MathOpTest.Less_broadcastBA (4 ms)
+[ RUN      ] MathOpTest.Less_multidirectional_broadcastAB
+[       OK ] MathOpTest.Less_multidirectional_broadcastAB (5 ms)
+[ RUN      ] MathOpTest.Less_multidirectional_broadcastBA
+[       OK ] MathOpTest.Less_multidirectional_broadcastBA (4 ms)
+[ RUN      ] MathOpTest.LessOrEqual
+[       OK ] MathOpTest.LessOrEqual (5 ms)
+[ RUN      ] MathOpTest.LessOrEqual_Scalar0
+[       OK ] MathOpTest.LessOrEqual_Scalar0 (4 ms)
+[ RUN      ] MathOpTest.LessOrEqual_Scalar1
+[       OK ] MathOpTest.LessOrEqual_Scalar1 (4 ms)
+[ RUN      ] MathOpTest.LessOrEqual_int8_Scalar1
+[       OK ] MathOpTest.LessOrEqual_int8_Scalar1 (4 ms)
+[ RUN      ] MathOpTest.LessOrEqual_int16_Scalar1
+[       OK ] MathOpTest.LessOrEqual_int16_Scalar1 (4 ms)
+[ RUN      ] MathOpTest.LessOrEqual_int64_Scalar1
+[       OK ] MathOpTest.LessOrEqual_int64_Scalar1 (5 ms)
+[ RUN      ] MathOpTest.LessOrEqual_uint8_Scalar1
+[       OK ] MathOpTest.LessOrEqual_uint8_Scalar1 (5 ms)
+[ RUN      ] MathOpTest.LessOrEqual_uint16_Scalar1
+[       OK ] MathOpTest.LessOrEqual_uint16_Scalar1 (4 ms)
+[ RUN      ] MathOpTest.LessOrEqual_uint32_Scalar1
+[       OK ] MathOpTest.LessOrEqual_uint32_Scalar1 (5 ms)
+[ RUN      ] MathOpTest.LessOrEqual_uint64_Scalar1
+[       OK ] MathOpTest.LessOrEqual_uint64_Scalar1 (4 ms)
+[ RUN      ] MathOpTest.LessOrEqual_broadcastAB
+[       OK ] MathOpTest.LessOrEqual_broadcastAB (4 ms)
+[ RUN      ] MathOpTest.LessOrEqual_broadcastBA
+[       OK ] MathOpTest.LessOrEqual_broadcastBA (4 ms)
+[ RUN      ] MathOpTest.LessOrEqual_multidirectional_broadcastAB
+[       OK ] MathOpTest.LessOrEqual_multidirectional_broadcastAB (4 ms)
+[ RUN      ] MathOpTest.LessOrEqual_multidirectional_broadcastBA
+[       OK ] MathOpTest.LessOrEqual_multidirectional_broadcastBA (4 ms)
+[ RUN      ] MathOpTest.Greater_7
+[       OK ] MathOpTest.Greater_7 (3 ms)
+[ RUN      ] MathOpTest.Greater_9_float
+[       OK ] MathOpTest.Greater_9_float (3 ms)
+[ RUN      ] MathOpTest.Greater_9_double
+[       OK ] MathOpTest.Greater_9_double (4 ms)
+[ RUN      ] MathOpTest.Greater_9_int8
+[       OK ] MathOpTest.Greater_9_int8 (4 ms)
+[ RUN      ] MathOpTest.Greater_9_int16
+[       OK ] MathOpTest.Greater_9_int16 (5 ms)
+[ RUN      ] MathOpTest.Greater_9_int32
+[       OK ] MathOpTest.Greater_9_int32 (4 ms)
+[ RUN      ] MathOpTest.Greater_9_int64
+[       OK ] MathOpTest.Greater_9_int64 (4 ms)
+[ RUN      ] MathOpTest.Greater_9_uint8
+[       OK ] MathOpTest.Greater_9_uint8 (5 ms)
+[ RUN      ] MathOpTest.Greater_9_uint16
+[       OK ] MathOpTest.Greater_9_uint16 (5 ms)
+[ RUN      ] MathOpTest.Greater_9_uint32
+[       OK ] MathOpTest.Greater_9_uint32 (5 ms)
+[ RUN      ] MathOpTest.Greater_9_uint64
+[       OK ] MathOpTest.Greater_9_uint64 (5 ms)
+[ RUN      ] MathOpTest.Greater_broadcastAB
+[       OK ] MathOpTest.Greater_broadcastAB (4 ms)
+[ RUN      ] MathOpTest.Greater_broadcastBA
+[       OK ] MathOpTest.Greater_broadcastBA (4 ms)
+[ RUN      ] MathOpTest.Greater_multidirectional_broadcastAB
+[       OK ] MathOpTest.Greater_multidirectional_broadcastAB (4 ms)
+[ RUN      ] MathOpTest.Greater_multidirectional_broadcastBA
+[       OK ] MathOpTest.Greater_multidirectional_broadcastBA (5 ms)
+[ RUN      ] MathOpTest.GreaterOrEqual_12_float
+[       OK ] MathOpTest.GreaterOrEqual_12_float (4 ms)
+[ RUN      ] MathOpTest.GreaterOrEqual_12_double
+[       OK ] MathOpTest.GreaterOrEqual_12_double (4 ms)
+[ RUN      ] MathOpTest.GreaterOrEqual_12_int8
+[       OK ] MathOpTest.GreaterOrEqual_12_int8 (4 ms)
+[ RUN      ] MathOpTest.GreaterOrEqual_12_int16
+[       OK ] MathOpTest.GreaterOrEqual_12_int16 (4 ms)
+[ RUN      ] MathOpTest.GreaterOrEqual_12_int32
+[       OK ] MathOpTest.GreaterOrEqual_12_int32 (4 ms)
+[ RUN      ] MathOpTest.GreaterOrEqual_12_int64
+[       OK ] MathOpTest.GreaterOrEqual_12_int64 (5 ms)
+[ RUN      ] MathOpTest.GreaterOrEqual_12_uint8
+[       OK ] MathOpTest.GreaterOrEqual_12_uint8 (4 ms)
+[ RUN      ] MathOpTest.GreaterOrEqual_12_uint16
+[       OK ] MathOpTest.GreaterOrEqual_12_uint16 (4 ms)
+[ RUN      ] MathOpTest.GreaterOrEqual_12_uint32
+[       OK ] MathOpTest.GreaterOrEqual_12_uint32 (6 ms)
+[ RUN      ] MathOpTest.GreaterOrEqual_12_uint64
+[       OK ] MathOpTest.GreaterOrEqual_12_uint64 (6 ms)
+[ RUN      ] MathOpTest.GreaterOrEqual_broadcastAB
+[       OK ] MathOpTest.GreaterOrEqual_broadcastAB (5 ms)
+[ RUN      ] MathOpTest.GreaterOrEqual_broadcastBA
+[       OK ] MathOpTest.GreaterOrEqual_broadcastBA (4 ms)
+[ RUN      ] MathOpTest.GreaterOrEqual_multidirectional_broadcastAB
+[       OK ] MathOpTest.GreaterOrEqual_multidirectional_broadcastAB (4 ms)
+[ RUN      ] MathOpTest.GreaterOrEqual_multidirectional_broadcastBA
+[       OK ] MathOpTest.GreaterOrEqual_multidirectional_broadcastBA (5 ms)
+[ RUN      ] MathOpTest.Equal_bool
+[       OK ] MathOpTest.Equal_bool (4 ms)
+[ RUN      ] MathOpTest.Equal_11_bool
+[       OK ] MathOpTest.Equal_11_bool (4 ms)
+[ RUN      ] MathOpTest.Equal_bool_scalar0
+[       OK ] MathOpTest.Equal_bool_scalar0 (3 ms)
+[ RUN      ] MathOpTest.Equal_bool_scalar1
+[       OK ] MathOpTest.Equal_bool_scalar1 (3 ms)
+[ RUN      ] MathOpTest.Equal_int8
+[       OK ] MathOpTest.Equal_int8 (4 ms)
+[ RUN      ] MathOpTest.Equal_int16
+[       OK ] MathOpTest.Equal_int16 (5 ms)
+[ RUN      ] MathOpTest.Equal_int32
+[       OK ] MathOpTest.Equal_int32 (4 ms)
+[ RUN      ] MathOpTest.Equal_int64
+[       OK ] MathOpTest.Equal_int64 (4 ms)
+[ RUN      ] MathOpTest.Equal_uint8
+[       OK ] MathOpTest.Equal_uint8 (6 ms)
+[ RUN      ] MathOpTest.Equal_uint16
+[       OK ] MathOpTest.Equal_uint16 (5 ms)
+[ RUN      ] MathOpTest.Equal_uint32
+[       OK ] MathOpTest.Equal_uint32 (6 ms)
+[ RUN      ] MathOpTest.Equal_uint64
+[       OK ] MathOpTest.Equal_uint64 (6 ms)
+[ RUN      ] MathOpTest.Equal_float
+[       OK ] MathOpTest.Equal_float (5 ms)
+[ RUN      ] MathOpTest.Equal_string
+[       OK ] MathOpTest.Equal_string (6 ms)
+[ RUN      ] MathOpTest.Equal_broadcastAB
+[       OK ] MathOpTest.Equal_broadcastAB (4 ms)
+[ RUN      ] MathOpTest.Equal_broadcastBA
+[       OK ] MathOpTest.Equal_broadcastBA (4 ms)
+[ RUN      ] MathOpTest.Equal_multidirectional_broadcastAB
+[       OK ] MathOpTest.Equal_multidirectional_broadcastAB (4 ms)
+[ RUN      ] MathOpTest.Equal_multidirectional_broadcastBA
+[       OK ] MathOpTest.Equal_multidirectional_broadcastBA (4 ms)
+[ RUN      ] MathOpTest.Equal_multidirectional_broadcastAB_bool
+[       OK ] MathOpTest.Equal_multidirectional_broadcastAB_bool (3 ms)
+[ RUN      ] MathOpTest.Mean_6
+[0;93m2026-12-10 06:30:18.090212 [W:onnxruntime:Mean, model.cc:215 Model] ONNX Runtime only *guarantees* support for models stamped with opset version 7 or above for opset domain 'ai.onnx'. Please upgrade your model to opset 7 or higher. For now, this opset 6 model may run depending upon legacy support of some older opset version operators.[m
+[       OK ] MathOpTest.Mean_6 (5 ms)
+[ RUN      ] MathOpTest.Mean_8
+[       OK ] MathOpTest.Mean_8 (4 ms)
+[ RUN      ] MathOpTest.SinFloat
+[       OK ] MathOpTest.SinFloat (4 ms)
+[ RUN      ] MathOpTest.SinDouble
+[       OK ] MathOpTest.SinDouble (4 ms)
+[ RUN      ] MathOpTest.SinFloat16
+[       OK ] MathOpTest.SinFloat16 (0 ms)
+[ RUN      ] MathOpTest.CosFloat
+[       OK ] MathOpTest.CosFloat (3 ms)
+[ RUN      ] MathOpTest.CosDouble
+[       OK ] MathOpTest.CosDouble (0 ms)
+[ RUN      ] MathOpTest.CosFloat16
+[       OK ] MathOpTest.CosFloat16 (0 ms)
+[ RUN      ] MathOpTest.Tan
+[       OK ] MathOpTest.Tan (4 ms)
+[ RUN      ] MathOpTest.Asin
+[       OK ] MathOpTest.Asin (3 ms)
+[ RUN      ] MathOpTest.Acos
+[       OK ] MathOpTest.Acos (4 ms)
+[ RUN      ] MathOpTest.Atan
+[       OK ] MathOpTest.Atan (3 ms)
+[ RUN      ] MathOpTest.Sinh
+[       OK ] MathOpTest.Sinh (3 ms)
+[ RUN      ] MathOpTest.Cosh
+[       OK ] MathOpTest.Cosh (4 ms)
+[ RUN      ] MathOpTest.Asinh
+[       OK ] MathOpTest.Asinh (3 ms)
+[ RUN      ] MathOpTest.Acosh
+[       OK ] MathOpTest.Acosh (4 ms)
+[ RUN      ] MathOpTest.Atanh
+[       OK ] MathOpTest.Atanh (4 ms)
+[ RUN      ] MathOpTest.Expand_8_3x3_string
+[       OK ] MathOpTest.Expand_8_3x3_string (7 ms)
+[ RUN      ] MathOpTest.Expand_8_3x1_string
+[       OK ] MathOpTest.Expand_8_3x1_string (5 ms)
+[ RUN      ] MathOpTest.Expand_8_1x3_string
+[       OK ] MathOpTest.Expand_8_1x3_string (5 ms)
+[ RUN      ] MathOpTest.Erf
+[       OK ] MathOpTest.Erf (4 ms)
+[ RUN      ] MathOpTest.ErfMoreData
+[       OK ] MathOpTest.ErfMoreData (4 ms)
+[ RUN      ] MathOpTest.BitwiseAnd
+[       OK ] MathOpTest.BitwiseAnd (4 ms)
+[ RUN      ] MathOpTest.BitwiseAnd_int64
+[       OK ] MathOpTest.BitwiseAnd_int64 (4 ms)
+[ RUN      ] MathOpTest.BitwiseAnd_int8
+[       OK ] MathOpTest.BitwiseAnd_int8 (4 ms)
+[ RUN      ] MathOpTest.BitwiseAnd_uint8
+[       OK ] MathOpTest.BitwiseAnd_uint8 (4 ms)
+[ RUN      ] MathOpTest.BitwiseAnd_uint64
+[       OK ] MathOpTest.BitwiseAnd_uint64 (5 ms)
+[ RUN      ] MathOpTest.BitwiseAnd_broadcastAB
+[       OK ] MathOpTest.BitwiseAnd_broadcastAB (4 ms)
+[ RUN      ] MathOpTest.BitwiseAnd_broadcastBA
+[       OK ] MathOpTest.BitwiseAnd_broadcastBA (4 ms)
+[ RUN      ] MathOpTest.BitwiseAnd_multidirectional_broadcastAB
+[       OK ] MathOpTest.BitwiseAnd_multidirectional_broadcastAB (4 ms)
+[ RUN      ] MathOpTest.BitwiseAnd_multidirectional_broadcastBA
+[       OK ] MathOpTest.BitwiseAnd_multidirectional_broadcastBA (4 ms)
+[ RUN      ] MathOpTest.BitwiseOr
+[       OK ] MathOpTest.BitwiseOr (4 ms)
+[ RUN      ] MathOpTest.BitwiseOr_int64
+[       OK ] MathOpTest.BitwiseOr_int64 (4 ms)
+[ RUN      ] MathOpTest.BitwiseOr_int8
+[       OK ] MathOpTest.BitwiseOr_int8 (4 ms)
+[ RUN      ] MathOpTest.BitwiseOr_uint8
+[       OK ] MathOpTest.BitwiseOr_uint8 (4 ms)
+[ RUN      ] MathOpTest.BitwiseOr_uint64
+[       OK ] MathOpTest.BitwiseOr_uint64 (5 ms)
+[ RUN      ] MathOpTest.BitwiseOr_broadcastAB
+[       OK ] MathOpTest.BitwiseOr_broadcastAB (4 ms)
+[ RUN      ] MathOpTest.BitwiseOr_broadcastBA
+[       OK ] MathOpTest.BitwiseOr_broadcastBA (4 ms)
+[ RUN      ] MathOpTest.BitwiseOr_multidirectional_broadcastAB
+[       OK ] MathOpTest.BitwiseOr_multidirectional_broadcastAB (4 ms)
+[ RUN      ] MathOpTest.BitwiseOr_multidirectional_broadcastBA
+[       OK ] MathOpTest.BitwiseOr_multidirectional_broadcastBA (4 ms)
+[ RUN      ] MathOpTest.BitwiseXor
+[       OK ] MathOpTest.BitwiseXor (4 ms)
+[ RUN      ] MathOpTest.BitwiseXor_int64
+[       OK ] MathOpTest.BitwiseXor_int64 (5 ms)
+[ RUN      ] MathOpTest.BitwiseXor_int8
+[       OK ] MathOpTest.BitwiseXor_int8 (3 ms)
+[ RUN      ] MathOpTest.BitwiseXor_uint8
+[       OK ] MathOpTest.BitwiseXor_uint8 (4 ms)
+[ RUN      ] MathOpTest.BitwiseXor_uint64
+[       OK ] MathOpTest.BitwiseXor_uint64 (14 ms)
+[ RUN      ] MathOpTest.BitwiseXor_broadcastAB
+[       OK ] MathOpTest.BitwiseXor_broadcastAB (17 ms)
+[ RUN      ] MathOpTest.BitwiseXor_broadcastBA
+[       OK ] MathOpTest.BitwiseXor_broadcastBA (7 ms)
+[ RUN      ] MathOpTest.BitwiseXor_multidirectional_broadcastAB
+[       OK ] MathOpTest.BitwiseXor_multidirectional_broadcastAB (5 ms)
+[ RUN      ] MathOpTest.BitwiseXor_multidirectional_broadcastBA
+[       OK ] MathOpTest.BitwiseXor_multidirectional_broadcastBA (5 ms)
+[ RUN      ] MathOpTest.BitwiseNot
+[       OK ] MathOpTest.BitwiseNot (4 ms)
+[ RUN      ] MathOpTest.BitwiseNot_int64
+[       OK ] MathOpTest.BitwiseNot_int64 (5 ms)
+[ RUN      ] MathOpTest.BitwiseNot_int8
+[       OK ] MathOpTest.BitwiseNot_int8 (4 ms)
+[ RUN      ] MathOpTest.BitwiseNot_uint8
+[       OK ] MathOpTest.BitwiseNot_uint8 (5 ms)
+[ RUN      ] MathOpTest.MatMulFloatType
+[       OK ] MathOpTest.MatMulFloatType (215 ms)
+[ RUN      ] MathOpTest.MatMulDoubleType
+[       OK ] MathOpTest.MatMulDoubleType (89 ms)
+[ RUN      ] MathOpTest.MatMulInt32Type
+[       OK ] MathOpTest.MatMulInt32Type (93 ms)
+[ RUN      ] MathOpTest.MatMulUint32Type
+[       OK ] MathOpTest.MatMulUint32Type (123 ms)
+[ RUN      ] MathOpTest.MatMulInt64Type
+[       OK ] MathOpTest.MatMulInt64Type (94 ms)
+[ RUN      ] MathOpTest.MatMulUint64Type
+[       OK ] MathOpTest.MatMulUint64Type (90 ms)
+[ RUN      ] MathOpTest.MatMulZeroKFloatType
+[       OK ] MathOpTest.MatMulZeroKFloatType (7 ms)
+[ RUN      ] MathOpTest.MatMulZeroKInt32Type
+[       OK ] MathOpTest.MatMulZeroKInt32Type (6 ms)
+[ RUN      ] MathOpTest.MatMulSharedPrepackedWeights
+[       OK ] MathOpTest.MatMulSharedPrepackedWeights (15 ms)
+[ RUN      ] MathOpTest.Sign_uint64
+[       OK ] MathOpTest.Sign_uint64 (4 ms)
+[ RUN      ] MathOpTest.Sign_int64
+[       OK ] MathOpTest.Sign_int64 (4 ms)
+[ RUN      ] MathOpTest.Sign_float
+[       OK ] MathOpTest.Sign_float (4 ms)
+[ RUN      ] MathOpTest.Sign_double
+[       OK ] MathOpTest.Sign_double (3 ms)
+[ RUN      ] MathOpTest.Sign_MLFloat16
+[       OK ] MathOpTest.Sign_MLFloat16 (4 ms)
+[ RUN      ] MathOpTest.ShrinkInt8Type
+[       OK ] MathOpTest.ShrinkInt8Type (8 ms)
+[ RUN      ] MathOpTest.ShrinkUint8Type
+[       OK ] MathOpTest.ShrinkUint8Type (9 ms)
+[ RUN      ] MathOpTest.ShrinkInt16Type
+[       OK ] MathOpTest.ShrinkInt16Type (8 ms)
+[ RUN      ] MathOpTest.ShrinkUint16Type
+[       OK ] MathOpTest.ShrinkUint16Type (9 ms)
+[ RUN      ] MathOpTest.ShrinkInt32Type
+[       OK ] MathOpTest.ShrinkInt32Type (8 ms)
+[ RUN      ] MathOpTest.ShrinkUint32Type
+[       OK ] MathOpTest.ShrinkUint32Type (7 ms)
+[ RUN      ] MathOpTest.ShrinkInt64Type
+[       OK ] MathOpTest.ShrinkInt64Type (7 ms)
+[ RUN      ] MathOpTest.ShrinkUint64Type
+[       OK ] MathOpTest.ShrinkUint64Type (8 ms)
+[ RUN      ] MathOpTest.ShrinkFloatType
+[       OK ] MathOpTest.ShrinkFloatType (8 ms)
+[ RUN      ] MathOpTest.ShrinkDoubleType
+[       OK ] MathOpTest.ShrinkDoubleType (8 ms)
+[ RUN      ] MathOpTest.ShrinkMLFloat16Type
+[       OK ] MathOpTest.ShrinkMLFloat16Type (8 ms)
+[----------] 329 tests from MathOpTest (2830 ms total)
+
+[----------] Global test environment tear-down
+[==========] 329 tests from 1 test suite ran. (2835 ms total)
+[  PASSED  ] 329 tests.

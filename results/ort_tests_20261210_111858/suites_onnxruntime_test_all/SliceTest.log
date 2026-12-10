@@ -1,0 +1,100 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SliceTest.*
+[==========] Running 44 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 44 tests from SliceTest
+[ RUN      ] SliceTest.Slice1D_InvalidStartEndRange
+[       OK ] SliceTest.Slice1D_InvalidStartEndRange (208 ms)
+[ RUN      ] SliceTest.Slice1D_ValidStartEndRange_NoOutput
+[       OK ] SliceTest.Slice1D_ValidStartEndRange_NoOutput (8 ms)
+[ RUN      ] SliceTest.Slice1D_Regular
+[       OK ] SliceTest.Slice1D_Regular (10 ms)
+[ RUN      ] SliceTest.Slice1D_Perf
+[       OK ] SliceTest.Slice1D_Perf (11 ms)
+[ RUN      ] SliceTest.Slice1D_EndOutOfBounds
+[       OK ] SliceTest.Slice1D_EndOutOfBounds (11 ms)
+[ RUN      ] SliceTest.Slice1D_StartAndEndOutOfBounds
+[       OK ] SliceTest.Slice1D_StartAndEndOutOfBounds (8 ms)
+[ RUN      ] SliceTest.Slice2D_StartAndEndOutOfBounds
+[       OK ] SliceTest.Slice2D_StartAndEndOutOfBounds (8 ms)
+[ RUN      ] SliceTest.Slice2D_OneAxis
+[       OK ] SliceTest.Slice2D_OneAxis (10 ms)
+[ RUN      ] SliceTest.Slice2D_TwoAxes
+[       OK ] SliceTest.Slice2D_TwoAxes (11 ms)
+[ RUN      ] SliceTest.Slice2D_TwoAxesEque
+[       OK ] SliceTest.Slice2D_TwoAxesEque (8 ms)
+[ RUN      ] SliceTest.Slice2D_DefaultAxes
+[       OK ] SliceTest.Slice2D_DefaultAxes (10 ms)
+[ RUN      ] SliceTest.Slice3D
+[       OK ] SliceTest.Slice3D (11 ms)
+[ RUN      ] SliceTest.Slice1D_Int32
+[       OK ] SliceTest.Slice1D_Int32 (11 ms)
+[ RUN      ] SliceTest.Slice1D_Int64
+[       OK ] SliceTest.Slice1D_Int64 (12 ms)
+[ RUN      ] SliceTest.Slice1D_Float
+[       OK ] SliceTest.Slice1D_Float (10 ms)
+[ RUN      ] SliceTest.Slice1D_Float16
+[       OK ] SliceTest.Slice1D_Float16 (12 ms)
+[ RUN      ] SliceTest.Slice1D_String
+[       OK ] SliceTest.Slice1D_String (11 ms)
+[ RUN      ] SliceTest.Slice1D_WithNegativeSteps_Regular
+[       OK ] SliceTest.Slice1D_WithNegativeSteps_Regular (8 ms)
+[ RUN      ] SliceTest.Slice1D_WithNegativeSteps_EndOutOfBounds_1
+[       OK ] SliceTest.Slice1D_WithNegativeSteps_EndOutOfBounds_1 (7 ms)
+[ RUN      ] SliceTest.Slice1D_WithNegativeSteps_EndOutOfBounds_2
+[       OK ] SliceTest.Slice1D_WithNegativeSteps_EndOutOfBounds_2 (8 ms)
+[ RUN      ] SliceTest.Slice1D_WithNegativeSteps_ValidStartEndRange
+[       OK ] SliceTest.Slice1D_WithNegativeSteps_ValidStartEndRange (8 ms)
+[ RUN      ] SliceTest.Slice1D_WithNegativeSteps_StartOutOfBounds
+[       OK ] SliceTest.Slice1D_WithNegativeSteps_StartOutOfBounds (7 ms)
+[ RUN      ] SliceTest.Slice2D_WithPositiveSteps_1
+[       OK ] SliceTest.Slice2D_WithPositiveSteps_1 (7 ms)
+[ RUN      ] SliceTest.Slice2D_WithPositiveSteps_2
+[       OK ] SliceTest.Slice2D_WithPositiveSteps_2 (7 ms)
+[ RUN      ] SliceTest.Slice2D_WithNegativeSteps_1
+[       OK ] SliceTest.Slice2D_WithNegativeSteps_1 (6 ms)
+[ RUN      ] SliceTest.Slice2D_WithNegativeSteps_2
+[       OK ] SliceTest.Slice2D_WithNegativeSteps_2 (7 ms)
+[ RUN      ] SliceTest.Slice3D_WithPositiveSteps_AllAxes
+[       OK ] SliceTest.Slice3D_WithPositiveSteps_AllAxes (8 ms)
+[ RUN      ] SliceTest.Slice3D_FlattenInnermostDimsIncopy
+[       OK ] SliceTest.Slice3D_FlattenInnermostDimsIncopy (8 ms)
+[ RUN      ] SliceTest.Slice3D_WithPositiveAndNegativeSteps_SubsetOfAxes_1
+[       OK ] SliceTest.Slice3D_WithPositiveAndNegativeSteps_SubsetOfAxes_1 (8 ms)
+[ RUN      ] SliceTest.Slice3D_WithPositiveAndNegativeSteps_SubsetOfAxes_2
+[       OK ] SliceTest.Slice3D_WithPositiveAndNegativeSteps_SubsetOfAxes_2 (6 ms)
+[ RUN      ] SliceTest.Slice1D_ReverseAllAxes_1
+[0;93m2026-12-10 06:38:03.817370 [W:onnxruntime:Default, graph.cc:120 MergeShapeInfo] Error merging shape info for output. 'output' source:{0} target:{4}. Falling back to lenient merge.[m
+[0;93m2026-12-10 06:38:03.826704 [W:onnxruntime:, execution_frame.cc:874 VerifyOutputSizes] Expected shape from model of {0} does not match actual shape of {4} for output output[m
+[       OK ] SliceTest.Slice1D_ReverseAllAxes_1 (53 ms)
+[ RUN      ] SliceTest.Slice1D_ReverseAllAxes_2
+[       OK ] SliceTest.Slice1D_ReverseAllAxes_2 (8 ms)
+[ RUN      ] SliceTest.Slice1D_ReverseAllAxes_3
+[       OK ] SliceTest.Slice1D_ReverseAllAxes_3 (8 ms)
+[ RUN      ] SliceTest.Slice2D_ReverseAllAxes
+[       OK ] SliceTest.Slice2D_ReverseAllAxes (9 ms)
+[ RUN      ] SliceTest.Slice2D_ReverseSubsetOfAxes_1
+[       OK ] SliceTest.Slice2D_ReverseSubsetOfAxes_1 (7 ms)
+[ RUN      ] SliceTest.Slice2D_ReverseSubsetOfAxes_2
+[       OK ] SliceTest.Slice2D_ReverseSubsetOfAxes_2 (7 ms)
+[ RUN      ] SliceTest.Slice2D_ImplicitCopyBySlicingADimensionFully
+[       OK ] SliceTest.Slice2D_ImplicitCopyBySlicingADimensionFully (8 ms)
+[ RUN      ] SliceTest.OptionalAxesInputAloneMissing
+[       OK ] SliceTest.OptionalAxesInputAloneMissing (3 ms)
+[ RUN      ] SliceTest.Slice2D_ReverseSubsetOfNegAxes_1
+[       OK ] SliceTest.Slice2D_ReverseSubsetOfNegAxes_1 (8 ms)
+[ RUN      ] SliceTest.Slice5D_SubsetOfAxes_Flatten2Dims_OffsetInput
+[       OK ] SliceTest.Slice5D_SubsetOfAxes_Flatten2Dims_OffsetInput (8 ms)
+[ RUN      ] SliceTest.Slice5D_LargeStep
+[       OK ] SliceTest.Slice5D_LargeStep (7 ms)
+[ RUN      ] SliceTest.Slice5D_CopyAxis2LargeBlock
+[       OK ] SliceTest.Slice5D_CopyAxis2LargeBlock (7 ms)
+[ RUN      ] SliceTest.EmptyDim
+[       OK ] SliceTest.EmptyDim (15 ms)
+[ RUN      ] SliceTest.CoalesceDims
+[       OK ] SliceTest.CoalesceDims (29 ms)
+[----------] 44 tests from SliceTest (690 ms total)
+
+[----------] Global test environment tear-down
+[==========] 44 tests from 1 test suite ran. (694 ms total)
+[  PASSED  ] 44 tests.

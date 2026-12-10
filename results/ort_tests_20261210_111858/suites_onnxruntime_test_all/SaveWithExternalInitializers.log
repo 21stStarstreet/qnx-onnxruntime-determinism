@@ -1,0 +1,20 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SaveWithExternalInitializers.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from SaveWithExternalInitializers
+[ RUN      ] SaveWithExternalInitializers.Mnist
+[       OK ] SaveWithExternalInitializers.Mnist (64 ms)
+[ RUN      ] SaveWithExternalInitializers.ModelWithOriginalExternalData
+[0;93m2026-12-10 06:07:14.789458 [W:onnxruntime:LoadSaveAndCompareModel, graph.cc:1363 Graph] Initializer model_with_orig_ext_data appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:07:14.802438 [W:onnxruntime:LoadSaveAndCompareModel, graph.cc:1363 Graph] Initializer model_with_orig_ext_data appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[       OK ] SaveWithExternalInitializers.ModelWithOriginalExternalData (23 ms)
+[ RUN      ] SaveWithExternalInitializers.ModelWithOriginalExternalDataAlignOffset
+[0;93m2026-12-10 06:07:14.810423 [W:onnxruntime:LoadSaveAndCompareModel, graph.cc:1363 Graph] Initializer model_with_orig_ext_data appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[0;93m2026-12-10 06:07:14.819554 [W:onnxruntime:LoadSaveAndCompareModel, graph.cc:1363 Graph] Initializer model_with_orig_ext_data appears in graph inputs and will not be treated as constant value/weight. This may prevent some of the graph optimizations, like const folding. Move it out of graph inputs if there is no need to override it, by either re-generating the model with latest exporter/converter or with the tool onnxruntime/tools/python/remove_initializer_from_input.py.[m
+[       OK ] SaveWithExternalInitializers.ModelWithOriginalExternalDataAlignOffset (16 ms)
+[----------] 3 tests from SaveWithExternalInitializers (106 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (112 ms total)
+[  PASSED  ] 3 tests.

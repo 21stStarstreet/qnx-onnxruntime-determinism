@@ -1,0 +1,26 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = PackedAttentionTest.*
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from PackedAttentionTest
+[ RUN      ] PackedAttentionTest.NoPack
+[       OK ] PackedAttentionTest.NoPack (1 ms)
+[ RUN      ] PackedAttentionTest.NoPackWithAttentionBias
+[       OK ] PackedAttentionTest.NoPackWithAttentionBias (0 ms)
+[ RUN      ] PackedAttentionTest.PackedWithAttentionBias
+[       OK ] PackedAttentionTest.PackedWithAttentionBias (0 ms)
+[ RUN      ] PackedAttentionTest.PackedBatch
+[       OK ] PackedAttentionTest.PackedBatch (0 ms)
+[ RUN      ] PackedAttentionTest.PackedBatchWithQKV
+[       OK ] PackedAttentionTest.PackedBatchWithQKV (0 ms)
+[ RUN      ] PackedAttentionTest.TestWithRandomData
+[       OK ] PackedAttentionTest.TestWithRandomData (12638 ms)
+[ RUN      ] PackedAttentionTest.TestWithRandomDataWithRBP
+[       OK ] PackedAttentionTest.TestWithRandomDataWithRBP (6325 ms)
+[ RUN      ] PackedAttentionTest.TestWithRandomDataLargeSeq
+[       OK ] PackedAttentionTest.TestWithRandomDataLargeSeq (523 ms)
+[----------] 8 tests from PackedAttentionTest (19495 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (19500 ms total)
+[  PASSED  ] 8 tests.

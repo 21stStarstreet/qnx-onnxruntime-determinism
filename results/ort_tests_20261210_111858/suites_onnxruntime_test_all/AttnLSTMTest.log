@@ -1,0 +1,22 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = AttnLSTMTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from AttnLSTMTest
+[ RUN      ] AttnLSTMTest.ForwardLstmWithBahdanauAMZeroAttention
+[       OK ] AttnLSTMTest.ForwardLstmWithBahdanauAMZeroAttention (215 ms)
+[ RUN      ] AttnLSTMTest.ForwardLstmWithBahdanauAM
+[       OK ] AttnLSTMTest.ForwardLstmWithBahdanauAM (7 ms)
+[ RUN      ] AttnLSTMTest.ForwardLstmWithBahdanauAMShortenSeqLength
+[       OK ] AttnLSTMTest.ForwardLstmWithBahdanauAMShortenSeqLength (6 ms)
+[ RUN      ] AttnLSTMTest.ReverseLstmWithBahdanauAMShortenSeqLength
+[       OK ] AttnLSTMTest.ReverseLstmWithBahdanauAMShortenSeqLength (6 ms)
+[ RUN      ] AttnLSTMTest.BidirectionLstmWithBahdanauAMShortenSeqLength
+[       OK ] AttnLSTMTest.BidirectionLstmWithBahdanauAMShortenSeqLength (9 ms)
+[ RUN      ] AttnLSTMTest.BidirectionLstmWithBahdanauAM2BatchShortenSeqLen
+[       OK ] AttnLSTMTest.BidirectionLstmWithBahdanauAM2BatchShortenSeqLen (8 ms)
+[----------] 6 tests from AttnLSTMTest (258 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (262 ms total)
+[  PASSED  ] 6 tests.

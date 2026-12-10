@@ -1,0 +1,127 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = Pool2dAverageIncludePad_SingleThread.*
+[==========] Running 56 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 56 tests from Pool2dAverageIncludePad_SingleThread
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H1/W1/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H1/W1/KH3/KW3/Pad0,0,0,0/Stride1,1 (1 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H1/W1/KH3/KW3/Pad0,0,0,0/Stride2,2
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H1/W1/KH3/KW3/Pad0,0,0,0/Stride2,2 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H1/W1/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H1/W1/KH3/KW3/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H1/W1/KH3/KW3/Pad1,1,1,1/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H1/W1/KH3/KW3/Pad1,1,1,1/Stride1,1 (2 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H1/W1/KH1/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H1/W1/KH1/KW1/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H1/W1/KH1/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H1/W1/KH1/KW1/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H1/W1/KH1/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H1/W1/KH1/KW1/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H2/W2/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H2/W2/KH3/KW3/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H2/W2/KH3/KW3/Pad0,0,0,0/Stride2,2
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H2/W2/KH3/KW3/Pad0,0,0,0/Stride2,2 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H2/W2/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H2/W2/KH3/KW3/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H2/W2/KH3/KW3/Pad1,1,1,1/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H2/W2/KH3/KW3/Pad1,1,1,1/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H2/W2/KH1/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H2/W2/KH1/KW1/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H2/W2/KH2/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H2/W2/KH2/KW1/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H2/W2/KH1/KW2/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H2/W2/KH1/KW2/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H4/W4/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H4/W4/KH3/KW3/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H4/W4/KH3/KW3/Pad0,0,0,0/Stride2,2
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H4/W4/KH3/KW3/Pad0,0,0,0/Stride2,2 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H4/W4/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H4/W4/KH3/KW3/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H4/W4/KH3/KW3/Pad1,1,1,1/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H4/W4/KH3/KW3/Pad1,1,1,1/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H4/W4/KH1/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H4/W4/KH1/KW1/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H4/W4/KH4/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H4/W4/KH4/KW1/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H4/W4/KH1/KW4/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H4/W4/KH1/KW4/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H8/W8/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H8/W8/KH3/KW3/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H8/W8/KH3/KW3/Pad0,0,0,0/Stride2,2
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H8/W8/KH3/KW3/Pad0,0,0,0/Stride2,2 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H8/W8/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H8/W8/KH3/KW3/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H8/W8/KH3/KW3/Pad1,1,1,1/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H8/W8/KH3/KW3/Pad1,1,1,1/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H8/W8/KH1/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H8/W8/KH1/KW1/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H8/W8/KH8/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H8/W8/KH8/KW1/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H8/W8/KH1/KW8/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H8/W8/KH1/KW8/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H16/W16/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H16/W16/KH3/KW3/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H16/W16/KH3/KW3/Pad0,0,0,0/Stride2,2
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H16/W16/KH3/KW3/Pad0,0,0,0/Stride2,2 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H16/W16/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H16/W16/KH3/KW3/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H16/W16/KH3/KW3/Pad1,1,1,1/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H16/W16/KH3/KW3/Pad1,1,1,1/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H16/W16/KH1/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H16/W16/KH1/KW1/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H16/W16/KH16/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H16/W16/KH16/KW1/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H16/W16/KH1/KW16/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H16/W16/KH1/KW16/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H32/W32/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H32/W32/KH3/KW3/Pad0,0,0,0/Stride1,1 (1 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H32/W32/KH3/KW3/Pad0,0,0,0/Stride2,2
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H32/W32/KH3/KW3/Pad0,0,0,0/Stride2,2 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H32/W32/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H32/W32/KH3/KW3/Pad0,0,0,0/Stride1,1 (2 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H32/W32/KH3/KW3/Pad1,1,1,1/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H32/W32/KH3/KW3/Pad1,1,1,1/Stride1,1 (1 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H32/W32/KH1/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H32/W32/KH1/KW1/Pad0,0,0,0/Stride1,1 (1 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H32/W32/KH32/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H32/W32/KH32/KW1/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H32/W32/KH1/KW32/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H32/W32/KH1/KW32/Pad0,0,0,0/Stride1,1 (0 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H64/W64/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H64/W64/KH3/KW3/Pad0,0,0,0/Stride1,1 (9 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H64/W64/KH3/KW3/Pad0,0,0,0/Stride2,2
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H64/W64/KH3/KW3/Pad0,0,0,0/Stride2,2 (2 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H64/W64/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H64/W64/KH3/KW3/Pad0,0,0,0/Stride1,1 (6 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H64/W64/KH3/KW3/Pad1,1,1,1/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H64/W64/KH3/KW3/Pad1,1,1,1/Stride1,1 (7 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H64/W64/KH1/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H64/W64/KH1/KW1/Pad0,0,0,0/Stride1,1 (4 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H64/W64/KH64/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H64/W64/KH64/KW1/Pad0,0,0,0/Stride1,1 (1 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H64/W64/KH1/KW64/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H64/W64/KH1/KW64/Pad0,0,0,0/Stride1,1 (2 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H128/W128/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H128/W128/KH3/KW3/Pad0,0,0,0/Stride1,1 (33 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H128/W128/KH3/KW3/Pad0,0,0,0/Stride2,2
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H128/W128/KH3/KW3/Pad0,0,0,0/Stride2,2 (10 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H128/W128/KH3/KW3/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H128/W128/KH3/KW3/Pad0,0,0,0/Stride1,1 (30 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H128/W128/KH3/KW3/Pad1,1,1,1/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H128/W128/KH3/KW3/Pad1,1,1,1/Stride1,1 (29 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H128/W128/KH1/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H128/W128/KH1/KW1/Pad0,0,0,0/Stride1,1 (14 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H128/W128/KH128/KW1/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H128/W128/KH128/KW1/Pad0,0,0,0/Stride1,1 (7 ms)
+[ RUN      ] Pool2dAverageIncludePad_SingleThread.B1/C16/H128/W128/KH1/KW128/Pad0,0,0,0/Stride1,1
+[       OK ] Pool2dAverageIncludePad_SingleThread.B1/C16/H128/W128/KH1/KW128/Pad0,0,0,0/Stride1,1 (5 ms)
+[----------] 56 tests from Pool2dAverageIncludePad_SingleThread (211 ms total)
+
+[----------] Global test environment tear-down
+[==========] 56 tests from 1 test suite ran. (219 ms total)
+[  PASSED  ] 56 tests.

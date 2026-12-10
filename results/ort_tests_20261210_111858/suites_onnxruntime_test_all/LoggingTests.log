@@ -1,0 +1,24 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = LoggingTests.*
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from LoggingTests
+[ RUN      ] LoggingTests.TestCLogSink
+[       OK ] LoggingTests.TestCLogSink (13 ms)
+[ RUN      ] LoggingTests.TestCErrSink
+[       OK ] LoggingTests.TestCErrSink (4 ms)
+[ RUN      ] LoggingTests.TestFileSink
+[       OK ] LoggingTests.TestFileSink (3 ms)
+[ RUN      ] LoggingTests.TestCompositeSinkBasic
+[       OK ] LoggingTests.TestCompositeSinkBasic (4 ms)
+[ RUN      ] LoggingTests.TestRemoveSink
+[       OK ] LoggingTests.TestRemoveSink (0 ms)
+[ RUN      ] LoggingTests.TestHasOnlyOneSink
+[       OK ] LoggingTests.TestHasOnlyOneSink (0 ms)
+[ RUN      ] LoggingTests.TestGetRemoveSingleSink
+[       OK ] LoggingTests.TestGetRemoveSingleSink (0 ms)
+[----------] 7 tests from LoggingTests (30 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (36 ms total)
+[  PASSED  ] 7 tests.

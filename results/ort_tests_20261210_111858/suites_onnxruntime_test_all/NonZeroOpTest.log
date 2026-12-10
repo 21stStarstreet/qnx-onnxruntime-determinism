@@ -1,0 +1,24 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = NonZeroOpTest.*
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from NonZeroOpTest
+[ RUN      ] NonZeroOpTest.BasicNumeric
+[       OK ] NonZeroOpTest.BasicNumeric (187 ms)
+[ RUN      ] NonZeroOpTest.BasicBool
+[       OK ] NonZeroOpTest.BasicBool (4 ms)
+[ RUN      ] NonZeroOpTest.ThreeDims
+[       OK ] NonZeroOpTest.ThreeDims (4 ms)
+[ RUN      ] NonZeroOpTest.Scalar
+[0;93m2026-12-10 06:37:23.519973 [W:onnxruntime:Default, graph.cc:120 MergeShapeInfo] Error merging shape info for output. 'Y' source:{0,-1} target:{1,0}. Falling back to lenient merge.[m
+[0;93m2026-12-10 06:37:23.550316 [W:onnxruntime:, execution_frame.cc:874 VerifyOutputSizes] Expected shape from model of {0,-1} does not match actual shape of {1,0} for output Y[m
+[0;93m2026-12-10 06:37:23.554833 [W:onnxruntime:Default, graph.cc:120 MergeShapeInfo] Error merging shape info for output. 'Y' source:{0,-1} target:{1,1}. Falling back to lenient merge.[m
+[0;93m2026-12-10 06:37:23.559056 [W:onnxruntime:, execution_frame.cc:874 VerifyOutputSizes] Expected shape from model of {0,-1} does not match actual shape of {1,1} for output Y[m
+[       OK ] NonZeroOpTest.Scalar (48 ms)
+[ RUN      ] NonZeroOpTest.EmptyInput
+[       OK ] NonZeroOpTest.EmptyInput (2 ms)
+[----------] 5 tests from NonZeroOpTest (251 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (256 ms total)
+[  PASSED  ] 5 tests.

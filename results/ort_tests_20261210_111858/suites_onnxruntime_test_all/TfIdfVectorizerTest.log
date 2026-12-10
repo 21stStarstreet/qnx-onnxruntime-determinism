@@ -1,0 +1,64 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = TfIdfVectorizerTest.*
+[==========] Running 27 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 27 tests from TfIdfVectorizerTest
+[ RUN      ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_Skip0
+[       OK ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_Skip0 (184 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_Skip0_Empty_Dim1Fail
+[       OK ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_Skip0_Empty_Dim1Fail (4 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_Skip0_Empty_Dim1Success
+[       OK ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_Skip0_Empty_Dim1Success (4 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_Skip0_Empty_Dim2
+[       OK ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_Skip0_Empty_Dim2 (1 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_Skip01_Empty_Dim2
+[       OK ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_Skip01_Empty_Dim2 (1 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_Skip0_Empty_Dim2N
+[       OK ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_Skip0_Empty_Dim2N (3 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_TF_BatchOnlyBigrams_Skip0
+[       OK ] TfIdfVectorizerTest.Int32_TF_BatchOnlyBigrams_Skip0 (3 ms)
+[ RUN      ] TfIdfVectorizerTest.String_TF_OnlyBigrams_Skip0
+[       OK ] TfIdfVectorizerTest.String_TF_OnlyBigrams_Skip0 (5 ms)
+[ RUN      ] TfIdfVectorizerTest.String_TF_BatchOnlyBigrams_Skip0
+[       OK ] TfIdfVectorizerTest.String_TF_BatchOnlyBigrams_Skip0 (5 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_LevelEmpty
+[       OK ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_LevelEmpty (4 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.Int32_TF_onlyBigrams_Skip5 (3 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_TF_BatchOnlyBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.Int32_TF_BatchOnlyBigrams_Skip5 (3 ms)
+[ RUN      ] TfIdfVectorizerTest.String_TF_onlyBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.String_TF_onlyBigrams_Skip5 (4 ms)
+[ RUN      ] TfIdfVectorizerTest.String_TF_BatchOnlyBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.String_TF_BatchOnlyBigrams_Skip5 (4 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_TF_UniAndBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.Int32_TF_UniAndBigrams_Skip5 (3 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_TF_BatchUniAndBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.Int32_TF_BatchUniAndBigrams_Skip5 (4 ms)
+[ RUN      ] TfIdfVectorizerTest.String_TF_UniAndBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.String_TF_UniAndBigrams_Skip5 (4 ms)
+[ RUN      ] TfIdfVectorizerTest.String_TF_BatchUniAndBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.String_TF_BatchUniAndBigrams_Skip5 (5 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_IDF_onlyBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.Int32_IDF_onlyBigrams_Skip5 (3 ms)
+[ RUN      ] TfIdfVectorizerTest.String_IDF_onlyBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.String_IDF_onlyBigrams_Skip5 (3 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_TFIDF_onlyBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.Int32_TFIDF_onlyBigrams_Skip5 (3 ms)
+[ RUN      ] TfIdfVectorizerTest.String_TFIDF_onlyBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.String_TFIDF_onlyBigrams_Skip5 (3 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_IDFWeights_onlyBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.Int32_IDFWeights_onlyBigrams_Skip5 (4 ms)
+[ RUN      ] TfIdfVectorizerTest.String_IDFWeights_onlyBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.String_IDFWeights_onlyBigrams_Skip5 (4 ms)
+[ RUN      ] TfIdfVectorizerTest.Int32_TFIDFWeights_onlyBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.Int32_TFIDFWeights_onlyBigrams_Skip5 (4 ms)
+[ RUN      ] TfIdfVectorizerTest.String_TFIDFWeights_onlyBigrams_Skip5
+[       OK ] TfIdfVectorizerTest.String_TFIDFWeights_onlyBigrams_Skip5 (5 ms)
+[ RUN      ] TfIdfVectorizerTest.String_TFIDFWeights_onlyBigrams_Skip5_2rows
+[       OK ] TfIdfVectorizerTest.String_TFIDFWeights_onlyBigrams_Skip5_2rows (4 ms)
+[----------] 27 tests from TfIdfVectorizerTest (304 ms total)
+
+[----------] Global test environment tear-down
+[==========] 27 tests from 1 test suite ran. (309 ms total)
+[  PASSED  ] 27 tests.

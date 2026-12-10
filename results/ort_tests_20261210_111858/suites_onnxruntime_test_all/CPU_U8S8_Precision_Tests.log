@@ -1,0 +1,26 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = CPU_U8S8_Precision_Tests.*
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from CPU_U8S8_Precision_Tests
+[ RUN      ] CPU_U8S8_Precision_Tests.MatMulIntegerToFloat
+[       OK ] CPU_U8S8_Precision_Tests.MatMulIntegerToFloat (252 ms)
+[ RUN      ] CPU_U8S8_Precision_Tests.DynamicQuantizeMatMul
+[       OK ] CPU_U8S8_Precision_Tests.DynamicQuantizeMatMul (19 ms)
+[ RUN      ] CPU_U8S8_Precision_Tests.QGemm
+[       OK ] CPU_U8S8_Precision_Tests.QGemm (25 ms)
+[ RUN      ] CPU_U8S8_Precision_Tests.MatMulInteger
+[       OK ] CPU_U8S8_Precision_Tests.MatMulInteger (9 ms)
+[ RUN      ] CPU_U8S8_Precision_Tests.QLinearMatMul
+[       OK ] CPU_U8S8_Precision_Tests.QLinearMatMul (20 ms)
+[ RUN      ] CPU_U8S8_Precision_Tests.QLinearConv
+[       OK ] CPU_U8S8_Precision_Tests.QLinearConv (55 ms)
+[ RUN      ] CPU_U8S8_Precision_Tests.DynamicQuantizeLSTM
+[       OK ] CPU_U8S8_Precision_Tests.DynamicQuantizeLSTM (124 ms)
+[ RUN      ] CPU_U8S8_Precision_Tests.QAttention
+[       OK ] CPU_U8S8_Precision_Tests.QAttention (13 ms)
+[----------] 8 tests from CPU_U8S8_Precision_Tests (526 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (536 ms total)
+[  PASSED  ] 8 tests.

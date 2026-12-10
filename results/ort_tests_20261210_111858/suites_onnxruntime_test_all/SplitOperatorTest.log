@@ -1,0 +1,70 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SplitOperatorTest.*
+[==========] Running 29 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 29 tests from SplitOperatorTest
+[ RUN      ] SplitOperatorTest.Axis0EqualSplit
+[       OK ] SplitOperatorTest.Axis0EqualSplit (297 ms)
+[ RUN      ] SplitOperatorTest.Axis0UnequalSplitFloat
+[       OK ] SplitOperatorTest.Axis0UnequalSplitFloat (14 ms)
+[ RUN      ] SplitOperatorTest.Axis0UnequalSplitString
+[       OK ] SplitOperatorTest.Axis0UnequalSplitString (8 ms)
+[ RUN      ] SplitOperatorTest.Axis1EqualSplitFloat
+[       OK ] SplitOperatorTest.Axis1EqualSplitFloat (6 ms)
+[ RUN      ] SplitOperatorTest.Axis1EqualSplitFloat16
+[       OK ] SplitOperatorTest.Axis1EqualSplitFloat16 (8 ms)
+[ RUN      ] SplitOperatorTest.Axis1EqualSplitString
+[       OK ] SplitOperatorTest.Axis1EqualSplitString (6 ms)
+[ RUN      ] SplitOperatorTest.Axis1UnequalSplitFloat
+[       OK ] SplitOperatorTest.Axis1UnequalSplitFloat (7 ms)
+[ RUN      ] SplitOperatorTest.Axis1UnequalSplitString
+[       OK ] SplitOperatorTest.Axis1UnequalSplitString (8 ms)
+[ RUN      ] SplitOperatorTest.Axis2EqualSplit
+[       OK ] SplitOperatorTest.Axis2EqualSplit (8 ms)
+[ RUN      ] SplitOperatorTest.Axis2UnequalSplit
+[       OK ] SplitOperatorTest.Axis2UnequalSplit (8 ms)
+[ RUN      ] SplitOperatorTest.ZeroSizeInput
+[       OK ] SplitOperatorTest.ZeroSizeInput (3 ms)
+[ RUN      ] SplitOperatorTest.ZeroSizeOutput
+[       OK ] SplitOperatorTest.ZeroSizeOutput (4 ms)
+[ RUN      ] SplitOperatorTest.Axis1SplitMiddleDimensionEqually
+[       OK ] SplitOperatorTest.Axis1SplitMiddleDimensionEqually (7 ms)
+[ RUN      ] SplitOperatorTest.Axis1SplitMiddleDimensionUnequally
+[       OK ] SplitOperatorTest.Axis1SplitMiddleDimensionUnequally (7 ms)
+[ RUN      ] SplitOperatorTest.NegativeAxis
+[       OK ] SplitOperatorTest.NegativeAxis (7 ms)
+[ RUN      ] SplitOperatorTest.InvalidAxis
+[       OK ] SplitOperatorTest.InvalidAxis (5 ms)
+[ RUN      ] SplitOperatorTest.SplitAttributeSumTooSmall
+[       OK ] SplitOperatorTest.SplitAttributeSumTooSmall (2 ms)
+[ RUN      ] SplitOperatorTest.InvalidValueInSplitAttribute
+[       OK ] SplitOperatorTest.InvalidValueInSplitAttribute (2 ms)
+[ RUN      ] SplitOperatorTest.Axis0UnequalSplitInputFloat
+[       OK ] SplitOperatorTest.Axis0UnequalSplitInputFloat (4 ms)
+[ RUN      ] SplitOperatorTest.Axis0UnequalSplitInputFloat_not_initializer
+[       OK ] SplitOperatorTest.Axis0UnequalSplitInputFloat_not_initializer (4 ms)
+[ RUN      ] SplitOperatorTest.Uint8Axis1SplitMiddleDimensionUnequally
+[       OK ] SplitOperatorTest.Uint8Axis1SplitMiddleDimensionUnequally (4 ms)
+[ RUN      ] SplitOperatorTest.Uint8NegativeAxis
+[       OK ] SplitOperatorTest.Uint8NegativeAxis (3 ms)
+[ RUN      ] SplitOperatorTest.MissingOptionalInputAdded
+[       OK ] SplitOperatorTest.MissingOptionalInputAdded (4 ms)
+[ RUN      ] SplitOperatorTest.Split18_NumOutputs_EvenSplit
+[       OK ] SplitOperatorTest.Split18_NumOutputs_EvenSplit (8 ms)
+[ RUN      ] SplitOperatorTest.Split18_NumOutputs_UnevenSplit
+[       OK ] SplitOperatorTest.Split18_NumOutputs_UnevenSplit (7 ms)
+[ RUN      ] SplitOperatorTest.Split18_InvalidNumOutputs
+[1;31m2026-12-10 06:38:10.223704 [E:onnxruntime:Split, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Split node. Name:'node1' Status Message: Invalid num_outputs value of 3. Size of dimension being split is 2[m
+[1;31m2026-12-10 06:38:10.228898 [E:onnxruntime:Split, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Split node. Name:'node1' Status Message: Invalid num_outputs value of 3. Size of dimension being split is 2[m
+[       OK ] SplitOperatorTest.Split18_InvalidNumOutputs (12 ms)
+[ RUN      ] SplitOperatorTest.Split18_NumOutputsEvenSplitAxis1
+[       OK ] SplitOperatorTest.Split18_NumOutputsEvenSplitAxis1 (8 ms)
+[ RUN      ] SplitOperatorTest.Split18_NumOutputsUnevenSplitAxis1
+[       OK ] SplitOperatorTest.Split18_NumOutputsUnevenSplitAxis1 (7 ms)
+[ RUN      ] SplitOperatorTest.Split3Inner
+[       OK ] SplitOperatorTest.Split3Inner (21 ms)
+[----------] 29 tests from SplitOperatorTest (518 ms total)
+
+[----------] Global test environment tear-down
+[==========] 29 tests from 1 test suite ran. (523 ms total)
+[  PASSED  ] 29 tests.

@@ -1,0 +1,170 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = QLinearConvTest.*
+[==========] Running 80 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 80 tests from QLinearConvTest
+[ RUN      ] QLinearConvTest.Conv2DTest
+[       OK ] QLinearConvTest.Conv2DTest (199 ms)
+[ RUN      ] QLinearConvTest.Conv2DTestAllInputInitializerExceptX
+[       OK ] QLinearConvTest.Conv2DTestAllInputInitializerExceptX (14 ms)
+[ RUN      ] QLinearConvTest.Conv3DTest
+[       OK ] QLinearConvTest.Conv3DTest (6 ms)
+[ RUN      ] QLinearConvTest.WithBias_2D
+[       OK ] QLinearConvTest.WithBias_2D (8 ms)
+[ RUN      ] QLinearConvTest.WithBias_2D_AllInputInitializerExceptX
+[       OK ] QLinearConvTest.WithBias_2D_AllInputInitializerExceptX (7 ms)
+[ RUN      ] QLinearConvTest.WithGroup_2D
+[       OK ] QLinearConvTest.WithGroup_2D (6 ms)
+[ RUN      ] QLinearConvTest.Conv1D_U8S8
+[       OK ] QLinearConvTest.Conv1D_U8S8 (24 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Sym_M64_C64
+[       OK ] QLinearConvTest.Conv2D_U8S8_Sym_M64_C64 (406 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Sym_M16_C4_Bias
+[       OK ] QLinearConvTest.Conv2D_U8S8_Sym_M16_C4_Bias (12 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Sym_M16_C4_Bias_Pads
+[       OK ] QLinearConvTest.Conv2D_U8S8_Sym_M16_C4_Bias_Pads (11 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Sym_M48_C48_Bias_Pads
+[       OK ] QLinearConvTest.Conv2D_U8S8_Sym_M48_C48_Bias_Pads (236 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Sym_M32_C32_Bias_Pads
+[       OK ] QLinearConvTest.Conv2D_U8S8_Sym_M32_C32_Bias_Pads (111 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Sym_M8_C8
+[       OK ] QLinearConvTest.Conv2D_U8S8_Sym_M8_C8 (11 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8
+[       OK ] QLinearConvTest.Conv2D_U8S8 (237 ms)
+[ RUN      ] QLinearConvTest.Conv3D_U8S8
+[       OK ] QLinearConvTest.Conv3D_U8S8 (69 ms)
+[ RUN      ] QLinearConvTest.Conv1D_U8S8_Pointwise
+[       OK ] QLinearConvTest.Conv1D_U8S8_Pointwise (14 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Pointwise
+[       OK ] QLinearConvTest.Conv2D_U8S8_Pointwise (59 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8U8_Pointwise
+[       OK ] QLinearConvTest.Conv2D_U8U8_Pointwise (92 ms)
+[ RUN      ] QLinearConvTest.Conv3D_U8S8_Pointwise
+[       OK ] QLinearConvTest.Conv3D_U8S8_Pointwise (19 ms)
+[ RUN      ] QLinearConvTest.Conv1D_U8S8_Dilations
+[       OK ] QLinearConvTest.Conv1D_U8S8_Dilations (11 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Dilations
+[       OK ] QLinearConvTest.Conv2D_U8S8_Dilations (13 ms)
+[ RUN      ] QLinearConvTest.Conv3D_U8S8_Dilations
+[       OK ] QLinearConvTest.Conv3D_U8S8_Dilations (33 ms)
+[ RUN      ] QLinearConvTest.Conv1D_U8S8_Strides
+[       OK ] QLinearConvTest.Conv1D_U8S8_Strides (10 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Strides
+[       OK ] QLinearConvTest.Conv2D_U8S8_Strides (12 ms)
+[ RUN      ] QLinearConvTest.Conv3D_U8S8_Strides
+[       OK ] QLinearConvTest.Conv3D_U8S8_Strides (20 ms)
+[ RUN      ] QLinearConvTest.Conv1D_U8S8_Groups
+[       OK ] QLinearConvTest.Conv1D_U8S8_Groups (11 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Groups
+[       OK ] QLinearConvTest.Conv2D_U8S8_Groups (18 ms)
+[ RUN      ] QLinearConvTest.Conv3D_U8S8_Groups
+[       OK ] QLinearConvTest.Conv3D_U8S8_Groups (231 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Groups_PerChannel
+[       OK ] QLinearConvTest.Conv2D_U8S8_Groups_PerChannel (18 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Groups_Pointwise
+[       OK ] QLinearConvTest.Conv2D_U8S8_Groups_Pointwise (14 ms)
+[ RUN      ] QLinearConvTest.Conv3D_U8S8_Groups_Pointwise
+[       OK ] QLinearConvTest.Conv3D_U8S8_Groups_Pointwise (40 ms)
+[ RUN      ] QLinearConvTest.Conv1D_U8S8_Depthwise
+[       OK ] QLinearConvTest.Conv1D_U8S8_Depthwise (138 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Depthwise
+[       OK ] QLinearConvTest.Conv2D_U8S8_Depthwise (703 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Depthwise_PerChannel
+[       OK ] QLinearConvTest.Conv2D_U8S8_Depthwise_PerChannel (4781 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Depthwise_NoBias
+[       OK ] QLinearConvTest.Conv2D_U8S8_Depthwise_NoBias (92 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Depthwise_Kernelsize
+[       OK ] QLinearConvTest.Conv2D_U8S8_Depthwise_Kernelsize (260 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Depthwise_Kernelsize_PerChannel
+[       OK ] QLinearConvTest.Conv2D_U8S8_Depthwise_Kernelsize_PerChannel (1464 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8U8_Depthwise
+[       OK ] QLinearConvTest.Conv2D_U8U8_Depthwise (155 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_DepthwisePointwise
+[       OK ] QLinearConvTest.Conv2D_U8S8_DepthwisePointwise (40 ms)
+[ RUN      ] QLinearConvTest.Conv3D_U8S8_Depthwise
+[       OK ] QLinearConvTest.Conv3D_U8S8_Depthwise (433 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Requantize_NoBias
+[       OK ] QLinearConvTest.Conv2D_U8S8_Requantize_NoBias (378 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Requantize_Bias
+[       OK ] QLinearConvTest.Conv2D_U8S8_Requantize_Bias (376 ms)
+[ RUN      ] QLinearConvTest.Conv2D_U8S8_Requantize_Bias_PerChannel
+[       OK ] QLinearConvTest.Conv2D_U8S8_Requantize_Bias_PerChannel (166 ms)
+[ RUN      ] QLinearConvTest.Conv1D_S8S8
+[       OK ] QLinearConvTest.Conv1D_S8S8 (20 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Sym_M64_C64
+[       OK ] QLinearConvTest.Conv2D_S8S8_Sym_M64_C64 (369 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Sym_M16_C4_Bias
+[       OK ] QLinearConvTest.Conv2D_S8S8_Sym_M16_C4_Bias (10 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Sym_M16_C4_Bias_Pads
+[       OK ] QLinearConvTest.Conv2D_S8S8_Sym_M16_C4_Bias_Pads (10 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Sym_M48_C48_Bias_Pads
+[       OK ] QLinearConvTest.Conv2D_S8S8_Sym_M48_C48_Bias_Pads (213 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Sym_M32_C32_Bias_Pads
+[       OK ] QLinearConvTest.Conv2D_S8S8_Sym_M32_C32_Bias_Pads (101 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8
+[       OK ] QLinearConvTest.Conv2D_S8S8 (216 ms)
+[ RUN      ] QLinearConvTest.Conv3D_S8S8
+[       OK ] QLinearConvTest.Conv3D_S8S8 (67 ms)
+[ RUN      ] QLinearConvTest.Conv1D_S8S8_Pointwise
+[       OK ] QLinearConvTest.Conv1D_S8S8_Pointwise (14 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Pointwise
+[       OK ] QLinearConvTest.Conv2D_S8S8_Pointwise (47 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8U8_Pointwise
+[       OK ] QLinearConvTest.Conv2D_S8U8_Pointwise (92 ms)
+[ RUN      ] QLinearConvTest.Conv3D_S8S8_Pointwise
+[       OK ] QLinearConvTest.Conv3D_S8S8_Pointwise (18 ms)
+[ RUN      ] QLinearConvTest.Conv1D_S8S8_Dilations
+[       OK ] QLinearConvTest.Conv1D_S8S8_Dilations (9 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Dilations
+[       OK ] QLinearConvTest.Conv2D_S8S8_Dilations (13 ms)
+[ RUN      ] QLinearConvTest.Conv3D_S8S8_Dilations
+[       OK ] QLinearConvTest.Conv3D_S8S8_Dilations (31 ms)
+[ RUN      ] QLinearConvTest.Conv1D_S8S8_Strides
+[       OK ] QLinearConvTest.Conv1D_S8S8_Strides (9 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Strides
+[       OK ] QLinearConvTest.Conv2D_S8S8_Strides (11 ms)
+[ RUN      ] QLinearConvTest.Conv3D_S8S8_Strides
+[       OK ] QLinearConvTest.Conv3D_S8S8_Strides (19 ms)
+[ RUN      ] QLinearConvTest.Conv1D_S8S8_Groups
+[       OK ] QLinearConvTest.Conv1D_S8S8_Groups (10 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Groups
+[       OK ] QLinearConvTest.Conv2D_S8S8_Groups (18 ms)
+[ RUN      ] QLinearConvTest.Conv3D_S8S8_Groups
+[       OK ] QLinearConvTest.Conv3D_S8S8_Groups (221 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Groups_PerChannel
+[       OK ] QLinearConvTest.Conv2D_S8S8_Groups_PerChannel (17 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Groups_Pointwise
+[       OK ] QLinearConvTest.Conv2D_S8S8_Groups_Pointwise (13 ms)
+[ RUN      ] QLinearConvTest.Conv3D_S8S8_Groups_Pointwise
+[       OK ] QLinearConvTest.Conv3D_S8S8_Groups_Pointwise (39 ms)
+[ RUN      ] QLinearConvTest.Conv1D_S8S8_Depthwise
+[       OK ] QLinearConvTest.Conv1D_S8S8_Depthwise (183 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Depthwise
+[       OK ] QLinearConvTest.Conv2D_S8S8_Depthwise (857 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Depthwise_PerChannel
+[       OK ] QLinearConvTest.Conv2D_S8S8_Depthwise_PerChannel (4656 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Depthwise_NoBias
+[       OK ] QLinearConvTest.Conv2D_S8S8_Depthwise_NoBias (87 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8U8_Depthwise
+[       OK ] QLinearConvTest.Conv2D_S8U8_Depthwise (162 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_DepthwisePointwise
+[       OK ] QLinearConvTest.Conv2D_S8S8_DepthwisePointwise (15 ms)
+[ RUN      ] QLinearConvTest.Conv3D_S8S8_Depthwise
+[       OK ] QLinearConvTest.Conv3D_S8S8_Depthwise (434 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Requantize_NoBias
+[       OK ] QLinearConvTest.Conv2D_S8S8_Requantize_NoBias (374 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Requantize_Bias
+[       OK ] QLinearConvTest.Conv2D_S8S8_Requantize_Bias (373 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Requantize_Bias_PerChannel
+[       OK ] QLinearConvTest.Conv2D_S8S8_Requantize_Bias_PerChannel (163 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Depthwise_Kernelsize
+[       OK ] QLinearConvTest.Conv2D_S8S8_Depthwise_Kernelsize (262 ms)
+[ RUN      ] QLinearConvTest.Conv2D_S8S8_Depthwise_Kernelsize_PerChannel
+[       OK ] QLinearConvTest.Conv2D_S8S8_Depthwise_Kernelsize_PerChannel (1436 ms)
+[ RUN      ] QLinearConvTest.SharedPrepackedWeights
+[       OK ] QLinearConvTest.SharedPrepackedWeights (59 ms)
+[----------] 80 tests from QLinearConvTest (21708 ms total)
+
+[----------] Global test environment tear-down
+[==========] 80 tests from 1 test suite ran. (21713 ms total)
+[  PASSED  ] 80 tests.

@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = CApiTensorTest.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from CApiTensorTest
+[ RUN      ] CApiTensorTest.load_simple_float_tensor_not_enough_space
+[       OK ] CApiTensorTest.load_simple_float_tensor_not_enough_space (2 ms)
+[ RUN      ] CApiTensorTest.load_simple_float_tensor_membuffer
+[       OK ] CApiTensorTest.load_simple_float_tensor_membuffer (0 ms)
+[ RUN      ] CApiTensorTest.load_simple_float_tensor_allocator
+[       OK ] CApiTensorTest.load_simple_float_tensor_allocator (0 ms)
+[ RUN      ] CApiTensorTest.load_float_tensor_with_external_data
+[       OK ] CApiTensorTest.load_float_tensor_with_external_data (13 ms)
+[----------] 4 tests from CApiTensorTest (19 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (25 ms total)
+[  PASSED  ] 4 tests.

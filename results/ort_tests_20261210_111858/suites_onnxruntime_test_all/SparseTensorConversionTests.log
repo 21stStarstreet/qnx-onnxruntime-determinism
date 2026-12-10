@@ -1,0 +1,20 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SparseTensorConversionTests.*
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from SparseTensorConversionTests
+[ RUN      ] SparseTensorConversionTests.TestConstantNodeConversion
+[       OK ] SparseTensorConversionTests.TestConstantNodeConversion (29 ms)
+[ RUN      ] SparseTensorConversionTests.TestDenseToSparseConversion
+[       OK ] SparseTensorConversionTests.TestDenseToSparseConversion (11 ms)
+[ RUN      ] SparseTensorConversionTests.CsrConversion
+[       OK ] SparseTensorConversionTests.CsrConversion (9 ms)
+[ RUN      ] SparseTensorConversionTests.CooConversion
+[       OK ] SparseTensorConversionTests.CooConversion (4 ms)
+[ RUN      ] SparseTensorConversionTests.BlockSparse
+[       OK ] SparseTensorConversionTests.BlockSparse (3 ms)
+[----------] 5 tests from SparseTensorConversionTests (62 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (67 ms total)
+[  PASSED  ] 5 tests.

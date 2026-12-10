@@ -1,0 +1,66 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = OneHotOpTest.*
+[==========] Running 28 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 28 tests from OneHotOpTest
+[ RUN      ] OneHotOpTest.DefaultAxis
+[       OK ] OneHotOpTest.DefaultAxis (183 ms)
+[ RUN      ] OneHotOpTest.DefaultAxis_float_float_float
+[       OK ] OneHotOpTest.DefaultAxis_float_float_float (7 ms)
+[ RUN      ] OneHotOpTest.DefaultAxis_int64_int32_float
+[       OK ] OneHotOpTest.DefaultAxis_int64_int32_float (6 ms)
+[ RUN      ] OneHotOpTest.DefaultAxis_int64_float_int64
+[       OK ] OneHotOpTest.DefaultAxis_int64_float_int64 (5 ms)
+[ RUN      ] OneHotOpTest.DefaultAxis_int32_float_float
+[       OK ] OneHotOpTest.DefaultAxis_int32_float_float (5 ms)
+[ RUN      ] OneHotOpTest.DefaultAxis_int32_float_int32
+[       OK ] OneHotOpTest.DefaultAxis_int32_float_int32 (5 ms)
+[ RUN      ] OneHotOpTest.Axis_0
+[       OK ] OneHotOpTest.Axis_0 (6 ms)
+[ RUN      ] OneHotOpTest.Axis_1
+[       OK ] OneHotOpTest.Axis_1 (4 ms)
+[ RUN      ] OneHotOpTest.Axis_2
+[       OK ] OneHotOpTest.Axis_2 (4 ms)
+[ RUN      ] OneHotOpTest.Axis_Negative_NonDefault
+[       OK ] OneHotOpTest.Axis_Negative_NonDefault (5 ms)
+[ RUN      ] OneHotOpTest.FloatInt64
+[       OK ] OneHotOpTest.FloatInt64 (6 ms)
+[ RUN      ] OneHotOpTest.DefaultAxis_NonZeroOffValue
+[       OK ] OneHotOpTest.DefaultAxis_NonZeroOffValue (4 ms)
+[ RUN      ] OneHotOpTest.DefaultAxis_float_float_float_NonZeroOffValue
+[       OK ] OneHotOpTest.DefaultAxis_float_float_float_NonZeroOffValue (5 ms)
+[ RUN      ] OneHotOpTest.DefaultAxis_int64_int32_float_NonZeroOffValue
+[       OK ] OneHotOpTest.DefaultAxis_int64_int32_float_NonZeroOffValue (5 ms)
+[ RUN      ] OneHotOpTest.DefaultAxis_int64_float_int64_NonZeroOffValue
+[       OK ] OneHotOpTest.DefaultAxis_int64_float_int64_NonZeroOffValue (6 ms)
+[ RUN      ] OneHotOpTest.DefaultAxis_int32_float_float_NonZeroOffValue
+[       OK ] OneHotOpTest.DefaultAxis_int32_float_float_NonZeroOffValue (6 ms)
+[ RUN      ] OneHotOpTest.DefaultAxis_int32_float_int32_NonZeroOffValue
+[       OK ] OneHotOpTest.DefaultAxis_int32_float_int32_NonZeroOffValue (5 ms)
+[ RUN      ] OneHotOpTest.Axis_0_NonZeroOffValue
+[       OK ] OneHotOpTest.Axis_0_NonZeroOffValue (5 ms)
+[ RUN      ] OneHotOpTest.Axis_1_NonZeroOffValue
+[       OK ] OneHotOpTest.Axis_1_NonZeroOffValue (4 ms)
+[ RUN      ] OneHotOpTest.Axis_2_NonZeroOffValue
+[       OK ] OneHotOpTest.Axis_2_NonZeroOffValue (4 ms)
+[ RUN      ] OneHotOpTest.Axis_Negative_NonDefault_NonZeroOffValue
+[       OK ] OneHotOpTest.Axis_Negative_NonDefault_NonZeroOffValue (5 ms)
+[ RUN      ] OneHotOpTest.FloatInt64_NonZeroOffValue
+[       OK ] OneHotOpTest.FloatInt64_NonZeroOffValue (5 ms)
+[ RUN      ] OneHotOpTest.FloatString
+[       OK ] OneHotOpTest.FloatString (7 ms)
+[ RUN      ] OneHotOpTest.Axis_Negative_NegIndex_NonDefault
+[       OK ] OneHotOpTest.Axis_Negative_NegIndex_NonDefault (5 ms)
+[ RUN      ] OneHotOpTest.Axis_Negative_NegIndex_NonDefault_NonZeroOffValue
+[       OK ] OneHotOpTest.Axis_Negative_NegIndex_NonDefault_NonZeroOffValue (4 ms)
+[ RUN      ] OneHotOpTest.DefaultAxis_IndicesOutOfRange
+[       OK ] OneHotOpTest.DefaultAxis_IndicesOutOfRange (4 ms)
+[ RUN      ] OneHotOpTest.DefaultAxis_IndicesOutOfRange_NonZeroOffValue
+[       OK ] OneHotOpTest.DefaultAxis_IndicesOutOfRange_NonZeroOffValue (4 ms)
+[ RUN      ] OneHotOpTest.DimWithZero
+[       OK ] OneHotOpTest.DimWithZero (3 ms)
+[----------] 28 tests from OneHotOpTest (350 ms total)
+
+[----------] Global test environment tear-down
+[==========] 28 tests from 1 test suite ran. (354 ms total)
+[  PASSED  ] 28 tests.

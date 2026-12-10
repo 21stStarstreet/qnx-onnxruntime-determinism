@@ -1,0 +1,38 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SkipLayerNormTest.*
+[==========] Running 14 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 14 tests from SkipLayerNormTest
+[ RUN      ] SkipLayerNormTest.SkipLayerNormPrePack
+[       OK ] SkipLayerNormTest.SkipLayerNormPrePack (206 ms)
+[ RUN      ] SkipLayerNormTest.SkipLayerNormNullInput
+[       OK ] SkipLayerNormTest.SkipLayerNormNullInput (10 ms)
+[ RUN      ] SkipLayerNormTest.SkipLayerNormBatch1
+[       OK ] SkipLayerNormTest.SkipLayerNormBatch1 (10 ms)
+[ RUN      ] SkipLayerNormTest.SkipLayerNormBatch1_Float16
+[       OK ] SkipLayerNormTest.SkipLayerNormBatch1_Float16 (0 ms)
+[ RUN      ] SkipLayerNormTest.SkipLayerNormBatch1_Float16_vec
+[       OK ] SkipLayerNormTest.SkipLayerNormBatch1_Float16_vec (0 ms)
+[ RUN      ] SkipLayerNormTest.SkipLayerNormBatch1_NoBeta
+[       OK ] SkipLayerNormTest.SkipLayerNormBatch1_NoBeta (8 ms)
+[ RUN      ] SkipLayerNormTest.SkipLayerNormBatch2
+[       OK ] SkipLayerNormTest.SkipLayerNormBatch2 (9 ms)
+[ RUN      ] SkipLayerNormTest.SkipLayerNormBatch2_Bias
+[       OK ] SkipLayerNormTest.SkipLayerNormBatch2_Bias (10 ms)
+[ RUN      ] SkipLayerNormTest.SkipLayerNormBatch2_Bias_ProducingOptionalOutput
+[       OK ] SkipLayerNormTest.SkipLayerNormBatch2_Bias_ProducingOptionalOutput (13 ms)
+[ RUN      ] SkipLayerNormTest.SkipLayerNormBatch1_Float16_vec_token_count
+[       OK ] SkipLayerNormTest.SkipLayerNormBatch1_Float16_vec_token_count (0 ms)
+[ RUN      ] SkipLayerNormTest.SkipLayerNormBatch2_TokenCount
+[       OK ] SkipLayerNormTest.SkipLayerNormBatch2_TokenCount (9 ms)
+[ RUN      ] SkipLayerNormTest.SkipSimplifiedLayerNormBatch1_Float16
+[       OK ] SkipLayerNormTest.SkipSimplifiedLayerNormBatch1_Float16 (0 ms)
+[ RUN      ] SkipLayerNormTest.SkipLayerNormBatch2_Skip_Broadcast_No_Batch_Size
+[       OK ] SkipLayerNormTest.SkipLayerNormBatch2_Skip_Broadcast_No_Batch_Size (4 ms)
+[ RUN      ] SkipLayerNormTest.SkipLayerNormBatch2_Skip_Broadcast_Batch_Size_1
+[       OK ] SkipLayerNormTest.SkipLayerNormBatch2_Skip_Broadcast_Batch_Size_1 (4 ms)
+[----------] 14 tests from SkipLayerNormTest (298 ms total)
+
+[----------] Global test environment tear-down
+[==========] 14 tests from 1 test suite ran. (304 ms total)
+[  PASSED  ] 14 tests.

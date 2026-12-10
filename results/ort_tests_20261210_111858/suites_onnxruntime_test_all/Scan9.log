@@ -1,0 +1,53 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = Scan9.*
+[==========] Running 15 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 15 tests from Scan9
+[ RUN      ] Scan9.ShortSequenceOneInBatchOneLoopStateVar_NoShapeInMainGraph_TypeAndShapeInSubgraph
+[       OK ] Scan9.ShortSequenceOneInBatchOneLoopStateVar_NoShapeInMainGraph_TypeAndShapeInSubgraph (232 ms)
+[ RUN      ] Scan9.ShortSequenceOneInBatchOneLoopStateVar_ShapeInMainGraph_NoTypeAndShapeInSubgraph
+[       OK ] Scan9.ShortSequenceOneInBatchOneLoopStateVar_ShapeInMainGraph_NoTypeAndShapeInSubgraph (14 ms)
+[ RUN      ] Scan9.ShortSequenceOneInBatchOneLoopStateVar_NoShapeInMainGraph_NoTypeAndShapeInSubgraph
+[       OK ] Scan9.ShortSequenceOneInBatchOneLoopStateVar_NoShapeInMainGraph_NoTypeAndShapeInSubgraph (11 ms)
+[ RUN      ] Scan9.OnnxScalarLoopState
+[       OK ] Scan9.OnnxScalarLoopState (12 ms)
+[ RUN      ] Scan9.OuterScopeAccess_NoShapeInMainGraph_TypeAndShapeInSubgraph
+[       OK ] Scan9.OuterScopeAccess_NoShapeInMainGraph_TypeAndShapeInSubgraph (16 ms)
+[ RUN      ] Scan9.OuterScopeAccess_ShapeInMainGraph_NoTypeAndShapeInSubgraph
+[       OK ] Scan9.OuterScopeAccess_ShapeInMainGraph_NoTypeAndShapeInSubgraph (13 ms)
+[ RUN      ] Scan9.OuterScopeAccess_NoShapeInMainGraph_NoTypeAndShapeInSubgraph
+[       OK ] Scan9.OuterScopeAccess_NoShapeInMainGraph_NoTypeAndShapeInSubgraph (13 ms)
+[ DISABLED ] Scan9.DISABLED_BadShape
+[ RUN      ] Scan9.ReversedInput
+[       OK ] Scan9.ReversedInput (12 ms)
+[ RUN      ] Scan9.ReversedOutput
+[       OK ] Scan9.ReversedOutput (12 ms)
+[ RUN      ] Scan9.TransposeInput
+[       OK ] Scan9.TransposeInput (12 ms)
+[ RUN      ] Scan9.TransposeOutput
+[       OK ] Scan9.TransposeOutput (13 ms)
+[ RUN      ] Scan9.TransposeOutputDim2
+[       OK ] Scan9.TransposeOutputDim2 (10 ms)
+[ RUN      ] Scan9.InvalidInput
+[1;31m2026-12-10 06:34:06.250111 [E:onnxruntime:Scan, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/controlflow/scan_utils.cc:72 void onnxruntime::scan::detail::ReadDirections(const onnxruntime::OpKernelInfo&, const std::__2::string&, onnxruntime::TensorShapeVector&, size_t) valid was false. Invalid values in 'scan_input_directions'. 0 == forward. 1 == reverse.
+[m
+[1;31m2026-12-10 06:34:06.263571 [E:onnxruntime:Scan, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/controlflow/scan_utils.cc:72 void onnxruntime::scan::detail::ReadDirections(const onnxruntime::OpKernelInfo&, const std::__2::string&, onnxruntime::TensorShapeVector&, size_t) valid was false. Invalid values in 'scan_output_directions'. 0 == forward. 1 == reverse.
+[m
+[1;31m2026-12-10 06:34:06.276261 [E:onnxruntime:Scan, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/controlflow/scan_utils.cc:65 void onnxruntime::scan::detail::ReadDirections(const onnxruntime::OpKernelInfo&, const std::__2::string&, onnxruntime::TensorShapeVector&, size_t) directions.size() == num_entries was false. Number of entries in 'scan_input_directions' was 3 but expected 2
+[m
+[1;31m2026-12-10 06:34:06.288094 [E:onnxruntime:Scan, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/controlflow/scan_utils.cc:65 void onnxruntime::scan::detail::ReadDirections(const onnxruntime::OpKernelInfo&, const std::__2::string&, onnxruntime::TensorShapeVector&, size_t) directions.size() == num_entries was false. Number of entries in 'scan_output_directions' was 3 but expected 4
+[m
+[1;31m2026-12-10 06:34:06.300098 [E:onnxruntime:Scan, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Scan node. Name:'node1' Status Message: Invalid value in scan_input_axes for input 0 of 2. Input tensor rank was 2[m
+[       OK ] Scan9.InvalidInput (79 ms)
+[ RUN      ] Scan9.MixedTypeInputs
+[       OK ] Scan9.MixedTypeInputs (14 ms)
+[ RUN      ] Scan9.UnknownDimInSubgraphOutput
+[       OK ] Scan9.UnknownDimInSubgraphOutput (10 ms)
+[----------] 15 tests from Scan9 (490 ms total)
+
+[----------] Global test environment tear-down
+[==========] 15 tests from 1 test suite ran. (495 ms total)
+[  PASSED  ] 15 tests.
+
+  YOU HAVE 1 DISABLED TEST
+

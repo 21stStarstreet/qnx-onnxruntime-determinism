@@ -1,0 +1,36 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = RoiAlignTest.*
+[==========] Running 10 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 10 tests from RoiAlignTest
+[ RUN      ] RoiAlignTest.AvgModePositive
+[       OK ] RoiAlignTest.AvgModePositive (184 ms)
+[ RUN      ] RoiAlignTest.AvgModePositive_half_pixel
+[       OK ] RoiAlignTest.AvgModePositive_half_pixel (5 ms)
+[ RUN      ] RoiAlignTest.AvgModePositive_output_half_pixel
+[       OK ] RoiAlignTest.AvgModePositive_output_half_pixel (4 ms)
+[ RUN      ] RoiAlignTest.OnnxTest
+[       OK ] RoiAlignTest.OnnxTest (10 ms)
+[ RUN      ] RoiAlignTest.MaxModePositive
+[0;93m2026-12-10 06:36:13.664964 [W:onnxruntime:Default, roialign.h:69 RoiAlignBase] The existing summation for max mode and sampling ratios besides 1 is incorrect and will be fixed in the next ORT 1.13 release. Thus the results of RoiAlign will be different.[m
+[       OK ] RoiAlignTest.MaxModePositive (8 ms)
+[ RUN      ] RoiAlignTest.AvgModeNegativeInvalidMode
+[1;31m2026-12-10 06:36:13.675467 [E:onnxruntime:RoiAlign, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/object_detection/roialign.h:30 onnxruntime::RoiAlignBase::RoiAlignBase(const onnxruntime::OpKernelInfo&) Invalid mode of value foobar specified. It should be either avg or max
+[m
+[       OK ] RoiAlignTest.AvgModeNegativeInvalidMode (8 ms)
+[ RUN      ] RoiAlignTest.AvgModeNegativeSamplingRatio
+[1;31m2026-12-10 06:36:13.680254 [E:onnxruntime:RoiAlign, inference_session.cc:2544 operator()] Exception during initialization: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/providers/cpu/object_detection/roialign.h:50 onnxruntime::RoiAlignBase::RoiAlignBase(const onnxruntime::OpKernelInfo&) sampling_ratio_ >= 0 was false. Sampling ratio should be >=0, but it was -2
+[m
+[       OK ] RoiAlignTest.AvgModeNegativeSamplingRatio (3 ms)
+[ RUN      ] RoiAlignTest.AvgModeNegativeInvalidNumRoiDims
+[       OK ] RoiAlignTest.AvgModeNegativeInvalidNumRoiDims (1 ms)
+[ RUN      ] RoiAlignTest.AvgModeNegativeInvalidSecondRoiDims
+[1;31m2026-12-10 06:36:13.686535 [E:onnxruntime:RoiAlign, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running RoiAlign node. Name:'node1' Status Message: Second dimension for rois should be exactly 4[m
+[       OK ] RoiAlignTest.AvgModeNegativeInvalidSecondRoiDims (3 ms)
+[ RUN      ] RoiAlignTest.MismatchNumRois
+[       OK ] RoiAlignTest.MismatchNumRois (1 ms)
+[----------] 10 tests from RoiAlignTest (238 ms total)
+
+[----------] Global test environment tear-down
+[==========] 10 tests from 1 test suite ran. (243 ms total)
+[  PASSED  ] 10 tests.

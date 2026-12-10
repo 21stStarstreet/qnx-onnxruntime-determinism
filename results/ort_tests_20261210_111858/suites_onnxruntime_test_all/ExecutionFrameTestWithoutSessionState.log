@@ -1,0 +1,14 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = ExecutionFrameTestWithoutSessionState.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExecutionFrameTestWithoutSessionState
+[ RUN      ] ExecutionFrameTestWithoutSessionState.BadModelInvalidDimParamUsage
+[1;31m2026-12-10 06:06:36.981931 [E:onnxruntime:BadModelInvalidDimParamUsage, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running Add node. Name:'Add3' Status Message: /home/neutron_star/qnx_workspace/onnxruntime/onnxruntime/core/framework/op_kernel.cc:83 virtual OrtValue* onnxruntime::OpKernelContext::OutputMLValue(int, const onnxruntime::TensorShape&) status.IsOK() was false. Shape mismatch attempting to re-use buffer. {10,6} != {10,12}. Validate usage of dim_value (values should be > 0) and dim_param (all values with the same string should equate to the same size) in shapes in the model.
+[m
+[       OK ] ExecutionFrameTestWithoutSessionState.BadModelInvalidDimParamUsage (259 ms)
+[----------] 1 test from ExecutionFrameTestWithoutSessionState (261 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (270 ms total)
+[  PASSED  ] 1 test.

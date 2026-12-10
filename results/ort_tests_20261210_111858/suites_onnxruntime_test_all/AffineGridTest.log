@@ -1,0 +1,44 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = AffineGridTest.*
+[==========] Running 17 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 17 tests from AffineGridTest
+[ RUN      ] AffineGridTest.2d
+[       OK ] AffineGridTest.2d (191 ms)
+[ RUN      ] AffineGridTest.test_2d_0
+[       OK ] AffineGridTest.test_2d_0 (6 ms)
+[ RUN      ] AffineGridTest.test_2d_1
+[       OK ] AffineGridTest.test_2d_1 (4 ms)
+[ RUN      ] AffineGridTest.test_2d_2
+[       OK ] AffineGridTest.test_2d_2 (3 ms)
+[ RUN      ] AffineGridTest.test_2d_3
+[       OK ] AffineGridTest.test_2d_3 (3 ms)
+[ RUN      ] AffineGridTest.test_2d_4
+[       OK ] AffineGridTest.test_2d_4 (3 ms)
+[ RUN      ] AffineGridTest.test_2d_5
+[       OK ] AffineGridTest.test_2d_5 (3 ms)
+[ RUN      ] AffineGridTest.test_2d_6
+[       OK ] AffineGridTest.test_2d_6 (3 ms)
+[ RUN      ] AffineGridTest.test_2d_7
+[       OK ] AffineGridTest.test_2d_7 (3 ms)
+[ RUN      ] AffineGridTest.test_3d_0
+[       OK ] AffineGridTest.test_3d_0 (4 ms)
+[ RUN      ] AffineGridTest.test_3d_1
+[       OK ] AffineGridTest.test_3d_1 (4 ms)
+[ RUN      ] AffineGridTest.test_3d_2
+[       OK ] AffineGridTest.test_3d_2 (3 ms)
+[ RUN      ] AffineGridTest.test_3d_3
+[       OK ] AffineGridTest.test_3d_3 (3 ms)
+[ RUN      ] AffineGridTest.test_3d_4
+[       OK ] AffineGridTest.test_3d_4 (3 ms)
+[ RUN      ] AffineGridTest.test_3d_5
+[       OK ] AffineGridTest.test_3d_5 (3 ms)
+[ RUN      ] AffineGridTest.test_3d_6
+[       OK ] AffineGridTest.test_3d_6 (3 ms)
+[ RUN      ] AffineGridTest.test_3d_7
+[       OK ] AffineGridTest.test_3d_7 (3 ms)
+[----------] 17 tests from AffineGridTest (261 ms total)
+
+[----------] Global test environment tear-down
+[==========] 17 tests from 1 test suite ran. (265 ms total)
+[  PASSED  ] 17 tests.

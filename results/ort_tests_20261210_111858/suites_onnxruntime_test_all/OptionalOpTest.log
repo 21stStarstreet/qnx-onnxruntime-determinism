@@ -1,0 +1,34 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = OptionalOpTest.*
+[==========] Running 12 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 12 tests from OptionalOpTest
+[ RUN      ] OptionalOpTest.OptionalTensorCreateFromTensor
+[       OK ] OptionalOpTest.OptionalTensorCreateFromTensor (182 ms)
+[ RUN      ] OptionalOpTest.OptionalSeqTensorCreateFromSeqTensor
+[       OK ] OptionalOpTest.OptionalSeqTensorCreateFromSeqTensor (6 ms)
+[ RUN      ] OptionalOpTest.OptionalTensorCreateFromTypeProto
+[       OK ] OptionalOpTest.OptionalTensorCreateFromTypeProto (5 ms)
+[ RUN      ] OptionalOpTest.OptionalSeqTensorCreateFromTypeProto
+[       OK ] OptionalOpTest.OptionalSeqTensorCreateFromTypeProto (1 ms)
+[ RUN      ] OptionalOpTest.OptionalTensorHasElement_True
+[       OK ] OptionalOpTest.OptionalTensorHasElement_True (4 ms)
+[ RUN      ] OptionalOpTest.OptionalSeqTensorHasElement_True
+[       OK ] OptionalOpTest.OptionalSeqTensorHasElement_True (3 ms)
+[ RUN      ] OptionalOpTest.OptionalTensorHasElement_False
+[       OK ] OptionalOpTest.OptionalTensorHasElement_False (3 ms)
+[ RUN      ] OptionalOpTest.OptionalSeqTensorHasElement_False
+[       OK ] OptionalOpTest.OptionalSeqTensorHasElement_False (3 ms)
+[ RUN      ] OptionalOpTest.OptionalTensorGetElement
+[       OK ] OptionalOpTest.OptionalTensorGetElement (3 ms)
+[ RUN      ] OptionalOpTest.OptionalSeqTensorGetElement
+[       OK ] OptionalOpTest.OptionalSeqTensorGetElement (3 ms)
+[ RUN      ] OptionalOpTest.OptionalOpsValidateOrtValueReUseForOptionalTensors
+[       OK ] OptionalOpTest.OptionalOpsValidateOrtValueReUseForOptionalTensors (11 ms)
+[ RUN      ] OptionalOpTest.OptionalOpsValidateOrtValueReUseForOptionalTensorSequence
+[       OK ] OptionalOpTest.OptionalOpsValidateOrtValueReUseForOptionalTensorSequence (4 ms)
+[----------] 12 tests from OptionalOpTest (242 ms total)
+
+[----------] Global test environment tear-down
+[==========] 12 tests from 1 test suite ran. (246 ms total)
+[  PASSED  ] 12 tests.

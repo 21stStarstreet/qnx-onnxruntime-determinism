@@ -1,0 +1,24 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SchemaRegistryManager.*
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from SchemaRegistryManager
+[ RUN      ] SchemaRegistryManager.search_onnx_op
+[       OK ] SchemaRegistryManager.search_onnx_op (1 ms)
+[ RUN      ] SchemaRegistryManager.search_memcpy_op
+[       OK ] SchemaRegistryManager.search_memcpy_op (0 ms)
+[ RUN      ] SchemaRegistryManager.search_memcpy_op_wrong_version
+[       OK ] SchemaRegistryManager.search_memcpy_op_wrong_version (0 ms)
+[ RUN      ] SchemaRegistryManager.search_onnxml_op
+[       OK ] SchemaRegistryManager.search_onnxml_op (0 ms)
+[ RUN      ] SchemaRegistryManager.search_onnxml_op_wrong_opset_version
+[       OK ] SchemaRegistryManager.search_onnxml_op_wrong_opset_version (0 ms)
+[ RUN      ] SchemaRegistryManager.search_custom_op_wrong_opset_version
+[       OK ] SchemaRegistryManager.search_custom_op_wrong_opset_version (0 ms)
+[ RUN      ] SchemaRegistryManager.OpsetRegTest
+[       OK ] SchemaRegistryManager.OpsetRegTest (3 ms)
+[----------] 7 tests from SchemaRegistryManager (9 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (13 ms total)
+[  PASSED  ] 7 tests.

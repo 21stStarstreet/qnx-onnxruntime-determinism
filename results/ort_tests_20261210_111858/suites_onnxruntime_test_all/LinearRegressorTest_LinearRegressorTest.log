@@ -1,0 +1,26 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = LinearRegressorTest/LinearRegressorTest.*
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from LinearRegressorTest/LinearRegressorTest
+[ RUN      ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/0
+[       OK ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/0 (180 ms)
+[ RUN      ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/1
+[       OK ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/1 (4 ms)
+[ RUN      ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/2
+[       OK ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/2 (3 ms)
+[ RUN      ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/3
+[       OK ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/3 (3 ms)
+[ RUN      ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/4
+[       OK ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/4 (3 ms)
+[ RUN      ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/5
+[       OK ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/5 (3 ms)
+[ RUN      ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/6
+[       OK ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/6 (3 ms)
+[ RUN      ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/7
+[       OK ] LinearRegressorTest/LinearRegressorTest.LinearRegressorUniTarget/7 (3 ms)
+[----------] 8 tests from LinearRegressorTest/LinearRegressorTest (209 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (213 ms total)
+[  PASSED  ] 8 tests.

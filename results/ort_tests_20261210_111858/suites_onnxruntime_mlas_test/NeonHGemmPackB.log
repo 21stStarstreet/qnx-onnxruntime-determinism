@@ -1,0 +1,17 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+-------------------------------------------------------
+----Running normal quick check mode. To enable more complete test,
+----  run with '--long' as first argument!
+----Total 18556 tests registered programmably!
+-------------------------------------------------------
+Note: Google Test filter = NeonHGemmPackB.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NeonHGemmPackB
+[ RUN      ] NeonHGemmPackB.ShortExecute
+[       OK ] NeonHGemmPackB.ShortExecute (26 ms)
+[----------] 1 test from NeonHGemmPackB (27 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (39 ms total)
+[  PASSED  ] 1 test.

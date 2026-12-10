@@ -1,0 +1,38 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SoftmaxOperator.*
+[==========] Running 14 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 14 tests from SoftmaxOperator
+[ RUN      ] SoftmaxOperator.Simple
+[       OK ] SoftmaxOperator.Simple (183 ms)
+[ RUN      ] SoftmaxOperator.LargeNumber
+[       OK ] SoftmaxOperator.LargeNumber (4 ms)
+[ RUN      ] SoftmaxOperator.ThreeAndFourDimsAxis0
+[       OK ] SoftmaxOperator.ThreeAndFourDimsAxis0 (9 ms)
+[ RUN      ] SoftmaxOperator.ThreeAndFourDimsSecondLastAxis
+[       OK ] SoftmaxOperator.ThreeAndFourDimsSecondLastAxis (7 ms)
+[ RUN      ] SoftmaxOperator.ThreeAndFourDimsSecondLastAxis_opset13
+[       OK ] SoftmaxOperator.ThreeAndFourDimsSecondLastAxis_opset13 (10 ms)
+[ RUN      ] SoftmaxOperator.ThreeAndFourDimsLastAxis
+[       OK ] SoftmaxOperator.ThreeAndFourDimsLastAxis (7 ms)
+[ RUN      ] SoftmaxOperator.ThreeAndFourDimsLastAxis_opset13
+[       OK ] SoftmaxOperator.ThreeAndFourDimsLastAxis_opset13 (7 ms)
+[ RUN      ] SoftmaxOperator.ThreeAndFourDimsDefaultAxis_opset13
+[       OK ] SoftmaxOperator.ThreeAndFourDimsDefaultAxis_opset13 (10 ms)
+[ RUN      ] SoftmaxOperator.ThreeAndFourDimsNegativeAxis
+[       OK ] SoftmaxOperator.ThreeAndFourDimsNegativeAxis (7 ms)
+[ RUN      ] SoftmaxOperator.InvalidAxis
+[       OK ] SoftmaxOperator.InvalidAxis (4 ms)
+[ RUN      ] SoftmaxOperator.InvalidAxis_opset13
+[       OK ] SoftmaxOperator.InvalidAxis_opset13 (1 ms)
+[ RUN      ] SoftmaxOperator.DimWithZero
+[       OK ] SoftmaxOperator.DimWithZero (3 ms)
+[ RUN      ] SoftmaxOperator.2DInputReduceOnAxis1WithLargeDim
+[       OK ] SoftmaxOperator.2DInputReduceOnAxis1WithLargeDim (4 ms)
+[ RUN      ] SoftmaxOperator.GH15949_regression_test
+[       OK ] SoftmaxOperator.GH15949_regression_test (15 ms)
+[----------] 14 tests from SoftmaxOperator (286 ms total)
+
+[----------] Global test environment tear-down
+[==========] 14 tests from 1 test suite ran. (290 ms total)
+[  PASSED  ] 14 tests.

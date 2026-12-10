@@ -1,0 +1,46 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = BatchNormTest.*
+[==========] Running 16 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 16 tests from BatchNormTest
+[ RUN      ] BatchNormTest.PositiveTestCase
+[       OK ] BatchNormTest.PositiveTestCase (187 ms)
+[ RUN      ] BatchNormTest.PositiveTestCase_5D
+[       OK ] BatchNormTest.PositiveTestCase_5D (6 ms)
+[ RUN      ] BatchNormTest.PositiveTestCaseDouble
+[       OK ] BatchNormTest.PositiveTestCaseDouble (8 ms)
+[ RUN      ] BatchNormTest.PositiveTestCaseDefaultEpsilon
+[       OK ] BatchNormTest.PositiveTestCaseDefaultEpsilon (5 ms)
+[ RUN      ] BatchNormTest.BatchNorm1d_3d_Pytorch
+[       OK ] BatchNormTest.BatchNorm1d_3d_Pytorch (16 ms)
+[ RUN      ] BatchNormTest.BatchNorm2d_Pytorch
+[       OK ] BatchNormTest.BatchNorm2d_Pytorch (10 ms)
+[ RUN      ] BatchNormTest.BatchNorm3d_Pytorch
+[       OK ] BatchNormTest.BatchNorm3d_Pytorch (4 ms)
+[ RUN      ] BatchNormTest.InvalidScaleDim
+[1;31m2026-12-10 06:35:12.969133 [E:onnxruntime:BatchNormalization, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running BatchNormalization node. Name:'node1' Status Message: Invalid input scale: NumDimensions() != 1[m
+[       OK ] BatchNormTest.InvalidScaleDim (9 ms)
+[ RUN      ] BatchNormTest.InvalidBDim
+[1;31m2026-12-10 06:35:12.975813 [E:onnxruntime:BatchNormalization, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running BatchNormalization node. Name:'node1' Status Message: Invalid input B: NumDimensions() != 1[m
+[       OK ] BatchNormTest.InvalidBDim (4 ms)
+[ RUN      ] BatchNormTest.InvalidMeanDim
+[1;31m2026-12-10 06:35:12.980401 [E:onnxruntime:BatchNormalization, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running BatchNormalization node. Name:'node1' Status Message: Invalid input mean: NumDimensions() != 1[m
+[       OK ] BatchNormTest.InvalidMeanDim (4 ms)
+[ RUN      ] BatchNormTest.InvalidVarDim
+[1;31m2026-12-10 06:35:12.984742 [E:onnxruntime:BatchNormalization, sequential_executor.cc:572 ExecuteKernel] Non-zero status code returned while running BatchNormalization node. Name:'node1' Status Message: Invalid input var: NumDimensions() != 1[m
+[       OK ] BatchNormTest.InvalidVarDim (4 ms)
+[ RUN      ] BatchNormTest.NonSpatial_Simple
+[       OK ] BatchNormTest.NonSpatial_Simple (6 ms)
+[ RUN      ] BatchNormTest.NonSpatial_Complicated
+[       OK ] BatchNormTest.NonSpatial_Complicated (5 ms)
+[ RUN      ] BatchNormTest.ForwardTrainingTestWithSavedOutputsOpset9
+[       OK ] BatchNormTest.ForwardTrainingTestWithSavedOutputsOpset9 (9 ms)
+[ RUN      ] BatchNormTest.ForwardTrainingTestOpset14
+[       OK ] BatchNormTest.ForwardTrainingTestOpset14 (7 ms)
+[ RUN      ] BatchNormTest.ForwardTrainingTestOpset15
+[       OK ] BatchNormTest.ForwardTrainingTestOpset15 (6 ms)
+[----------] 16 tests from BatchNormTest (303 ms total)
+
+[----------] Global test environment tear-down
+[==========] 16 tests from 1 test suite ran. (307 ms total)
+[  PASSED  ] 16 tests.

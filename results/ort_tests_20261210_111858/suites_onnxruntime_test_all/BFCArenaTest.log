@@ -1,0 +1,32 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = BFCArenaTest.*
+[==========] Running 11 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 11 tests from BFCArenaTest
+[ RUN      ] BFCArenaTest.NoDups
+[       OK ] BFCArenaTest.NoDups (8 ms)
+[ RUN      ] BFCArenaTest.AllocationsAndDeallocations
+[       OK ] BFCArenaTest.AllocationsAndDeallocations (11 ms)
+[ RUN      ] BFCArenaTest.ExerciseCoalescing
+[       OK ] BFCArenaTest.ExerciseCoalescing (33 ms)
+[ RUN      ] BFCArenaTest.AllocateZeroBufSize
+[       OK ] BFCArenaTest.AllocateZeroBufSize (0 ms)
+[ RUN      ] BFCArenaTest.AllocatedVsRequested
+[       OK ] BFCArenaTest.AllocatedVsRequested (1 ms)
+[ RUN      ] BFCArenaTest.TestCustomMemoryLimit
+[       OK ] BFCArenaTest.TestCustomMemoryLimit (7 ms)
+[ RUN      ] BFCArenaTest.AllocationsAndDeallocationsWithGrowth
+[       OK ] BFCArenaTest.AllocationsAndDeallocationsWithGrowth (1 ms)
+[ RUN      ] BFCArenaTest.TestReserve
+[       OK ] BFCArenaTest.TestReserve (3 ms)
+[ RUN      ] BFCArenaTest.TestShrink
+[       OK ] BFCArenaTest.TestShrink (5 ms)
+[ RUN      ] BFCArenaTest.TestBackoffDoesntHang
+[       OK ] BFCArenaTest.TestBackoffDoesntHang (3 ms)
+[ RUN      ] BFCArenaTest.TestExtendStrategy
+[       OK ] BFCArenaTest.TestExtendStrategy (1506 ms)
+[----------] 11 tests from BFCArenaTest (1588 ms total)
+
+[----------] Global test environment tear-down
+[==========] 11 tests from 1 test suite ran. (1593 ms total)
+[  PASSED  ] 11 tests.

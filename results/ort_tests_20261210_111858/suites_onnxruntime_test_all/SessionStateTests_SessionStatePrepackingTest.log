@@ -1,0 +1,18 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+Note: Google Test filter = SessionStateTests/SessionStatePrepackingTest.*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from SessionStateTests/SessionStatePrepackingTest
+[ RUN      ] SessionStateTests/SessionStatePrepackingTest.PrePackingTest/0
+[       OK ] SessionStateTests/SessionStatePrepackingTest.PrePackingTest/0 (153 ms)
+[ RUN      ] SessionStateTests/SessionStatePrepackingTest.PrePackingTest/1
+[       OK ] SessionStateTests/SessionStatePrepackingTest.PrePackingTest/1 (4 ms)
+[ RUN      ] SessionStateTests/SessionStatePrepackingTest.PrePackingTest/2
+[       OK ] SessionStateTests/SessionStatePrepackingTest.PrePackingTest/2 (20 ms)
+[ RUN      ] SessionStateTests/SessionStatePrepackingTest.PrePackingTest/3
+[       OK ] SessionStateTests/SessionStatePrepackingTest.PrePackingTest/3 (3 ms)
+[----------] 4 tests from SessionStateTests/SessionStatePrepackingTest (185 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (191 ms total)
+[  PASSED  ] 4 tests.
