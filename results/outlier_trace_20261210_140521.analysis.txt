@@ -1,10 +1,12 @@
-trace: /home/neutron_star/qnx_workspace/determinism/scripts/../results/outlier_trace_20261210_140521.txt  pid 888854  critical thread tid 2  wake-ups 414  span 16999.5 ms
-interval between wake-ups (ms): min 0.071  median 9.995  max 10.515
+WARNING: the trace reports 22518 dropped events; the analysis below covers only what was recorded
+wake-ups of the critical thread cover 3827.7 ms of the 16999.5 ms trace (386 wake-ups; about 1699 expected)
+trace: results/outlier_trace_20261210_140521.txt  pid 888854  critical thread tid 4  wake-ups 386  span 16999.5 ms
+interval between wake-ups (ms): min 0.034  median 10.000  max 10.529
 intervals longer than 10.0 ms by more than 1 ms: 0
 
-=== wake-up 105 at 1492.794 ms: interval 10.515 ms (0.515 ms more than one period)
-    READY 10.389 ms after the previous wake-up (timer side), RUNNING 0.125 ms after READY (scheduler side)
-    trace lines on CPU 0 from 1491.279 ms to 1492.794 ms:
+=== wake-up 85 at 1492.717 ms: interval 10.529 ms (0.529 ms more than one period)
+    READY 10.491 ms after the previous wake-up (timer side), RUNNING 0.038 ms after READY (scheduler side)
+    trace lines on CPU 0 from 1491.189 ms to 1492.717 ms:
        1492.665  CPU:00 INTERRUPT       :INT_DELIVER       intr_id:0x1b(27)
        1492.667  CPU:00 THREAD          :THREADY            pid:1 tid:5 priority:254 policy:8
        1492.669  CPU:00 THREAD          :THREADY            pid:888854 tid:2 priority:50 policy:1
@@ -13,12 +15,10 @@ intervals longer than 10.0 ms by more than 1 ms: 0
        1492.679  CPU:00 THREAD          :THREADY            pid:888854 tid:4 priority:60 policy:1
        1492.715  CPU:00 THREAD          :THINTR             pid:1 tid:5 priority:254 policy:8
        1492.717  CPU:00 THREAD          :THRUNNING          pid:888854 tid:4 priority:60 policy:1
-       1492.792  CPU:00 THREAD          :THNANOSLEEP        pid:888854 tid:4 priority:60 policy:1
-       1492.794  CPU:00 THREAD          :THRUNNING          pid:888854 tid:2 priority:50 policy:1
 
-=== wake-up 136 at 1792.731 ms: interval 10.486 ms (0.486 ms more than one period)
-    READY 10.422 ms after the previous wake-up (timer side), RUNNING 0.064 ms after READY (scheduler side)
-    trace lines on CPU 0 from 1791.245 ms to 1792.731 ms:
+=== wake-up 115 at 1792.694 ms: interval 10.496 ms (0.496 ms more than one period)
+    READY 10.480 ms after the previous wake-up (timer side), RUNNING 0.016 ms after READY (scheduler side)
+    trace lines on CPU 0 from 1791.197 ms to 1792.694 ms:
        1792.663  CPU:00 INTERRUPT       :INT_DELIVER       intr_id:0x1b(27)
        1792.665  CPU:00 THREAD          :THREADY            pid:1 tid:5 priority:254 policy:8
        1792.667  CPU:00 THREAD          :THREADY            pid:888854 tid:2 priority:50 policy:1
@@ -27,26 +27,10 @@ intervals longer than 10.0 ms by more than 1 ms: 0
        1792.677  CPU:00 THREAD          :THREADY            pid:888854 tid:4 priority:60 policy:1
        1792.693  CPU:00 THREAD          :THINTR             pid:1 tid:5 priority:254 policy:8
        1792.694  CPU:00 THREAD          :THRUNNING          pid:888854 tid:4 priority:60 policy:1
-       1792.729  CPU:00 THREAD          :THNANOSLEEP        pid:888854 tid:4 priority:60 policy:1
-       1792.731  CPU:00 THREAD          :THRUNNING          pid:888854 tid:2 priority:50 policy:1
 
-=== wake-up 44 at 1012.758 ms: interval 10.480 ms (0.480 ms more than one period)
-    READY 10.379 ms after the previous wake-up (timer side), RUNNING 0.101 ms after READY (scheduler side)
-    trace lines on CPU 0 from 1011.278 ms to 1012.758 ms:
-       1012.653  CPU:00 INTERRUPT       :INT_DELIVER       intr_id:0x1b(27)
-       1012.655  CPU:00 THREAD          :THREADY            pid:1 tid:5 priority:254 policy:8
-       1012.657  CPU:00 THREAD          :THREADY            pid:888854 tid:2 priority:50 policy:1
-       1012.661  CPU:00 THREAD          :THRUNNING          pid:1 tid:5 priority:254 policy:8
-       1012.666  CPU:00 SYSTEM          :TIMER              pid:888854 tid:4 timer_id:-1 flags:0x00000003 ACTIVE ABSOLUTE
-       1012.667  CPU:00 THREAD          :THREADY            pid:888854 tid:4 priority:60 policy:1
-       1012.698  CPU:00 THREAD          :THINTR             pid:1 tid:5 priority:254 policy:8
-       1012.700  CPU:00 THREAD          :THRUNNING          pid:888854 tid:4 priority:60 policy:1
-       1012.756  CPU:00 THREAD          :THNANOSLEEP        pid:888854 tid:4 priority:60 policy:1
-       1012.758  CPU:00 THREAD          :THRUNNING          pid:888854 tid:2 priority:50 policy:1
-
-=== wake-up 108 at 1522.751 ms: interval 10.478 ms (0.478 ms more than one period)
-    READY 10.412 ms after the previous wake-up (timer side), RUNNING 0.066 ms after READY (scheduler side)
-    trace lines on CPU 0 from 1521.273 ms to 1522.751 ms:
+=== wake-up 88 at 1522.731 ms: interval 10.482 ms (0.482 ms more than one period)
+    READY 10.446 ms after the previous wake-up (timer side), RUNNING 0.036 ms after READY (scheduler side)
+    trace lines on CPU 0 from 1521.249 ms to 1522.731 ms:
        1522.681  CPU:00 INTERRUPT       :INT_DELIVER       intr_id:0x1b(27)
        1522.683  CPU:00 THREAD          :THREADY            pid:1 tid:5 priority:254 policy:8
        1522.685  CPU:00 THREAD          :THREADY            pid:888854 tid:2 priority:50 policy:1
@@ -55,12 +39,10 @@ intervals longer than 10.0 ms by more than 1 ms: 0
        1522.695  CPU:00 THREAD          :THREADY            pid:888854 tid:4 priority:60 policy:1
        1522.729  CPU:00 THREAD          :THINTR             pid:1 tid:5 priority:254 policy:8
        1522.731  CPU:00 THREAD          :THRUNNING          pid:888854 tid:4 priority:60 policy:1
-       1522.750  CPU:00 THREAD          :THNANOSLEEP        pid:888854 tid:4 priority:60 policy:1
-       1522.751  CPU:00 THREAD          :THRUNNING          pid:888854 tid:2 priority:50 policy:1
 
-=== wake-up 139 at 1822.736 ms: interval 10.477 ms (0.477 ms more than one period)
-    READY 10.413 ms after the previous wake-up (timer side), RUNNING 0.064 ms after READY (scheduler side)
-    trace lines on CPU 0 from 1821.259 ms to 1822.736 ms:
+=== wake-up 118 at 1822.690 ms: interval 10.476 ms (0.476 ms more than one period)
+    READY 10.468 ms after the previous wake-up (timer side), RUNNING 0.008 ms after READY (scheduler side)
+    trace lines on CPU 0 from 1821.215 ms to 1822.690 ms:
        1822.668  CPU:00 INTERRUPT       :INT_DELIVER       intr_id:0x1b(27)
        1822.670  CPU:00 THREAD          :THREADY            pid:1 tid:5 priority:254 policy:8
        1822.672  CPU:00 THREAD          :THREADY            pid:888854 tid:2 priority:50 policy:1
@@ -69,5 +51,15 @@ intervals longer than 10.0 ms by more than 1 ms: 0
        1822.683  CPU:00 THREAD          :THREADY            pid:888854 tid:4 priority:60 policy:1
        1822.690  CPU:00 THREAD          :THINTR             pid:1 tid:5 priority:254 policy:8
        1822.690  CPU:00 THREAD          :THRUNNING          pid:888854 tid:4 priority:60 policy:1
-       1822.734  CPU:00 THREAD          :THNANOSLEEP        pid:888854 tid:4 priority:60 policy:1
-       1822.736  CPU:00 THREAD          :THRUNNING          pid:888854 tid:2 priority:50 policy:1
+
+=== wake-up 124 at 1882.696 ms: interval 10.472 ms (0.472 ms more than one period)
+    READY 10.464 ms after the previous wake-up (timer side), RUNNING 0.008 ms after READY (scheduler side)
+    trace lines on CPU 0 from 1881.225 ms to 1882.696 ms:
+       1882.674  CPU:00 INTERRUPT       :INT_DELIVER       intr_id:0x1b(27)
+       1882.676  CPU:00 THREAD          :THREADY            pid:1 tid:5 priority:254 policy:8
+       1882.678  CPU:00 THREAD          :THREADY            pid:888854 tid:2 priority:50 policy:1
+       1882.682  CPU:00 THREAD          :THRUNNING          pid:1 tid:5 priority:254 policy:8
+       1882.687  CPU:00 SYSTEM          :TIMER              pid:888854 tid:4 timer_id:-1 flags:0x00000003 ACTIVE ABSOLUTE
+       1882.688  CPU:00 THREAD          :THREADY            pid:888854 tid:4 priority:60 policy:1
+       1882.696  CPU:00 THREAD          :THINTR             pid:1 tid:5 priority:254 policy:8
+       1882.696  CPU:00 THREAD          :THRUNNING          pid:888854 tid:4 priority:60 policy:1
