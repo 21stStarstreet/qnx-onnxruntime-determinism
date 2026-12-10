@@ -90,16 +90,17 @@ The runner is fixed and the full run is being repeated. From the 87 suites that 
 - `Softmax_SingleThread` and `Softmax_Threaded` stop with `Memory fault` (a memory access error, not an illegal
   instruction). Not yet investigated.
 
-## Not yet investigated
+## `onnxruntime_ep_graph_test`: explained
 
 - `onnxruntime_ep_graph_test`: the protobuf message means that the descriptors of `onnx-ml.proto` were registered twice
-  in one process. What we checked so far (host-side, with `ntoaarch64-readelf -d`): the port builds protobuf as a
+  in one process. What we checked (host-side, with `ntoaarch64-readelf -d` and `strings`): the port builds protobuf as a
   shared library (`BUILD_SHARED_LIBS ?= ON` in `build-files/ports/protobuf/common.mk`), and both
   `onnxruntime_ep_graph_test` and `libonnxruntime.so` load the same `libprotobuf.so.32`. With one shared protobuf
   runtime there is one global descriptor database in the process, so generated code for `onnx-ml.proto` that is
   present in both the test program and `libonnxruntime.so` would be registered twice, which is exactly the reported
   error. Upstream ONNX Runtime builds normally link protobuf statically into the library, where this cannot happen.
-  Still to check: that both binaries really contain the generated `onnx-ml.proto` code. If confirmed, the limitation
-  is not specific to this test: any program that loads `libonnxruntime.so` of this port and also contains its own
+  Both binaries also contain the generated code: `strings` finds the descriptor file name `onnx/onnx-ml.proto` 3 times
+  in `onnxruntime_ep_graph_test` and 3 times in `libonnxruntime.so`. All parts of the explanation are therefore checked.
+  The limitation is not specific to this test: any program that loads `libonnxruntime.so` of this port and also contains its own
   generated ONNX protobuf code would stop the same way. Programs that only use the ONNX Runtime API, such as our demo,
   are not affected.
