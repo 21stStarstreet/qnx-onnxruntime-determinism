@@ -11,7 +11,9 @@
 #   ONNX Runtime: separate build and install directories, Protobuf_DIR pointing at the static protobuf.
 # Nothing in $QNX_TARGET and nothing in the existing build directories is changed.
 #
-# Usage: scripts/build-ort-static-protobuf.sh protobuf|ort|check     (JOBS=4, WS=~/qnx_workspace)
+# Usage: scripts/build-ort-static-protobuf.sh protobuf|ort|check|deploy|test     (JOBS=4, WS=~/qnx_workspace)
+#   deploy and test need the QEMU guest running (scripts/qnx-qemu.sh run); they use /tmp/ort/sp on the guest
+#   and leave the original build in /tmp/ort/lib and /tmp/ort/tests untouched.
 set -euo pipefail
 WS="${WS:-$HOME/qnx_workspace}"
 JOBS="${JOBS:-4}"
@@ -113,6 +115,51 @@ case "${1:-}" in
       echo "   needs libprotobuf.so: $(ntoaarch64-readelf -d "$f" | grep -c 'libprotobuf' || true)"
     done
     ;;
+  deploy)
+    # Copy the rebuilt library and the two test programs to their own guest directory. The original build in
+    # /tmp/ort/lib and /tmp/ort/tests stays as it is; testdata is shared through a symbolic link.
+    here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+    q="$here/qnx-qemu.sh"
+    cd "$ORT_BUILD"
+    files="onnxruntime_ep_graph_test onnxruntime_shared_lib_test $(ls ./*.so ./*.so.* 2>/dev/null | sed 's#^\./##' | tr '\n' ' ')"
+    echo "copying to /tmp/ort/sp: $files"
+    du -ch $files | tail -1
+    "$q" ssh "df -k /data; mkdir -p /tmp/ort/sp && ln -sf /tmp/ort/tests/testdata /tmp/ort/sp/testdata"
+    # shellcheck disable=SC2086
+    tar -cf - $files | "$q" ssh "cd /tmp/ort/sp && tar -xf -"
+    "$q" ssh "ls -l /tmp/ort/sp; df -k /data"
+    ;;
+  test)
+    # Run the two test programs against the statically linked protobuf build, plus the original
+    # onnxruntime_ep_graph_test once more as a control, and save everything under results/.
+    here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+    q="$here/qnx-qemu.sh"
+    # shellcheck source=common.sh
+    source "$here/common.sh"
+    out="$here/../results/ort_static_protobuf_$(date +%Y%m%d_%H%M%S).txt"
+    NEW="cd /tmp/ort/sp; export LD_LIBRARY_PATH=/tmp/ort/sp:/tmp/ort/lib;"
+    OLD="cd /tmp/ort/tests; export LD_LIBRARY_PATH=/tmp/ort/lib:/tmp/ort/tests;"
+    {
+      echo "# ONNX Runtime rebuilt with a static, position-independent protobuf (qnx-ports/build-files#369),"
+      echo "# QNX 8.0 aarch64le in QEMU (TCG), $(date -u +%FT%TZ)"
+      guest_evidence
+      echo "# host: libprotobuf.so entries in the dynamic section (0 = protobuf linked statically)"
+      for f in libonnxruntime.so onnxruntime_ep_graph_test onnxruntime_shared_lib_test; do
+        echo "#   $f: $(ntoaarch64-readelf -d "$ORT_BUILD/$f" | grep -c libprotobuf || true)"
+      done
+      "$q" ssh "cksum /tmp/ort/sp/libonnxruntime.so* /tmp/ort/lib/libonnxruntime.so* 2>/dev/null" || true
+      echo "== control: original onnxruntime_ep_graph_test (shared protobuf)"
+      "$q" ssh "$OLD ./onnxruntime_ep_graph_test > /tmp/ort/sp/control.out 2>&1 < /dev/null; c=\$?; \
+        rm -f /var/dumper/onnxruntime_ep_graph_test.core; tail -5 /tmp/ort/sp/control.out; echo \"exit code: \$c\"" 2>&1 || true
+      for t in onnxruntime_ep_graph_test onnxruntime_shared_lib_test; do
+        echo "== static protobuf: $t"
+        "$q" ssh "$NEW ./$t --gtest_output=xml:$t.xml > $t.out 2>&1 < /dev/null; c=\$?; \
+          rm -f /var/dumper/$t.core; grep -E '^\[  (FAILED|PASSED)  \]|^\[==========\]|already exists|Memory fault|Abort' $t.out | tail -20; \
+          echo \"exit code: \$c\"" 2>&1 | grep -v 'cpuid_info warning' || true
+      done
+    } | tee "$out"
+    echo "saved to $out"
+    ;;
   *)
-    sed -n '2,15p' "$0"; exit 1 ;;
+    sed -n '2,17p' "$0"; exit 1 ;;
 esac
