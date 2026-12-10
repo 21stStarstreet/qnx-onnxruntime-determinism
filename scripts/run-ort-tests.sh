@@ -11,6 +11,9 @@
 #                                     in the background on the guest: run every test suite of each PROGRAM in its
 #                                     own process (scripts/guest/run-suites.sh), so one crashing suite does not stop
 #                                     the rest
+#   scripts/run-ort-tests.sh fp16check
+#                                     run, in the foreground, every suite that crashed or failed on the Cortex-A57
+#                                     because of FP16 (for the check with QNX_QEMU_CPU=max, which has FP16 arithmetic)
 #   scripts/run-ort-tests.sh status   show what is still running and the end of the logs
 #   scripts/run-ort-tests.sh fetch    copy the logs and XML reports into results/
 #
@@ -83,6 +86,29 @@ case "${1:-}" in
     "$q" ssh "cat > $T/run-suites.sh && chmod +x $T/run-suites.sh" < "$here/guest/run-suites.sh"
     "$q" ssh "nohup $T/run-suites.sh $* > $T/run-suites.out 2>&1 < /dev/null & sleep 5; \
       for p in $*; do echo \"\$p: \$(wc -l < $T/suites_\$p/suites.txt 2>/dev/null) suites listed\"; done; echo started"
+    ;;
+  fp16check)
+    out="$here/../results/ort_tests_fp16check_$(date +%Y%m%d_%H%M%S).txt"
+    {
+      echo "# FP16-related suites, QNX 8.0 aarch64le in QEMU (TCG), $(date -u +%FT%TZ)"
+      guest_evidence
+      echo "# QEMU command line on the host: $(ps -eo args | grep -m1 '[q]emu-system-aarch64' || echo unknown)"
+      for spec in onnxruntime_mlas_test:Fp16Activation onnxruntime_mlas_test:NeonHGemmPackB \
+          onnxruntime_mlas_test:NeonHGemmTransposedB onnxruntime_mlas_test:NeonHGemmB \
+          onnxruntime_mlas_test:NeonHGemmPackedB onnxruntime_mlas_test:NeonHGemm onnxruntime_mlas_test:NeonFp16Cast \
+          onnxruntime_mlas_test:NeonFp16Prepack onnxruntime_mlas_test:NeonFp16DequantB \
+          onnxruntime_mlas_test:NeonFp16HQ4BitGemmKernel onnxruntime_mlas_test:Eltwise_Add \
+          onnxruntime_mlas_test:Tanh onnxruntime_mlas_test:Exp onnxruntime_mlas_test:Softcap \
+          onnxruntime_mlas_test:Softmax_SingleThread onnxruntime_mlas_test:Softmax_Threaded \
+          onnxruntime_test_all:MatMulNBits onnxruntime_test_all:AttentionTest; do
+        prog="${spec%%:*}"; suite="${spec#*:}"
+        echo "== $prog $suite"
+        "$q" ssh "$ENV ./$prog --gtest_filter='$suite.*' > fp16_run.out 2>&1 < /dev/null; c=\$?; \
+          rm -f /var/dumper/$prog.core; grep -E '^\[(  PASSED  |  FAILED  |==========\])|Illegal|Memory fault|not supported' fp16_run.out | tail -8; \
+          echo \"exit code: \$c\"" 2>&1 | grep -v 'cpuid_info warning' || true
+      done
+    } | tee "$out"
+    echo "saved to $out"
     ;;
   status)
     "$q" ssh "cd $T; for d in suites_*; do [ -d \$d ] || continue; \
