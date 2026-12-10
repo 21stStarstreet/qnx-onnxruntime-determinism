@@ -1,0 +1,13 @@
+# scenario 3 with kernel trace, attempt 5, 2026-12-10T11:05:40Z
+# guest: uname -a
+#   QNX noname 8.0.0 2026/10/30-09:09:47EDT QEMU_virt aarch64le
+# guest: pidin info
+#   CPU:AARCH64 Release:8.0.0  FreeMem:859MB/1024MB BootTime:Dec 10 11:02:55 UTC 2026
+#   Processes: 20, Threads: 106
+#   Processor1: 1092604016 Cortex-A57 0MHz FPU 
+#   Processor2: 1092604016 Cortex-A57 0MHz FPU 
+# guest: md5 of the demo binary
+#   1288519763 332152 /tmp/ort/rt_interference_demo
+config: infer=on policy=fifo infer_prio=50 crit_prio=60 crit_cpu=0 infer_cpu=0 cycle_us=10000 seconds=15 memlock=off
+samples=1499 overruns=0 inferences_completed=7
+critical-thread wake-up lateness (us): min 702.1  mean 806.2  p50 779.2  p99 1216.2  p99.9 1282.4  max 2890.8
