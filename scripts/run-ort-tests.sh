@@ -7,6 +7,10 @@
 #   scripts/run-ort-tests.sh fp16     run each FP16 test suite of onnxruntime_mlas_test on its own (foreground)
 #   scripts/run-ort-tests.sh long     in the background on the guest: onnxruntime_mlas_test without the FP16
 #                                     suites, then onnxruntime_test_all (can take hours in emulation)
+#   scripts/run-ort-tests.sh suites PROGRAM...
+#                                     in the background on the guest: run every test suite of each PROGRAM in its
+#                                     own process (scripts/guest/run-suites.sh), so one crashing suite does not stop
+#                                     the rest
 #   scripts/run-ort-tests.sh status   show what is still running and the end of the logs
 #   scripts/run-ort-tests.sh fetch    copy the logs and XML reports into results/
 #
@@ -73,8 +77,18 @@ case "${1:-}" in
         echo \"test_all exit code: \$?\" >> long.done' > /dev/null 2>&1 < /dev/null & \
       sleep 3; echo started; ls -l $T/*.log"
     ;;
+  suites)
+    shift
+    [ $# -gt 0 ] || { echo "name at least one test program, e.g. onnxruntime_mlas_test onnxruntime_test_all" >&2; exit 1; }
+    "$q" ssh "cat > $T/run-suites.sh && chmod +x $T/run-suites.sh" < "$here/guest/run-suites.sh"
+    "$q" ssh "nohup $T/run-suites.sh $* > $T/run-suites.out 2>&1 < /dev/null & sleep 5; \
+      for p in $*; do echo \"\$p: \$(wc -l < $T/suites_\$p/suites.txt 2>/dev/null) suites listed\"; done; echo started"
+    ;;
   status)
-    "$q" ssh "cd $T; for f in mlas_nofp16.log test_all.log; do [ -f \$f ] || continue; \
+    "$q" ssh "cd $T; for d in suites_*; do [ -d \$d ] || continue; \
+      echo \"== \$d: \$(grep -c exit= \$d/summary.txt) of \$(wc -l < \$d/suites.txt) suites done\"; \
+      grep exit= \$d/summary.txt | grep -v 'exit=0 ' | tail -10; tail -1 \$d/summary.txt; done; \
+      for f in mlas_nofp16.log test_all.log; do [ -f \$f ] || continue; \
       echo \"== \$f: \$(grep -c '^\[       OK \]' \$f) OK, \$(grep -c '^\[  FAILED  \]' \$f) FAILED lines\"; \
       tail -3 \$f; done; echo '== finished:'; cat long.done 2>/dev/null || echo '(still running)'"
     ;;
@@ -82,7 +96,7 @@ case "${1:-}" in
     stamp="$(date +%Y%m%d_%H%M%S)"
     dst="$here/../results/ort_tests_$stamp"
     mkdir -p "$dst"
-    "$q" ssh "cd $T; tar -cf - *.xml *.log long.done 2>/dev/null" | tar -xf - -C "$dst"
+    "$q" ssh "cd $T; tar -cf - *.xml *.log long.done suites_* 2>/dev/null" | tar -xf - -C "$dst"
     { echo "# fetched $(date -u +%FT%TZ) from the QNX 8.0 QEMU guest"; guest_evidence; } > "$dst/guest.txt"
     ls -l "$dst"
     ;;
