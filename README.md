@@ -108,8 +108,11 @@ setting.
 
 **Rare delays with inference below the critical thread.** Over 23 runs, 4 runs of that configuration had one single
 wake-up of 3.7 - 4.8 ms, which no baseline run showed; all other wake-ups and the 99.9th percentiles stayed in the
-baseline range. We tested whether page faults in the critical thread cause them: locking and pre-touching memory
-(`memlock=on`) did not remove them. The cause is open; details in [`docs/results-memlock.md`](docs/results-memlock.md).
+baseline range. Locking and pre-touching memory (`memlock=on`) did not remove them. A kernel trace that caught one
+(3.96 ms) shows where the time goes: the timer interrupt reached the emulated CPU about 3 ms late while the inference
+thread was computing, and once it arrived, QNX ran the critical thread 0.037 ms after it became ready. The delay is
+therefore before QNX's scheduler, in the emulated CPU or the host under it; details in
+[`docs/results-memlock.md`](docs/results-memlock.md).
 
 Every result set was run three times. The first run used a program version that also counted an inference still
 running when the interval ended; we found this, fixed it, and reran everything. Run 3 adds the guest's own `uname -a`,
@@ -238,8 +241,9 @@ runtime's own test suite on QNX turned an "it runs" port into a list of concrete
   one inference thread; one critical period.
 - No Linux comparison.
 - Adaptive Partitioning is not covered because QNX 8.0 does not support it.
-- Unexplained observations are documented, not removed: one 207 ms wake-up in run 1, and the rare 3.7 - 4.8 ms
-  wake-ups with inference below the critical thread.
+- Unexplained observations are documented, not removed: one 207 ms wake-up in run 1. The rare 3.7 - 4.8 ms wake-ups
+  with inference below the critical thread are traced to late timer-interrupt delivery in the emulated setup, but
+  whether the emulator or the host causes it is not determined.
 
 ## Repository layout
 
