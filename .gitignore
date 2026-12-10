@@ -22,3 +22,6 @@ __pycache__/
 # Local artifacts of the SqueezeNet check
 infer_squeezenet
 *.onnx
+
+# test logs fetched from the guest are results and must be committed
+!results/**/*.log
