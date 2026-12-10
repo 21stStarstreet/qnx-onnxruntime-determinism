@@ -1,0 +1,84 @@
+wake-ups of the critical thread cover 16025.3 ms of the 17000.6 ms trace (1542 wake-ups; about 1700 expected)
+trace: /home/neutron_star/qnx_workspace/determinism/scripts/../results/outlier_trace_20261210_144050.txt  pid 1855509  critical thread tid 2  wake-ups 1542  span 17000.6 ms
+interval between wake-ups (ms): min 0.154  median 10.000  max 615.592
+intervals longer than 10.0 ms by more than 1 ms: 5
+
+=== wake-up 1534 at 15914.387 ms: interval 615.592 ms (605.592 ms more than one period)
+    READY 615.532 ms after the previous wake-up (timer side), RUNNING 0.060 ms after READY (scheduler side)
+    trace lines on CPU 0 from 15307.794 ms to 15914.387 ms:
+      15914.319  CPU:00 INTERRUPT       :INT_DELIVER       intr_id:0x4f(79)
+      15914.323  CPU:00 THREAD          :THREADY            pid:45063 tid:3 priority:254 policy:8
+      15914.327  CPU:00 THREAD          :THREADY            pid:1855509 tid:2 priority:50 policy:1
+      15914.333  CPU:00 THREAD          :THRUNNING          pid:45063 tid:3 priority:254 policy:8
+      15914.354  CPU:00 COMM            :SND_PULSE_EXE      scoid:0x00010002 pid:45063
+      15914.357  CPU:00 THREAD          :THREADY            pid:45063 tid:2 priority:21 policy:2
+      15914.358  CPU:00 SYSTEM          :SEND_IPI_64        target_cpu = 1, ipicmd = 0x000001 RESCHED
+      15914.384  CPU:00 THREAD          :THINTR             pid:45063 tid:3 priority:254 policy:8
+      15914.387  CPU:00 THREAD          :THRUNNING          pid:1855509 tid:2 priority:50 policy:1
+
+=== wake-up 1540 at 16316.398 ms: interval 400.547 ms (390.547 ms more than one period)
+    READY 400.526 ms after the previous wake-up (timer side), RUNNING 0.021 ms after READY (scheduler side)
+    trace lines on CPU 0 from 15924.851 ms to 16316.398 ms:
+      16315.898  CPU:00 COMM            :SND_MESSAGE        rcvid:0x00010017 pid:1
+      16315.920  CPU:00 THREAD          :THREPLY            pid:1855509 tid:2 priority:50 policy:1
+      16315.924  CPU:00 THREAD          :THRUNNING          pid:1 tid:15 priority:50 policy:2
+      16315.930  CPU:00 COMM            :REC_MESSAGE        rcvid:0x00010017 pid:1
+      16316.358  CPU:00 SYSTEM          :MUNMAP            
+      16316.372  CPU:00 COMM            :REPLY_MESSAGE      tid:2 pid:1855509
+      16316.377  CPU:00 THREAD          :THREADY            pid:1855509 tid:2 priority:50 policy:1
+      16316.393  CPU:00 THREAD          :THRECEIVE          pid:1 tid:15 priority:50 policy:2
+      16316.398  CPU:00 THREAD          :THRUNNING          pid:1855509 tid:2 priority:50 policy:1
+
+=== wake-up 263 at 2677.010 ms: interval 13.028 ms (3.028 ms more than one period)
+    READY 12.801 ms after the previous wake-up (timer side), RUNNING 0.227 ms after READY (scheduler side)
+    trace lines on CPU 0 from 2672.982 ms to 2677.010 ms:
+       2676.751  CPU:00 INTERRUPT       :INT_DELIVER       intr_id:0x1b(27)
+       2676.769  CPU:00 THREAD          :THREADY            pid:1 tid:5 priority:254 policy:8
+       2676.783  CPU:00 THREAD          :THREADY            pid:1855509 tid:2 priority:50 policy:1
+       2676.805  CPU:00 THREAD          :THRUNNING          pid:1 tid:5 priority:254 policy:8
+       2676.835  CPU:00 SYSTEM          :TIMER              pid:1855509 tid:4 timer_id:-1 flags:0x00000003 ACTIVE ABSOLUTE
+       2676.843  CPU:00 THREAD          :THREADY            pid:1855509 tid:4 priority:60 policy:1
+       2676.877  CPU:00 THREAD          :THINTR             pid:1 tid:5 priority:254 policy:8
+       2676.880  CPU:00 THREAD          :THRUNNING          pid:1855509 tid:4 priority:60 policy:1
+       2677.007  CPU:00 THREAD          :THNANOSLEEP        pid:1855509 tid:4 priority:60 policy:1
+       2677.010  CPU:00 THREAD          :THRUNNING          pid:1855509 tid:2 priority:50 policy:1
+
+=== wake-up 313 at 3175.175 ms: interval 11.528 ms (1.528 ms more than one period)
+    READY 11.169 ms after the previous wake-up (timer side), RUNNING 0.359 ms after READY (scheduler side)
+    trace lines on CPU 0 from 3172.646 ms to 3175.175 ms:
+       3174.784  CPU:00 INTERRUPT       :INT_DELIVER       intr_id:0x1b(27)
+       3174.802  CPU:00 THREAD          :THREADY            pid:1 tid:5 priority:254 policy:8
+       3174.816  CPU:00 THREAD          :THREADY            pid:1855509 tid:2 priority:50 policy:1
+       3174.835  CPU:00 THREAD          :THRUNNING          pid:1 tid:5 priority:254 policy:8
+       3174.868  CPU:00 SYSTEM          :TIMER              pid:1855509 tid:4 timer_id:-1 flags:0x00000003 ACTIVE ABSOLUTE
+       3175.001  CPU:00 THREAD          :THREADY            pid:1855509 tid:4 priority:60 policy:1
+       3175.039  CPU:00 THREAD          :THINTR             pid:1 tid:5 priority:254 policy:8
+       3175.042  CPU:00 THREAD          :THRUNNING          pid:1855509 tid:4 priority:60 policy:1
+       3175.172  CPU:00 THREAD          :THNANOSLEEP        pid:1855509 tid:4 priority:60 policy:1
+       3175.175  CPU:00 THREAD          :THRUNNING          pid:1855509 tid:2 priority:50 policy:1
+
+=== wake-up 1531 at 15294.754 ms: interval 11.082 ms (1.082 ms more than one period)
+    READY 9.938 ms after the previous wake-up (timer side), RUNNING 1.144 ms after READY (scheduler side)
+    trace lines on CPU 0 from 15292.610 ms to 15294.754 ms:
+      15293.607  CPU:00 INTERRUPT       :INT_DELIVER       intr_id:0x1b(27)
+      15293.608  CPU:00 THREAD          :THREADY            pid:1 tid:5 priority:254 policy:8
+      15293.610  CPU:00 THREAD          :THREADY            pid:1855509 tid:2 priority:50 policy:1
+      15293.614  CPU:00 THREAD          :THRUNNING          pid:1 tid:5 priority:254 policy:8
+      15293.619  CPU:00 SYSTEM          :TIMER              pid:1855509 tid:4 timer_id:-1 flags:0x00000003 ACTIVE ABSOLUTE
+      15293.620  CPU:00 THREAD          :THREADY            pid:1855509 tid:4 priority:60 policy:1
+      15293.627  CPU:00 THREAD          :THINTR             pid:1 tid:5 priority:254 policy:8
+      15293.628  CPU:00 THREAD          :THRUNNING          pid:1855509 tid:4 priority:60 policy:1
+      15294.355  CPU:00 COMM            :SND_MESSAGE        rcvid:0x00030017 pid:1
+      15294.370  CPU:00 THREAD          :THREPLY            pid:1855509 tid:4 priority:60 policy:1
+      15294.372  CPU:00 THREAD          :THRUNNING          pid:1 tid:15 priority:60 policy:2
+      15294.379  CPU:00 COMM            :REC_MESSAGE        rcvid:0x00030017 pid:1
+      15294.642  CPU:00 SYSTEM          :MUNMAP            
+      15294.656  CPU:00 COMM            :REPLY_MESSAGE      tid:4 pid:1855509
+      15294.661  CPU:00 THREAD          :THREADY            pid:1855509 tid:4 priority:60 policy:1
+      15294.675  CPU:00 THREAD          :THRECEIVE          pid:1 tid:15 priority:60 policy:2
+      15294.679  CPU:00 THREAD          :THRUNNING          pid:1855509 tid:4 priority:60 policy:1
+      15294.708  CPU:00 THREAD          :THDESTROY          pid:1855509 tid:4
+      15294.712  CPU:00 THREAD          :THREADY            pid:1855509 tid:1 priority:10 policy:2
+      15294.713  CPU:00 SYSTEM          :SEND_IPI_64        target_cpu = 1, ipicmd = 0x000001 RESCHED
+      15294.752  CPU:00 THREAD          :THDEAD             pid:1855509 tid:4 priority:60 policy:1
+      15294.754  CPU:00 THREAD          :THRUNNING          pid:1855509 tid:2 priority:50 policy:1
