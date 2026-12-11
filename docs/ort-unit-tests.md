@@ -119,7 +119,7 @@ reports; the same run was also fetched earlier into `results/ort_tests_20261210_
 | | |
 |---|---|
 | test suites run | **293 of 293** |
-| suites with every test passing | **290** |
+| suites with every test passing | **290** (2 of them, `NhwcTransformerTestsFp16` and `MatMulFpQ4`, ran 0 tests in this build) |
 | tests passed | **4570** |
 | tests failed | 7, all in `ContribOpTest`, all the same cause (below) |
 | suites stopped by a crash | 2: `MatMulNBits` (3 tests passed before), `AttentionTest` (1 passed before), both `Illegal instruction` |
