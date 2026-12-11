@@ -122,7 +122,9 @@ case "${1:-}" in
     stamp="$(date +%Y%m%d_%H%M%S)"
     dst="$here/../results/ort_tests_$stamp"
     mkdir -p "$dst"
-    "$q" ssh "cd $T; tar -cf - *.xml *.log long.done suites_* 2>/dev/null" | tar -xf - -C "$dst"
+    # only what exists: after "small" or "suites" alone there is no long.done or *.log, and tar would fail on them
+    "$q" ssh "cd $T; f=; for x in *.xml *.log long.done suites_*; do [ -e \"\$x\" ] && f=\"\$f \$x\"; done; \
+      [ -n \"\$f\" ] && tar -cf - \$f" | tar -xf - -C "$dst"
     { echo "# fetched $(date -u +%FT%TZ) from the QNX 8.0 QEMU guest"; guest_evidence; } > "$dst/guest.txt"
     ls -l "$dst"
     ;;
