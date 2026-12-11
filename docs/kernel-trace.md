@@ -23,7 +23,7 @@ scripts/qnx-qemu.sh ssh "cd /tmp/ort; (sleep 1; tracelogger -w -F1 -F2 -s 2 -f /
   period_ms=100 low_prio=5 crit_prio=60 crit_cpu=0 infer_cpu=0 model=squeezenet1.1-7.onnx input=input.bin seconds=5; wait"
 scripts/qnx-qemu.sh ssh "cat /tmp/ort/trace.kev" > build/trace.kev
 traceprinter -f build/trace.kev > build/trace.txt
-python3 tools/analyze_trace.py build/trace.txt --plot build/timeline.png --window 600 320
+python3 tools/analyze_trace.py build/trace.txt --plot build/timeline.png --window 430 320
 ```
 
 `scripts/run-kernel-trace.sh` does the same in one command. `-w` records wide events (they carry priority and
@@ -44,11 +44,14 @@ The analysis finds the demo process by name and its threads by the priorities an
 
 (Thread ids as in trace A; in trace B the watchdog is tid 3 and the critical thread tid 4 as well. Every thread
 starts at the inherited 10 / policy 2 until it sets its own parameters. The analyser identifies the roles by
-behaviour: the critical thread is the FIFO thread with the most RUNNING events.)
+behaviour: the critical thread is the FIFO thread that goes to sleep (`THNANOSLEEP`) most often.)
 
 ![Kernel trace timeline](img/kernel_trace_sporadic_timeline.png)
 
-The figure shows trace B. Configured: budget 20 ms per 100 ms, high priority 70, low priority 5. Recorded by the
+The figure shows trace B, made with
+`python3 tools/analyze_trace.py results/kernel_trace_sporadic_20261209_232032.txt --plot docs/img/kernel_trace_sporadic_timeline.png --window 430 320`
+(the last line of trace A's committed analysis names this file because an earlier figure was drawn from trace A).
+Configured: budget 20 ms per 100 ms, high priority 70, low priority 5. Recorded by the
 kernel:
 
 | | trace A (14 periods) | trace B (16 periods) |
