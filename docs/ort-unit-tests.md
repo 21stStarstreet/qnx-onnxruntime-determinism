@@ -4,7 +4,7 @@ The SqueezeNet check in the README shows that one model gives host-identical res
 it runs the unit tests that the ONNX Runtime build of the `qnx-ports` port produces, on the QNX 8.0 guest. The upstream
 port README says its tests were run on a Raspberry Pi 4; we did not find a record of a run on QEMU.
 
-Script: `scripts/run-ort-tests.sh` (`deploy`, `small`, `fp16`, `long`, `status`, `fetch`). Every result file starts with
+Script: `scripts/run-ort-tests.sh` (`deploy`, `small`, `fp16`, `long`, `suites`, `fp16check`, `status`, `fetch`). Every result file starts with
 the guest's own `uname -a` and `pidin info`. **QEMU emulation of a Cortex-A57 (ARMv8.0), not real hardware.**
 
 ## Smaller test programs
@@ -112,8 +112,8 @@ this explanation.
 
 ## `onnxruntime_test_all`, one process per test suite
 
-Raw data: `results/ort_tests_20261210_111858/suites_onnxruntime_test_all/` (`summary.txt`, one XML report per suite;
-the per-suite logs follow in a later commit). Runner: `scripts/run-ort-tests.sh suites` with
+Raw data: `results/ort_tests_20261210_134039/suites_onnxruntime_test_all/` (`summary.txt`, per-suite logs and XML
+reports; the same run was also fetched earlier into `results/ort_tests_20261210_111858/`, the files are identical). Runner: `scripts/run-ort-tests.sh suites` with
 `scripts/guest/run-suites.sh`, which runs every suite in its own process so that a crash only loses that suite.
 
 | | |
@@ -151,9 +151,9 @@ Raw data: `results/ort_tests_20261210_134039/suites_onnxruntime_mlas_test/` (`su
 
 Two earlier attempts are kept for completeness: `results/ort_tests_20261210_082231/` ran the whole program in one
 process and stopped at the first crash (10708 tests passed before it), and `results/ort_tests_20261210_111858/`
-was a per-suite run in which our runner skipped 11 suites (the test program could read the list of suites from its
-standard input) and in which the last suites ran while the guest's `/data` was full of core files, so their logs are
-incomplete (for example `Pool3dMax_Threaded` with 0 passed tests instead of 42). Both runner problems are fixed; only
+was a per-suite run of `onnxruntime_mlas_test` in which our runner skipped 11 suites (the test program could read the
+list of suites from its standard input) and in which some suites ran while the guest's `/data` was full of core files,
+so their logs are incomplete (for example `Conv2d_SingleThread` with 17 passed tests instead of 88). Both runner problems are fixed; only
 the run above is used for numbers.
 
 ## `onnxruntime_ep_graph_test`: explained
