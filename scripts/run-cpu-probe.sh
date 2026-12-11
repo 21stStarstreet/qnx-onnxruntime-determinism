@@ -8,6 +8,8 @@ q="$here/qnx-qemu.sh"
 # shellcheck source=common.sh
 source "$here/common.sh"
 cd "$here/.."
+# qcc comes from the QNX SDP environment; load it if this shell has not
+command -v qcc >/dev/null || source "${QNX_SDP:-$HOME/qnx800}/qnxsdp-env.sh" >/dev/null
 mkdir -p build
 qcc -Vgcc_ntoaarch64le -o build/cpu_features_probe src/cpu_features_probe.c
 "$q" deploy build/cpu_features_probe
