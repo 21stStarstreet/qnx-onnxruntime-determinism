@@ -189,6 +189,7 @@ make -C build-files/ports/onnxruntime/nto-aarch64-le install JLEVEL=4
 
 # 2. This repository and the QNX 8.0 QEMU guest
 git clone https://github.com/21stStarstreet/qnx-onnxruntime-determinism && cd qnx-onnxruntime-determinism
+ssh-keygen -t ed25519                # only if ~/.ssh/id_ed25519 does not exist yet; the image trusts this key
 scripts/qnx-qemu.sh build
 scripts/qnx-qemu.sh run          # terminal 1: stays open as the QNX console
 scripts/qnx-qemu.sh dhcp         # terminal 2, after the guest has started
