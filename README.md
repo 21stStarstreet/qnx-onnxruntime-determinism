@@ -154,8 +154,9 @@ What the tests revealed about the port, each traced to the source:
 - **No ARM CPU feature detection on QNX** (reported upstream as [#370](https://github.com/qnx-ports/build-files/issues/370)). ONNX Runtime's `cpuid_info.cc` detects ARM features only on Linux,
   Windows and Apple, so on QNX FP16, dot-product, i8mm and bf16 kernels are never selected (safe on ARMv8.0 cores,
   but newer cores lose these accelerations).
-- **FP16, checked by changing only the CPU model.** On the emulated Cortex-A57 (no FP16 arithmetic) nine FP16 test
-  suites crash, including the operator tests `MatMulNBits` and `AttentionTest`. Started with QEMU's `-cpu max`, which
+- **FP16, checked by changing only the CPU model.** On the emulated Cortex-A57 (no FP16 arithmetic) nine test
+  suites crash with `Illegal instruction`: seven FP16 suites of `onnxruntime_mlas_test` and the operator tests
+  `MatMulNBits` and `AttentionTest`. Started with QEMU's `-cpu max`, which
   has FP16 arithmetic, all of them pass (`MatMulNBits` 9/9, `AttentionTest` 24/24). The suites that ask the library
   whether FP16 is available are told "no" on both CPUs, which shows the missing feature detection in practice. So
   FP16 models can crash on ARMv8.0 cores with this build, and FP16-capable cores never get the FP16 paths that check
