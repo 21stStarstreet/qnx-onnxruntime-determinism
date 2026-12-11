@@ -5,9 +5,9 @@
 // bit. This probe reads the ID registers directly with MRS. If QNX does not allow it, the program stops with an
 // illegal instruction at the first read; if it works, it prints the fields that matter for ONNX Runtime.
 //
-// With the argument "io" the program first asks for I/O privilege (ThreadCtl(_NTO_TCTL_IO, 0), needs root or the
-// io ability). A comment on qnx-ports/build-files#370 reports that on QNX the reads work only with that privilege;
-// running the probe both ways checks this.
+// With the argument "io" the program first calls ThreadCtl(_NTO_TCTL_IO, 0), with "iopriv"
+// ThreadCtl(_NTO_TCTL_IO_PRIV, NULL) (both need root or the io ability). A comment on qnx-ports/build-files#370
+// reports that the reads work after _NTO_TCTL_IO_PRIV; running the probe all three ways checks this.
 //
 // Build: qcc -Vgcc_ntoaarch64le -o build/cpu_features_probe src/cpu_features_probe.c
 #include <errno.h>
@@ -51,7 +51,17 @@ int main(int argc, char **argv) {
       printf("ThreadCtl(_NTO_TCTL_IO) failed: %s\n", strerror(errno));
       return 1;
     }
-    printf("I/O privilege: granted\n");
+    printf("I/O privilege: granted with _NTO_TCTL_IO\n");
+#else
+    printf("I/O privilege: not applicable on this OS\n");
+#endif
+  } else if (argc > 1 && strcmp(argv[1], "iopriv") == 0) {
+#ifdef __QNX__
+    if (ThreadCtl(_NTO_TCTL_IO_PRIV, NULL) == -1) {
+      printf("ThreadCtl(_NTO_TCTL_IO_PRIV) failed: %s\n", strerror(errno));
+      return 1;
+    }
+    printf("I/O privilege: granted with _NTO_TCTL_IO_PRIV\n");
 #else
     printf("I/O privilege: not applicable on this OS\n");
 #endif
