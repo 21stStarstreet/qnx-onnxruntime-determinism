@@ -55,8 +55,10 @@ The latest wake-up in the trace (at 2676.880 ms in trace time) came 13.037 ms af
 3.04 ms late, which together with the usual baseline lateness of this emulated setup matches the 3955 us the demo
 measured. The trace splits it as follows:
 
-- **Timer side:** the critical thread became READY 13.000 ms after its previous wake-up. On CPU 0 there is no trace event
-  at all from 2672.84 ms (when the period started) to 2676.751 ms: the inference thread was computing. At 2676.751 ms the
+- **Timer side:** the critical thread became READY 13.000 ms after its previous wake-up. On CPU 0 there is no traced
+  event from 2672.84 ms (1 ms before the wake-up was due at 2673.84 ms) to 2676.751 ms: no interrupt and no thread state
+  change, so the inference thread kept running. (The trace was taken with `-F1`, so kernel calls are not recorded;
+  interrupts and thread states are.) At 2676.751 ms the
   timer interrupt (`INT_DELIVER intr_id:0x1b`, interrupt 27, the Arm generic timer) is delivered, the kernel's clock
   handling runs, the timer expires and the critical thread becomes READY (2676.843 ms).
 - **Scheduler side:** 0.037 ms later the critical thread is RUNNING (2676.880 ms).
