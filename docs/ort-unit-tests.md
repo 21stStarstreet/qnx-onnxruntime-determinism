@@ -51,15 +51,22 @@ Can QNX tell a program which of these features the CPU has? We checked the two u
 
 - **syspage CPU flags:** `<aarch64/syspage.h>` defines `AARCH64_CPU_FLAG_*` bits for SIMD, LSE, AES, SHA*, SVE and
   others, but none for FP16 arithmetic, dot product, i8mm or bf16.
-- **reading the ID registers from user space:** `src/cpu_features_probe.c` reads `ID_AA64PFR0_EL1` with `MRS`. On the
-  QNX 8.0 guest the program stops with `Illegal instruction` at that first read (exit code 132). Linux emulates these
-  reads for user programs; QNX 8.0 did not here. A comment on
-  [#370](https://github.com/qnx-ports/build-files/issues/370) reports that on QNX these reads work when the thread has
-  I/O privilege, so we ran the probe again after `ThreadCtl(_NTO_TCTL_IO, 0)` as root (`scripts/run-cpu-probe.sh`,
-  raw data `results/cpu_probe_20261211_203827.txt`): the privilege was granted, and the first read still stopped with
-  `Illegal instruction` (exit code 132). On our setup (QNX 8.0 kernel built 2026/10/30, QEMU `virt-4.2`,
-  `-cpu cortex-a57`) I/O privilege does not make the reads work; we asked on #370 what differs in the reported
-  setup.
+- **reading the ID registers with `MRS`:** `src/cpu_features_probe.c` reads `MIDR_EL1`, `ID_AA64PFR0_EL1`,
+  `ID_AA64ISAR0_EL1` and `ID_AA64ISAR1_EL1`. Linux emulates these reads for every user program; on QNX 8.0 it depends
+  on the thread's privilege (`scripts/run-cpu-probe.sh`, run as root, raw data
+  `results/cpu_probe_20261211_235958.txt`):
+
+  | thread privilege | result |
+  |---|---|
+  | none (a normal program) | `Illegal instruction` at the first read, exit code 132 |
+  | after `ThreadCtl(_NTO_TCTL_IO, 0)` | `Illegal instruction`, exit code 132 |
+  | after `ThreadCtl(_NTO_TCTL_IO_PRIV, NULL)` | reads work: MIDR `0x411fd070`, PFR0 `0x22`, ISAR0 `0x11120`, ISAR1 `0x0`; FP16, dot product, i8mm, bf16 and SVE all absent, as expected for a Cortex-A57 |
+
+  A contributor pointed out the `_NTO_TCTL_IO_PRIV` route on
+  [#370](https://github.com/qnx-ports/build-files/issues/370) and got the same register values on the same QEMU
+  setup; our first attempt (`results/cpu_probe_20261211_203827.txt`) had tried only `_NTO_TCTL_IO`. Privileged reads
+  are not a general answer for a library like ONNX Runtime: `_NTO_TCTL_IO_PRIV` needs root (or the matching ability),
+  and an inference process should not need that just to pick its kernels.
 
 What QNX does provide is the CPU's identification: `pidin info` reports `1092604016` for each processor, which is
 `0x411FD070`, the MIDR value of an Arm Cortex-A57 (implementer 0x41 = Arm, part 0xD07). A port could map known core
