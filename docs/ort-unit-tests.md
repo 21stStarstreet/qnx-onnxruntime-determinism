@@ -18,7 +18,7 @@ Raw data: `results/ort_tests_small_20261210_014755.txt`.
 | `onnxruntime_logging_apis_test` | logging API | **5 / 5 passed** |
 | `onnxruntime_customopregistration_test` | registering custom operators from a shared library | **3 / 3 passed** |
 | `onnxruntime_mlas_test` | MLAS compute kernels (quick mode, 18556 tests registered) | stopped after 870 passed and 1 failed: `Illegal instruction` in `Fp16Activation` (see below) |
-| `onnxruntime_ep_graph_test` | execution-provider graph API | aborted at start-up: protobuf reports `File already exists in database: onnx/onnx-ml.proto` |
+| `onnxruntime_ep_graph_test` | execution-provider graph API | aborted at start-up: protobuf reports `File already exists in database: onnx/onnx-ml.proto`; **13 / 13 passed** after rebuilding with a static protobuf (see below) |
 
 ## The FP16 tests of `onnxruntime_mlas_test`
 
@@ -166,3 +166,39 @@ Reported upstream: [qnx-ports/build-files#369](https://github.com/qnx-ports/buil
   The limitation is not specific to this test: any program that loads `libonnxruntime.so` of this port and also contains its own
   generated ONNX protobuf code would stop the same way. Programs that only use the ONNX Runtime API, such as our demo,
   are not affected.
+
+### The fix, tested: ONNX Runtime linked against a static protobuf
+
+Raw data: `results/ort_static_protobuf_20261211_190653.txt`. Script: `scripts/build-ort-static-protobuf.sh`.
+
+If the explanation above is right, linking protobuf statically (as upstream ONNX Runtime builds do) must make the
+abort disappear. We tested exactly that, changing nothing else:
+
+1. protobuf 21.12 rebuilt with the port's own CMake arguments, except `BUILD_SHARED_LIBS=OFF` and
+   `CMAKE_POSITION_INDEPENDENT_CODE=ON` (needed to link it into `libonnxruntime.so`), installed into a separate
+   staging directory instead of `$QNX_TARGET`;
+2. ONNX Runtime 1.23.2 rebuilt with the port's own CMake arguments (taken from `make -n`), in a separate build
+   directory, with `Protobuf_DIR` pointing at the static protobuf and the dependency sources reused from the original
+   build;
+3. on the host, `ntoaarch64-readelf -d` shows no `libprotobuf.so` dependency in `libonnxruntime.so`,
+   `onnxruntime_ep_graph_test` or `onnxruntime_shared_lib_test`;
+4. on the guest, the new files go to their own directory (`/tmp/ort/sp`, with `LD_LIBRARY_PATH` listing it first);
+   the original build stays where it was and is run once more in the same session as a control.
+
+| program | original port build (shared protobuf) | rebuilt with static protobuf |
+|---|---|---|
+| `onnxruntime_ep_graph_test` | aborts at start-up, `File already exists in database: onnx/onnx-ml.proto`, exit code 134 (control run, same session) | **13 / 13 passed**, exit code 0 |
+| `onnxruntime_shared_lib_test` | 131 / 131 passed | **131 / 131 passed**, exit code 0 |
+
+The control run fails and the rebuilt programs pass on the same guest, so the shared protobuf is the cause, and a
+static protobuf removes the problem. Limits of this test:
+
+- Only these two programs were run against the rebuilt library; `onnxruntime_test_all` and `onnxruntime_mlas_test`
+  were not rerun with it.
+- With a static protobuf, `libonnxruntime.so` and a test program each carry their own copy of protobuf. That is how
+  upstream ONNX Runtime builds behave too; it is fine as long as no protobuf object is passed between the two, which
+  the public ONNX Runtime API does not do.
+- We did not change the port itself. Other ports in `qnx-ports/build-files` also use protobuf (`grpc`, `onnx`,
+  `pytorch`, `vlc`), so making protobuf static for all of them is a maintainer decision; a static protobuf used only
+  for the ONNX Runtime build would avoid affecting them. The result and this question are posted in
+  [#369](https://github.com/qnx-ports/build-files/issues/369).
