@@ -188,10 +188,11 @@ Two small checks that need no test data:
 qcc -Vgcc_ntoaarch64le -o build/cpu_features_probe src/cpu_features_probe.c
 scripts/qnx-qemu.sh deploy build/cpu_features_probe
 scripts/qnx-qemu.sh ssh /tmp/ort/cpu_features_probe     # QNX 8.0 stops this with "Illegal instruction"
-scripts/qnx-qemu.sh ssh /tmp/ort/cpu_features_probe io  # same after asking for I/O privilege, on our setup
+scripts/qnx-qemu.sh ssh /tmp/ort/cpu_features_probe io      # same after ThreadCtl(_NTO_TCTL_IO)
+scripts/qnx-qemu.sh ssh /tmp/ort/cpu_features_probe iopriv  # reads work after ThreadCtl(_NTO_TCTL_IO_PRIV) (root)
 ```
 
-`scripts/run-cpu-probe.sh` does both runs and saves the output under `results/`.
+`scripts/run-cpu-probe.sh` does all three runs and saves the output under `results/`.
 
 This shows that a user program on QNX 8.0 cannot read the AArch64 ID registers, one reason why ONNX Runtime cannot
 detect FP16 or dot-product support on QNX.
