@@ -10,7 +10,8 @@ not real-hardware numbers. Wake-up latencies of several hundred microseconds eve
 overhead; we did not measure the QNX clock tick or the emulator's timer behaviour separately.** Use these results to compare scenarios with each other, not to claim absolute latency figures.
 
 Ranges over the 3 repetitions of run 3 (`results/rt_scenarios_20261209_230419.txt`, written directly by the script and
-including the guest's `uname -a`, `pidin info` and the demo binary's checksum), microseconds:
+including the guest's `uname -a`, `pidin info` and the demo binary's checksum; the header line in the run-3 files says
+"md5", but QNX has no `md5` command, so the value is `cksum` output: CRC and size), microseconds:
 
 | # | Scenario | mean lateness | p99.9 lateness | max lateness | inferences in 15 s | note |
 |---|---|---|---|---|---|---|
