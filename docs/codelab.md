@@ -83,6 +83,16 @@ asks for 512 MB.
 
 ## 4. Check inference against a host reference
 
+First download the model and a test image into the repository directory:
+
+```bash
+curl -L -o squeezenet1.1-7.onnx https://github.com/onnx/models/raw/main/validated/vision/classification/squeezenet/model/squeezenet1.1-7.onnx
+curl -L -o image.jpg https://github.com/pytorch/hub/raw/master/images/dog.jpg
+ls -l squeezenet1.1-7.onnx      # about 4.8 MB
+```
+
+The reference results in `results/` were made with exactly this model and this image. Then:
+
 ```bash
 mkdir -p build
 pip3 install --user numpy pillow onnxruntime==1.23.2 matplotlib
@@ -92,16 +102,6 @@ qcc -Vgcc_ntoaarch64le_cxx -std=gnu++17 -o build/infer_squeezenet src/infer_sque
 scripts/qnx-qemu.sh deploy build/infer_squeezenet squeezenet1.1-7.onnx input.bin
 scripts/qnx-qemu.sh ssh "cd /tmp/ort; LD_LIBRARY_PATH=/tmp/ort/lib ./infer_squeezenet squeezenet1.1-7.onnx input.bin 5 1"
 ```
-
-Before running `prep_input.py`, download the model and a test image into the repository directory:
-
-```bash
-curl -L -o squeezenet1.1-7.onnx https://github.com/onnx/models/raw/main/validated/vision/classification/squeezenet/model/squeezenet1.1-7.onnx
-curl -L -o image.jpg https://github.com/pytorch/hub/raw/master/images/dog.jpg
-ls -l squeezenet1.1-7.onnx      # about 4.8 MB
-```
-
-The reference results in `results/` were made with exactly this model and this image.
 
 The top-5 classes and scores should match the host reference. In our run they agreed to about 1e-5
 (`results/squeezenet_qemu_run1.txt` against `results/squeezenet_host_reference.txt`). One inference took about
