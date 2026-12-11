@@ -1,0 +1,38 @@
+# cpu_features_probe without and with I/O privilege, QNX 8.0 aarch64le in QEMU (TCG), 2026-12-11T20:59:58Z
+# guest: uname -a
+#   QNX noname 8.0.0 2026/10/30-09:09:47EDT QEMU_virt aarch64le
+# guest: pidin info
+#   CPU:AARCH64 Release:8.0.0  FreeMem:859MB/1024MB BootTime:Dec 11 17:30:25 UTC 2026
+#   Processes: 20, Threads: 107
+#   Processor1: 1092604016 Cortex-A57 0MHz FPU 
+#   Processor2: 1092604016 Cortex-A57 0MHz FPU 
+# guest: cksum of the demo binary (CRC, size, path)
+#   1288519763 332152 /tmp/ort/rt_interference_demo
+# QEMU command line on the host: qemu-system-aarch64 -machine virt-4.2 -cpu cortex-a57 -smp 2 -m 1G -drive file=output/disk-qemu.vmdk,if=none,id=drv0 -device virtio-blk-device,drive=drv0 -netdev bridge,br=br0,id=net0 -device virtio-net-device,netdev=net0,mac=52:54:00:ec:5d:03 -pidfile output/qemu.pid -nographic -kernel output/ifs.bin -serial mon:stdio -object rng-random,filename=/dev/urandom,id=rng0 -device virtio-rng-device,rng=rng0 -nographic
+# guest: id
+#   uid=0(root) gid=0(root) groups=0(root)
+# guest: cksum of the probe
+#   1531572339 13896 /tmp/ort/cpu_features_probe
+== cpu_features_probe (no argument)
+I/O privilege: not requested
+reading ID_AA64PFR0_EL1 ...
+Illegal instruction 
+exit code: 132
+== cpu_features_probe io
+I/O privilege: granted with _NTO_TCTL_IO
+reading ID_AA64PFR0_EL1 ...
+Illegal instruction 
+exit code: 132
+== cpu_features_probe iopriv
+I/O privilege: granted with _NTO_TCTL_IO_PRIV
+reading ID_AA64PFR0_EL1 ...
+MIDR_EL1         = 0x00000000411fd070
+ID_AA64PFR0_EL1  = 0x0000000000000022
+ID_AA64ISAR0_EL1 = 0x0000000000011120
+ID_AA64ISAR1_EL1 = 0x0000000000000000
+FP field 0, AdvSIMD field 0 -> FP16 arithmetic: no
+DP field 0 -> dot product: no
+I8MM field 0 -> i8mm: no
+BF16 field 0 -> bf16: no
+SVE field 0 -> SVE reported: no
+exit code: 0
