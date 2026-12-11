@@ -116,7 +116,7 @@ therefore before QNX's scheduler, in the emulated CPU or the host under it; deta
 
 Every result set was run three times. The first run used a program version that also counted an inference still
 running when the interval ended; we found this, fixed it, and reran everything. Run 3 adds the guest's own `uname -a`,
-`pidin info` and the binary's checksum to every result file. The tables and figures use run 3; runs 1 and 2 are kept in
+`pidin info` and the demo binary's checksum to every scenario, sweep and memlock result file. The tables and figures use run 3; runs 1 and 2 are kept in
 `results/` and compared in the results documents.
 
 ![Budget versus worst-case delay](docs/img/sporadic_budget_vs_latency.png)
@@ -221,8 +221,8 @@ analyser written for this project.
 
 **Design.** One repository with a clear path: build the port, boot QNX 8.0 in QEMU, run scripted experiments, read
 results next to raw data. The demo is one program configured by `key=value` arguments, so every scenario in the
-tables is one command line. Every result file carries the guest's own `uname -a`, `pidin info` and the binary's
-checksum. Limits are written next to each result, and the codelab walks through all of it.
+tables is one command line. The run-3 experiment files and the unit-test files carry the guest's own `uname -a` and
+`pidin info` (the experiment files also the demo binary's checksum). Limits are written next to each result, and the codelab walks through all of it.
 
 **Potential impact.** Machine-learning inference is often added to systems that already contain time-critical work.
 The study shows, on QNX 8.0, which protections bound the damage an inference workload can do to a periodic thread and
