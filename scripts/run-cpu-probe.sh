@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Build src/cpu_features_probe.c, copy it to the QNX guest and run it twice: without and with I/O privilege
-# (ThreadCtl(_NTO_TCTL_IO)). Checks the note on qnx-ports/build-files#370 that ID register reads from user space
+# Build src/cpu_features_probe.c, copy it to the QNX guest and run it three times: without I/O privilege, after
+# ThreadCtl(_NTO_TCTL_IO) and after ThreadCtl(_NTO_TCTL_IO_PRIV). Checks the note on qnx-ports/build-files#370 that ID register reads from user space
 # work on QNX only with I/O privilege. The output is saved under results/.
 set -euo pipefail
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -22,7 +22,7 @@ out="results/cpu_probe_$(date +%Y%m%d_%H%M%S).txt"
   "$q" ssh "id" | sed 's/^/#   /'
   echo "# guest: cksum of the probe"
   "$q" ssh "cksum /tmp/ort/cpu_features_probe" | sed 's/^/#   /'
-  for mode in "" io; do
+  for mode in "" io iopriv; do
     echo "== cpu_features_probe ${mode:-(no argument)}"
     "$q" ssh "ulimit -c 0 2>/dev/null; /tmp/ort/cpu_features_probe $mode; echo \"exit code: \$?\"" 2>&1 || true
   done
