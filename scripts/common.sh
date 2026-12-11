@@ -9,8 +9,8 @@ guest_evidence() {
   "$q" ssh "uname -a" | sed 's/^/#   /'
   echo "# guest: pidin info"
   "$q" ssh "pidin info" | sed 's/^/#   /'
-  echo "# guest: md5 of the demo binary"
-  "$q" ssh "md5 /tmp/ort/rt_interference_demo 2>/dev/null || cksum /tmp/ort/rt_interference_demo" | sed 's/^/#   /'
+  echo "# guest: cksum of the demo binary (CRC, size, path)"
+  "$q" ssh "cksum /tmp/ort/rt_interference_demo" | sed 's/^/#   /'
 }
 
 run_case() {
