@@ -59,7 +59,7 @@ flowchart LR
   CRIT["critical thread<br/>SCHED_FIFO, priority 60<br/>wakes every 10 ms, CPU 0"]
   INF["inference thread: ONNX Runtime, SqueezeNet<br/>SCHED_FIFO or SCHED_SPORADIC<br/>priority 50 or 70, CPU 0 or 1"]
   BG["optional burner thread<br/>SCHED_FIFO, priority 20, CPU 0"]
-  WD["watchdog<br/>highest priority, ends starved runs"]
+  WD["watchdog<br/>SCHED_FIFO, 10 above the higher of the two,<br/>ends starved runs"]
   CRIT -. "competes for CPU 0 with" .- INF
   INF -. "competes with" .- BG
 ```
