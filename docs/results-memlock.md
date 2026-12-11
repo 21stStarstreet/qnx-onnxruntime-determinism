@@ -4,6 +4,10 @@ Raw data: `results/rt_memlock_20261209_233922.txt` (written by `scripts/run-meml
 `uname -a`, `pidin info` and the demo binary's checksum) and `results/rt_scenarios_20261209_230419.txt` (run 3).
 **QEMU emulation, not real hardware.**
 
+The memlock file was made with a later build of the demo than the run-3 files: run 3 used commit `09b85e7` (cksum
+`4097376662`), the memlock test the build that adds the `memlock=` option (cksum `1288519763`). The comparison in
+this document is between `memlock=off` and `memlock=on` runs of that same build, done alternately in one session.
+
 ## The observation
 
 In run 3, scenario 3 (inference at priority 50 below the critical thread at 60, same CPU) had a single wake-up of
