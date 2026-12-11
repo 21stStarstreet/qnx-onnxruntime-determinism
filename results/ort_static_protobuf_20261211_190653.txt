@@ -1,0 +1,38 @@
+# ONNX Runtime rebuilt with a static, position-independent protobuf (qnx-ports/build-files#369),
+# QNX 8.0 aarch64le in QEMU (TCG), 2026-12-11T16:06:53Z
+# guest: uname -a
+#   QNX noname 8.0.0 2026/10/30-09:09:47EDT QEMU_virt aarch64le
+# guest: pidin info
+#   CPU:AARCH64 Release:8.0.0  FreeMem:852MB/1024MB BootTime:Dec 10 20:13:05 UTC 2026
+#   Processes: 20, Threads: 105
+#   Processor1: 1092604016 Cortex-A57 0MHz FPU 
+#   Processor2: 1092604016 Cortex-A57 0MHz FPU 
+# guest: md5 of the demo binary
+#   1288519763 332152 /tmp/ort/rt_interference_demo
+# host: libprotobuf.so entries in the dynamic section (0 = protobuf linked statically)
+#   libonnxruntime.so: 0
+#   onnxruntime_ep_graph_test: 0
+#   onnxruntime_shared_lib_test: 0
+542965786 26530760 /tmp/ort/sp/libonnxruntime.so
+542965786 26530760 /tmp/ort/sp/libonnxruntime.so.1
+542965786 26530760 /tmp/ort/sp/libonnxruntime.so.1.23.2
+250283746 24871680 /tmp/ort/lib/libonnxruntime.so
+250283746 24871680 /tmp/ort/lib/libonnxruntime.so.1
+250283746 24871680 /tmp/ort/lib/libonnxruntime.so.1.23.2
+== control: original onnxruntime_ep_graph_test (shared protobuf)
+[libprotobuf ERROR /home/neutron_star/qnx_workspace/protobuf/src/google/protobuf/descriptor_database.cc:642] File already exists in database: onnx/onnx-ml.proto
+[libprotobuf FATAL /home/neutron_star/qnx_workspace/protobuf/src/google/protobuf/descriptor.cc:1986] CHECK failed: GeneratedDatabase()->Add(encoded_file_descriptor, size): 
+terminate called after throwing an instance of 'google::protobuf::FatalException'
+  what():  CHECK failed: GeneratedDatabase()->Add(encoded_file_descriptor, size): 
+Abort 
+exit code: 134
+== static protobuf: onnxruntime_ep_graph_test
+[==========] Running 13 tests from 1 test suite.
+[==========] 13 tests from 1 test suite ran. (1559 ms total)
+[  PASSED  ] 13 tests.
+exit code: 0
+== static protobuf: onnxruntime_shared_lib_test
+[==========] Running 131 tests from 8 test suites.
+[==========] 131 tests from 8 test suites ran. (37937 ms total)
+[  PASSED  ] 131 tests.
+exit code: 0
