@@ -33,7 +33,8 @@ inferences).
 ## Run history
 
 Run 3 used the program with all counting fixes (overruns are counted only inside the interval) and the run scripts
-that record the guest's identity; its numbers are within the spread of run 2.
+that record the guest's identity. Its lateness figures are within the spread of run 2; it ran one inference fewer per
+15 s (6 - 7 instead of 7 - 8).
 
 Run 1 (same configuration) used a program version that also counted an inference still running when the 15 s
 interval ended. Run 1 counted 8 in every run; run 2 counts 7 at 5 and 10 ms and 7 - 8 at 20 and 40 ms, so run 1 is
