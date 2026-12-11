@@ -21,7 +21,7 @@ This repository has two parts that belong together:
 | Target used for all measurements | QNX 8.0 image built with `mkqnximage --type=qemu --arch=aarch64le`, run in **QEMU (virt, cortex-a57, 2 cores, software emulation, no KVM)** |
 | Toolchain | `qcc -Vgcc_ntoaarch64le_cxx` from the QNX SDP, `-std=gnu++17`; compiler `ntoaarch64-gcc (QNX8.0.0-ra7e8d3cd2255b7b0fd7ed75b5fd7082edd813c9d-1008) 12.2.0` |
 | Upstream | ONNX Runtime: https://github.com/microsoft/onnxruntime; QNX port files: https://github.com/qnx-ports/build-files (`ports/onnxruntime`), source branch https://github.com/qnx-ports/onnxruntime (`qnx-v1.23.2`) |
-| Upstream contributions | pull request [qnx-ports/build-files#368](https://github.com/qnx-ports/build-files/pull/368) (CMake >= 3.28 requirement for Ubuntu host builds); issues [#369](https://github.com/qnx-ports/build-files/issues/369) (shared protobuf aborts `onnxruntime_ep_graph_test`) and [#370](https://github.com/qnx-ports/build-files/issues/370) (no ARM CPU feature detection on QNX) |
+| Upstream contributions | issues [qnx-ports/build-files#369](https://github.com/qnx-ports/build-files/issues/369) (shared protobuf aborts `onnxruntime_ep_graph_test`; fix tested) and [#370](https://github.com/qnx-ports/build-files/issues/370) (no ARM CPU feature detection on QNX; assigned to a maintainer); pull request [#368](https://github.com/qnx-ports/build-files/pull/368) (CMake >= 3.28 note for Ubuntu host builds; closed without merge, the maintainers recommend building with their Docker image) |
 | Licence | MIT (see `LICENSE`) |
 | Author | Mustafa Tıraş (solo entry) |
 
@@ -228,10 +228,11 @@ tables is one command line. The run-3 experiment files and the unit-test files c
 
 **Potential impact.** Machine-learning inference is often added to systems that already contain time-critical work.
 The study shows, on QNX 8.0, which protections bound the damage an inference workload can do to a periodic thread and
-what they cost in throughput, using only documented 8.0 mechanisms. For the port itself, the work produced an
-upstream pull request (CMake requirement) and two upstream issues with root-cause analysis: the shared protobuf
+what they cost in throughput, using only documented 8.0 mechanisms. For the port itself, the work produced two
+upstream issues with root-cause analysis: the shared protobuf
 library that breaks programs containing their own ONNX protobuf code (with the fix tested on QNX), and the missing ARM CPU feature detection on
-QNX that keeps FP16 and dot-product kernels unused. We do not claim hardware-validated figures or certification-level
+QNX that keeps FP16 and dot-product kernels unused (assigned to a maintainer). A small documentation pull request
+(CMake requirement) was closed by the maintainers, who prefer that host builds use their Docker image. We do not claim hardware-validated figures or certification-level
 guarantees.
 
 **Innovation & AI creativity.** Rather than assuming Adaptive Partitioning (not available on 8.0), the study compares
@@ -274,7 +275,7 @@ results/                            raw output of every run
 - [x] ONNX Runtime 1.23.2 built and verified on QNX 8.0 (aarch64le)
 - [x] Determinism experiments (4 result sets, raw data committed)
 - [x] Kernel trace of the sporadic scenario with an analysis tool
-- [x] Upstream pull request to `qnx-ports/build-files`: [#368](https://github.com/qnx-ports/build-files/pull/368) (CMake requirement)
+- [x] Upstream pull request to `qnx-ports/build-files`: [#368](https://github.com/qnx-ports/build-files/pull/368) (CMake requirement; closed without merge, Docker image recommended instead)
 - [x] Upstream issues with root-cause analysis: [#369](https://github.com/qnx-ports/build-files/issues/369) (shared protobuf), [#370](https://github.com/qnx-ports/build-files/issues/370) (ARM feature detection)
 - [x] Fix for #369 built and tested on QNX (static protobuf, `onnxruntime_ep_graph_test` 13/13)
 - [x] Codelab / tutorial: [`docs/codelab.md`](docs/codelab.md)
