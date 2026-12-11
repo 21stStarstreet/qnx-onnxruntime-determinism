@@ -43,7 +43,9 @@ When searching the log, look for `error:`, not `failed`: the benchmark library p
 ## 2. Build ONNX Runtime
 
 The port needs **CMake 3.28 or newer**. Ubuntu 22.04 ships 3.22.1 and the upstream README does not mention the
-requirement. A pinned CMake in your home directory avoids touching the system one:
+requirement (we proposed a note in [qnx-ports/build-files#368](https://github.com/qnx-ports/build-files/pull/368); the
+maintainers closed it and recommend building with their Docker image, which already has CMake 3.31.7). On a plain
+Ubuntu host, a pinned CMake in your home directory avoids touching the system one:
 
 ```bash
 pip3 install --user "cmake==3.30.5"
