@@ -137,8 +137,8 @@ case "${1:-}" in
     # shellcheck source=common.sh
     source "$here/common.sh"
     out="$here/../results/ort_static_protobuf_$(date +%Y%m%d_%H%M%S).txt"
-    NEW="cd /tmp/ort/sp; export LD_LIBRARY_PATH=/tmp/ort/sp:/tmp/ort/lib;"
-    OLD="cd /tmp/ort/tests; export LD_LIBRARY_PATH=/tmp/ort/lib:/tmp/ort/tests;"
+    NEW="ulimit -c 0 2>/dev/null; cd /tmp/ort/sp; export LD_LIBRARY_PATH=/tmp/ort/sp:/tmp/ort/lib;"
+    OLD="ulimit -c 0 2>/dev/null; cd /tmp/ort/tests; export LD_LIBRARY_PATH=/tmp/ort/lib:/tmp/ort/tests;"
     {
       echo "# ONNX Runtime rebuilt with a static, position-independent protobuf (qnx-ports/build-files#369),"
       echo "# QNX 8.0 aarch64le in QEMU (TCG), $(date -u +%FT%TZ)"
