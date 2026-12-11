@@ -241,7 +241,7 @@ runtime's own test suite on QNX turned an "it runs" port into a list of concrete
 ## Limits we state openly
 
 - All measurements are QEMU software emulation on an x86 host; no real hardware yet.
-- 3 repetitions of 15 s per configuration and run (10 more for baseline and scenario 3); one model (SqueezeNet 1.1);
+- 3 repetitions of 15 s per configuration and run (20 more for baseline and scenario 3: 10 with memlock=off, 10 with memlock=on); one model (SqueezeNet 1.1);
   one inference thread; one critical period.
 - No Linux comparison.
 - Adaptive Partitioning is not covered because QNX 8.0 does not support it.
