@@ -53,7 +53,13 @@ Can QNX tell a program which of these features the CPU has? We checked the two u
   others, but none for FP16 arithmetic, dot product, i8mm or bf16.
 - **reading the ID registers from user space:** `src/cpu_features_probe.c` reads `ID_AA64PFR0_EL1` with `MRS`. On the
   QNX 8.0 guest the program stops with `Illegal instruction` at that first read (exit code 132). Linux emulates these
-  reads for user programs; QNX 8.0 did not here.
+  reads for user programs; QNX 8.0 did not here. A comment on
+  [#370](https://github.com/qnx-ports/build-files/issues/370) reports that on QNX these reads work when the thread has
+  I/O privilege, so we ran the probe again after `ThreadCtl(_NTO_TCTL_IO, 0)` as root (`scripts/run-cpu-probe.sh`,
+  raw data `results/cpu_probe_20261211_203827.txt`): the privilege was granted, and the first read still stopped with
+  `Illegal instruction` (exit code 132). On our setup (QNX 8.0 kernel built 2026/10/30, QEMU `virt-4.2`,
+  `-cpu cortex-a57`) I/O privilege does not make the reads work; we asked on #370 what differs in the reported
+  setup.
 
 What QNX does provide is the CPU's identification: `pidin info` reports `1092604016` for each processor, which is
 `0x411FD070`, the MIDR value of an Arm Cortex-A57 (implementer 0x41 = Arm, part 0xD07). A port could map known core
