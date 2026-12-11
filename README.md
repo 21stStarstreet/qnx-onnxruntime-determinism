@@ -147,7 +147,7 @@ process ([`docs/ort-unit-tests.md`](docs/ort-unit-tests.md)):
 | `onnxruntime_shared_lib_test` (public C/C++ API) | **131 / 131 passed** |
 | `onnxruntime_global_thread_pools_test`, `_logging_apis_test`, `_customopregistration_test` | **28 / 28 passed** |
 | `onnxruntime_mlas_test` (compute kernels) | 98 of 98 suites run, all 85 non-FP16 suites fully passing; **18543 tests passed**; the 13 FP16-related suites fail or crash, see below |
-| `onnxruntime_ep_graph_test` | stops at start-up: explained by the port's shared protobuf library |
+| `onnxruntime_ep_graph_test` | stops at start-up with the port's shared protobuf; **13 / 13 passed** after we rebuilt ONNX Runtime against a static protobuf |
 
 What the tests revealed about the port, each traced to the source:
 
@@ -161,7 +161,10 @@ What the tests revealed about the port, each traced to the source:
   FP16 models can crash on ARMv8.0 cores with this build, and FP16-capable cores never get the FP16 paths that check
   first. FP32 models are not affected.
 - **Shared protobuf** (reported upstream as [#369](https://github.com/qnx-ports/build-files/issues/369)). The port builds protobuf as a shared library; a program that loads `libonnxruntime.so` and
-  contains its own ONNX protobuf code stops with `File already exists in database`. Build steps and the problems we hit (CMake 3.28 requirement that the
+  contains its own ONNX protobuf code stops with `File already exists in database`. **Fix tested:** with ONNX Runtime
+  rebuilt against a static protobuf (`scripts/build-ort-static-protobuf.sh`, nothing else changed),
+  `onnxruntime_ep_graph_test` passes 13/13 and `onnxruntime_shared_lib_test` 131/131, while the original build still
+  aborts in a control run on the same guest. Build steps and the problems we hit (CMake 3.28 requirement that the
 upstream README does not state, a make jobserver failure in the flatbuffers step, disk use) are in
 [`docs/build-notes.md`](docs/build-notes.md).
 
@@ -225,7 +228,7 @@ checksum. Limits are written next to each result, and the codelab walks through 
 The study shows, on QNX 8.0, which protections bound the damage an inference workload can do to a periodic thread and
 what they cost in throughput, using only documented 8.0 mechanisms. For the port itself, the work produced an
 upstream pull request (CMake requirement) and two upstream issues with root-cause analysis: the shared protobuf
-library that breaks programs containing their own ONNX protobuf code, and the missing ARM CPU feature detection on
+library that breaks programs containing their own ONNX protobuf code (with the fix tested on QNX), and the missing ARM CPU feature detection on
 QNX that keeps FP16 and dot-product kernels unused. We do not claim hardware-validated figures or certification-level
 guarantees.
 
@@ -257,6 +260,7 @@ tools/analyze_trace.py              sporadic budget and wake-up delays from a ke
 tools/analyze_outlier_trace.py      late wake-ups in a kernel trace and what the CPU did meanwhile
 scripts/qnx-qemu.sh                 build/run/ssh/deploy helper for the QNX QEMU image
 scripts/run-*.sh                    experiment, kernel-trace and unit-test drivers
+scripts/build-ort-static-protobuf.sh rebuild ONNX Runtime against a static protobuf and test it (#369)
 scripts/common.sh                   shared helpers (guest identity in every result file)
 scripts/guest/run-suites.sh         runs on QNX: one process per unit-test suite
 docs/                               codelab, build notes, scheduling notes, results with limits
@@ -270,5 +274,6 @@ results/                            raw output of every run
 - [x] Kernel trace of the sporadic scenario with an analysis tool
 - [x] Upstream pull request to `qnx-ports/build-files`: [#368](https://github.com/qnx-ports/build-files/pull/368) (CMake requirement)
 - [x] Upstream issues with root-cause analysis: [#369](https://github.com/qnx-ports/build-files/issues/369) (shared protobuf), [#370](https://github.com/qnx-ports/build-files/issues/370) (ARM feature detection)
+- [x] Fix for #369 built and tested on QNX (static protobuf, `onnxruntime_ep_graph_test` 13/13)
 - [x] Codelab / tutorial: [`docs/codelab.md`](docs/codelab.md)
 - [ ] Demo video (under 3 minutes)
