@@ -208,7 +208,7 @@ It keeps the trace only for a run whose worst wake-up exceeds 2.5 ms and analyse
 "the thread was READY but did not get the CPU", and lists every event on that CPU in the window.
 
 In our caught case ([`results-memlock.md`](results-memlock.md)) it was the first: the timer interrupt reached the
-emulated CPU about 3 ms late while the inference thread was computing, and QNX ran the critical thread 0.037 ms after
+emulated CPU about 3 ms late while the inference thread kept running, and QNX ran the critical thread 0.037 ms after
 it became ready. Check the first lines of the analysis: if it warns about dropped events, the trace is incomplete.
 
 ## 10. What you learned, and what not to conclude

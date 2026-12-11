@@ -110,7 +110,7 @@ setting.
 wake-up of 3.7 - 4.8 ms, which no baseline run showed; all other wake-ups and the 99.9th percentiles stayed in the
 baseline range. Locking and pre-touching memory (`memlock=on`) did not remove them. A kernel trace that caught one
 (3.96 ms) shows where the time goes: the timer interrupt reached the emulated CPU about 3 ms late while the inference
-thread was computing, and once it arrived, QNX ran the critical thread 0.037 ms after it became ready. The delay is
+thread kept running, and once it arrived, QNX ran the critical thread 0.037 ms after it became ready. The delay is
 therefore before QNX's scheduler, in the emulated CPU or the host under it; details in
 [`docs/results-memlock.md`](docs/results-memlock.md).
 
