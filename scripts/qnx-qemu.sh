@@ -4,10 +4,11 @@
 # Verified flow (QNX SDP 8.0, mkqnximage, QEMU user-mode TCG, bridged br0):
 #   1. build   - generate the image once (needs the experimental packages
 #                com.qnx.qnx800.target.qemuvirt and com.qnx.qnx800.target.driver.virtio)
-#   2. dhcp    - start a DHCP-only dnsmasq on br0 (mkqnximage's own dnsmasq could not
-#                start on our WSL2 host, so the guest otherwise gets no IP address)
-#   3. run     - boot the image (serial console; Ctrl+A then x to quit)
-#   4. ip      - print the guest IP (run from a second terminal)
+#   2. run     - boot the image (serial console; Ctrl+A then x to quit)
+#   3. dhcp    - in a second terminal, after the guest has started: start a DHCP-only dnsmasq on br0
+#                (mkqnximage's own dnsmasq could not start on our WSL2 host, so the guest otherwise gets
+#                no IP address)
+#   4. ip      - print the guest IP
 #      (QNX_QEMU_CPU=<model> runs the same machine with another QEMU CPU model, e.g. max)
 #   5. ssh     - open a root shell on the guest, or run the given command there
 #
