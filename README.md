@@ -6,6 +6,8 @@ QOD stands for **Q**NX **O**NX **D**eterminism.
 
 QNX Global Hackathon project. Category: **Open Source Contribution & Ports**.
 
+**Interactive overview: [qod.nutreon.com.tr](https://qod.nutreon.com.tr)** (every number on the site links back to a raw file in `results/`).
+
 This repository has two parts that belong together:
 
 1. **ONNX Runtime 1.23.2 built, run and validated on QNX OS 8.0 (aarch64le)** with the existing community port
@@ -22,6 +24,7 @@ This repository has two parts that belong together:
 | Toolchain | `qcc -Vgcc_ntoaarch64le_cxx` from the QNX SDP, `-std=gnu++17`; compiler `ntoaarch64-gcc (QNX8.0.0-ra7e8d3cd2255b7b0fd7ed75b5fd7082edd813c9d-1008) 12.2.0` |
 | Upstream | ONNX Runtime: https://github.com/microsoft/onnxruntime; QNX port files: https://github.com/qnx-ports/build-files (`ports/onnxruntime`), source branch https://github.com/qnx-ports/onnxruntime (`qnx-v1.23.2`) |
 | Upstream contributions | issues [qnx-ports/build-files#369](https://github.com/qnx-ports/build-files/issues/369) (shared protobuf aborts `onnxruntime_ep_graph_test`; fix tested) and [#370](https://github.com/qnx-ports/build-files/issues/370) (no ARM CPU feature detection on QNX; assigned to a maintainer); pull request [#368](https://github.com/qnx-ports/build-files/pull/368) (CMake >= 3.28 note for Ubuntu host builds; closed without merge, the maintainers recommend building with their Docker image) |
+| Website | [qod.nutreon.com.tr](https://qod.nutreon.com.tr): interactive scheduler lab, budget dial and kernel-trace walkthrough built from the data in this repository |
 | Licence | MIT (see `LICENSE`) |
 | Author | Mustafa Tıraş (solo entry) |
 
