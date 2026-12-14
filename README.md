@@ -2,6 +2,20 @@
 
 **ONNX Runtime on QNX OS 8.0, and what protects a real-time thread from it.**
 
+<p align="center">
+  <img alt="QNX OS: 8.0" src="https://img.shields.io/badge/QNX%20OS-8.0-1E8049?style=flat">
+  <img alt="target: aarch64le" src="https://img.shields.io/badge/target-aarch64le-1E8049?style=flat">
+  <img alt="ONNX Runtime: 1.23.2" src="https://img.shields.io/badge/ONNX%20Runtime-1.23.2-1E8049?style=flat&logo=onnx&logoColor=white">
+  <img alt="C++: 17" src="https://img.shields.io/badge/C%2B%2B-17-1E8049?style=flat&logo=cplusplus&logoColor=white">
+  <img alt="C: CPU probe" src="https://img.shields.io/badge/C-CPU%20probe-1E8049?style=flat&logo=c&logoColor=white">
+  <img alt="QEMU: 2× Cortex-A57" src="https://img.shields.io/badge/QEMU-2%C3%97%20Cortex--A57-1E8049?style=flat&logo=qemu&logoColor=white">
+  <img alt="Python: trace analysis" src="https://img.shields.io/badge/Python-trace%20analysis-C2921C?style=flat&logo=python&logoColor=white">
+  <img alt="Bash: run scripts" src="https://img.shields.io/badge/Bash-run%20scripts-C2921C?style=flat&logo=gnubash&logoColor=white">
+  <img alt="CMake: 3.28+" src="https://img.shields.io/badge/CMake-3.28%2B-C2921C?style=flat&logo=cmake&logoColor=white">
+  <a href="https://qod.nutreon.com.tr"><img alt="website: qod.nutreon.com.tr" src="https://img.shields.io/badge/website-qod.nutreon.com.tr-C2921C?style=flat"></a>
+  <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-16231C?style=flat"></a>
+</p>
+
 QOD stands for **Q**NX **O**NNX **D**eterminism.
 
 QNX Global Hackathon project. Category: **Open Source Contribution & Ports**.
