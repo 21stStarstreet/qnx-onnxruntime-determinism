@@ -6,7 +6,7 @@ QOD stands for **Q**NX **O**NX **D**eterminism.
 
 QNX Global Hackathon project. Category: **Open Source Contribution & Ports**.
 
-**Interactive overview: [qod.nutreon.com.tr](https://qod.nutreon.com.tr)** (every number on the site links back to a raw file in `results/`).
+**Interactive overview: [qod.nutreon.com.tr](https://qod.nutreon.com.tr)** (each panel names and links the raw file in `results/` its numbers come from).
 
 This repository has two parts that belong together:
 
