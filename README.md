@@ -296,4 +296,3 @@ results/                            raw output of every run
 - [x] Upstream issues with root-cause analysis: [#369](https://github.com/qnx-ports/build-files/issues/369) (shared protobuf), [#370](https://github.com/qnx-ports/build-files/issues/370) (ARM feature detection)
 - [x] Fix for #369 built and tested on QNX (static protobuf, `onnxruntime_ep_graph_test` 13/13)
 - [x] Codelab / tutorial: [`docs/codelab.md`](docs/codelab.md)
-- [ ] Demo video (under 3 minutes)
